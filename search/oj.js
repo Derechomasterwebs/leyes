@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-54",
+      "Artículo 54. Tarjeta de estacionamiento de vehículos pa"
     ]
   ],
   "ojiva": [
@@ -413,6 +419,14 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ]
+  ],
+  "ojrm": [
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-7",
+      "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
     ]
   ]
 };

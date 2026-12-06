@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["sl"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ],
   "sll": [

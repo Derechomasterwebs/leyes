@@ -385,6 +385,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "artificiales": [
@@ -7965,6 +7977,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-99",
       "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title3",
+      "art-22",
+      "Artículo 22. Protección de los bienes materiales vincul"
     ]
   ],
   "arqueo": [
@@ -8687,6 +8711,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-61",
       "Artículo 61. Embarcaciones de pesca profesional."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "armador": [
@@ -13859,6 +13889,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-51",
       "Artículo 51. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "arboles": [
@@ -15573,6 +15609,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Adecuación del entorno exterior de los cent"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "area": [
@@ -17589,6 +17637,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Información en materia de económica."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración y cooperación en materia de pa"
     ]
   ],
   "articularan": [
@@ -18359,6 +18413,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-96",
+      "Artículo 96. Carrera profesional."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-54",
+      "Artículo 54. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title3",
+      "art-24",
+      "Artículo 24. Ayuntamientos."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-30",
+      "Artículo 30. Itinerarios formativos."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones ad intra y ad extra."
     ]
   ],
   "arbitral": [
@@ -26259,6 +26343,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos de los deportistas."
     ]
   ],
   "articularse": [
@@ -30445,6 +30535,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Formación y especialización."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-20",
+      "Artículo 20. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de las figuras de calidad di"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-23",
+      "Artículo 23. Definición y régimen jurídico."
     ]
   ],
   "arquitectonico": [
@@ -35045,6 +35165,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-121",
+      "Artículo 121. Declaración de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-5",
+      "Artículo 5. La promoción y reconocimiento de los produc"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-20",
+      "Artículo 20. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-23",
+      "Artículo 23. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "archiveros": [
@@ -37493,6 +37649,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-39",
       "Artículo 39. Garantía de fondos de solidaridad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-76",
+      "Artículo 76. Toma de conciencia social."
     ]
   ],
   "armonizadas": [
@@ -38793,6 +38955,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-42",
       "Artículo 42. Licencia de caza."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
     ]
   ],
   "armonizada": [
@@ -41139,6 +41307,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-63",
       "Artículo 63. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-125",
+      "Artículo 125. Revocación de actos administrativos y rec"
     ]
   ],
   "armamento": [
@@ -41867,6 +42041,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-56",
       "Artículo 56. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
     ]
   ],
   "aritmetico": [
@@ -42657,6 +42837,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-133",
       "Artículo 133. Protección social."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-18",
+      "Artículo 18. Conservación, consolidación y mejora."
     ]
   ],
   "arquitectura": [
@@ -45153,6 +45339,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del patrimonio musical de la Re"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title6",
+      "art-34",
+      "Artículo 34. Declaración de interés cultural inmaterial"
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de intervención."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title3",
+      "art-8",
+      "Artículo 8. Selección de entidades."
     ]
   ],
   "arte": [
@@ -46477,6 +46687,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
     ]
   ],
   "arruina": [
@@ -50115,6 +50337,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de fianzas en contratos "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
     ]
   ],
   "arrendados": [
@@ -50591,6 +50819,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Información del patrimonio."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "arquitectonicas": [
@@ -52149,6 +52383,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Gastos generales y de servicios individuale"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-20",
+      "Artículo 20. Detección de la situación de hacinamiento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones graves."
     ]
   ],
   "argumento": [
@@ -53855,6 +54107,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-90",
       "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title9",
+      "art-115",
+      "Artículo 115. Composición y funcionamiento."
     ]
   ],
   "arrendatarios": [
@@ -57015,6 +57273,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-47",
+      "Artículo 47. Adecuación del ordenamiento urbanístico, t"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-85",
+      "Artículo 85. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arco": [
@@ -58605,6 +58893,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicio en municipios sin Cuerpo creado."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
     ]
   ],
   "archivado": [
@@ -59693,6 +59987,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-121",
+      "Artículo 121. Declaración de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "artesanas": [
@@ -59893,6 +60211,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "archipielagos": [
@@ -60863,6 +61193,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "armonizar": [
@@ -61675,6 +62011,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Conferencia interinsular en materia de juv"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-23",
+      "Artículo 23. Procedimiento de otorgamiento de la conces"
     ]
   ],
   "aragones": [
@@ -62505,6 +62847,78 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-26",
       "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta arbitral de igualdad de oportunidade"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-23",
+      "Artículo 23. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-27",
+      "Artículo 27. Empleo público."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-28",
+      "Artículo 28. Formación de empleados públicos."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title6",
+      "art-32",
+      "Artículo 32. Calificación y reconocimiento de la condic"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title6",
+      "art-33",
+      "Artículo 33. Centros de valoración y orientación de per"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-54",
+      "Artículo 54. Tarjeta de estacionamiento de vehículos pa"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-70",
+      "Artículo 70. Medidas de atención a mujeres con discapac"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-6",
+      "Artículo 6. Departamento competente en materia de econo"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución extrajudicial de conflictos de t"
     ]
   ],
   "aragon": [
@@ -64119,6 +64533,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-154",
       "Artículo 154. Comisión Mixta de Asuntos Económico-Finan"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-9",
+      "Artículo 9. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-49",
+      "Artículo 49. Relaciones con las Administraciones públic"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-30",
+      "Artículo 30. Infraestructuras públicas para el desarrol"
     ]
   ],
   "aragonesa": [
@@ -64649,6 +65099,96 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-35",
       "Artículo 35. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-54",
+      "Artículo 54. Tarjeta de estacionamiento de vehículos pa"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-61",
+      "Artículo 61. Apoyo en el proceso de toma de decisiones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title11",
+      "art-65",
+      "Artículo 65. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-7",
+      "Artículo 7. Departamento competente en materia de calid"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de inversión de interés autonó"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-30",
+      "Artículo 30. Infraestructuras públicas para el desarrol"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-32",
+      "Artículo 32. El Plan Estratégico del Trabajo Autónomo e"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-6",
+      "Artículo 6. Cooperación y asistencia a municipios."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title5",
+      "art-22",
+      "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones formativas."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
     ]
   ],
   "articu": [
@@ -65699,6 +66239,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas relativas a la convocatoria y celeb"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-106",
+      "Artículo 106. Coordinación y colaboración."
     ]
   ],
   "armonico": [
@@ -66115,6 +66661,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-92",
       "Artículo 92. Implantación de energías renovables."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones del Sistema Regional de Protec"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "arroje": [
@@ -67583,6 +68153,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "arbustiva": [
@@ -70553,6 +71129,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Alcance del derecho de acceso en entornos p"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-47",
+      "Artículo 47. La documentación del contrato de arrendami"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-120",
+      "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "arena": [
@@ -73611,6 +74217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-26",
       "Artículo 26. Archivo del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-88",
+      "Artículo 88. Escrutinio final y proclamación del result"
     ]
   ],
   "argumentar": [
@@ -73939,6 +74551,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición."
     ]
   ],
   "articulo134": [
@@ -74521,6 +75139,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Incentivo fiscal para fomentar la rebaja de"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title6",
+      "art-73",
+      "Artículo 73. Requisitos de los compradores."
     ]
   ],
   "arbol": [
@@ -75287,6 +75911,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-20",
+      "Artículo 20. Detección de la situación de hacinamiento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-47",
+      "Artículo 47. La documentación del contrato de arrendami"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
     ]
   ],
   "arrojan": [
@@ -77605,6 +78247,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-23",
       "Artículo 23. Contratación conjunta del proyecto y la ob"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-49",
+      "Artículo 49. Relaciones con las Administraciones públic"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-62",
+      "Artículo 62. Actuaciones en el patrimonio edificado exi"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-64",
+      "Artículo 64. Actuaciones para incrementar el nivel de c"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-66",
+      "Artículo 66. Divulgación de la arquitectura."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-67",
+      "Artículo 67. Premios Extremadura en el ámbito de la arq"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-88",
+      "Artículo 88. Requisitos específicos de calidad exigible"
     ]
   ],
   "armonica": [
@@ -79321,6 +80023,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-66",
+      "Artículo 66. Autorización de actividades arqueológicas "
     ]
   ],
   "armonicos": [
@@ -79511,6 +80219,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan Integral de la Juventud del Principado"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "articuladas": [
@@ -80877,6 +81597,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-42",
       "Artículo 42. Procedimiento para la revisión de la carga"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-94",
+      "Artículo 94. Resolución de las cuestiones que se vayan "
     ]
   ],
   "artis": [
@@ -82357,6 +83083,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-88",
       "Artículo 88. Capacidad para contratar con la Administra"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-95",
+      "Artículo 95. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
     ]
   ],
   "arrendando": [
@@ -83675,6 +84413,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
     ]
   ],
   "articulo15": [
@@ -84013,6 +84763,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-52",
       "Artículo 52. Determinación de los conceptos en la aplic"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos previos a la venta de viviendas"
     ]
   ],
   "arcas": [
@@ -85635,6 +86391,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-14",
+      "Artículo 14. Denominación y naturaleza jurídica."
     ]
   ],
   "armazon": [
@@ -87025,6 +87787,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito."
     ]
   ],
   "aromatizados": [
@@ -87105,6 +87873,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-143",
       "Artículo 143. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-24",
+      "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-26",
+      "Artículo 26. Titularidad de los bienes protegidos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-32",
+      "Artículo 32. Gestión de las figuras de calidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito."
     ]
   ],
   "arrumbadores": [
@@ -88085,6 +88877,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de apoyo y fomento para la prevenc"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "arreglistas": [
@@ -88773,6 +89571,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-79",
       "Artículo 79. Medidas de apoyo para el acceso de las muj"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "arredramiento": [
@@ -88945,6 +89749,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Subvenciones a inquilinos de viviendas pro"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
     ]
   ],
   "arti": [
@@ -88971,6 +89781,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-23",
       "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "arrollamientos": [
@@ -89299,6 +90115,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Neutralidad, imparcialidad e integridad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-20",
+      "Artículo 20. Identificación de las unidades de vinculac"
     ]
   ],
   "articulo102": [
@@ -89397,6 +90225,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-107",
       "Artículo 107. Cooperativas de explotación comunitaria."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
     ]
   ],
   "arqueta": [
@@ -93705,6 +94539,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "arboreo": [
@@ -94467,6 +95313,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "arrestado": [
@@ -95305,6 +96157,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
     ]
   ],
   "arrimado": [
@@ -97087,6 +97945,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "arable": [
@@ -97295,6 +98159,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-30",
+      "Artículo 30. Infraestructuras públicas para el desarrol"
     ]
   ],
   "arrancadores": [
@@ -97457,6 +98327,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "arnes": [
@@ -97537,6 +98413,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Identificaciones y acreditaciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación del perro en formación para"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-20",
+      "Artículo 20. Identificación de las unidades de vinculac"
     ]
   ],
   "articulo26": [
@@ -98217,6 +99105,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-20",
+      "Artículo 20. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-23",
+      "Artículo 23. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "aromatizado": [
@@ -99475,6 +100387,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-116",
       "Artículo 116. Circunstancias modificativas de responsab"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-97",
+      "Artículo 97. Criterios para la graduación de las sancio"
     ]
   ],
   "aramidica": [
@@ -100747,6 +101665,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-5",
+      "Artículo 5. Portadores del patrimonio cultural inmateri"
     ]
   ],
   "arraiguen": [
@@ -101187,6 +102111,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-109",
       "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-20",
+      "Artículo 20. Artesanía agroalimentaria."
     ]
   ],
   "arrendamien": [
@@ -101655,6 +102585,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "arex": [
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas de apoyo a la internacionalización"
+    ]
+  ],
+  "arrixaca": [
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación del Consejo Asesor de la Música d"
     ]
   ]
 };

@@ -364,5 +364,13 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "bci": [
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías del patrimonio cultural inmater"
+    ]
   ]
 };

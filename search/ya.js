@@ -1807,6 +1807,48 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-52",
       "Artículo 52. Atención y cuidado de las personas en situ"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-35",
+      "Artículo 35. Proyecto y memoria de intervención."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-64",
+      "Artículo 64. Actividades arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-66",
+      "Artículo 66. Autorización de actividades arqueológicas "
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-68",
+      "Artículo 68. Requisitos de los proyectos de intervenció"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-69",
+      "Artículo 69. Comunicaciones preceptivas de las personas"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-71",
+      "Artículo 71. Memoria de las actividades arqueológicas y"
     ]
   ],
   "yacijas": [

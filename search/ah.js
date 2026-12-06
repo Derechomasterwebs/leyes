@@ -1923,6 +1923,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ahogo": [
@@ -1943,6 +1949,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ],
   "ahogamientos": [
@@ -2001,6 +2013,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-52",
       "Artículo 52. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-77",
+      "Artículo 77. Evaluación de tecnologías sanitarias."
     ]
   ],
   "ahorradoras": [
@@ -2109,6 +2127,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ahillones": [
@@ -2171,6 +2195,20 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "ahorque": [
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ]
 };

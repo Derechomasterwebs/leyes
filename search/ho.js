@@ -823,6 +823,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-33",
       "Artículo 33. Cartografía oficial."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-3",
+      "Artículo 3. La Coordinación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-51",
+      "Artículo 51. Retribuciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de la política de sostenibilid"
     ]
   ],
   "horizonte": [
@@ -1689,6 +1725,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Gestión coordinada de procedimientos."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-16",
+      "Artículo 16. Porcentajes de ahorro de energía."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "homologaciones": [
@@ -8245,6 +8293,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. De la clasificación de los créditos compre"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-56",
+      "Artículo 56. Derecho a la transparencia en la informaci"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-3",
+      "Artículo 3. La Coordinación."
     ]
   ],
   "homogeneidad": [
@@ -18043,6 +18103,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-50",
       "Artículo 50. Unidades de convalecencia sociosanitaria y"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-60",
+      "Artículo 60. Derechos específicos en la atención sanita"
     ]
   ],
   "hospitalizados": [
@@ -21571,6 +21643,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-36",
       "Artículo 36. Modelos de pliegos de cláusulas administra"
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
     ]
   ],
   "hoteles": [
@@ -22119,6 +22203,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hostales": [
@@ -22223,6 +22313,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hosteleria": [
@@ -23265,6 +23361,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "hogares": [
@@ -29979,6 +30081,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-8",
+      "Artículo 8. Voluntariado en el ámbito de la protección "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-28",
+      "Artículo 28. Dopaje y otras modalidades de fraude en el"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "homologada": [
@@ -30899,6 +31019,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Homenaje a la bandera de Navarra y fomento "
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
     ]
   ],
   "hoteleras": [
@@ -35467,6 +35593,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-36",
       "Artículo 36. Modelos de pliegos de cláusulas administra"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-26",
+      "Artículo 26. Planificación estratégica."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-27",
+      "Artículo 27. Funcionamiento coordinado y colaborativo."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-32",
+      "Artículo 32. Uso obligatorio de medios electrónicos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-34",
+      "Artículo 34. Optimización de recursos, sostenibilidad y"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-33",
+      "Artículo 33. Las Secretarías Generales Técnicas."
     ]
   ],
   "honorario": [
@@ -35655,6 +35811,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-93",
       "Artículo 93. Tramitación de la tasación pericial contra"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-53",
+      "Artículo 53. Recompensas y honores."
     ]
   ],
   "homologas": [
@@ -37439,6 +37601,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-51",
       "Artículo 51. Procedimiento de homologación de rutas."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-10",
+      "Artículo 10. Homologación y deshomologación de senderos"
     ]
   ],
   "honorificos": [
@@ -38479,6 +38647,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-49",
       "Artículo 49. Escuelas de animación juvenil y tiempo lib"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-60",
+      "Artículo 60. Las escuelas de animación y tiempo libre j"
     ]
   ],
   "homologarse": [
@@ -39341,6 +39515,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-42",
       "Artículo 42. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-10",
+      "Artículo 10. Medalla al mérito y menciones de honor en "
     ]
   ],
   "honorifico": [
@@ -39673,6 +39853,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Reconocimientos a la colaboración privada e"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-53",
+      "Artículo 53. Recompensas y honores."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title3",
+      "art-36",
+      "Artículo 36. Composición del Consejo."
     ]
   ],
   "horquillas": [
@@ -39931,6 +40123,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-75",
+      "Artículo 75. Requisitos generales para la prestación de"
     ]
   ],
   "homofobico": [
@@ -40223,6 +40421,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-52",
       "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "hostiles": [
@@ -40723,6 +40933,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-38",
       "Artículo 38. Coordinación."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "homologando": [
@@ -41051,6 +41267,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-70",
       "Artículo 70. Código ético."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "hollin": [
@@ -41443,6 +41665,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Área de exclusión temporal."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-15",
+      "Artículo 15. Actividades que requieren autorización dem"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "homogeneizados": [
@@ -42539,6 +42773,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-29",
       "Artículo 29. Del reconocimiento a las víctimas y a la m"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
     ]
   ],
   "hongos": [
@@ -42799,6 +43039,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de productores y establecimiento"
     ]
   ],
   "homologandolo": [
@@ -43443,6 +43695,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-16",
       "Artículo 16. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-35",
+      "Artículo 35. Ámbito de aplicación."
     ]
   ],
   "hormigonado": [
@@ -44247,6 +44505,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-53",
       "Artículo 53. Actividad académica honoraria."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-53",
+      "Artículo 53. Recompensas y honores."
     ]
   ],
   "homotetica": [
@@ -45041,6 +45305,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27. Personas mayores, con diversidad funcional"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "honorificamente": [
@@ -45253,6 +45523,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-4",
+      "Artículo 4. Turismo rural."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-5",
+      "Artículo 5. Hotel y casa emblemática."
     ]
   ],
   "horticultor": [
@@ -45839,6 +46121,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la intimidad personal y familiar "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-60",
+      "Artículo 60. Derechos específicos en la atención sanita"
     ]
   ],
   "hostele": [
@@ -45933,6 +46221,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Directrices técnicas sobre la implantación"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-34",
+      "Artículo 34. Optimización de recursos, sostenibilidad y"
     ]
   ],
   "holgadamente": [
@@ -46281,6 +46575,22 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ]
+  ],
+  "hondt": [
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los consejeros."
+    ]
+  ],
+  "honorem": [
+    [
+      "BOE-A-2019-4452",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Asesor Dental."
     ]
   ]
 };

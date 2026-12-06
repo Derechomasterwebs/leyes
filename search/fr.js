@@ -3485,6 +3485,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-74",
       "Artículo 74. Objeto de las agrupaciones de gestión conj"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "fraccion": [
@@ -8295,6 +8307,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-35",
       "Artículo 35. Convocatoria de concursos de derechos mine"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "fraudulentos": [
@@ -8675,6 +8693,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-61",
       "Artículo 61. Naturaleza."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "francas": [
@@ -9539,6 +9563,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Garantía de la integridad."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "fraudes": [
@@ -12113,6 +12143,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
     ]
   ],
   "francesa": [
@@ -12976,6 +13018,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-8706",
       "title1",
       "art-4",
       "Artículo 4. Funciones."
@@ -19571,6 +19619,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "fraccionados": [
@@ -24107,6 +24173,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-35",
       "Artículo 35. Derecho de sufragio activo y pasivo."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "fracaso": [
@@ -24801,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "frenado": [
@@ -26205,6 +26283,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-41",
+      "Artículo 41. Fomento de la acción individual en salud."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-74",
+      "Artículo 74. Hallazgos de bienes de interés arqueológic"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
     ]
   ],
   "fracturacion": [
@@ -28231,6 +28333,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de los sujetos gestores de re"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-118",
+      "Artículo 118. Naturaleza."
     ]
   ],
   "fruncirse": [
@@ -29021,6 +29129,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-41",
       "Artículo 41. Infracciones administrativas respecto de l"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
     ]
   ],
   "fringilidas": [
@@ -29395,6 +29509,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "franquista": [
@@ -30069,6 +30189,96 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-17",
       "Artículo 17. Investigación científica y divulgación."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la localización de las personas d"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-13",
+      "Artículo 13. Protocolo sobre localización e identificac"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title6",
+      "art-59",
+      "Artículo 59. Tipos de sanciones."
     ]
   ],
   "franquistas": [
@@ -30373,6 +30583,66 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-35",
       "Artículo 35. Reconocimiento de la labor y relevancia de"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-24",
+      "Artículo 24. Condecoraciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-25",
+      "Artículo 25. Reconocimientos."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-26",
+      "Artículo 26. Presencia protocolaria."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-27",
+      "Artículo 27. Testimonio directo de las víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de los medios audiovisuales."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-43",
+      "Artículo 43. Protección de la imagen."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-48",
+      "Artículo 48. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title6",
+      "art-57",
+      "Artículo 57. Clasificación de las infracciones."
     ]
   ],
   "fragiles": [

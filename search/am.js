@@ -1493,6 +1493,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "ambiente": [
@@ -8031,6 +8037,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-34",
       "Artículo 34. Tramitación de proyectos de relocalización"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen jurídico y protección."
     ]
   ],
   "ampliara": [
@@ -13681,6 +13693,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones para el ejercicio del voluntari"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-3",
+      "Artículo 3. Voluntariado."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-14",
+      "Artículo 14. Entidades de voluntariado."
     ]
   ],
   "ampliables": [
@@ -15017,6 +15047,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Naturaleza y forma de la colaboración."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-32",
+      "Artículo 32. Autorización de eventos deportivos."
     ]
   ],
   "ampliaciones": [
@@ -16313,6 +16349,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "amejoramiento": [
@@ -16645,6 +16687,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Descripción del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-6",
+      "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-31",
+      "Artículo 31. Proposiciones de ley foral."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales de organización y func"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title5",
+      "art-81",
+      "Artículo 81. Régimen general."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title5",
+      "art-90",
+      "Artículo 90. Trámites para su aprobación."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-129",
+      "Artículo 129. Principios de buena regulación."
     ]
   ],
   "amplien": [
@@ -16869,6 +16947,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-12",
       "Artículo 12. Medidas extraordinarias de carácter presup"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "amarillo": [
@@ -17773,6 +17857,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y principios orientadores."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "ampliarse": [
@@ -21059,6 +21161,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-3",
+      "Artículo 3. Voluntariado."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "ambulancia": [
@@ -25691,6 +25805,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-51",
       "Artículo 51. Asunción por la Generalitat de la carga de"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-101",
+      "Artículo 101. Función directiva."
     ]
   ],
   "amortizados": [
@@ -27103,6 +27223,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Necesidad de declaración termal de las agua"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-12",
+      "Artículo 12. Registros locales."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-35",
+      "Artículo 35. Control oficial."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "amparara": [
@@ -29153,6 +29297,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-81",
       "Artículo 81. Registro de bancos de material genético."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas provisionales."
     ]
   ],
   "amojonamiento": [
@@ -30605,6 +30755,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-51",
+      "Artículo 51. Medidas provisionales previas a la incoaci"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "amenazada": [
@@ -31119,6 +31287,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-12",
       "Artículo 12. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title5",
+      "art-54",
+      "Artículo 54. Funciones del Consejo de la Memoria Democr"
     ]
   ],
   "amparen": [
@@ -31427,6 +31607,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-17",
       "Artículo 17. Transferencias internacionales de datos."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-64",
+      "Artículo 64. Medidas de promoción y protección."
     ]
   ],
   "amateur": [
@@ -31453,6 +31639,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-37",
       "Artículo 37. Igualdad en el deporte."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-10",
+      "Artículo 10. Sobre el registro de músicos y formaciones"
     ]
   ],
   "amonestacion": [
@@ -33233,6 +33425,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-16",
+      "Artículo 16. De los derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-28",
+      "Artículo 28. Expediente."
     ]
   ],
   "amortizadas": [
@@ -34757,6 +34961,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito del empleo públic"
     ]
   ],
   "ambulatorio": [
@@ -35047,6 +35257,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-28",
       "Artículo 28. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
     ]
   ],
   "amistosos": [
@@ -36129,6 +36345,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-25",
       "Artículo 25. Fomento de la I+D+i."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-100",
+      "Artículo 100. Salud laboral."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de los operadores acogidos a "
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales de las actuaciones de "
     ]
   ],
   "amenace": [
@@ -39209,6 +39455,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-144",
       "Artículo 144. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "amplias": [
@@ -39463,6 +39715,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-94",
       "Artículo 94. Promoción industrial."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
     ]
   ],
   "amistosas": [
@@ -40709,6 +40967,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-46",
       "Artículo 46. Créditos de procedimientos de emergencia c"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
     ]
   ],
   "amigable": [
@@ -40851,6 +41115,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-135",
       "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "ambigua": [
@@ -41297,6 +41567,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "amarra": [
@@ -42267,6 +42543,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de las empresas de la cadena a"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "amplificacion": [
@@ -42969,6 +43257,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Niveles y modalidades de intervención en lo"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-86",
+      "Artículo 86. Requisitos básicos de calidad a los que se"
     ]
   ],
   "ambientacion": [
@@ -46825,6 +47119,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "ampararle": [
@@ -46833,6 +47139,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "ambulatoriamente": [
@@ -46909,6 +47221,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "aminoraran": [

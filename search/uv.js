@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-17",
+      "Artículo 17. Vino de finca o vino de parcela."
     ]
   ],
   "uva": [
@@ -843,6 +849,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-18",
+      "Artículo 18. Mención de añada y variedad en vinos sin d"
     ]
   ],
   "uve": [

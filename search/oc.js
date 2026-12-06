@@ -10429,6 +10429,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Periodo constituyente. Comisión gestora: no"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title3",
+      "art-20",
+      "Artículo 20. Eliminación de la brecha salarial de géner"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-9",
+      "Artículo 9. Fomento, desarrollo tecnológico e innovació"
+    ],
+    [
+      "BOE-A-2019-4296",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2019-4296",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ],
   "ocupaciones": [
@@ -12667,6 +12697,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-67-octies",
       "Artículo 67 octies. Tramitación urgente."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "ocupados": [
@@ -15307,6 +15343,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Ubicación preferente de la bandera de Navar"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-14",
+      "Artículo 14. Provisión de las vacantes del Pleno, del C"
     ]
   ],
   "ocupe": [
@@ -18483,6 +18525,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-31",
+      "Artículo 31. Régimen específico de las terrazas."
     ]
   ],
   "ocurra": [
@@ -22785,6 +22833,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-15",
       "Artículo 15. Resolución de las solicitudes."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-11",
+      "Artículo 11. Resolución de las solicitudes."
     ]
   ],
   "ocupa": [
@@ -27039,6 +27093,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. La asamblea constituyente."
+    ],
+    [
+      "BOE-A-2019-4296",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4296",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2019-4296",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "occitano": [
@@ -27625,6 +27697,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title6",
+      "art-74",
+      "Artículo 74. Órgano competente y procedimiento."
     ]
   ],
   "ocde": [
@@ -29183,6 +29267,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisión Intersectorial de la actividad fí"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesión de Entrenador o Entrenadora."
     ]
   ],
   "octiesdecies": [
@@ -30041,6 +30137,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-18",
       "Artículo 18. Composición."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-19",
+      "Artículo 19. Uniformidad."
     ]
   ],
   "ocasionan": [
@@ -30819,6 +30921,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-23",
+      "Artículo 23. Potestad de desahucio administrativo."
     ]
   ],
   "ocupantes": [
@@ -32005,6 +32113,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos para la anticipación a los ri"
     ]
   ],
   "ocasionada": [
@@ -34043,6 +34157,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-46",
       "Artículo 46. Red sísmica."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ocean": [
@@ -35119,6 +35239,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-36",
       "Artículo 36. Difusión e interpretación de los lugares d"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-35",
+      "Artículo 35. Constitución de las mesas electorales, vot"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-85",
+      "Artículo 85. Escrutinio provisional."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-35",
+      "Artículo 35. Difusión e interpretación de los lugares d"
     ]
   ],
   "octanaje": [
@@ -36451,6 +36589,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title4",
+      "art-24",
+      "Artículo 24. Creación del Registro de la CAPV de Bienes"
     ]
   ],
   "ocvv": [
@@ -37007,6 +37151,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-69",
       "Artículo 69. Cultura litoral y oceánica y patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ocaso": [
@@ -38757,6 +38907,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-29",
+      "Artículo 29. El Consejo Asesor del Patrimonio Cultural "
     ]
   ],
   "occurring": [
@@ -39705,6 +39861,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-28",
       "Artículo 28. Elección de la Presidencia."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "ocr": [
@@ -40205,6 +40367,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "ocasionaria": [
@@ -40225,6 +40393,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-97",
       "Artículo 97. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-119",
+      "Artículo 119. Finalidad."
     ]
   ],
   "ocupable": [

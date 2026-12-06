@@ -2203,6 +2203,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-51",
       "Artículo 51. Sistemas de identificación y firma en la s"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-6",
+      "Artículo 6. Planificación autonómica y local."
     ]
   ],
   "breve": [
@@ -3325,6 +3355,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-156-7",
       "Artículo 156 noveno. Tarifas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "bruselas": [
@@ -4827,6 +4863,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-36",
+      "Artículo 36. Protocolo de vigilancia."
     ]
   ],
   "brutos": [
@@ -7149,6 +7191,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-22",
+      "Artículo 22. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "brinden": [
@@ -7591,6 +7645,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-60",
       "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "brazoladas": [
@@ -8031,6 +8091,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title9",
       "art-114",
       "Artículo 114. Mediación."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "brea": [
@@ -8599,6 +8671,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-149",
+      "Artículo 149. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "bromo": [
@@ -8947,6 +9031,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "brucella": [
@@ -9979,6 +10069,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-38",
       "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "braquiterapia": [

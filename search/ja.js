@@ -1537,6 +1537,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación del precio de referencia."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
     ]
   ],
   "jardineria": [
@@ -2055,6 +2067,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title7",
       "art-72",
       "Artículo 72. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "jaen": [
@@ -3267,6 +3285,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 13/2013, de 23 de d"
     ]
   ],
   "jamas": [
@@ -3777,6 +3801,20 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "jaulin": [
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ]
 };

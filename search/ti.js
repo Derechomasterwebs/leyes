@@ -14407,6 +14407,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-25",
+      "Artículo 25. Medidas cautelares o provisionales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-94",
+      "Artículo 94. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -15641,6 +15665,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-69",
       "Artículo 69. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-69",
+      "Artículo 69. Profesiones reguladas de la actividad físi"
     ]
   ],
   "tipificacion": [
@@ -16857,6 +16887,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-37",
       "Artículo 37. Tipicidad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-65",
+      "Artículo 65. Disposiciones generales."
     ]
   ],
   "tipificar": [
@@ -18377,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-61",
+      "Artículo 61. Actividades de tiempo libre."
     ]
   ],
   "tiendan": [
@@ -19003,6 +19045,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-55",
       "Artículo 55. Funciones de la Policía local."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-14",
+      "Artículo 14. Las bibliotecas de los centros universitar"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "ticu": [
@@ -21381,6 +21435,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-83",
       "Artículo 83. Reconocimiento de la potestad y principio "
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-12",
+      "Artículo 12. Inventario de productos alimentarios tradi"
     ]
   ],
   "tic": [
@@ -23371,6 +23431,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-45",
       "Artículo 45. Actualización de las tasas con tipo de cua"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "tierras": [
@@ -25825,6 +25891,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-80",
+      "Artículo 80. Inspección e incoación del procedimiento d"
     ]
   ],
   "titulizadas": [
@@ -26411,6 +26483,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-29",
+      "Artículo 29. Atracciones de feria."
     ]
   ],
   "tintas": [
@@ -28033,6 +28111,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "tipologicas": [
@@ -28655,6 +28739,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-49",
       "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-149",
+      "Artículo 149. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-151",
+      "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-52",
+      "Artículo 52. Calificación de las infracciones."
     ]
   ],
   "titularidades": [
@@ -30241,6 +30355,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
     ]
   ],
   "titeres": [
@@ -30865,6 +30985,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipicidad."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "tipograficamente": [
@@ -31639,6 +31765,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-146",
+      "Artículo 146. Disposiciones generales."
     ]
   ],
   "tiflotecnico": [
@@ -32643,6 +32775,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-73",
       "Artículo 73. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de protección del patrimonio cu"
     ]
   ],
   "tipologico": [
@@ -33283,6 +33421,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ]
+  ],
+  "titulizados": [
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ]
+  ],
+  "tirones": [
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ]
 };

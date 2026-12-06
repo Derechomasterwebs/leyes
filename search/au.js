@@ -19729,6 +19729,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-128",
       "Artículo 128. Servicio de prevención para la Ertzaintza"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencia en primeros auxilios."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-75",
+      "Artículo 75. Requisitos generales para la prestación de"
     ]
   ],
   "autonomo": [
@@ -22321,6 +22339,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Órganos competentes para la gestión de los"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-38",
+      "Artículo 38. Plan de Inspección de la Protección Civil "
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades y prerrogativas de la Administra"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización administrativa."
     ]
   ],
   "autoempleo": [
@@ -23007,6 +23049,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. División sexual del trabajo y oportunidade"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-23",
+      "Artículo 23. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-6",
+      "Artículo 6. Departamento competente en materia de econo"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-23",
+      "Artículo 23. Plataforma del emprendimiento y del trabaj"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-24",
+      "Artículo 24. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-39",
+      "Artículo 39. Consejo del Trabajo Autónomo de Aragón."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title3",
+      "art-20",
+      "Artículo 20. Eliminación de la brecha salarial de géner"
     ]
   ],
   "autonomicos": [
@@ -24649,6 +24745,132 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-39",
       "Artículo 39. Controles oficiales y otros sistemas de co"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-8",
+      "Artículo 8. Aseguramiento de la calidad estándar."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-9",
+      "Artículo 9. Autocontrol."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-14",
+      "Artículo 14. Productos no conformes."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-15",
+      "Artículo 15. Modulación del autocontrol."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-16",
+      "Artículo 16. Control oficial."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-18",
+      "Artículo 18. Mención de añada y variedad en vinos sin d"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-30",
+      "Artículo 30. Autocontrol de la calidad diferenciada."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-37",
+      "Artículo 37. Certificación de la calidad diferenciada p"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-38",
+      "Artículo 38. Suspensión y retirada de la certificación."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-39",
+      "Artículo 39. Alcance de la inspección."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades y obligaciones del personal de "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de los operadores inspecciona"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-31",
+      "Artículo 31. Autocontrol."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-35",
+      "Artículo 35. Control oficial."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-41",
+      "Artículo 41. Los inspectores como agentes de autoridad "
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "automatico": [
@@ -35867,6 +36089,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-18",
+      "Artículo 18. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-63",
+      "Artículo 63. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-71",
+      "Artículo 71. La sede electrónica."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aulas": [
@@ -36415,6 +36667,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-59",
       "Artículo 59. Servicios educativos complementarios."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipología de instalaciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-25",
+      "Artículo 25. Centros y aulas de educación de personas a"
     ]
   ],
   "audiovisuales": [
@@ -38335,6 +38611,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-48",
+      "Artículo 48. Acceso y utilización de bienes y servicios"
     ]
   ],
   "auxiliar": [
@@ -40279,6 +40561,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "automatizados": [
@@ -42211,6 +42499,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-53",
       "Artículo 53. Registro de Funcionarios Habilitados de Ar"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-78",
+      "Artículo 78. Oficinas de asistencia en materia de regis"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-80",
+      "Artículo 80. Registro de Funcionarios Habilitados."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "audioconferencias": [
@@ -42357,6 +42663,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-29",
       "Artículo 29. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-25",
+      "Artículo 25. Constitución del órgano colegiado."
     ]
   ],
   "autenticidad": [
@@ -43957,6 +44269,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-52",
       "Artículo 52. Utilización de registros distribuidos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-80",
+      "Artículo 80. Registro de Funcionarios Habilitados."
     ]
   ],
   "auditadas": [
@@ -47501,6 +47831,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
     ]
   ],
   "autentico": [
@@ -51349,6 +51685,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-18",
       "Artículo 18. Obligaciones de la entidad colaboradora."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-13",
+      "Artículo 13. Auditorías energéticas."
     ]
   ],
   "aumentar": [
@@ -56469,6 +56811,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title13",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-8",
+      "Artículo 8. Niveles de protección."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-12",
+      "Artículo 12. Registros locales."
     ]
   ],
   "autores": [
@@ -59959,6 +60313,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigaciones."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title4",
+      "art-44",
+      "Artículo 44. Espacio Participativo Propio."
     ]
   ],
   "autoliquidaciones": [
@@ -61301,6 +61661,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-52",
+      "Artículo 52. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-9",
+      "Artículo 9. Sobre auditorios y teatros donde se realiza"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "aumenten": [
@@ -64255,6 +64633,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "autotutela": [
@@ -64311,6 +64695,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-105",
       "Artículo 105. Reparación de los perjuicios ocasionados."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-59",
+      "Artículo 59. Autonomía en la toma de decisiones."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades y prerrogativas de la Administra"
     ]
   ],
   "auditoras": [
@@ -64971,6 +65367,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-31",
       "Artículo 31. Comisiones locales de concentración parcel"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y composición."
     ]
   ],
   "auditiva": [
@@ -65831,6 +66233,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-34",
       "Artículo 34. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-9",
+      "Artículo 9. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title11",
+      "art-66",
+      "Artículo 66. Accesibilidad a los medios de comunicación"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de los perros de asistencia."
     ]
   ],
   "aumentandose": [
@@ -67577,6 +68015,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "autorizan": [
@@ -68407,6 +68851,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-52",
       "Artículo 52. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-66",
+      "Artículo 66. Autorización de actividades arqueológicas "
     ]
   ],
   "auditada": [
@@ -70611,6 +71061,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Principio general."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-16",
+      "Artículo 16. Principio general."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-30",
+      "Artículo 30. Inventario de activos de información."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-31",
+      "Artículo 31. Tramitación digital."
     ]
   ],
   "autofinanciacion": [
@@ -71049,6 +71517,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "autorizando": [
@@ -71837,6 +72311,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-93",
       "Artículo 93. Autorización previa a la formulación del p"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-43",
+      "Artículo 43. Formación profesional."
     ]
   ],
   "autocartera": [
@@ -72561,6 +73041,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Deberes de conservación."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "auna": [
@@ -74507,6 +74999,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-55",
       "Artículo 55. Plan de viabilidad y disolución por inviab"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-36",
+      "Artículo 36. Suspensión, plan de viabilidad y disolució"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title5",
+      "art-49",
+      "Artículo 49. Sistemas de firma."
     ]
   ],
   "autoconsumidos": [
@@ -75601,6 +76111,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-43",
       "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-68",
+      "Artículo 68. Graduación de las sanciones."
     ]
   ],
   "ausentes": [
@@ -76645,6 +77161,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-55",
       "Artículo 55. Plan de viabilidad y disolución por inviab"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-36",
+      "Artículo 36. Suspensión, plan de viabilidad y disolució"
     ]
   ],
   "autoseguimiento": [
@@ -78201,6 +78723,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "autoproteccion": [
@@ -79363,6 +79891,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-22",
+      "Artículo 22. Fines."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "autoaprendizaje": [
@@ -80777,6 +81317,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-99",
       "Artículo 99. Organizaciones no gubernamentales para el "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-44",
+      "Artículo 44. Acuerdos y sensibilización sobre la inform"
     ]
   ],
   "autoctonos": [
@@ -81085,6 +81631,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-87",
+      "Artículo 87. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las provincias."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los municipios y resto de "
     ]
   ],
   "automocion": [
@@ -81321,6 +81897,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autoinmunes": [
@@ -82019,6 +82601,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuación administrativa automatizada."
     ]
   ],
   "autolesion": [
@@ -82483,6 +83071,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-46",
       "Artículo 46. Obligaciones documentales."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-18",
+      "Artículo 18. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-63",
+      "Artículo 63. Proceso de recogida de firmas."
     ]
   ],
   "autoliquidado": [
@@ -84199,6 +84799,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 13/2008, de 3 de di"
     ]
   ],
   "aumentados": [
@@ -84883,6 +85495,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "autopromocion": [
@@ -85539,6 +86169,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "auricular": [
@@ -85675,6 +86317,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Lengua gallega y accesibilidad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-28",
+      "Artículo 28. Formación de empleados públicos."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-47",
+      "Artículo 47. Medios de transporte público."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title11",
+      "art-67",
+      "Artículo 67. Intervención en caso de publicidad discrim"
     ]
   ],
   "automatismos": [
@@ -85755,6 +86421,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-73",
       "Artículo 73. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-31",
+      "Artículo 31. Tramitación digital."
     ]
   ],
   "autopromocionada": [
@@ -86313,6 +86985,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos de las personas usuarias de las b"
     ]
   ],
   "autocuidado": [
@@ -86423,6 +87107,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-24",
+      "Artículo 24. Actuaciones de salud mental."
     ]
   ],
   "autoocupacion": [
@@ -86995,6 +87685,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Actuaciones de los centros educativos."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "automovilistas": [
@@ -87773,6 +88469,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
     ]
   ],
   "autentificacion": [
@@ -87927,6 +88629,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas sociales y sanitarias."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "aumentativas": [
@@ -89279,6 +89993,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "audibles": [
@@ -90465,6 +91185,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-41",
       "Artículo 41. Imágenes, reproducciones y copias."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-85",
+      "Artículo 85. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-85",
+      "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title5",
+      "art-17",
+      "Artículo 17. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-63",
+      "Artículo 63. Responsables."
     ]
   ],
   "autosostenida": [
@@ -93139,6 +93895,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-196",
       "Artículo 196. Actos u obras promovidos por Administraci"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "autoasistencia": [
@@ -93543,6 +94305,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-112",
+      "Artículo 112. Objetivos."
     ]
   ],
   "automatizarse": [
@@ -93929,6 +94697,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-47",
+      "Artículo 47. Medios de transporte público."
     ]
   ],
   "autodesarrollo": [
@@ -95121,6 +95895,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ]
+  ],
+  "audiologia": [
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
+    ]
+  ],
+  "automaticen": [
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-31",
+      "Artículo 31. Tramitación digital."
     ]
   ]
 };

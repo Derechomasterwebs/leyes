@@ -15385,6 +15385,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-12",
+      "Artículo 12. Libre elección del dentista personal."
     ]
   ],
   "validaciones": [
@@ -29631,6 +29637,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-31",
       "Artículo 31. Empleo público."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "vasco": [
@@ -30907,6 +30919,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "valorado": [
@@ -32243,6 +32261,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones que afectan a la fauna cinegét"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-6",
+      "Artículo 6. Características del patrimonio cultural inm"
     ]
   ],
   "variar": [
@@ -33067,6 +33091,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "valorativas": [
@@ -36355,6 +36385,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistemas de acceso."
     ]
   ],
   "variaran": [
@@ -36453,6 +36489,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-115",
       "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "valorarse": [
@@ -44539,6 +44581,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-28",
       "Artículo 28. Vacaciones, licencias y permisos."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-6",
+      "Artículo 6. Viviendas vacacionales."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title1",
+      "art-1",
+      "Artículo 1. Políticas públicas."
     ]
   ],
   "valorarlo": [
@@ -45465,6 +45525,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Comisión de Seguimiento del Consejo del Diá"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "vacacional": [
@@ -45695,6 +45761,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. Cierre por vacaciones."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-6",
+      "Artículo 6. Viviendas vacacionales."
     ]
   ],
   "validado": [
@@ -46075,6 +46147,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-5",
       "Artículo 5. Régimen para el segundo abono a las entidad"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title5",
+      "art-49",
+      "Artículo 49. Sistemas de firma."
     ]
   ],
   "variabilidad": [
@@ -46407,6 +46491,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-32",
+      "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-112",
+      "Artículo 112. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-88",
+      "Artículo 88. Requisitos específicos de calidad exigible"
     ]
   ],
   "valuable": [
@@ -47165,6 +47267,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-81",
       "Artículo 81. Medidas de publicidad."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición del Punto de Encuentro Familiar"
     ]
   ],
   "vacios": [
@@ -49507,6 +49615,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación."
     ]
   ],
   "variante": [
@@ -49911,6 +50025,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-154",
       "Artículo 154. Instrucción."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
     ]
   ],
   "valorarlos": [
@@ -51027,6 +51147,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
     ]
   ],
   "vainilla": [
@@ -51539,6 +51665,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title2",
+      "art-9",
+      "Artículo 9. Del deber de colaboración en materia de viv"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-121",
+      "Artículo 121. Declaración de vivienda desocupada."
     ]
   ],
   "varian": [
@@ -54077,6 +54233,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
     ]
   ],
   "variados": [
@@ -54771,6 +54933,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
     ]
   ],
   "vales": [
@@ -55519,6 +55693,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "varsovia": [
@@ -57023,6 +57215,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-23",
+      "Artículo 23. Modalidades."
     ]
   ],
   "varada": [
@@ -60605,6 +60803,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-22",
+      "Artículo 22. Competencias y controles."
     ]
   ],
   "vaga": [
@@ -60934,6 +61144,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2025-15047",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-6612",
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
@@ -64113,6 +64329,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
     ]
   ],
   "valiosas": [
@@ -65049,6 +65271,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-52",
       "Artículo 52. Sensibilización."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-33",
+      "Artículo 33. Instituciones consultivas."
     ]
   ],
   "valorase": [
@@ -67455,6 +67683,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-155",
       "Artículo 155. Finalidades de la evaluación."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-108",
+      "Artículo 108. Contenido de la convocatoria."
     ]
   ],
   "vagabundo": [
@@ -67699,6 +67933,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ]
+  ],
+  "vacunar": [
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ]
 };

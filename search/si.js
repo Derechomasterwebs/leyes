@@ -5393,6 +5393,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-23",
       "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-26",
+      "Artículo 26. Titularidad de los bienes protegidos."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-16",
+      "Artículo 16. Naturaleza, titularidad y uso de los nombr"
     ]
   ],
   "situadas": [
@@ -11913,6 +11925,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 3/2012, de 2 de abr"
     ]
   ],
   "sindical": [
@@ -17193,6 +17211,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-63",
       "Artículo 63. Captación de inversiones productivas."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-9",
+      "Artículo 9. Fomento, desarrollo tecnológico e innovació"
     ]
   ],
   "significar": [
@@ -19225,6 +19249,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-17",
+      "Artículo 17. Vino de finca o vino de parcela."
     ]
   ],
   "simbolos": [
@@ -34831,6 +34861,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-43",
+      "Artículo 43. Criterios específicos de intervención en l"
     ]
   ],
   "similar": [
@@ -36221,6 +36257,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Valoraciones y auditorías energéticas de ac"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "sindicato": [
@@ -38311,6 +38353,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-72",
       "Artículo 72. Formación y prácticas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
     ]
   ],
   "singularmente": [
@@ -44567,6 +44615,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-31",
+      "Artículo 31. Autocontrol."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales de organización y func"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-129",
+      "Artículo 129. Principios de buena regulación."
     ]
   ],
   "siendole": [
@@ -45019,6 +45085,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
       "Artículo único. Régimen excepcional del Fondo Canario d"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title6",
+      "art-71",
+      "Artículo 71. Organización, funcionamiento y régimen est"
     ]
   ],
   "similares": [
@@ -47943,6 +48015,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-35",
       "Artículo 35. Calidad."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración ciudadana y acción pública."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title3",
+      "art-13",
+      "Artículo 13. Trámite de audiencia e información pública"
     ]
   ],
   "singularidad": [
@@ -52033,6 +52117,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-109",
       "Artículo 109. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-18",
+      "Artículo 18. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-63",
+      "Artículo 63. Proceso de recogida de firmas."
     ]
   ],
   "signatario": [
@@ -52937,6 +53033,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9",
       "Artículo 9. Descripción del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-24",
+      "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-31",
+      "Artículo 31. Condiciones de utilización del símbolo grá"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "simple": [
@@ -55269,6 +55389,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 13/1989, de 10 de o"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "sindic": [
@@ -67411,6 +67543,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-103",
       "Artículo 103. Cese en el puesto."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-21",
+      "Artículo 21. Cambio de titularidad."
     ]
   ],
   "siga": [
@@ -69089,6 +69227,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios de la intervención pública en m"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones ad intra y ad extra."
     ]
   ],
   "signifiquen": [
@@ -69545,6 +69695,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-94",
       "Artículo 94. Censo de servicios y equipamientos juvenil"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sintetizarse": [
@@ -69861,6 +70017,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-67",
       "Artículo 67. Funciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-10",
+      "Artículo 10. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-70",
+      "Artículo 70. Reserva de denominaciones."
     ]
   ],
   "siembra": [
@@ -71019,6 +71199,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-90",
       "Artículo 90. Medidas en el transporte."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
     ]
   ],
   "sintetizar": [
@@ -71785,6 +71971,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-13",
       "Artículo 13. Prohibición de uso en versiones no oficial"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-15",
+      "Artículo 15. De su protección y tutela."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-6",
+      "Artículo 6. Características del patrimonio cultural inm"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías del patrimonio cultural inmater"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-18",
+      "Artículo 18. Bienes Catalogados Inmateriales."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
     ]
   ],
   "simbologia": [
@@ -72991,6 +73219,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "sitos": [
@@ -74025,6 +74259,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-101",
       "Artículo 101. Puestos singularizados y no singularizado"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-86",
+      "Artículo 86. Provisión de plazas y puestos."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-91",
+      "Artículo 91. Provisión de puestos singularizados y mand"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-39",
+      "Artículo 39. El concurso."
     ]
   ],
   "singularizada": [
@@ -74749,6 +75001,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-42",
       "Artículo 42. Exigencia y determinación de responsabilid"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro autonómico."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-7",
+      "Artículo 7. Estadísticas, estudios y proyectos."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-5",
+      "Artículo 5. De la vigilancia y seguimiento de la salud "
     ]
   ],
   "situen": [
@@ -75351,6 +75627,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-87",
       "Artículo 87. Promoción de la actividad física en el med"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-32",
+      "Artículo 32. Gestión de las figuras de calidad."
     ]
   ],
   "simplificada": [
@@ -76381,6 +76663,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-60",
+      "Artículo 60. Segunda actividad por disminución de las a"
     ]
   ],
   "sientan": [
@@ -78371,6 +78665,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-22",
+      "Artículo 22. Competencias y controles."
     ]
   ],
   "sistemica": [
@@ -79407,6 +79713,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Presentación y registro interno."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-77",
+      "Artículo 77. Evaluación de tecnologías sanitarias."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-95",
+      "Artículo 95. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-74",
+      "Artículo 74. Hallazgos de bienes de interés arqueológic"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "simplificara": [
@@ -79433,6 +79763,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-94",
       "Artículo 94. Disposiciones comunes al régimen administr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "sirviente": [
@@ -80363,6 +80699,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-62",
       "Artículo 62. Procedimiento para las autorizaciones admi"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-120",
+      "Artículo 120. Órganos competentes en materia sancionado"
     ]
   ],
   "simulada": [
@@ -81209,6 +81557,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de los procesos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
     ]
   ],
   "siguiere": [
@@ -81483,6 +81837,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de los materiales en los contr"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-83",
+      "Artículo 83. Fase de ejecución."
     ]
   ],
   "simultaneas": [
@@ -82909,6 +83269,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Estrategia de Economía Circular de Castilla"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "significara": [
@@ -84421,6 +84787,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y composición."
     ]
   ],
   "simulaciones": [
@@ -85161,6 +85545,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
     ]
   ],
   "simplifiquen": [
@@ -85237,6 +85639,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Juegos por canales electrónicos y telemáti"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
     ]
   ],
   "siglado": [
@@ -85685,6 +86093,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title6",
+      "art-29",
+      "Artículo 29. Derecho a la protección social."
     ]
   ],
   "sida": [
@@ -87063,6 +87477,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Uso de los símbolos de Navarra."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-69",
+      "Artículo 69. Comunicaciones preceptivas de las personas"
     ]
   ],
   "sicc": [
@@ -87495,6 +87915,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación del suministrador, receptor"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-48",
+      "Artículo 48. Infracciones leves."
     ]
   ],
   "sinoptico": [
@@ -89803,6 +90241,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-22",
+      "Artículo 22. Asistencia sociosanitaria."
     ]
   ],
   "sincronizar": [
@@ -89855,6 +90299,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "sindicada": [
@@ -90255,6 +90705,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-17",
+      "Artículo 17. Unidad o Servicio de Protección Civil de l"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-30",
+      "Artículo 30. Implantación de los planes."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-33",
+      "Artículo 33. Municipios."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencias del Centro Coordinador de Eme"
     ]
   ],
   "sidere": [
@@ -90423,6 +90897,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-37",
+      "Artículo 37. Concepto de venta directa."
     ]
   ],
   "sit": [
@@ -91317,6 +91797,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Día de la Memoria Histórica y Democrática "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
     ]
   ],
   "simbolicos": [
@@ -91533,6 +92019,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas en riesgo de excl"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title9",
+      "art-111",
+      "Artículo 111. Composición."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-124",
+      "Artículo 124. Medidas de fomento."
     ]
   ],
   "sicore": [
@@ -91915,6 +92419,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas para la valoración de las centrales"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title7",
+      "art-42",
+      "Artículo 42. Publicidad y transparencia."
     ]
   ],
   "simultaneado": [
@@ -91977,6 +92487,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención Hospitalaria."
     ]
   ],
   "sindromes": [
@@ -92253,6 +92769,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-35",
       "Artículo 35. Fase de recuperación."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-34",
+      "Artículo 34. Fase de recuperación."
     ]
   ],
   "sigchc": [
@@ -92307,6 +92829,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2-5",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "sitebro": [
@@ -92833,6 +93361,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
     ]
   ],
   "sinergistas": [
@@ -93101,6 +93635,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-5",
+      "Artículo 5. Portadores del patrimonio cultural inmateri"
     ]
   ],
   "silvicultores": [
@@ -93199,6 +93739,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-126",
       "Artículo 126. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "sistematizadas": [
@@ -93483,6 +94029,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-93",
       "Artículo 93. Excedencia por prestación de servicios en "
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-41",
+      "Artículo 41. Movilidad."
     ]
   ],
   "simbolicas": [
@@ -94487,6 +95039,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-32",
+      "Artículo 32. Órganos de selección."
     ]
   ],
   "simboliza": [
@@ -94625,6 +95183,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-99",
       "Artículo 99. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "simule": [
@@ -95149,6 +95713,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-80",
       "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "sight": [
@@ -96303,6 +96873,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-7",
+      "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
     ]
   ],
   "simul": [
@@ -97415,6 +97991,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-128",
       "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "silvicultora": [
@@ -97457,6 +98039,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "sindics": [
@@ -98005,6 +98593,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "siliceo": [
@@ -98115,6 +98709,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias y actuaciones en el ámbito sa"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-10",
+      "Articulo 10. Unidades de atención temprana (UAT)."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
     ]
   ],
   "si3": [
@@ -98183,6 +98801,22 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "sico": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "sinfonicos": [
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-9",
+      "Artículo 9. Sobre auditorios y teatros donde se realiza"
     ]
   ]
 };

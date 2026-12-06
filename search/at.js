@@ -2743,6 +2743,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "atribuido": [
@@ -7831,6 +7837,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-27",
       "Artículo 27. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas voluntarias."
     ]
   ],
   "ateniendose": [
@@ -8229,6 +8241,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-149",
       "Artículo 149. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
     ]
   ],
   "atribuciones": [
@@ -12945,6 +12963,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-58",
       "Artículo 58. Concepto y régimen general de acción conce"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-59",
+      "Artículo 59. Derechos específicos de grupos especiales "
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
     ]
   ],
   "atiendan": [
@@ -16205,6 +16235,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido de la declaración de áreas con me"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de intervención."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-71",
+      "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
     ]
   ],
   "atribuir": [
@@ -17711,6 +17765,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-122",
       "Artículo 122. Delegados y delegadas sindicales."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-37",
+      "Artículo 37. Secciones, Negociados y otras unidades."
     ]
   ],
   "atribuira": [
@@ -20339,6 +20399,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-26",
       "Artículo 26. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-17",
+      "Artículo 17. Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones de las y los miembros."
     ]
   ],
   "atendera": [
@@ -24733,6 +24805,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-23",
+      "Artículo 23. Restricciones a la circulación de vehículo"
     ]
   ],
   "atestigua": [
@@ -27277,6 +27355,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Distribución."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-18",
+      "Artículo 18. Centro Coordinador de Emergencias 112 Extr"
     ]
   ],
   "atribuibles": [
@@ -27891,6 +27975,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-30",
       "Artículo 30. Consejo Riojano de Ciencia, Tecnología e I"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-12",
+      "Artículo 12. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title5",
+      "art-29",
+      "Artículo 29. Caracterización y delimitación de la compe"
     ]
   ],
   "atenuantes": [
@@ -31155,6 +31251,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas excepcionales en relación a los cré"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "atribuyendola": [
@@ -36433,6 +36535,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen jurídico general."
     ]
   ],
   "atenuando": [
@@ -37337,6 +37445,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos humanos del sistema de I+D+i de C"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-29",
+      "Artículo 29. Atracciones de feria."
     ]
   ],
   "atlas": [
@@ -39359,6 +39473,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Las personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atane": [
@@ -39919,6 +40039,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-77",
       "Artículo 77. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-70",
+      "Artículo 70. Comunicación en salud pública."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
     ]
   ],
   "atraviesen": [
@@ -40721,6 +40859,60 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-12",
+      "Artículo 12. Registros locales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-29",
+      "Artículo 29. Atracciones de feria."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "atarjeas": [
@@ -41097,6 +41289,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "atribuirla": [
@@ -43365,6 +43563,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title3",
+      "art-41",
+      "Artículo 41. Competencias de la Consejería competente e"
     ]
   ],
   "atenderlas": [
@@ -43955,6 +44165,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-59",
+      "Artículo 59. Parques de instalaciones deportivas."
     ]
   ],
   "atendiendose": [
@@ -44349,6 +44571,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ataque": [
@@ -45615,6 +45849,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "atracaderos": [
@@ -45727,6 +45967,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "atracada": [
@@ -47261,6 +47507,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "atacados": [
@@ -48507,6 +48771,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-45",
       "Artículo 45. Medidas para mejorar el saldo migratorio."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "atestados": [
@@ -49463,6 +49739,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-7",
+      "Artículo 7. La Comisión de Coordinación de las Policías"
     ]
   ],
   "atenido": [
@@ -51143,6 +51425,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "atz": [
@@ -51445,6 +51733,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title34",
       "art-576",
       "Artículo 576."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-32",
+      "Artículo 32. Pérdida de la condición de miembro."
     ]
   ],
   "atacare": [
@@ -52231,6 +52525,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes en el ejercicio profesional."
     ]
   ],
   "atravesarlos": [
@@ -52917,6 +53217,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-2",
+      "Artículo 2. Sobre el fomento, promoción y difusión de l"
     ]
   ],
   "atorgadas": [
@@ -53155,6 +53461,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "ataxias": [
@@ -53417,6 +53729,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Cauces de intervención en la actuación del"
+    ]
+  ],
+  "atribucio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

@@ -14499,6 +14499,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-72",
       "Artículo 72. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "aerogeneradores": [

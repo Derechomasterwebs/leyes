@@ -10453,6 +10453,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
     ]
   ],
   "facultativo": [
@@ -23527,6 +23533,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-48",
+      "Artículo 48. Infracciones leves."
     ]
   ],
   "fase": [
@@ -27935,6 +27959,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de la orientación dentro del ap"
     ]
   ],
   "factores": [
@@ -33757,6 +33787,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-15",
+      "Artículo 15. Presidencia."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
     ]
   ],
   "facultativa": [
@@ -35285,6 +35327,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas complementarias en materia de contr"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
     ]
   ],
   "fabricacion": [
@@ -36969,6 +37017,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores."
     ]
   ],
   "falsa": [
@@ -40991,6 +41051,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Promoción y divulgación de los derechos de"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos prioritarios de la Red Asturiana"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en el ámbito educativo."
     ]
   ],
   "facilmente": [
@@ -45595,6 +45667,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de las empresas de la cadena a"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-26",
+      "Artículo 26. Deportistas, técnicos, jueces, árbitros y "
     ]
   ],
   "favoreceran": [
@@ -46443,6 +46527,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
     ]
   ],
   "fabricas": [
@@ -48105,6 +48195,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-14",
       "Artículo 14. Solicitud. Alta en la plataforma e inicio "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "favoritismo": [
@@ -48781,6 +48877,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-26",
       "Artículo 26. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones administrativas."
     ]
   ],
   "falsee": [
@@ -52217,6 +52331,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-43",
       "Artículo 43. Derechos de las personas solicitantes."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-29",
+      "Artículo 29. Mediador de emprendimiento."
     ]
   ],
   "facilitadas": [
@@ -52807,6 +52933,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Límite de las ayudas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-27",
+      "Artículo 27. Censo electoral."
     ]
   ],
   "favorecera": [
@@ -54757,6 +54889,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "facturacion": [
@@ -57649,6 +57787,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-63",
+      "Artículo 63. Normas de aplicación directa que mejoran l"
     ]
   ],
   "fachada": [
@@ -58101,6 +58245,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones generales."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-49",
+      "Artículo 49. El Libro del Edificio."
     ]
   ],
   "facial": [
@@ -61119,6 +61269,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -62701,6 +62863,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-58",
+      "Artículo 58. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "factico": [
@@ -63819,6 +64005,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-58",
+      "Artículo 58. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "falsas": [
@@ -64679,6 +64877,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-85",
+      "Artículo 85. Publicidad de los servicios físico-deporti"
     ]
   ],
   "farmaceuticas": [
@@ -70301,6 +70511,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-37",
       "Artículo 37. Obligaciones de reposición y de indemnizac"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title5",
+      "art-31",
+      "Artículo 31. Expropiación de los bienes culturales."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-89",
+      "Artículo 89. Exigencia de reparación de daños y perjuic"
     ]
   ],
   "facilitan": [
@@ -70759,6 +70981,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-14",
+      "Artículo 14. Las bibliotecas de los centros universitar"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-15",
+      "Artículo 15. Las bibliotecas de los centros de enseñanz"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "favorecen": [
@@ -71365,6 +71605,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-62",
       "Artículo 62. Derecho a intérprete y al facilitador o fa"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-29",
+      "Artículo 29. Mediador de emprendimiento."
     ]
   ],
   "facticos": [
@@ -71945,6 +72191,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-18",
+      "Artículo 18. Inscripciones registrales y declaraciones "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-4296",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
     ]
   ],
   "farmacologicos": [
@@ -72331,6 +72595,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias de la atención temprana."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-46",
+      "Artículo 46. Funciones."
     ]
   ],
   "falseen": [
@@ -73091,6 +73373,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del censo de víctimas y per"
     ]
   ],
   "fair": [
@@ -73463,6 +73757,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "farmacias": [
@@ -74189,6 +74489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-134",
       "Artículo 134. Reconocimiento a la labor policial por da"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "fallecido": [
@@ -75255,6 +75561,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title8",
+      "art-61",
+      "Artículo 61. Contenido del patrimonio industrial."
     ]
   ],
   "facilitasen": [
@@ -79171,6 +79483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-35",
       "Artículo 35. Liquidaciones periódicas del impuesto."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 9/2010, de 4 de novi"
     ]
   ],
   "facturando": [
@@ -83627,6 +83945,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-35",
       "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-72",
+      "Artículo 72. Actuaciones de salud pública del Sespa y s"
     ]
   ],
   "farmacoepidemiologia": [
@@ -84105,6 +84429,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "favorece": [
@@ -84335,6 +84665,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-13",
+      "Artículo 13. De las personas beneficiarias."
     ]
   ],
   "facilitadores": [
@@ -84469,6 +84817,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. El Ecosistema de Ciencia, Tecnología e Inno"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "faltasen": [
@@ -86089,6 +86443,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-24",
       "Artículo 24. Servicios de atención a la clientela."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de protección de la mujer embaraza"
     ]
   ],
   "facilitarlos": [
@@ -87481,6 +87847,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen especial de atribución temporal de"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
     ]
   ],
   "facto": [
@@ -87601,6 +87973,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
     ]
   ],
   "faene": [
@@ -87841,6 +88219,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-29",
       "Artículo 29. Titularidad y protección."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección."
     ]
   ],
   "falsificador": [
@@ -87879,6 +88263,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-86",
       "Artículo 86. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-58",
+      "Artículo 58. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "faiip": [
@@ -87945,6 +88341,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-94",
+      "Artículo 94. Resolución de las cuestiones que se vayan "
     ]
   ],
   "falua": [
@@ -88187,6 +88589,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-23",
       "Artículo 23. Nuevas edificaciones en terrenos forestale"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "faenas": [
@@ -88545,6 +88959,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "facultando": [
@@ -88711,6 +89137,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "fallecieran": [
@@ -88889,6 +89321,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "factibilidad": [
@@ -89495,6 +89933,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-52",
+      "Artículo 52. Calificación de las infracciones."
     ]
   ],
   "falsificada": [
@@ -90621,6 +91071,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-56",
       "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-16",
+      "Artículo 16. Programa de Deporte en Edad Escolar."
     ]
   ],
   "faciales": [
@@ -91419,6 +91875,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-14",
+      "Artículo 14. Ayudas en casos de suspensión de actividad"
     ]
   ],
   "farmacoterapeuticos": [
@@ -94307,6 +94769,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
     ]
   ],
   "favorecerla": [

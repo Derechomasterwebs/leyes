@@ -6009,6 +6009,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones de reutilización de la informa"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-13",
+      "Artículo 13. Fines."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Asesor Dental."
     ]
   ],
   "ayude": [
@@ -6239,6 +6251,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-48",
+      "Artículo 48. Cooperación Internacional."
     ]
   ],
   "ayudara": [
@@ -6295,6 +6313,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-21",
       "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios de apoyo en el proceso del empre"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-43",
+      "Artículo 43. Protección de la imagen."
     ]
   ],
   "ayudarles": [
@@ -6449,6 +6479,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-22",
+      "Artículo 22. Fines."
     ]
   ],
   "ayamonte": [
@@ -6723,6 +6759,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesión de Entrenador o Entrenadora."
     ]
   ],
   "ayegui": [
@@ -6875,6 +6917,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-15",
       "Artículo 15. Justificación de las ayudas."
+    ]
+  ],
+  "ayudandoles": [
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-8",
+      "Artículo 8. Sobre el perfeccionamiento y excelencia mus"
     ]
   ]
 };

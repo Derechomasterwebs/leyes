@@ -1743,6 +1743,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-6",
+      "Artículo 6. Control oficial."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenación del territorio y el urbanismo."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "lograr": [
@@ -5307,6 +5337,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "lomo": [
@@ -8639,6 +8675,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-29",
       "Artículo 29. Eficiencia energética de las edificaciones"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-117",
+      "Artículo 117. Registro de datos sanitarios."
     ]
   ],
   "logicos": [
@@ -10187,6 +10229,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-16",
       "Artículo 16. Planificación de actuaciones, recursos y e"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones leves."
     ]
   ],
   "lograrlos": [
@@ -11723,6 +11783,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-31",
       "Artículo 31. Definiciones relativas a las áreas en polí"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Asesor Dental."
     ]
   ],
   "localizarse": [
@@ -11899,6 +11971,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
     ]
   ],
   "lonjas": [
@@ -12393,6 +12471,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-37",
+      "Artículo 37. Concepto de venta directa."
     ]
   ],
   "localizados": [
@@ -12905,6 +12995,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-40",
       "Artículo 40. Plan de Memoria Histórica y Democrática de"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito competencial."
     ]
   ],
   "localizadas": [
@@ -13357,6 +13453,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
     ]
   ],
   "logra": [
@@ -14253,6 +14361,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-71",
       "Artículo 71. Deporte."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title4",
+      "art-44",
+      "Artículo 44. Espacio Participativo Propio."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de los profesionales del Punto de"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-51",
+      "Artículo 51. Divulgación y sensibilización sobre sosten"
     ]
   ],
   "loterias": [
@@ -16615,6 +16747,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. De la clasificación de los créditos compre"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title5",
+      "art-51",
+      "Artículo 51. Especificaciones."
     ]
   ],
   "longitudinal": [
@@ -16971,6 +17109,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
     ]
   ],
   "logros": [
@@ -17249,6 +17393,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-80",
       "Artículo 80. Responsabilidad social territorial."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-15",
+      "Artículo 15. Protección del derecho a la educación."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-42",
+      "Artículo 42. Supervisión continuada."
     ]
   ],
   "locomocion": [
@@ -17461,6 +17623,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-102",
       "Artículo 102. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title4",
+      "art-16",
+      "Artículo 16. Organización y funcionamiento."
     ]
   ],
   "localizado": [
@@ -17745,6 +17913,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-38",
       "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito competencial."
     ]
   ],
   "longitud": [
@@ -19163,6 +19337,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-86",
       "Artículo 86. Registro de Expedientes Sancionadores en m"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-66",
+      "Artículo 66. Autorización de actividades arqueológicas "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-30",
+      "Artículo 30. Declaración de lugar de la memoria democrá"
     ]
   ],
   "losas": [
@@ -19985,6 +20171,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-32",
       "Artículo 32. Actividades en materia de residuos e insta"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-52",
+      "Artículo 52. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title5",
+      "art-17",
+      "Artículo 17. Colonias felinas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad de la información."
     ]
   ],
   "lo3": [
@@ -20871,6 +21075,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación del suministrador, receptor"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-25",
+      "Artículo 25. Medidas cautelares o provisionales."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la localización de las personas d"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-13",
+      "Artículo 13. Protocolo sobre localización e identificac"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-14",
+      "Artículo 14. Ocupación de terrenos."
     ]
   ],
   "logo": [
@@ -21137,6 +21377,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-74-ter",
       "Artículo 74 ter. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos de integración en la Red de Bib"
     ]
   ],
   "logos": [
@@ -21711,6 +21957,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "logrono": [
@@ -23861,6 +24113,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "lorenzo": [
@@ -24051,6 +24309,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los poderes públicos y de l"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
     ]
   ],
   "localizaron": [
@@ -24659,6 +24923,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-73",
       "Artículo 73. Incrementos transitorios de personal."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-12",
+      "Artículo 12. El Pleno."
     ]
   ],
   "loe": [
@@ -25779,6 +26049,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "localizacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "locatario": [
+    [
+      "BOE-A-2019-7224",
+      "title6",
+      "art-77",
+      "Artículo 77. Bonificaciones."
+    ]
+  ],
+  "localizadores": [
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-37",
+      "Artículo 37. Concepto de venta directa."
     ]
   ]
 };

@@ -2763,6 +2763,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
     ]
   ],
   "icono": [

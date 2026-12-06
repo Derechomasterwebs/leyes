@@ -1415,6 +1415,66 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-23",
+      "Artículo 23. Actuaciones de docencia, formación, invest"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-81",
+      "Artículo 81. Régimen jurídico del personal empleado del"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-106",
+      "Artículo 106. Coordinación y colaboración."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-110",
+      "Artículo 110. Coordinación y cooperación."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración del Princ"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-22",
+      "Artículo 22. Investigación y difusión."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-38",
+      "Artículo 38. Actividades culturales y académicas sobre "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-40",
+      "Artículo 40. Impulso de la investigación sobre memoria "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title5",
+      "art-53",
+      "Artículo 53. Naturaleza y composición del Consejo de la"
     ]
   ],
   "overa": [

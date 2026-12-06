@@ -3747,6 +3747,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-23",
+      "Artículo 23. Plataforma del emprendimiento y del trabaj"
     ]
   ],
   "agente": [
@@ -10587,6 +10593,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en materia de bienestar animal en "
     ]
   ],
   "agroalimentaria": [
@@ -11869,6 +11881,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones para la consideración de comerc"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "agregados": [
@@ -12555,6 +12579,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Operaciones estadísticas."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agroalimentario": [
@@ -17397,6 +17427,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-19",
+      "Artículo 19. Marco normativo común. Libre competencia."
     ]
   ],
   "agilidad": [
@@ -19153,6 +19189,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos de titulación de acceso a los c"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-133",
+      "Artículo 133. Participación de la ciudadanía en el proc"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-35",
+      "Artículo 35. Ámbito de aplicación."
     ]
   ],
   "agoten": [
@@ -19587,6 +19635,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas relativas a la convocatoria y celeb"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-49",
+      "Artículo 49. Contenido de los estatutos."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-126",
+      "Artículo 126. Recurso de alzada."
     ]
   ],
   "agrupaciones": [
@@ -20857,6 +20917,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Deslinde de montes públicos."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-89",
+      "Artículo 89. Movilidad por razón del servicio."
     ]
   ],
   "agrupacion": [
@@ -23209,6 +23275,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-24",
       "Artículo 24. Resolución."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-16",
+      "Artículo 16. Valoración de la solicitud de referéndum."
     ]
   ],
   "agrupadas": [
@@ -26003,6 +26075,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-12",
+      "Artículo 12. Protección del derecho a la salud."
     ]
   ],
   "agrupados": [
@@ -27231,6 +27309,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal directivo vinculado a programas y"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-61",
+      "Artículo 61. Derecho a formular sugerencias y quejas."
     ]
   ],
   "agregadas": [
@@ -28093,6 +28177,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Entidades Colaboradoras de la Administraci"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-30",
+      "Artículo 30. Inventario de activos de información."
     ]
   ],
   "agrupa": [
@@ -28401,6 +28497,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de intervención."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3913",
+      "title2",
+      "art-3",
+      "Artículo 3. Profesionales colegiados."
     ]
   ],
   "agenda": [
@@ -33285,6 +33399,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención Hospitalaria."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios."
     ]
   ],
   "agraviado": [
@@ -33535,6 +33661,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-29",
       "Artículo 29. Principios de intervención y uso de armas."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-11",
+      "Artículo 11. Controles de salud pública."
     ]
   ],
   "agresiones": [
@@ -34281,6 +34413,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-100",
+      "Artículo 100. Salud laboral."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "agotaren": [
@@ -34693,6 +34843,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Ayudas y subvenciones en el ámbito agrario"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title4",
+      "art-44",
+      "Artículo 44. Espacio Participativo Propio."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title5",
+      "art-50",
+      "Artículo 50. Tramitación."
     ]
   ],
   "agresion": [
@@ -35747,6 +35909,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Reparto vinculado a Centros de Educación I"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-16",
+      "Artículo 16. Colaboración de las empresas, de los agent"
     ]
   ],
   "agotados": [
@@ -36727,6 +36895,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso restringido a determinados espacios."
     ]
   ],
   "agregar": [
@@ -36879,6 +37059,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "agravar": [
@@ -37211,6 +37397,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-44",
       "Artículo 44. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-25",
+      "Artículo 25. Medidas cautelares o provisionales."
     ]
   ],
   "agilizar": [
@@ -38259,6 +38451,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-47",
+      "Artículo 47. Adecuación del ordenamiento urbanístico, t"
     ]
   ],
   "agil": [
@@ -39107,6 +39311,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Instrumentos de colaboración."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos para la anticipación a los ri"
     ]
   ],
   "agotamiento": [
@@ -41549,6 +41759,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-18",
       "Artículo 18. Resolución de las subvenciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-122",
+      "Artículo 122. Definición y naturaleza."
     ]
   ],
   "agruparan": [
@@ -42279,6 +42495,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-18",
       "Artículo 18. Baja voluntaria de los socios."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas provisionales."
     ]
   ],
   "agotar": [
@@ -46119,6 +46341,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-54",
       "Artículo 54. Atención farmacéutica."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
     ]
   ],
   "agregadurias": [
@@ -47059,6 +47287,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades de venta local."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-8",
+      "Artículo 8. Adaptación de los requisitos de higiene de "
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-10",
+      "Artículo 10. Información e identificación de la venta l"
     ]
   ],
   "agrifish": [
@@ -47477,6 +47747,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-15",
       "Artículo 15. Resolución de las solicitudes."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-34",
+      "Artículo 34. Tutela."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-106",
+      "Artículo 106. El procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-107",
+      "Artículo 107. Extinción de la responsabilidad."
     ]
   ],
   "agotasen": [
@@ -48089,6 +48377,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
     ]
   ],
   "agendas": [
@@ -50251,6 +50545,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "agotando": [
@@ -51827,6 +52127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-17",
       "Artículo 17. Gestión cooperativa y sostenible del ciclo"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "agravara": [
@@ -51993,6 +52299,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
     ]
   ],
   "agresividad": [
@@ -52073,6 +52385,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "agredirlos": [
@@ -53113,6 +53443,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-12",
+      "Artículo 12. El Pleno."
     ]
   ],
   "ago": [
@@ -54785,6 +55121,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-54",
+      "Artículo 54. Tarjeta de estacionamiento de vehículos pa"
     ]
   ],
   "agrado": [
@@ -55171,6 +55513,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "agency": [
@@ -57659,6 +58007,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-27",
+      "Artículo 27. Funcionamiento coordinado y colaborativo."
     ]
   ],
   "aguino": [
@@ -57749,6 +58103,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Sujetos privados concurrentes en la acción "
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos y deberes de las entidades de vol"
     ]
   ],
   "agroalimentacion": [
@@ -57865,6 +58225,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-9",
+      "Artículo 9. Fomento, desarrollo tecnológico e innovació"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-10",
+      "Artículo 10. Desarrollo y promoción de los productos al"
     ]
   ],
   "aglutinadas": [
@@ -57929,6 +58301,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de demarcaciones."
+    ]
+  ],
+  "agredirles": [
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ]
 };

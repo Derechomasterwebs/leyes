@@ -241,6 +241,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-50",
       "Artículo 50. De los avales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-12",
+      "Artículo 12. Registros locales."
     ]
   ],
   "ferroviarias": [
@@ -8695,6 +8707,90 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-32",
       "Artículo 32. De las actividades excluidas."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-16",
+      "Artículo 16. Otros requisitos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-20",
+      "Artículo 20. Competiciones deportivas oficiales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-23",
+      "Artículo 23. Licencias deportivas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-28",
+      "Artículo 28. Dopaje y otras modalidades de fraude en el"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-32",
+      "Artículo 32. Seguro obligatorio de accidentes y asisten"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-36",
+      "Artículo 36. Árbitros y jueces deportivos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipologías de Club Deportivo."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-41",
+      "Artículo 41. Secciones deportivas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-46",
+      "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-78",
+      "Artículo 78. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-84",
+      "Artículo 84. Otros requisitos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-117",
+      "Artículo 117. Publicidad de las sanciones."
     ]
   ],
   "federacion": [
@@ -14391,6 +14487,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-80",
       "Artículo 80. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-18",
+      "Artículo 18. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-63",
+      "Artículo 63. Proceso de recogida de firmas."
     ]
   ],
   "ferial": [
@@ -14767,6 +14875,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Previsiones en materia económica."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-29",
+      "Artículo 29. Atracciones de feria."
     ]
   ],
   "ferroviarios": [
@@ -18619,6 +18745,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
     ]
   ],
   "fermentada": [
@@ -18983,6 +19121,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-5",
+      "Artículo 5. Espectáculos públicos y actividades recreat"
     ]
   ],
   "feder": [
@@ -19261,6 +19405,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-61-ter",
+      "Artículo 61 ter. Recursos económicos que integran el Fo"
     ]
   ],
   "fermentadas": [
@@ -20165,6 +20315,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-110",
       "Artículo 110. Protección de la salud reproductiva y de "
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de protección de la mujer embaraza"
     ]
   ],
   "felicitaciones": [
@@ -20685,6 +20841,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-120",
       "Artículo 120. Recursos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-13",
+      "Artículo 13. Selecciones de Castilla y León."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-51",
+      "Artículo 51. Estatutos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-123",
+      "Artículo 123. Funciones."
     ]
   ],
   "fes": [
@@ -20983,6 +21157,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-36",
       "Artículo 36. Funciones públicas."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-10",
+      "Artículo 10. Igualdad de oportunidades en el apoyo a em"
     ]
   ],
   "federativa": [
@@ -21543,6 +21723,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-123",
       "Artículo 123. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-16",
+      "Artículo 16. Otros requisitos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-84",
+      "Artículo 84. Otros requisitos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "federativos": [
@@ -21929,6 +22139,66 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-19",
+      "Artículo 19. Marco normativo común. Libre competencia."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-48",
+      "Artículo 48. Tutela."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-50",
+      "Artículo 50. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-84",
+      "Artículo 84. Otros requisitos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-123",
+      "Artículo 123. Funciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 3/2012, de 2 de abr"
     ]
   ],
   "federada": [
@@ -22105,6 +22375,72 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto del deporte federado."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-23",
+      "Artículo 23. Licencias deportivas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-26",
+      "Artículo 26. Deportistas, técnicos, jueces, árbitros y "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección de la salud."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-36",
+      "Artículo 36. Árbitros y jueces deportivos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-58",
+      "Artículo 58. Instalaciones deportivas de interés autonó"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-59",
+      "Artículo 59. Parques de instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-60",
+      "Artículo 60. Plan Director de Instalaciones Deportivas "
     ]
   ],
   "federativo": [
@@ -22257,6 +22593,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-50",
+      "Artículo 50. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "federado": [
@@ -22547,6 +22895,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de vida."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto del deporte federado."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-41",
+      "Artículo 41. Secciones deportivas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-60",
+      "Artículo 60. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-61",
+      "Artículo 61. Planes Directores de Instalaciones Deporti"
     ]
   ],
   "federados": [
@@ -22747,6 +23137,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto del deporte federado."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-15",
+      "Artículo 15. Estructura y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-18",
+      "Artículo 18. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-22",
+      "Artículo 22. Competiciones no oficiales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección de la salud."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipologías de Club Deportivo."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "federatario": [
@@ -22813,6 +23251,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-32",
       "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-63",
+      "Artículo 63. Proceso de recogida de firmas."
     ]
   ],
   "festival": [
@@ -23531,6 +23975,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Declaración de interés social deportivo"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de vida."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "fehacientes": [
@@ -24219,6 +24681,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Compensación económica por trabajo en día f"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-40",
+      "Artículo 40. Horario de los establecimientos públicos e"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-64",
+      "Artículo 64. Convocatoria de la consulta ciudadana."
     ]
   ],
   "ferreas": [
@@ -26059,6 +26533,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "fetales": [
@@ -28583,6 +29069,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fechados": [
@@ -28997,6 +29489,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "fechara": [
@@ -29637,6 +30135,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
     ]
   ],
   "fechando": [
@@ -29821,6 +30325,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "felinas": [
@@ -29925,6 +30441,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title5",
+      "art-17",
+      "Artículo 17. Colonias felinas."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-22",
+      "Artículo 22. Competencias y controles."
     ]
   ],
   "feriados": [
@@ -30097,6 +30625,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-93",
+      "Artículo 93. Retribuciones."
     ]
   ],
   "festividad": [
@@ -31747,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-7",
+      "Artículo 7. Estadísticas, estudios y proyectos."
     ]
   ],
   "fenecido": [
@@ -32563,6 +33103,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de intervención."
     ]
   ],
   "ferreos": [
@@ -32701,6 +33247,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-53",
       "Artículo 53. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-84",
+      "Artículo 84. Otros requisitos."
     ]
   ],
   "ferrico": [
@@ -33231,6 +33789,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-15",
       "Artículo 15. De la Comisión Canaria para la Educación y"
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Canaria por el Derecho a la Ident"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title5",
+      "art-33",
+      "Artículo 33. Composición, competencias, organización y "
     ]
   ],
   "ferreterias": [
@@ -33267,6 +33837,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-15",
       "Artículo 15. De la Comisión Canaria para la Educación y"
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Canaria por el Derecho a la Ident"
     ]
   ],
   "feminismos": [
@@ -33733,6 +34309,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "fepc": [
@@ -33773,6 +34355,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-98",
       "Artículo 98. Entidades locales."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
     ]
   ],
   "feminas": [
@@ -33847,6 +34435,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento de la unidad de vinculación"
     ]
   ],
   "fenavin": [
@@ -33868,6 +34462,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
   "feminidad": [
     [
       "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."

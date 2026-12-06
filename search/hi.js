@@ -8395,6 +8395,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-103",
       "Artículo 103. Cese en el puesto."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-11",
+      "Artículo 11. Acciones de fomento de la conciliación per"
     ]
   ],
   "historica": [
@@ -11017,6 +11023,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-44",
+      "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "hidraulicos": [
@@ -13611,6 +13641,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-13",
       "Artículo 13. Prohibición de uso en versiones no oficial"
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "historia": [
@@ -26463,6 +26499,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-626-4",
       "Artículo 626-4. Garantías."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-124",
+      "Artículo 124. Medidas de fomento."
     ]
   ],
   "hiciere": [
@@ -27793,6 +27835,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-48",
       "Artículo 48. Enajenación, arrendamiento, segregación y "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-125",
+      "Artículo 125. El ejercicio del derecho de tanteo."
     ]
   ],
   "hipotecado": [
@@ -28817,6 +28865,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-33",
+      "Artículo 33. Precios máximos en materia de vivienda pro"
     ]
   ],
   "hicieran": [
@@ -29383,6 +29437,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "hitos": [
@@ -31363,6 +31423,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-62",
+      "Artículo 62. Derechos y garantías de las personas con d"
     ]
   ],
   "hipocarbonicos": [
@@ -31909,6 +31975,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-65",
       "Artículo 65. Repercusión del canon de gestión de depura"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-125",
+      "Artículo 125. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 13/1989, de 10 de o"
     ]
   ],
   "higienicas": [
@@ -32505,6 +32583,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-22",
       "Artículo 22. Deberes."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hidrologico": [
@@ -35145,6 +35247,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-40",
       "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "hidrogeologicas": [
@@ -36727,6 +36835,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-82",
       "Artículo 82. Retirada y devolución de armas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-122",
+      "Artículo 122. Medidas y procedimientos de intermediació"
     ]
   ],
   "hibridadas": [
@@ -39717,6 +39831,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "higienica": [
@@ -40563,6 +40689,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-39",
       "Artículo 39. Atención sanitaria a personas en centros r"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención integral a la salud del niño y co"
     ]
   ],
   "hincapie": [
@@ -40823,6 +40955,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "hito": [
@@ -42573,6 +42711,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "hilados": [
@@ -43131,6 +43275,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-36",
       "Artículo 36. Tasa por expedición de títulos y otros con"
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones públicas delegadas."
     ]
   ],
   "hipicas": [
@@ -43695,6 +43845,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-40",
       "Artículo 40. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-39",
+      "Artículo 39. Otras iniciativas educativas sobre memoria"
     ]
   ],
   "historiograficas": [
@@ -46949,6 +47105,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-76",
       "Artículo 76. Selecciones del Principado de Asturias."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-13",
+      "Artículo 13. Selecciones de Castilla y León."
     ]
   ],
   "historiae": [

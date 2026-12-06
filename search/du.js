@@ -1697,6 +1697,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-5",
+      "Artículo 5. Planes camerales canarios."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
     ]
   ],
   "duelo": [
@@ -2999,6 +3011,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización administrativa."
     ]
   ],
   "duplicidad": [
@@ -3709,6 +3727,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-53",
       "Artículo 53. Relaciones camerales."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios que deben regir el escrutinio."
     ]
   ],
   "duplicidades": [
@@ -4509,6 +4533,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-12",
       "Artículo 12. Consejería competente en investigación, de"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-16",
+      "Artículo 16. Principio general."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de juven"
     ]
   ],
   "duplo": [
@@ -4835,6 +4871,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "dudas": [
@@ -8679,6 +8721,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-59",
       "Artículo 59. Cooperación medioambiental exterior."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "duren": [
@@ -11331,6 +11379,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-46",
       "Artículo 46. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-85",
+      "Artículo 85. Relación de Puestos de Trabajo y Plantilla"
     ]
   ],
   "duodecima": [
@@ -13885,6 +13939,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-80",
       "Artículo 80. Responsables."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "duplicaran": [
@@ -14633,6 +14693,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-92",
       "Artículo 92. Medidas provisionales durante el procedimi"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-89",
+      "Artículo 89. Movilidad por razón del servicio."
     ]
   ],
   "dura": [
@@ -15963,6 +16029,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Grupos y grados establecidos para los trigo"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "duques": [
@@ -16381,6 +16453,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-120",
       "Artículo 120. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenación del territorio y el urbanismo."
     ]
   ],
   "duque": [
@@ -17863,6 +17941,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ]
+  ],
+  "duracio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

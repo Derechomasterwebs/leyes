@@ -14209,6 +14209,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-38",
       "Artículo 38. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-61",
+      "Artículo 61. Gestión del patrimonio de viviendas proteg"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-115",
+      "Artículo 115. Presentación y contenido de las propuesta"
     ]
   ],
   "llegasen": [
@@ -16649,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de un proyecto y efectos adver"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-71",
+      "Artículo 71. Memoria de las actividades arqueológicas y"
     ]
   ],
   "lleguen": [
@@ -21239,6 +21257,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-27",
+      "Artículo 27. Planes especiales."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-104",
+      "Artículo 104. Composición."
     ]
   ],
   "llamando": [
@@ -22151,6 +22181,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-29",
       "Artículo 29. Transcurso y suspensión del plazo para la "
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 1/2002, de 28 de fe"
     ]
   ],
   "llamaran": [
@@ -22697,6 +22733,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-70",
+      "Artículo 70. Medidas provisionales."
     ]
   ],
   "llevare": [
@@ -23237,6 +23279,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-53",
       "Artículo 53. Relaciones camerales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "llenado": [
@@ -23913,6 +23961,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "llegare": [
@@ -25957,6 +26011,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "llubi": [
@@ -27741,6 +27801,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-26",
       "Artículo 26. Cooperación territorial y transfronteriza "
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-86",
+      "Artículo 86. Información de los resultados provisionale"
     ]
   ],
   "llevaba": [
@@ -28797,6 +28863,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "llada": [

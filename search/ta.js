@@ -7037,6 +7037,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-15",
       "Artículo 15. Revisión de la Estrategia gallega de acció"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-85",
+      "Artículo 85. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-21",
+      "Artículo 21. Concesiones demaniales."
     ]
   ],
   "tareas": [
@@ -8957,6 +8969,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-87",
       "Artículo 87. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
     ]
   ],
   "tarde": [
@@ -11959,6 +11977,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Jornadas y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-22",
+      "Artículo 22. Publicación."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido del decreto de convocatoria."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-88",
+      "Artículo 88. Escrutinio final y proclamación del result"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "tasacion": [
@@ -14307,6 +14349,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "tabaquica": [
@@ -15459,6 +15507,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-28",
       "Artículo 28. Encargos a medios propios personificados."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "tardar": [
@@ -22265,6 +22319,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title4",
+      "art-44",
+      "Artículo 44. Espacio Participativo Propio."
     ]
   ],
   "tala": [
@@ -31243,6 +31303,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-39",
       "Artículo 39. Gestión."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-45",
+      "Artículo 45. Núcleos de tecnificación deportiva."
     ]
   ],
   "tachas": [
@@ -34185,6 +34251,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-54",
       "Artículo 54. Promoción de la innovación."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "tacitos": [
@@ -35915,6 +35999,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-113",
       "Artículo 113. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-23",
+      "Artículo 23. Escala Facultativa."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-34",
+      "Artículo 34. Requisitos de acceso."
     ]
   ],
   "tallas": [
@@ -38719,6 +38815,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-114",
       "Artículo 114. Mediación."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tactica": [
@@ -39503,6 +39605,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-27",
+      "Artículo 27. Censo electoral."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-36",
+      "Artículo 36. Escrutinio general y proclamación del resu"
     ]
   ],
   "talave": [
@@ -39623,6 +39737,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-84",
       "Artículo 84. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
     ]
   ],
   "tanatopraxis": [
@@ -42745,6 +42865,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ]
+  ],
+  "tambie": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "tanga": [
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ]
 };

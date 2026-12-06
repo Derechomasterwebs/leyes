@@ -1275,6 +1275,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-21",
       "Artículo 21. Campañas de información."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
     ]
   ],
   "gire": [
@@ -3751,6 +3757,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección de la salud y seguridad de las "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-85",
+      "Artículo 85. Publicidad de los servicios físico-deporti"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-35",
+      "Artículo 35. Ámbito de aplicación."
     ]
   ],
   "gimnasia": [
@@ -4073,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "girados": [
@@ -4355,6 +4385,22 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido."
+    ]
+  ],
+  "gica": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "gimnasias": [
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ]
 };

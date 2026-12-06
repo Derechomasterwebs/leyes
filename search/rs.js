@@ -158,5 +158,21 @@ window.BOE_SEARCH_SHARDS["rs"] = {
       "art-9",
       "Artículo 9. Comercialización."
     ]
+  ],
+  "rsrm": [
+    [
+      "BOE-A-2019-7279",
+      "title2",
+      "art-5",
+      "Artículo 5. Red y Registro de Senderos Señalizados."
+    ]
+  ],
+  "rssrm": [
+    [
+      "BOE-A-2019-7279",
+      "title2",
+      "art-5",
+      "Artículo 5. Red y Registro de Senderos Señalizados."
+    ]
   ]
 };

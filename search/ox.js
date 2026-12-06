@@ -441,6 +441,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "oxido": [

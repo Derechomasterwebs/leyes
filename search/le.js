@@ -577,6 +577,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-129",
       "Artículo 129. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y ámbito."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen jurídico y protección."
     ]
   ],
   "lecho": [
@@ -15697,6 +15709,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en el ámbito educativo."
     ]
   ],
   "lectiva": [
@@ -20591,6 +20609,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación y funciones."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades y prerrogativas de la Administra"
     ]
   ],
   "legitimacion": [
@@ -25805,6 +25829,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16. Información en materia normativa."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-31",
+      "Artículo 31. Propuestas e iniciativas."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "legislador": [
@@ -27473,6 +27509,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-98",
       "Artículo 98. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-11",
+      "Artículo 11. Delegación interorgánica de competencias."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-57",
+      "Artículo 57. Impugnación y reclamaciones contra los act"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-124",
+      "Artículo 124. Declaración de lesividad de actos anulabl"
     ]
   ],
   "legados": [
@@ -30921,6 +30975,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-12",
       "Artículo 12. Información relativa a altos cargos y pers"
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-34",
+      "Artículo 34. Inadmisibilidad."
     ]
   ],
   "legitimos": [
@@ -35579,6 +35645,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-80",
       "Artículo 80. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-51",
+      "Artículo 51. Constitución, reconocimiento e inscripción"
     ]
   ],
   "lenas": [
@@ -36609,6 +36681,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-61",
       "Artículo 61. Funciones del Protectorado."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-17",
+      "Artículo 17. Establecimientos alojativos integrados en "
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas de salvaguarda de los bienes cultu"
     ]
   ],
   "leyendas": [
@@ -43143,6 +43227,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title5",
+      "art-32",
+      "Artículo 32. Acceso a los bienes culturales protegidos."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-40",
+      "Artículo 40. Horario de los establecimientos públicos e"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-5",
+      "Artículo 5. Portadores del patrimonio cultural inmateri"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "lesionen": [
@@ -45233,6 +45347,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesión de Entrenador o Entrenadora."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesión de Director Deportivo o Directora"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-22",
+      "Artículo 22. Duración, horario y calendario."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-64",
+      "Artículo 64. Colaboración entre administraciones en mat"
     ]
   ],
   "lesionan": [
@@ -46113,6 +46263,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Modulación de los niveles de alerta por la"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-66",
+      "Artículo 66. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-51",
+      "Artículo 51. Medidas provisionales previas a la incoaci"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-44",
+      "Artículo 44. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en materia de bienestar animal en "
     ]
   ],
   "legalizada": [
@@ -48495,6 +48669,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-35",
+      "Artículo 35. Proyecto y memoria de intervención."
     ]
   ],
   "levantarla": [
@@ -50737,6 +50917,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-126",
       "Artículo 126. Tarifas."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
     ]
   ],
   "legislado": [
@@ -51221,6 +51407,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "legitiman": [
@@ -52375,6 +52567,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-15",
+      "Artículo 15. De los derechos de las personas beneficiar"
     ]
   ],
   "lecturas": [
@@ -52719,6 +52917,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "leyenda": [
@@ -53555,6 +53759,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "lenosas": [
@@ -54263,6 +54473,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de fomento para la participación ci"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
     ]
   ],
   "lecto": [
@@ -54979,6 +55219,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-87",
+      "Artículo 87. Selección de Personal Estatutario."
     ]
   ],
   "legitimara": [
@@ -55149,6 +55395,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "lejano": [
@@ -55441,6 +55693,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-78",
       "Artículo 78. Informe técnico y propuesta de adjudicació"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-47",
+      "Artículo 47. Destino de los objetos o productos inmovil"
     ]
   ],
   "leader": [
@@ -55577,6 +55835,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-15",
       "Artículo 15. Registro general de subvenciones de la Com"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "lei": [
@@ -56195,6 +56459,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-69",
       "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "ley38": [
@@ -56677,6 +56947,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-237",
       "Artículo 237. Infracciones en materia de edificación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "legalizarse": [
@@ -56757,6 +57033,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-60",
       "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-59",
+      "Artículo 59. Reparación de daños y ejecución forzosa."
     ]
   ],
   "levantes": [
@@ -57655,6 +57937,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-72",
       "Artículo 72. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-25",
+      "Artículo 25. Medidas cautelares o provisionales."
     ]
   ],
   "letal": [
@@ -58203,6 +58497,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de las personas menores de edad"
     ]
   ],
   "legionella": [
@@ -58879,6 +59179,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Reclasificación de suelo urbanizable."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "legitimando": [
@@ -59713,6 +60019,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Estrategia del Retorno y Conexión con el T"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lera": [
@@ -61855,6 +62167,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. El Sistema Bibliotecario de Extremadura."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-36",
+      "Artículo 36. Planes de promoción de la lectura."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "lector": [
@@ -61935,6 +62259,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-58",
       "Artículo 58. Difusión y fomento de la creación artístic"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-15",
+      "Artículo 15. Las bibliotecas de los centros de enseñanz"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "leishmaniosis": [
@@ -61985,6 +62321,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "leb": [
@@ -62619,6 +62961,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones del órgano específico de colabor"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-25",
+      "Artículo 25. El deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title7",
+      "art-66",
+      "Artículo 66. Fomento de la actividad físico-deportiva y"
     ]
   ],
   "leoneses": [
@@ -62815,6 +63181,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-15",
       "Artículo 15. Impulso del reconocimiento del Tercer Sect"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-22",
+      "Artículo 22. Competiciones no oficiales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "lesionare": [
@@ -63557,6 +63941,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "legislen": [

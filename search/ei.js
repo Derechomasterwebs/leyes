@@ -929,6 +929,96 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title5",
       "art-16",
       "Artículo 16. Institucionalización de fiestas."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones de las administraciones pública"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-9",
+      "Artículo 9. Documentación e inventario del patrimonio c"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-57",
+      "Artículo 57. Iniciativa de ámbito insular."
     ]
   ],
   "einecs": [

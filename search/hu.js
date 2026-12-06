@@ -10227,6 +10227,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-53",
       "Artículo 53. Limitaciones adicionales relativas al rieg"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes cu"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "huida": [
@@ -11271,6 +11283,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-55",
+      "Artículo 55. Interdicción de la huelga."
     ]
   ],
   "huespedes": [
@@ -14357,6 +14375,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-47",
       "Artículo 47. Atribuciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "humanidades": [
@@ -15155,6 +15179,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Instrumentalización de la subvención median"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 6/2011, de 23 de ma"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
     ]
   ],
   "humanidad": [
@@ -15619,6 +15655,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-23",
       "Artículo 23. Aplicación del derecho internacional."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-3",
+      "Artículo 3. Fundamentos."
     ]
   ],
   "humillen": [
@@ -17201,6 +17249,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-32",
+      "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-62",
+      "Artículo 62. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-66",
+      "Artículo 66. Observatorio de Garantía de Derechos y Deb"
     ]
   ],
   "humanisticos": [
@@ -18921,6 +18993,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "huecos": [
@@ -19139,6 +19217,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-47",
+      "Artículo 47. Adecuación del ordenamiento urbanístico, t"
     ]
   ],
   "hungria": [
@@ -20687,6 +20771,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-43",
       "Artículo 43. Reconocimiento institucional y memoria de "
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "hundimientos": [
@@ -20919,6 +21009,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "huertas": [
@@ -21513,6 +21615,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-80",
       "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento de la unidad de vinculación"
     ]
   ],
   "huron": [
@@ -23255,6 +23375,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ],
   "huarte": [

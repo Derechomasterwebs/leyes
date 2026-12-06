@@ -181,6 +181,18 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title2",
       "art-6",
       "Artículo 6. Gastos plurianuales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-128",
+      "Artículo 128. La Dirección Gerencia."
     ]
   ],
   "mrem": [

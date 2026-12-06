@@ -751,6 +751,24 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-2",
       "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-35",
+      "Artículo 35. Ámbito de aplicación."
     ]
   ],
   "cnig": [
@@ -3271,6 +3289,14 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para ser personas o empresas ben"
+    ]
+  ],
+  "cnicas": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

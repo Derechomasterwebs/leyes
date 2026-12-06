@@ -7059,6 +7059,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-62",
       "Artículo 62. Agentes de movilidad."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-93",
+      "Artículo 93. Retribuciones."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones de los Cuerpos de Policía Local."
     ]
   ],
   "asistencia": [
@@ -14691,6 +14703,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-95",
+      "Artículo 95. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas voluntarias."
     ]
   ],
   "asimilables": [
@@ -15479,6 +15503,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
     ]
   ],
   "asegurar": [
@@ -57513,6 +57543,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-33",
       "Artículo 33. Abstención."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-21",
+      "Artículo 21. Los servicios operativos de intervención y"
     ]
   ],
   "asistenciales": [
@@ -63053,6 +63089,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. La Dirección."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "asimilacion": [
@@ -64473,6 +64515,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "asesorara": [
@@ -72269,6 +72329,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-47",
       "Artículo 47. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-53",
+      "Artículo 53. Asociaciones de federaciones deportivas."
     ]
   ],
   "asume": [
@@ -80645,6 +80723,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-58",
+      "Artículo 58. Puestos de segunda actividad."
     ]
   ],
   "aseguradores": [
@@ -83193,6 +83277,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "asistidos": [
@@ -88235,6 +88325,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-112",
       "Artículo 112. Identificación de las empresas y profesio"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-12",
+      "Artículo 12. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-16",
+      "Artículo 16. Establecimientos de pequeña y mediana dime"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-21",
+      "Artículo 21. Medio rural."
     ]
   ],
   "asilo": [
@@ -91675,6 +91789,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. El Pleno."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-13",
+      "Artículo 13. El Comité Ejecutivo."
     ]
   ],
   "asistieren": [
@@ -94525,6 +94651,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-17",
       "Artículo 17. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-115",
+      "Artículo 115. Acceso a las notificaciones."
     ]
   ],
   "asocios": [
@@ -95045,6 +95177,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
     ]
   ],
   "asumiendolas": [
@@ -95439,6 +95577,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-62",
       "Artículo 62. La respuesta ante las emergencias."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-61",
+      "Artículo 61. Apoyo en el proceso de toma de decisiones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "asequible": [
@@ -96599,6 +96755,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios."
     ]
   ],
   "asociativo": [
@@ -97563,6 +97731,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-15",
       "Artículo 15. Régimen patrimonial y recursos."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-8",
+      "Artículo 8. Voluntariado en el ámbito de la protección "
     ]
   ],
   "asistente": [
@@ -98297,6 +98471,78 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-27",
+      "Artículo 27. Empleo público."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y principios orientadores."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-33",
+      "Artículo 33. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de las personas ej"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-108",
+      "Artículo 108. Infracciones leves."
     ]
   ],
   "asemejaran": [
@@ -98607,6 +98853,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones de las oficinas de información a "
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-30",
+      "Artículo 30. Implantación de los planes."
     ]
   ],
   "asegurandose": [
@@ -99767,6 +100019,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-15",
+      "Artículo 15. Actividades que requieren autorización dem"
     ]
   ],
   "asalariado": [
@@ -100117,6 +100381,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-19",
       "Artículo 19. Requisitos."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-14",
+      "Artículo 14. Entidades de voluntariado."
     ]
   ],
   "aseguraba": [
@@ -101195,6 +101471,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "asesoras": [
@@ -101719,6 +102001,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-67",
       "Artículo 67. Órganos de selección y tribunales."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-45",
+      "Artículo 45. Participación profesional."
     ]
   ],
   "asumirse": [
@@ -101799,6 +102093,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-59",
       "Artículo 59. Procedimiento de extinción."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-36",
+      "Artículo 36. Suspensión, plan de viabilidad y disolució"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
     ]
   ],
   "asumieran": [
@@ -102771,6 +103077,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-28",
       "Artículo 28. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-16",
+      "Artículo 16. La Secretaría General."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-33",
+      "Artículo 33. Secretaría."
     ]
   ],
   "asesoro": [
@@ -104087,6 +104405,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-43",
       "Artículo 43. Planes y políticas de igualdad de mujeres "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title6",
+      "art-62",
+      "Artículo 62. Composición y funcionamiento."
     ]
   ],
   "asentarse": [
@@ -104179,6 +104503,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-94",
       "Artículo 94. Promoción industrial."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "asociandolos": [
@@ -106681,6 +107011,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. De los sistemas de archivo públicos."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios que deben regir el escrutinio."
     ]
   ],
   "asas": [
@@ -107149,6 +107485,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-38",
       "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "aspiradoras": [
@@ -108091,6 +108433,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-84",
       "Artículo 84. Finalidad y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "asociativos": [
@@ -108345,6 +108693,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-109",
       "Artículo 109. Clases de conflictos y órganos competente"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-40",
+      "Artículo 40. Fomento de la acción comunitaria en salud."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "aspiracion": [
@@ -109535,6 +109901,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title4",
+      "art-45",
+      "Artículo 45. Unidad especializada en materia de partici"
     ]
   ],
   "asilada": [
@@ -109947,6 +110319,72 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de vida."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-16",
+      "Artículo 16. Cultura."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-56",
+      "Artículo 56. La Red Asturiana de Oficinas Jóvenes."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos prioritarios de la Red Asturiana"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-58",
+      "Artículo 58. Composición de la Red Asturiana de Oficina"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-27",
+      "Artículo 27. Testimonio directo de las víctimas."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-4",
+      "Artículo 4. El Consejo Agroalimentario del Principado d"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-10",
+      "Artículo 10. Desarrollo y promoción de los productos al"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "asturianos": [
@@ -110153,6 +110591,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-47",
+      "Artículo 47. Atención a las comunidades asturianas en e"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "asturianas": [
@@ -110515,6 +110989,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-124",
       "Artículo 124. Ámbito competencial y procedimientos."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-47",
+      "Artículo 47. Atención a las comunidades asturianas en e"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "asturiania": [
@@ -111041,6 +111557,168 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-13",
       "Artículo 13. Evaluación."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title2",
+      "art-6",
+      "Artículo 6. Instituto Asturiano de la Juventud."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-16",
+      "Artículo 16. Cultura."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-17",
+      "Artículo 17. Educación."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-25",
+      "Artículo 25. Registro de Entidades de Participación Juv"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-28",
+      "Artículo 28. Consejo de la Juventud del Principado de A"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-51",
+      "Artículo 51. Constitución, reconocimiento e inscripción"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-55",
+      "Artículo 55. Información juvenil."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-56",
+      "Artículo 56. La Red Asturiana de Oficinas Jóvenes."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-58",
+      "Artículo 58. Composición de la Red Asturiana de Oficina"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-60",
+      "Artículo 60. Las escuelas de animación y tiempo libre j"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-68",
+      "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-74",
+      "Artículo 74. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-13",
+      "Artículo 13. Protocolo sobre localización e identificac"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-20",
+      "Artículo 20. Protocolo de actuación sobre las fosas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-30",
+      "Artículo 30. Declaración de lugar de la memoria democrá"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-34",
+      "Artículo 34. Conservación de los lugares de la memoria "
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-37",
+      "Artículo 37. Concepto de venta directa."
     ]
   ],
   "asumiere": [
@@ -111391,6 +112069,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-64",
       "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos de los deportistas."
     ]
   ],
   "ason": [
@@ -111795,6 +112479,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-73",
       "Artículo 73. Carácter eliminatorio del curso de formaci"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "asocian": [
@@ -112169,6 +112859,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "asesorias": [
@@ -113697,6 +114393,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-91",
       "Artículo 91. Promoción del autoconsumo renovable y de l"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "aseverara": [
@@ -113913,6 +114615,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-33",
       "Artículo 33. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "aseguraban": [
@@ -115427,6 +116135,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "aspas": [
@@ -115455,6 +116169,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "asicomo": [
@@ -115923,6 +116643,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-53",
       "Artículo 53. Funciones del Consejo Asesor de la Memoria"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
     ]
   ],
   "assesor": [
@@ -116411,6 +117137,38 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-112",
       "Artículo 112. Identificación de las empresas y profesio"
+    ]
+  ],
+  "asuncio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "asesorarlo": [
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-33",
+      "Artículo 33. Secretaría."
+    ]
+  ],
+  "asecla": [
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución extrajudicial de conflictos de t"
+    ]
+  ],
+  "asegurarnos": [
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho de la ciudadanía."
     ]
   ]
 };

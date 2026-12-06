@@ -7301,6 +7301,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-9",
       "Artículo 9. El patrimonio de las Cortes de Castilla-La "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-142",
+      "Artículo 142. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación y objeto."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "ostentaria": [
@@ -7415,6 +7433,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-42",
       "Artículo 42. Jubilación."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-101",
+      "Artículo 101. Función directiva."
     ]
   ],
   "ostentadas": [
@@ -8209,6 +8233,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-67",
       "Artículo 67. Órganos de selección y tribunales."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-32",
+      "Artículo 32. Órganos de selección."
     ]
   ],
   "ostentaban": [
@@ -8505,6 +8535,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-121",
       "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-23",
+      "Artículo 23. Procedimiento de otorgamiento de la conces"
     ]
   ],
   "oscura": [
@@ -8713,6 +8749,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-50",
+      "Artículo 50. Composición de los Consejos Locales de la "
     ]
   ],
   "osos": [
@@ -10127,6 +10169,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-11",
       "Artículo 11. Personal facultativo exento de turnos de g"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "oseas": [
@@ -10425,6 +10473,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-14",
       "Artículo 14. Requisitos, condiciones e incompatibilidad"
+    ]
+  ],
+  "osteointegrados": [
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "osera": [
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
+    ]
+  ],
+  "osrm": [
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-7",
+      "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
     ]
   ]
 };

@@ -2521,6 +2521,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-60",
       "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación del Consejo Asesor de la Música d"
     ]
   ],
   "drenajes": [
@@ -3455,6 +3461,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de las personas menores de edad"
     ]
   ],
   "drogodependientes": [
@@ -4207,6 +4219,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-66",
       "Artículo 66. Protección frente a adicciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
     ]
   ],
   "drogadiccion": [

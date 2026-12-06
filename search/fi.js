@@ -37071,6 +37071,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios que deben regir el escrutinio."
     ]
   ],
   "fijan": [
@@ -46219,6 +46225,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title2",
+      "art-7",
+      "Artículo 7. De las competencias de la Consejería compet"
     ]
   ],
   "fiel": [
@@ -53141,6 +53153,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-31",
+      "Artículo 31. Información."
     ]
   ],
   "fijo": [
@@ -60723,6 +60741,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-45",
       "Artículo 45. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-70",
+      "Artículo 70. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-109",
+      "Artículo 109. Inicio e interrupción del plazo de prescr"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-30",
+      "Artículo 30. Prescripción de las infracciones."
     ]
   ],
   "firmas": [
@@ -62323,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Periodo de ejecución."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-82",
+      "Artículo 82. Fase preparatoria."
     ]
   ],
   "fijando": [
@@ -63707,6 +63749,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-15",
+      "Artículo 15. Delegación de firma."
     ]
   ],
   "ficheros": [
@@ -66149,6 +66197,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-43",
       "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-13",
+      "Artículo 13. Registros de los productos."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-27",
+      "Artículo 27. Actas."
     ]
   ],
   "financieramente": [
@@ -67227,6 +67293,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-150",
       "Artículo 150. Autorización y firma."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-62",
+      "Artículo 62. Formato de los pliegos de recogida de firm"
     ]
   ],
   "fiscalizacion": [
@@ -71361,6 +71433,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-109",
       "Artículo 109. Medidas desincentivadoras o disuasorias d"
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio de costes."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-25",
+      "Artículo 25. Colaboración de las administraciones públi"
     ]
   ],
   "figuras": [
@@ -77469,6 +77553,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-69",
+      "Artículo 69. Comunicaciones preceptivas de las personas"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-71",
+      "Artículo 71. Memoria de las actividades arqueológicas y"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-76",
+      "Artículo 76. Archivo electrónico."
     ]
   ],
   "fiabilidad": [
@@ -81591,6 +81693,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-83",
+      "Artículo 83. La planificación de los recursos humanos d"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "figuraban": [
@@ -83065,6 +83179,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-69",
       "Artículo 69. Obligaciones y derechos de las personas y "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "fisicamente": [
@@ -83781,6 +83901,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de delimitación de las áreas"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-68",
+      "Artículo 68. Del suelo para urbanizar."
     ]
   ],
   "financien": [
@@ -92289,6 +92415,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-35",
       "Artículo 35. Formación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fijandose": [
@@ -92645,6 +92777,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal directivo vinculado a programas y"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-30",
+      "Artículo 30. Auditorías energéticas."
     ]
   ],
   "finalizada": [
@@ -95803,6 +95941,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Módulos económicos de los centros educativ"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "ficticios": [
@@ -97193,6 +97337,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Finalización de la intervención en los ser"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-39",
+      "Artículo 39. Horario de los espectáculos públicos y act"
     ]
   ],
   "fijase": [
@@ -97977,6 +98127,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones de concurrencia no competitiv"
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title5",
+      "art-29",
+      "Artículo 29. Caracterización y delimitación de la compe"
     ]
   ],
   "figueres": [
@@ -98217,6 +98373,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-90",
+      "Artículo 90. Composición."
     ]
   ],
   "fisiologia": [
@@ -98443,6 +98605,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fideicomiso": [
@@ -99469,6 +99637,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "finalizando": [
@@ -101247,6 +101421,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "filmaciones": [
@@ -101309,6 +101489,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-22",
+      "Artículo 22. Competencias y controles."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "fiadores": [
@@ -102771,6 +102969,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Artículo 27. Espectáculos con animales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title8",
+      "art-21",
+      "Artículo 21. Divulgación y formación."
     ]
   ],
   "fitogeneticos": [
@@ -103989,6 +104211,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-71",
       "Artículo 71. Régimen económico del Consejo Andaluz de C"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "fisionables": [
@@ -104533,6 +104761,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "fideicomisos": [
@@ -110191,6 +110425,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-77",
       "Artículo 77. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho real de retracto."
     ]
   ],
   "fijare": [
@@ -111745,6 +111985,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "firmarlas": [
@@ -113783,6 +114029,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
       "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "fiz": [
@@ -114601,6 +114853,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "fig": [
@@ -115935,6 +116193,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "fideicomitida": [
@@ -116077,6 +116341,22 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ]
+  ],
+  "financiacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "finalizacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "pvc": [

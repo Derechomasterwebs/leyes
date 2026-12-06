@@ -6511,6 +6511,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-24",
+      "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "ultimados": [
@@ -7227,6 +7239,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "ultrarrapida": [

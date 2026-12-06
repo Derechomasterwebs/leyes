@@ -23875,6 +23875,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-52",
       "Artículo 52. Visitas de inspección."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "ciertas": [
@@ -24953,6 +24965,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-66",
       "Artículo 66. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ciclica": [
@@ -29593,6 +29611,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad de l"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "cigarritos": [
@@ -30919,6 +30949,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos y deberes electorales."
     ]
   ],
   "circunscripcion": [
@@ -32045,6 +32081,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Cauces de intervención en la actuación del"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento de las víctimas."
     ]
   ],
   "civica": [
@@ -32383,6 +32425,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-48",
       "Artículo 48. Principios del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes en materia de protección civil."
     ]
   ],
   "cinegeticos": [
@@ -33959,6 +34007,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad de l"
     ]
   ],
   "circo": [
@@ -35805,6 +35859,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Asesor Dental."
     ]
   ],
   "circulares": [
@@ -36949,6 +37009,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
     ]
   ],
   "citacion": [
@@ -44371,6 +44437,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "ciclomotores": [
@@ -46207,6 +46291,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-52",
+      "Artículo 52. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
     ]
   ],
   "cif": [
@@ -46879,6 +46981,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de apoyo y fomento para la prevenc"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-17",
+      "Artículo 17. Educación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "circuito": [
@@ -47631,6 +47745,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-9",
+      "Artículo 9. Autocontrol."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-15",
+      "Artículo 15. Modulación del autocontrol."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-44",
+      "Artículo 44. Advertencia previa."
     ]
   ],
   "circunstanciada": [
@@ -47945,6 +48083,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-30",
       "Artículo 30. Deber de comparecencia."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 16/2010, de 17 de d"
     ]
   ],
   "cincos": [
@@ -48923,6 +49067,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Contenido."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-85",
+      "Artículo 85. Relación de Puestos de Trabajo y Plantilla"
     ]
   ],
   "circulo": [
@@ -50063,6 +50213,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-51-quinquies",
       "Artículo 51 quinquies. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-79",
+      "Artículo 79. Registro Electrónico de Apoderamientos."
     ]
   ],
   "ciclista": [
@@ -51603,6 +51759,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-40",
       "Artículo 40. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-8",
+      "Artículo 8. Parques móviles oficiales."
     ]
   ],
   "circenses": [
@@ -54147,6 +54309,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "cite": [
@@ -56167,6 +56341,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-30",
       "Artículo 30. Solicitudes de protección: procedimiento p"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-44",
+      "Artículo 44. Advertencia previa."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-64",
+      "Artículo 64. Convocatoria de la consulta ciudadana."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "circulados": [
@@ -57039,6 +57237,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-29",
       "Artículo 29. Protección de la dignidad de las personas "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
     ]
   ],
   "cin": [
@@ -57131,6 +57335,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-4295",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
     ]
   ],
   "circunscribira": [
@@ -58099,6 +58309,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Personal competente para realizar la activ"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-54",
+      "Artículo 54. Ámbito de la consulta ciudadana."
     ]
   ],
   "cierres": [
@@ -58653,6 +58869,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "ciemat": [
@@ -58965,6 +59187,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-170",
       "Artículo 170. Valoración de las solicitudes de particip"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución extrajudicial de conflictos de t"
     ]
   ],
   "cil": [
@@ -60241,6 +60469,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-106",
       "Artículo 106. Plan territorial sectorial de equipamient"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-5",
+      "Artículo 5. Espectáculos públicos y actividades recreat"
     ]
   ],
   "circunstanciales": [
@@ -62091,6 +62325,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-23",
+      "Artículo 23. Plataforma del emprendimiento y del trabaj"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-24",
+      "Artículo 24. Puntos de atención al emprendedor."
     ]
   ],
   "circulaciones": [
@@ -62237,6 +62483,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Ahorro energético y fomento de materiales y"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-87",
+      "Artículo 87. Ahorro energético y fomento de materiales "
     ]
   ],
   "citarle": [
@@ -64413,6 +64665,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones públicas delegadas."
     ]
   ],
   "cierd": [
@@ -67929,6 +68193,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-57",
       "Artículo 57. Red dotacional de sistemas locales."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-12",
+      "Artículo 12. Circunscripción del referéndum municipal."
     ]
   ],
   "cinematografo": [
@@ -68025,6 +68295,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-107",
       "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "circunde": [
@@ -68073,6 +68349,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. Creación y regulación de la Oficina de Sal"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
     ]
   ],
   "circ": [
@@ -69339,6 +69621,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title12",
       "art-211",
       "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistema de Información Poblacional."
     ]
   ],
   "cifuentes": [
@@ -70023,6 +70311,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-18",
+      "Artículo 18. Centros de documentación."
     ]
   ],
   "cifp": [
@@ -70355,6 +70649,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Disposiciones comunes a los catálogos de c"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-10",
+      "Artículo 10. Reserva de denominaciones."
     ]
   ],
   "ciprinicola": [
@@ -70519,6 +70819,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
+  ],
+  "ciasi": [
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-21",
+      "Artículo 21. Coordinación de la intervención."
     ]
   ]
 };

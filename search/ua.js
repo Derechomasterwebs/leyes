@@ -448,5 +448,19 @@ window.BOE_SEARCH_SHARDS["ua"] = {
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
+  ],
+  "uat": [
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-10",
+      "Articulo 10. Unidades de atención temprana (UAT)."
+    ]
   ]
 };

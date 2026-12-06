@@ -16317,6 +16317,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-133",
+      "Artículo 133. Régimen jurídico de los actos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "emanadas": [
@@ -24485,6 +24503,72 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-75",
       "Artículo 75. Retorno y permanencia del talento en zonas"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-10",
+      "Artículo 10. Igualdad de oportunidades en el apoyo a em"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-20",
+      "Artículo 20. Medición y análisis normativo de cargas ad"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-26",
+      "Artículo 26. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios de apoyo en el proceso del empre"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-34",
+      "Artículo 34. Contenido del Plan Estratégico del Emprend"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-16",
+      "Artículo 16. Colaboración de las empresas, de los agent"
     ]
   ],
   "emprendedoras": [
@@ -25093,6 +25177,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-12",
+      "Artículo 12. Reconocimiento social de los emprendedores"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-14",
+      "Artículo 14. Ayudas en casos de suspensión de actividad"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-23",
+      "Artículo 23. Plataforma del emprendimiento y del trabaj"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-24",
+      "Artículo 24. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas de apoyo a la internacionalización"
     ]
   ],
   "emprendimiento": [
@@ -32795,6 +32933,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-46",
       "Artículo 46. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-10",
+      "Artículo 10. Reserva de denominaciones."
     ]
   ],
   "emplean": [
@@ -33139,6 +33283,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-28",
+      "Artículo 28. Exhibición de etiquetas."
     ]
   ],
   "empleado": [
@@ -34697,6 +34847,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-12",
       "Artículo 12. Educación."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección."
     ]
   ],
   "empleara": [
@@ -42217,6 +42379,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-129",
       "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-8",
+      "Artículo 8. Regímenes especiales para la prestación de "
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
     ]
   ],
   "embriaguez": [
@@ -46799,6 +46973,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-108",
       "Artículo 108. Funciones de las delegaciones exteriores "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-53",
+      "Artículo 53. Principios generales."
     ]
   ],
   "emitan": [
@@ -50259,6 +50439,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-37",
       "Artículo 37. Territorio emprendedor de Aragón."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-14",
+      "Artículo 14. Ayudas en casos de suspensión de actividad"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-24",
+      "Artículo 24. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios de apoyo en el proceso del empre"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-29",
+      "Artículo 29. Mediador de emprendimiento."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-5",
+      "Artículo 5. Incentivo a municipios emprendedores extrem"
     ]
   ],
   "emprendedores": [
@@ -51011,6 +51245,156 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas excepcionales en la ejecución de de"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-7",
+      "Artículo 7. Departamento competente en materia de calid"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-8",
+      "Artículo 8. Promoción de la prevención de riesgos labor"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-10",
+      "Artículo 10. Igualdad de oportunidades en el apoyo a em"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-12",
+      "Artículo 12. Reconocimiento social de los emprendedores"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad social y ética empresarial"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-16",
+      "Artículo 16. Principio general."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-20",
+      "Artículo 20. Medición y análisis normativo de cargas ad"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de inversión de interés autonó"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-23",
+      "Artículo 23. Plataforma del emprendimiento y del trabaj"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-24",
+      "Artículo 24. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-27",
+      "Artículo 27. Compatibilidad de ayudas para los emprende"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios de apoyo en el proceso del empre"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-29",
+      "Artículo 29. Mediador de emprendimiento."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-30",
+      "Artículo 30. Infraestructuras públicas para el desarrol"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-34",
+      "Artículo 34. Contenido del Plan Estratégico del Emprend"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-38",
+      "Artículo 38. Consejo Asesor del Emprendimiento de Aragó"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title7",
+      "art-43",
+      "Artículo 43. Mapa de servicios y procedimientos estanda"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title7",
+      "art-45",
+      "Artículo 45. Registro de autónomos y microempresas cons"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title8",
+      "art-46",
+      "Artículo 46. Indicadores."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-5",
+      "Artículo 5. Incentivo a municipios emprendedores extrem"
     ]
   ],
   "embalaje": [
@@ -59651,6 +60035,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-69",
       "Artículo 69. Composición de las comisiones o tribunales"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "empleadora": [
@@ -59995,6 +60385,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Pago y compatibilidad."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-34",
+      "Artículo 34. Derechos de retención, prórroga forzosa, c"
     ]
   ],
   "empatado": [
@@ -65127,6 +65523,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-86",
       "Artículo 86. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
     ]
   ],
   "empresarias": [
@@ -67625,6 +68027,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-40",
+      "Artículo 40. Registro Único de Participación Ciudadana."
     ]
   ],
   "empadronados": [
@@ -67949,6 +68357,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de obligaciones de servicio pú"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-34",
+      "Artículo 34. Presidencia."
     ]
   ],
   "emitiera": [
@@ -68435,6 +68849,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones en el ámbito local."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
     ]
   ],
   "emocionales": [
@@ -69123,6 +69543,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "emblema": [
@@ -69443,6 +69875,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-61",
       "Artículo 61. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-20",
+      "Artículo 20. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-53",
+      "Artículo 53. Recompensas y honores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-38",
+      "Artículo 38. Clases y régimen."
     ]
   ],
   "emprestito": [
@@ -71391,6 +71841,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-29",
       "Artículo 29. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "embalsadas": [
@@ -72237,6 +72693,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-98",
       "Artículo 98. Derechos específicos y trato preferente de"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de protección de la mujer embaraza"
     ]
   ],
   "empadronado": [
@@ -72571,6 +73033,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "embotelladas": [
@@ -73423,6 +73891,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen aplicable a las actuaciones de tra"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-52",
+      "Artículo 52. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-51",
+      "Artículo 51. Constitución, reconocimiento e inscripción"
     ]
   ],
   "emplazada": [
@@ -75189,6 +75669,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-50",
       "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "empoderamiento": [
@@ -76085,6 +76577,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "empadronadas": [
@@ -76567,6 +77065,54 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Derecho subjetivo a la vivienda."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-121",
+      "Artículo 121. Declaración de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-117",
+      "Artículo 117. Votación de los proyectos y las propuesta"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-27",
+      "Artículo 27. Sujetos."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-35",
+      "Artículo 35. Firmas."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-37",
+      "Artículo 37. Inicio."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-39",
+      "Artículo 39. Tramitación."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-40",
+      "Artículo 40. Inicio."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-42",
+      "Artículo 42. Tramitación."
     ]
   ],
   "emprendidas": [
@@ -76785,6 +77331,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-122",
       "Artículo 122. Contenido de los planes de recuperación y"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de inversión de interés autonó"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "empezaran": [
@@ -77925,6 +78483,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-36",
       "Artículo 36. Cese."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-94",
+      "Artículo 94. Jornada."
     ]
   ],
   "embajador": [
@@ -78235,6 +78799,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-62",
+      "Artículo 62. Derechos relacionados con la prestación de"
     ]
   ],
   "emocionalmente": [
@@ -78971,6 +79541,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "empeorado": [
@@ -79029,6 +79605,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "empaquetados": [
@@ -79129,6 +79711,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-76",
       "Artículo 76. Competencias generales."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "emitirlos": [
@@ -79933,6 +80521,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-49",
       "Artículo 49. Participación en otras entidades."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-125",
+      "Artículo 125. Revocación de actos administrativos y rec"
     ]
   ],
   "emitiesen": [
@@ -81107,6 +81701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "embalados": [
@@ -81457,6 +82057,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-40",
       "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "emocion": [
@@ -82441,6 +83047,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "embalen": [
@@ -82829,6 +83441,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title12",
       "art-168",
       "Artículo 168. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "embellecimiento": [
@@ -84265,6 +84883,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-55",
       "Artículo 55. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-17",
+      "Artículo 17. Educación."
     ]
   ],
   "emulsionar": [
@@ -84345,6 +84969,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios."
     ]
   ],
   "emitirla": [
@@ -84897,6 +85527,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y criterios de la rehabilitación"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-52",
+      "Artículo 52. Uso preferente de alojamientos y espacios "
     ]
   ],
   "emsa": [
@@ -85541,6 +86177,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-18",
+      "Artículo 18. Mención de añada y variedad en vinos sin d"
     ]
   ],
   "empene": [
@@ -86263,6 +86905,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31. Archivo del Reino de Mallorca."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-5",
+      "Artículo 5. Hotel y casa emblemática."
     ]
   ],
   "empezarlo": [

@@ -5561,6 +5561,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección."
     ]
   ],
   "eventualmente": [
@@ -8225,6 +8231,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "evaluara": [
@@ -14105,6 +14117,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-34",
       "Artículo 34. Umbrales económicos del procedimiento abie"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de acceso al entorno de las persona"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-24",
+      "Artículo 24. Condecoraciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-26",
+      "Artículo 26. Deportistas, técnicos, jueces, árbitros y "
     ]
   ],
   "evidencia": [
@@ -15885,6 +15915,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Programas locales de prevención y gestión "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-87",
+      "Artículo 87. Selección de Personal Estatutario."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-20",
+      "Artículo 20. Mapa de bibliotecas públicas de Canarias."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title3",
+      "art-10",
+      "Artículo 10. Programa de actuaciones de sostenibilidad."
     ]
   ],
   "evaluaciones": [
@@ -18607,6 +18655,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "evaluen": [
@@ -18909,6 +18963,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-78",
       "Artículo 78. Medidas para favorecer la calidad de vida "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-45",
+      "Artículo 45. Participación profesional."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-31",
+      "Artículo 31. Bases de las convocatorias."
     ]
   ],
   "evaluarse": [
@@ -19951,6 +20017,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "evaluadas": [
@@ -20963,6 +21035,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-38",
       "Artículo 38. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-73",
+      "Artículo 73. Intervenciones directas de las diputacione"
     ]
   ],
   "evacuados": [
@@ -24835,6 +24913,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. De la contratación de personal temporal co"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-124",
+      "Artículo 124. Medidas de fomento."
     ]
   ],
   "evaluarle": [
@@ -26727,6 +26811,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de aprendizaje a lo largo de la "
     ]
   ],
   "evidencien": [
@@ -26861,6 +26951,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-71",
       "Artículo 71. Modificación de medios adscritos al contra"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "evasivas": [
@@ -27719,6 +27815,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-91",
       "Artículo 91. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-146",
+      "Artículo 146. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-69",
+      "Artículo 69. Sanciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la acción pública en materia"
     ]
   ],
   "evacuen": [
@@ -28931,6 +29045,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-43",
       "Artículo 43. Herramientas de gestión territorial y urba"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
     ]
   ],
   "evaluando": [
@@ -30079,6 +30199,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Tramitación de la Estrategia gallega de ac"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ],
   "evaluadoras": [
@@ -30427,6 +30553,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de acción positiva en beneficio de "
     ]
   ],
   "evitaran": [
@@ -31415,6 +31547,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Transparencia en el ciclo urbano del agua."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-9",
+      "Artículo 9. Autocontrol."
     ]
   ],
   "evacuada": [
@@ -32243,6 +32381,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16. Registro de los agentes del sistema de I+D"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title3",
+      "art-35",
+      "Artículo 35. Consejo aragonés de aprendizaje a lo largo"
     ]
   ],
   "evisceracion": [
@@ -32311,6 +32461,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "evaluativos": [
@@ -32527,6 +32683,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-34",
       "Artículo 34. Régimen jurídico y protección."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen jurídico y protección."
     ]
   ],
   "evitables": [
@@ -32631,6 +32799,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-32",
+      "Artículo 32. El Plan de Salud."
     ]
   ],
   "evacuo": [
@@ -32721,6 +32901,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "evaluan": [
@@ -33213,6 +33399,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title6",
+      "art-55",
+      "Artículo 55. Derecho a la participación de niños, niñas"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title6",
+      "art-59",
+      "Artículo 59. Derecho a ser oído y escuchado e informado"
     ]
   ],
   "evolucionen": [
@@ -33397,6 +33607,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-27",
       "Artículo 27. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "evolutiva": [
@@ -33641,6 +33857,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
     ]
   ],
   "evaporaciones": [
@@ -34475,6 +34697,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Vigencia de las medidas en materia de trans"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
     ]
   ],
   "evocando": [
@@ -34961,6 +35189,22 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "evaluacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "evolucionista": [
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad de l"
     ]
   ]
 };

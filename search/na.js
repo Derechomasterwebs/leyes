@@ -4643,6 +4643,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una deducción de carácte"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "navegaciones": [
@@ -12397,6 +12403,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación de cámaras."
     ]
   ],
   "nacida": [
@@ -19949,6 +19961,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-26",
       "Artículo 26. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "nauticos": [
@@ -22369,6 +22387,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-13",
       "Artículo 13. Instrumentos de colaboración y de cooperac"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-6",
+      "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la verdad."
     ]
   ],
   "navarro": [
@@ -24773,6 +24809,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-26",
       "Artículo 26. Liquidación y exacción de las cuotas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "navegado": [
@@ -26383,6 +26425,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-9",
+      "Artículo 9. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
     ]
   ],
   "nacionalizado": [
@@ -26743,6 +26815,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho a la autonomía de decisión."
     ]
   ],
   "naturalmente": [
@@ -27405,6 +27483,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title5",
+      "art-50",
+      "Artículo 50. Tramitación."
     ]
   ],
   "narraran": [
@@ -28473,6 +28563,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-46",
       "Artículo 46. Atributos peculiares de la mediación de co"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-6",
+      "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title6",
+      "art-56",
+      "Artículo 56. Para hacer efectivo el derecho a la partic"
     ]
   ],
   "nafo": [
@@ -28657,6 +28759,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-97",
       "Artículo 97. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "navegantes": [
@@ -30018,6 +30126,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
@@ -32873,6 +32987,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del censo de víctimas y per"
     ]
   ],
   "nanoci": [

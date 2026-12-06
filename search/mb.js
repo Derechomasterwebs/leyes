@@ -234,5 +234,13 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "art-5",
       "Artículo 5. Valoración de las construcciones de los inm"
     ]
+  ],
+  "mbito": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
   ]
 };

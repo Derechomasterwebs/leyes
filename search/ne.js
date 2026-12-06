@@ -11353,6 +11353,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-93",
+      "Artículo 93. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -14433,6 +14439,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-42",
       "Artículo 42. Licencia de caza."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen de funcionamiento de la Asamblea G"
     ]
   ],
   "negociados": [
@@ -24761,6 +24773,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-7",
       "Artículo 7. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
     ]
   ],
   "negociadores": [
@@ -25945,6 +25963,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de los procesos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-29",
+      "Artículo 29. Mediador de emprendimiento."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines del Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-13",
+      "Artículo 13. De las personas beneficiarias."
     ]
   ],
   "negocian": [
@@ -26603,6 +26639,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Formación en el ámbito de los servicios so"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title3",
+      "art-20",
+      "Artículo 20. Eliminación de la brecha salarial de géner"
     ]
   ],
   "neta": [
@@ -30561,6 +30603,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-131",
       "Artículo 131. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
     ]
   ],
   "negase": [
@@ -31065,6 +31113,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-19",
+      "Artículo 19. Concepto."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-31",
+      "Artículo 31. Activación, gestión y desactivación de los"
     ]
   ],
   "negativas": [
@@ -32197,6 +32257,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-35",
       "Artículo 35. Inspección: Procedimiento."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
     ]
   ],
   "negocial": [
@@ -33571,6 +33637,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
     ]
   ],
   "negociable": [
@@ -34957,6 +35029,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-85",
       "Artículo 85. Expediente de actuación de protección de n"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-27",
+      "Artículo 27. Empleo público."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-40",
+      "Artículo 40. Especificaciones generales sobre el conten"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos y deberes de las entidades de vol"
     ]
   ],
   "negros": [
@@ -35483,6 +35579,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-52",
       "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "negrita": [
@@ -35803,6 +35911,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-39",
       "Artículo 39. Cooperación internacional para el desarrol"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-63",
+      "Artículo 63. Actuaciones del personal funcionario en fu"
     ]
   ],
   "negociada": [
@@ -36231,6 +36345,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-39",
       "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-42",
+      "Artículo 42. Acta de inspección."
     ]
   ],
   "neutros": [
@@ -36431,6 +36551,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neonatal": [
@@ -36529,6 +36655,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité de Expertos Multidisciplinar."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "neurodegenerativos": [
@@ -37929,6 +38061,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-186",
       "Artículo 186. Faltas graves."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "nevado": [
@@ -38817,6 +38955,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-18",
+      "Artículo 18. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "network": [
@@ -38923,6 +39067,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title2",
+      "art-9",
+      "Artículo 9. Banco de ADN."
     ]
   ],
   "negarla": [
@@ -39013,6 +39163,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "nested": [
@@ -41951,6 +42107,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-23",
       "Artículo 23. Procedimiento de derivación a las Unidades"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias de la atención temprana."
     ]
   ],
   "neu": [
@@ -42087,6 +42249,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
     ]
   ],
   "neurorehabilitacion": [
@@ -42359,6 +42527,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-108",
       "Artículo 108. Funciones de las delegaciones exteriores "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-12",
+      "Artículo 12. Las bibliotecas de titularidad insular."
     ]
   ],
   "networfc": [
@@ -42375,6 +42549,38 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Planes y contenidos educativos."
+    ]
+  ],
+  "neutralizarse": [
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ]
+  ],
+  "neonatologicos": [
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
+    ]
+  ],
+  "negatividad": [
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ]
+  ],
+  "nerviosismo": [
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ]
 };

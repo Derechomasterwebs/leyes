@@ -12967,6 +12967,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-9",
+      "Artículo 9. Autocontrol."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-35",
+      "Artículo 35. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios y valores de la acción voluntari"
     ]
   ],
   "criticos": [
@@ -13659,6 +13689,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-35",
       "Artículo 35. Medidas relacionadas con el fomento de la "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-7",
+      "Artículo 7. Diseño."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "creadas": [
@@ -21785,6 +21833,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-31",
       "Artículo 31. Personas bajo custodia."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "criminalmente": [
@@ -22355,6 +22409,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-28",
+      "Artículo 28. Sanciones accesorias."
     ]
   ],
   "creencias": [
@@ -24087,6 +24159,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-16",
+      "Artículo 16. Cultura."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos prioritarios de la Red Asturiana"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de patrimonio cultural inmaterial."
     ]
   ],
   "crimen": [
@@ -26647,6 +26755,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "crudos": [
@@ -29579,6 +29693,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-73",
       "Artículo 73. Finalización."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación de Cuerpos de Policía Local."
     ]
   ],
   "credenciales": [
@@ -30061,6 +30181,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencias."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-20",
+      "Artículo 20. De las escuelas de música y su régimen de "
     ]
   ],
   "creaciones": [
@@ -30375,6 +30501,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones de las administraciones pública"
     ]
   ],
   "creibles": [
@@ -31271,6 +31403,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimiento de niveles de alerta."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "cruzadas": [
@@ -31725,6 +31863,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción, impulso, divulgación y fomento d"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-7",
+      "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
     ]
   ],
   "critica": [
@@ -33569,6 +33713,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-81",
       "Artículo 81. Muy graves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
     ]
   ],
   "crie": [
@@ -34217,6 +34367,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title5",
+      "art-16",
+      "Artículo 16. Adopción de animales."
     ]
   ],
   "croacia": [
@@ -35487,6 +35649,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-2",
+      "Artículo 2. Sobre el fomento, promoción y difusión de l"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-5",
+      "Artículo 5. Deporte para personas mayores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "creativa": [
@@ -35687,6 +35879,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos prioritarios de la Red Asturiana"
     ]
   ],
   "criticamente": [
@@ -35767,6 +35965,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Alfabetización mediática y digital."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-22",
+      "Artículo 22. Fines."
     ]
   ],
   "crediticios": [
@@ -35853,6 +36057,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-18",
+      "Artículo 18. Conservación, consolidación y mejora."
     ]
   ],
   "cronicas": [
@@ -36101,6 +36311,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-50",
       "Artículo 50. Unidades de convalecencia sociosanitaria y"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-113",
+      "Artículo 113. Tecnologías de la información y comunicac"
     ]
   ],
   "crece": [
@@ -36411,6 +36639,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-2",
+      "Artículo 2. Sobre el fomento, promoción y difusión de l"
     ]
   ],
   "cruzamientos": [
@@ -37105,6 +37345,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines del Punto de Encuentro Familiar."
     ]
   ],
   "criminalizacion": [
@@ -38587,6 +38833,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-4",
+      "Artículo 4. El Consejo Agroalimentario del Principado d"
     ]
   ],
   "criadoras": [
@@ -38879,6 +39137,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cruciales": [
@@ -39753,6 +40017,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de actuación."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-51",
+      "Artículo 51. Planes de accesibilidad."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-32",
+      "Artículo 32. El Plan Estratégico del Trabajo Autónomo e"
     ]
   ],
   "creador": [
@@ -40053,6 +40329,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-18",
+      "Artículo 18. Orientación en las etapas educativas posto"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de vida."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-55",
+      "Artículo 55. Información juvenil."
     ]
   ],
   "crien": [
@@ -40279,6 +40573,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "crowdlending": [
@@ -41047,6 +41347,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-47",
       "Artículo 47. Atribuciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "criadora": [
@@ -41353,6 +41671,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de las personas menores y sus fami"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de juven"
     ]
   ],
   "criador": [
@@ -41609,6 +41933,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
     ]
   ],
   "credibilidad": [
@@ -42247,6 +42589,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-23",
       "Artículo 23. Aplicación del derecho internacional."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-3",
+      "Artículo 3. Fundamentos."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-13",
+      "Artículo 13. Protocolo sobre localización e identificac"
     ]
   ],
   "crearla": [

@@ -19179,6 +19179,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-84",
       "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la acción pública en materia"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-8",
+      "Artículo 8. Voluntariado en el ámbito de la protección "
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-18",
+      "Artículo 18. Centro Coordinador de Emergencias 112 Extr"
     ]
   ],
   "solidos": [
@@ -33523,6 +33547,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios técnicos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de las plataformas tecnológicas."
     ]
   ],
   "soporta": [
@@ -33965,6 +33995,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Fondo de reserva para la mejora de premios."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-29",
+      "Artículo 29. Formación de las mesas electorales."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-68",
+      "Artículo 68. Composición."
     ]
   ],
   "solicitada": [
@@ -38543,6 +38585,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-54",
+      "Artículo 54. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-14",
+      "Artículo 14. Entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-22",
+      "Artículo 22. Fines."
     ]
   ],
   "solidez": [
@@ -39079,6 +39139,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-54",
       "Artículo 54. Reducción del capital social."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-29",
+      "Artículo 29. Atracciones de feria."
     ]
   ],
   "solucion": [
@@ -40283,6 +40355,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-48",
       "Artículo 48. De la deuda pública."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "solicitaran": [
@@ -48783,6 +48861,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-70",
+      "Artículo 70. Medidas de atención a mujeres con discapac"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "sometan": [
@@ -54431,6 +54521,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Valoración, selección y acceso a los docum"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-108",
+      "Artículo 108. Contenido de la convocatoria."
     ]
   ],
   "sobreseimiento": [
@@ -59181,6 +59277,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal laboral fijo."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title11",
+      "art-66",
+      "Artículo 66. Accesibilidad a los medios de comunicación"
     ]
   ],
   "socioeconomicas": [
@@ -62717,6 +62819,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Centros sociosanitarios provisionales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-17",
+      "Artículo 17. Zonas Básicas y Especiales de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación con otras Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
     ]
   ],
   "sonido": [
@@ -66383,6 +66503,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de la infancia y adolescencia."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-74",
+      "Artículo 74. Contratación pública."
     ]
   ],
   "solida": [
@@ -67115,6 +67247,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-101",
       "Artículo 101. Apoyos al acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
     ]
   ],
   "soportara": [
@@ -68873,6 +69011,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-55",
+      "Artículo 55. Libro de registro de transacciones de bien"
     ]
   ],
   "sobrevaloracion": [
@@ -70765,6 +70909,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-146",
       "Artículo 146. Cumplimiento de la sanción."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-31",
+      "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "sobrepasara": [
@@ -74551,6 +74707,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-36",
+      "Artículo 36. Suspensión, plan de viabilidad y disolució"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-133",
+      "Artículo 133. Participación de la ciudadanía en el proc"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 16/2010, de 17 de d"
     ]
   ],
   "solicitarlos": [
@@ -76503,6 +76677,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-35",
       "Artículo 35. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-35",
+      "Artículo 35. Constitución de las mesas electorales, vot"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-87",
+      "Artículo 87. Escrutinio definitivo."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "solicito": [
@@ -77153,6 +77345,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Alcance objetivo y subjetivo del Registro."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title3",
+      "art-14",
+      "Artículo 14. Caducidad del expediente de declaración."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title3",
+      "art-19",
+      "Artículo 19. Extinción de la declaración."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-59",
+      "Artículo 59. Segunda actividad por razón de edad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-60",
+      "Artículo 60. Segunda actividad por disminución de las a"
     ]
   ],
   "sondeos": [
@@ -77671,6 +77887,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-64",
+      "Artículo 64. Actividades arqueológicas y paleontológica"
     ]
   ],
   "solicitase": [
@@ -78105,6 +78327,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-41",
       "Artículo 41. Convalidación."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-54",
+      "Artículo 54. Sanciones."
     ]
   ],
   "solicitarla": [
@@ -81431,6 +81659,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-18",
+      "Artículo 18. Conservación, consolidación y mejora."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "soja": [
@@ -81903,6 +82149,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de los perros de asistencia."
     ]
   ],
   "solidarios": [
@@ -83791,6 +84043,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicios esenciales digitales."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-30",
+      "Artículo 30. Inventario de activos de información."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-33",
+      "Artículo 33. Disponibilidad de los servicios."
     ]
   ],
   "sobraron": [
@@ -84015,6 +84279,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-87",
       "Artículo 87. La formación del sector profesional."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-7",
+      "Artículo 7. Diseño."
     ]
   ],
   "socioformativo": [
@@ -84061,6 +84337,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho de acceso."
     ]
   ],
   "solteros": [
@@ -84443,6 +84725,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-60",
+      "Artículo 60. Plan Director de Instalaciones Deportivas "
     ]
   ],
   "solicitare": [
@@ -85409,6 +85703,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-42",
       "Artículo 42. Jubilación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-53",
+      "Artículo 53. Recompensas y honores."
     ]
   ],
   "sometiendo": [
@@ -87767,6 +88067,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-43",
       "Artículo 43. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "societario": [
@@ -88511,6 +88829,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
     ]
   ],
   "soberanas": [
@@ -89843,6 +90167,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Naturaleza de los Programas de Inversiones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "sobrepresiones": [
@@ -90941,6 +91271,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Límite de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-63",
+      "Artículo 63. Normas de aplicación directa que mejoran l"
     ]
   ],
   "sospechosa": [
@@ -91311,6 +91647,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-81",
       "Artículo 81. Delegación de tareas de control de figuras"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-11",
+      "Artículo 11. Controles de salud pública."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-36",
+      "Artículo 36. Delegación de tareas de control."
     ]
   ],
   "sospechosas": [
@@ -92323,6 +92671,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Estrategia gallega de acción exterior."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-16",
+      "Artículo 16. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-18",
+      "Artículo 18. Distritos de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-67",
+      "Artículo 67. Vigilancia de la salud de la población."
     ]
   ],
   "sobreexplotados": [
@@ -92797,6 +93163,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Condiciones laborales básicas del profesora"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-7",
+      "Artículo 7. El sistema bibliotecario de Canarias."
     ]
   ],
   "sonorama": [
@@ -92921,6 +93293,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Universidades."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
     ]
   ],
   "sobrevenir": [
@@ -95039,6 +95417,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-11",
       "Artículo 11. Justificación y control de las subvencione"
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "sordociegas": [
@@ -95713,6 +96097,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-56",
       "Artículo 56. Medidas respecto a personas trans e inters"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "sobrevenga": [
@@ -96175,6 +96565,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-31",
       "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-33",
+      "Artículo 33. Precios máximos en materia de vivienda pro"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "sobrepasare": [
@@ -96773,6 +97175,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Reembolso de cantidades percibidas en exce"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de implantación de los grandes "
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-23",
+      "Artículo 23. Restricciones a la circulación de vehículo"
     ]
   ],
   "solapa": [
@@ -96915,6 +97335,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-30",
       "Artículo 30. Financiación."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title5",
+      "art-25",
+      "Artículo 25. Financiación de las cámaras."
     ]
   ],
   "soterradas": [
@@ -97747,6 +98173,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-91",
       "Artículo 91. Propuesta de lugares de importancia comuni"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-18",
+      "Artículo 18. Establecimientos alojativos en suelo rústi"
     ]
   ],
   "sospechas": [
@@ -98373,6 +98805,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-60",
       "Artículo 60. Inspecciones."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de actuación."
     ]
   ],
   "someterlo": [
@@ -98687,6 +99125,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-29",
       "Artículo 29. Transcurso y suspensión del plazo para la "
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 1/2002, de 28 de fe"
     ]
   ],
   "sobresaliente": [
@@ -98931,6 +99375,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-21",
       "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-19",
+      "Artículo 19. Uniformidad."
     ]
   ],
   "socioeducativo": [
@@ -99287,6 +99737,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-13",
       "Artículo 13. Cooperación con el tercer sector social."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestaciones susceptibles de acción concert"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-7",
+      "Artículo 7. Diseño."
     ]
   ],
   "socioprofesionales": [
@@ -99699,6 +100161,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-112",
       "Artículo 112. Ingreso en centros de protección específi"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-10",
+      "Artículo 10. Agentes."
     ]
   ],
   "sofia": [
@@ -100009,6 +100477,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-84",
       "Artículo 84. No conformidades."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "socioeducativos": [
@@ -100125,6 +100599,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios."
     ]
   ],
   "sociocultural": [
@@ -100451,6 +100931,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas provisionales durante la instrucci"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-59",
+      "Artículo 59. Educación no formal."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-6",
+      "Artículo 6. Características del patrimonio cultural inm"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones de las administraciones pública"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
     ]
   ],
   "socioeducativas": [
@@ -102519,6 +103023,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Formación y especialización."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
     ]
   ],
   "sociosanitaria": [
@@ -103151,6 +103667,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas en materia de subvenciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-19",
+      "Artículo 19. Tipología básica de las actividades."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-22",
+      "Artículo 22. Asistencia sociosanitaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-27",
+      "Artículo 27. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-32",
+      "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-108",
+      "Artículo 108. Finalidad de la Investigación y la Innova"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-120",
+      "Artículo 120. Funciones."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "sociosanitarias": [
@@ -103885,6 +104449,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-115",
       "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "solventados": [
@@ -104353,6 +104923,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de Punto de Encuentro Familiar."
     ]
   ],
   "solicitandole": [
@@ -104529,6 +105111,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-25",
       "Artículo 25. Concurrencia con proceso penal."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-73",
+      "Artículo 73. Procedimiento sancionador."
     ]
   ],
   "solapes": [
@@ -105427,6 +106015,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "soportarlos": [
@@ -105773,6 +106367,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-47",
+      "Artículo 47. Depósito legal."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-17",
+      "Artículo 17. Utilización de energía procedente de fuent"
     ]
   ],
   "socioculturales": [
@@ -106327,6 +106933,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-48",
       "Artículo 48. Objetivos del centro."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración del Princ"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y principios orientadores."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
     ]
   ],
   "solados": [
@@ -106993,6 +107617,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-107",
       "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-61-bis",
+      "Artículo 61 bis. Creación y adscripción."
     ]
   ],
   "sobrevuelo": [
@@ -107381,6 +108017,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-64",
+      "Artículo 64. Actividades arqueológicas y paleontológica"
     ]
   ],
   "someterlos": [
@@ -107671,6 +108313,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Información en materia normativa."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
     ]
   ],
   "solventes": [
@@ -107835,6 +108489,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "soltas": [
@@ -108713,6 +109373,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-23",
+      "Artículo 23. Personal Inspector."
     ]
   ],
   "so2": [
@@ -111131,6 +111797,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-13",
       "Artículo 13. Cooperación con el tercer sector social."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-22",
+      "Artículo 22. Asistencia sociosanitaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones del Consejo de Salud del Princip"
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestaciones susceptibles de acción concert"
     ]
   ],
   "sobrepeso": [
@@ -111959,6 +112649,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones graves."
     ]
   ],
   "sobreocupada": [
@@ -113067,6 +113763,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title3",
+      "art-45",
+      "Artículo 45. Colaboración, cooperación y coordinación c"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "someramente": [
@@ -113435,6 +114143,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-51",
       "Artículo 51. Derecho a los servicios sociales y a la at"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-8",
+      "Artículo 8. Modalidades de intervención."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias de la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del Decreto 15/2010, de 4 de "
     ]
   ],
   "sometiera": [
@@ -114535,6 +115273,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-41",
       "Artículo 41. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title11",
+      "art-66",
+      "Artículo 66. Accesibilidad a los medios de comunicación"
     ]
   ],
   "sobreimpresa": [
@@ -117021,6 +117765,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-39",
       "Artículo 39. Causas de inhabilitación."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-23",
+      "Artículo 23. Extinción."
     ]
   ],
   "sometiendole": [
@@ -117061,6 +117811,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-53",
       "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 9/2013, de 19 de di"
     ]
   ],
   "someterian": [
@@ -117173,6 +117929,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Acceso al lugar del accidente o incidente."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y composición."
     ]
   ],
   "solventando": [
@@ -118859,6 +119621,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-55",
       "Artículo 55. Del amojonamiento de montes vecinales en m"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-8",
+      "Artículo 8. Niveles de protección."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "sobresaliendo": [
@@ -119197,6 +119971,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-22",
       "Artículo 22. Jóvenes y familia."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "sobrevivido": [
@@ -119479,6 +120259,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-51",
       "Artículo 51. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "soltar": [
@@ -120019,6 +120805,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-56",
       "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-16",
+      "Artículo 16. Programa de Deporte en Edad Escolar."
     ]
   ],
   "sociorecreativa": [
@@ -120309,6 +121113,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesión de Director Deportivo o Directora"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "sobrevenirles": [
@@ -121061,6 +121883,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-22",
       "Artículo 22. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito del empleo públic"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento de la igualdad y de la conciliació"
     ]
   ],
   "sobreexploten": [
@@ -121177,6 +122011,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "sociojuridico": [
@@ -121275,6 +122115,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "sociogeografica": [
@@ -121315,6 +122161,38 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
+  ],
+  "socioecono": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "solucio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "sociologos": [
+    [
+      "BOE-A-2019-5824",
+      "title2",
+      "art-12",
+      "Artículo 12. Gestión, Participación y Autorización."
+    ]
+  ],
+  "soap": [
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-5",
+      "Artículo 5. De la vigilancia y seguimiento de la salud "
     ]
   ]
 };

@@ -4195,6 +4195,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-146",
       "Artículo 146. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos y deberes de las personas destina"
     ]
   ],
   "piscicolas": [
@@ -5357,6 +5363,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Tiempos máximos de estancia en los distinto"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-9",
+      "Artículo 9. Mujeres y niñas con discapacidad."
     ]
   ],
   "pignoraticios": [
@@ -6715,6 +6727,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pinacotecas": [
@@ -8755,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-18",
       "Artículo 18. Presupuesto."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-51",
+      "Artículo 51. Límites personales, materiales y temporale"
     ]
   ],
   "pidieren": [
@@ -10339,6 +10363,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-18",
       "Artículo 18. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "piscinas": [
@@ -10869,6 +10905,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-24",
       "Artículo 24. Condiciones higiénico-sanitarias de las in"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "pivat": [
@@ -14979,6 +15021,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-222",
       "Artículo 222. Cuotas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "pii": [
@@ -16665,6 +16713,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-15",
+      "Artículo 15. Actividades que requieren autorización dem"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "pignorado": [
@@ -20717,6 +20783,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas de acceso a los medios de transport"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "piezometrica": [
@@ -21213,6 +21291,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
     ]
   ],
   "pistolas": [
@@ -23047,6 +23137,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "pilotaje": [
@@ -23523,6 +23619,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ],
   "pigmentacion": [
@@ -25095,6 +25209,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-122-quater",
       "Artículo 122 quater. Del reconocimiento de las agrupaci"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "pilates": [
@@ -25109,6 +25229,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ],
   "picaduras": [
@@ -25293,6 +25419,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-24",
       "Artículo 24. Incorporación al centro de desarrollo infa"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-10",
+      "Articulo 10. Unidades de atención temprana (UAT)."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title3",
+      "art-15",
+      "Artículo 15. Coordinación interdisciplinar."
     ]
   ],
   "pistrvc": [

@@ -15987,6 +15987,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-31",
       "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "numismatico": [
@@ -17641,6 +17659,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-18",
       "Artículo 18. Entradas."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-37",
+      "Artículo 37. Entradas."
     ]
   ],
   "numericas": [
@@ -21185,6 +21209,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-17",
       "Artículo 17. Gestión cooperativa y sostenible del ciclo"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos para la anticipación a los ri"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title4",
+      "art-11",
+      "Artículo 11. Fondo para la sostenibilidad."
     ]
   ],
   "nuda": [
@@ -22629,6 +22665,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-51",
       "Artículo 51. Ámbito del informe preceptivo."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
     ]
   ],
   "numericamente": [
@@ -23521,6 +23563,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-100",
+      "Artículo 100. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
     ]
   ],
   "nube": [
@@ -25137,6 +25215,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "numeran": [
@@ -25613,6 +25697,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-94",
+      "Artículo 94. Resolución de las cuestiones que se vayan "
     ]
   ],
   "numeraran": [
@@ -25875,6 +25965,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-76",
       "Artículo 76. Promoción de servicios sanitarios hacia el"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title6",
+      "art-21",
+      "Artículo 21. Informes y conclusiones."
     ]
   ],
   "numeraciones": [
@@ -26701,6 +26797,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-5821",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución, naturaleza y régimen jurídico"
+    ],
+    [
+      "BOE-A-2019-5821",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-5821",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-5821",
+      "title1",
+      "art-4",
+      "Artículo 4. Voluntariedad de la colegiación."
+    ],
+    [
+      "BOE-A-2019-5821",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2019-4295",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4295",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2019-4295",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "nutrir": [
@@ -27057,6 +27201,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ],
   "nutritivo": [
@@ -27147,6 +27303,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Fondo de loterías para la prosperidad y coh"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "nucleido": [
@@ -27281,6 +27443,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación de categorías estatutarias del Se"
+    ],
+    [
+      "BOE-A-2019-4295",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2019-4295",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ],
   "nutriendose": [

@@ -9037,6 +9037,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-192",
       "Artículo 192. Régimen urbanístico de los inmuebles del "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "otorgara": [
@@ -11445,6 +11451,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-17",
       "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-53",
+      "Artículo 53. Instrucciones previas."
     ]
   ],
   "otorgandole": [
@@ -11687,6 +11699,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-84",
       "Artículo 84. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-89",
+      "Artículo 89. Requerimientos entre Administraciones públ"
     ]
   ],
   "otorgantes": [
@@ -15325,6 +15343,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "otorgaren": [

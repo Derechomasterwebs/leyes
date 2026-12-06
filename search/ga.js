@@ -26871,6 +26871,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales de las actuaciones de "
     ]
   ],
   "garantes": [
@@ -27131,6 +27137,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-88",
       "Artículo 88. Declaración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales de las actuaciones de "
     ]
   ],
   "gaciones": [
@@ -28847,6 +28859,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Inmuebles desocupados con carácter permanen"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones del sector residencial en edi"
     ]
   ],
   "galvanicos": [
@@ -30223,6 +30241,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen de protección."
     ]
   ],
   "gaseosas": [
@@ -33445,6 +33469,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-113",
       "Artículo 113. Registro de personas foráneas con interes"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "gallegas": [
@@ -36281,6 +36311,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-69",
       "Artículo 69. Plan de Promoción Turística."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "ganados": [
@@ -40267,6 +40309,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
     ]
   ],
   "gardunas": [
@@ -40325,6 +40373,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "gancho": [
@@ -40623,6 +40683,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-47",
       "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-21",
+      "Artículo 21. Medio rural."
     ]
   ],
   "gastar": [
@@ -41877,6 +41943,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-28",
       "Artículo 28. Colonias felinas urbanas."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title5",
+      "art-17",
+      "Artículo 17. Colonias felinas."
     ]
   ],
   "gala": [
@@ -41933,6 +42035,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-21",
       "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-19",
+      "Artículo 19. Uniformidad."
     ]
   ],
   "garros": [
@@ -42933,6 +43041,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-50",
       "Artículo 50. Requisitos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-5",
+      "Artículo 5. La promoción y reconocimiento de los produc"
     ]
   ],
   "gana": [
@@ -43561,6 +43675,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-55",
       "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos y deberes de las entidades de vol"
     ]
   ],
   "gaseous": [
@@ -45309,6 +45429,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-86",
       "Artículo 86. Turismo."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines."
     ]
   ],
   "gastronomicos": [
@@ -45401,6 +45527,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-5",
+      "Artículo 5. Planes camerales canarios."
     ]
   ],
   "gan": [
@@ -46246,6 +46384,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
   "games": [
     [
       "BOE-A-2022-11961",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4455",
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."

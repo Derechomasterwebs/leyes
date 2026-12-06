@@ -2375,6 +2375,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-19",
+      "Artículo 19. Cláusula de precariedad."
     ]
   ],
   "uniformes": [
@@ -3037,6 +3043,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-77",
       "Artículo 77. Funciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "unicamente": [
@@ -15861,6 +15873,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "unitariamente": [
@@ -16333,6 +16351,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-13",
       "Artículo 13. Prórroga del Convenio."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title5",
+      "art-89",
+      "Artículo 89. Contenido de los convenios."
     ]
   ],
   "uniendose": [
@@ -16485,6 +16509,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-30",
       "Artículo 30. Actas."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-27",
+      "Artículo 27. Actas."
     ]
   ],
   "uniones": [
@@ -19489,6 +19519,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Comisión de Seguimiento del Consejo del Diá"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-110",
+      "Artículo 110. Fase de debate y valoración de las propue"
     ]
   ],
   "unidas": [
@@ -21973,6 +22009,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención temprana."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-2",
+      "Artículo 2. Sobre el fomento, promoción y difusión de l"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "unificacion": [
@@ -22797,6 +22863,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-47",
+      "Artículo 47. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-3",
+      "Artículo 3. La Coordinación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-43",
+      "Artículo 43. Formación profesional."
     ]
   ],
   "unitario": [
@@ -24115,6 +24205,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-73",
       "Artículo 73. Lengua gallega en el exterior."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-31",
+      "Artículo 31. Propuestas e iniciativas."
     ]
   ],
   "univocamente": [
@@ -27239,6 +27335,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Enfoque de derechos en la intervención del "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
     ]
   ],
   "unipersonales": [
@@ -30057,6 +30159,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones de reutilización de la informa"
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de las entidades concertadas."
     ]
   ],
   "undecimo": [
@@ -32243,6 +32351,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-89",
       "Artículo 89. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title7",
+      "art-43",
+      "Artículo 43. Mapa de servicios y procedimientos estanda"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-69",
+      "Artículo 69. El Portal Web del Gobierno de Navarra."
     ]
   ],
   "unit": [
@@ -36201,6 +36321,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-23",
       "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-52",
+      "Artículo 52. Distinciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del Decreto 15/2010, de 4 de "
     ]
   ],
   "unira": [
@@ -36815,6 +36959,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-107",
       "Artículo 107. De la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-31",
+      "Artículo 31. Información."
     ]
   ],
   "unidos": [
@@ -37531,6 +37681,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Incentivo fiscal para fomentar la rebaja de"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-53",
+      "Artículo 53. Instrucciones previas."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "unificadas": [
@@ -39255,6 +39417,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-38",
       "Artículo 38. Solapamiento de categorías."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-46",
+      "Artículo 46. Inscripción en el Registro Único de Partic"
     ]
   ],
   "unitarias": [
@@ -39813,6 +39981,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-22",
       "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "unificador": [
@@ -40457,6 +40637,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-222",
       "Artículo 222. Cuotas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-28",
+      "Artículo 28. Clasificación de las viviendas por el tipo"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-49",
+      "Artículo 49. El Libro del Edificio."
     ]
   ],
   "uniformados": [
@@ -40607,6 +40799,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-86",
       "Artículo 86. Transversalidad."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "uns": [
@@ -41161,6 +41359,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "univoco": [
@@ -41311,6 +41515,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-64",
       "Artículo 64. Configuración de la demarcación."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-116",
+      "Artículo 116. Valoración de las propuestas o los proyec"
     ]
   ],
   "unipersonalidad": [
@@ -41463,6 +41673,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicio en municipios sin Cuerpo creado."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-19",
+      "Artículo 19. Uniformidad."
     ]
   ],
   "unado": [
@@ -41981,6 +42197,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ],
   "unidesc": [
@@ -42005,6 +42227,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones de reutilización de la informa"
+    ]
+  ],
+  "unprofesional": [
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-98",
+      "Artículo 98. Acreditación de competencias."
     ]
   ]
 };

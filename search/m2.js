@@ -16,5 +16,19 @@ window.BOE_SEARCH_SHARDS["m2"] = {
       "art-40",
       "Artículo 40. Activación de la demanda."
     ]
+  ],
+  "m2t": [
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de implantación de los grandes "
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de ampliación de los grandes es"
+    ]
   ]
 };

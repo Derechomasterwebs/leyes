@@ -2865,6 +2865,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-23",
       "Artículo 23. Marco regulador."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro autonómico."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-88",
+      "Artículo 88. Requisitos específicos de calidad exigible"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-10",
+      "Artículo 10. Sensibilización."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-51",
+      "Artículo 51. Divulgación y sensibilización sobre sosten"
     ]
   ],
   "rodeado": [
@@ -3273,6 +3297,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-12",
       "Artículo 12. Número y atribuciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "robos": [
@@ -3977,6 +4007,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "rodio": [
@@ -5061,6 +5121,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-31",
       "Artículo 31. Presidencia."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-31",
+      "Artículo 31. El Pleno."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-89",
+      "Artículo 89. Movilidad por razón del servicio."
     ]
   ],
   "rotulacion": [
@@ -5309,6 +5381,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-6",
       "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación del suministrador, receptor"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "roca": [
@@ -6997,6 +7093,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-50",
+      "Artículo 50. Prohibición de instalación de elementos qu"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-14",
+      "Artículo 14. Productos no conformes."
     ]
   ],
   "rodadura": [
@@ -8649,6 +8763,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rotaciones": [
@@ -8977,6 +9097,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. De la planificación autonómica."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
     ]
   ],
   "rodea": [
@@ -9512,6 +9638,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
@@ -13797,6 +13935,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "rociana": [
@@ -14383,6 +14527,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ]
+  ],
+  "robustecimiento": [
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
     ]
   ]
 };

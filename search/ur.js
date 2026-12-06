@@ -12479,6 +12479,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinaciones sobre suelo urbano con urba"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-83",
+      "Artículo 83. Potestad sancionadora y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-89",
+      "Artículo 89. Requerimientos entre Administraciones públ"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "url": [
@@ -13341,6 +13365,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-8",
       "Artículo 8. Alcance del derecho de acceso en entornos p"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "urbanas": [
@@ -14551,6 +14593,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-30",
       "Artículo 30. Emisión del voto."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-35",
+      "Artículo 35. Constitución de las mesas electorales, vot"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-78",
+      "Artículo 78. Formas de voto presencial ordinario."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-81",
+      "Artículo 81. Emisión del voto presencial ordinario."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-82",
+      "Artículo 82. Cierre de la mesa de consulta."
     ]
   ],
   "urgencias": [
@@ -15285,6 +15351,72 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-6",
       "Artículo 6. Tiempos máximos de estancia en los distinto"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-27",
+      "Artículo 27. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-30",
+      "Artículo 30. Atención de las urgencias y emergencias."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-18",
+      "Artículo 18. Centro Coordinador de Emergencias 112 Extr"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y composición."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-21",
+      "Artículo 21. Los servicios operativos de intervención y"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "urbanizado": [
@@ -15989,6 +16121,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-14",
       "Artículo 14. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-45",
+      "Artículo 45. Régimen de los bienes culturales de protec"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-56",
+      "Artículo 56. Suscripción de Convenios."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-62",
+      "Artículo 62. Actuaciones en el patrimonio edificado exi"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-68",
+      "Artículo 68. Del suelo para urbanizar."
     ]
   ],
   "urbanizables": [
@@ -16603,6 +16759,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-3",
       "Artículo 3. Reclasificación de suelo urbanizable."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento insular."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-62",
+      "Artículo 62. Actuaciones en el patrimonio edificado exi"
     ]
   ],
   "urbanisticamente": [
@@ -17445,6 +17613,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de la entidad titular de las vivie"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-68",
+      "Artículo 68. Del suelo para urbanizar."
     ]
   ],
   "urbanizador": [
@@ -20401,6 +20575,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-159",
       "Artículo 159. Selección del Programa de Actuación Urban"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "urbanizarlos": [
@@ -20481,6 +20661,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ]
+  ],
+  "urbanizacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

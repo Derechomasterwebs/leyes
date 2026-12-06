@@ -4235,6 +4235,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-8",
       "Artículo 8. La Comisión Interdepartamental de Ciencia, "
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-37",
+      "Artículo 37. Ámbito objetivo de aplicación."
     ]
   ],
   "ajena": [

@@ -8749,6 +8749,54 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicación de la resolución."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento en caso de inicia"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-17",
+      "Artículo 17. Formato de los pliegos de recogida de firm"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-35",
+      "Artículo 35. Constitución de las mesas electorales, vot"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-42",
+      "Artículo 42. Sección de las personas físicas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-43",
+      "Artículo 43. Sección de las entidades ciudadanas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-62",
+      "Artículo 62. Formato de los pliegos de recogida de firm"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-81",
+      "Artículo 81. Emisión del voto presencial ordinario."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-85",
+      "Artículo 85. Escrutinio provisional."
     ]
   ],
   "nietos": [
@@ -8997,6 +9045,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "ninas": [
@@ -11713,6 +11767,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ],
   "nicotina": [
@@ -12161,6 +12221,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
     ]
   ],
   "niepi": [
@@ -15347,6 +15413,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "nitaria": [

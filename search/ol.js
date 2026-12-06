@@ -1069,6 +1069,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-8",
       "Artículo 8. Fundación Basque Team Fundazioa."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
     ]
   ],
   "olimpiadas": [

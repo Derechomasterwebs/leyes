@@ -10133,6 +10133,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Tramitación de los proyectos de clausura t"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "cuenten": [
@@ -27247,6 +27253,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-58",
       "Artículo 58. Investigaciones analíticas de la calidad d"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-95",
+      "Artículo 95. Evaluación del desempeño."
     ]
   ],
   "cultura": [
@@ -31699,6 +31717,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cumplan": [
@@ -48029,6 +48053,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-96",
       "Artículo 96. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "cursados": [
@@ -48445,6 +48475,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-14-5",
       "Artículo 14.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-20",
+      "Artículo 20. De las escuelas de música y su régimen de "
     ]
   ],
   "curricular": [
@@ -53549,6 +53585,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-16",
       "Artículo 16. Concentración de trámites e impulso de su "
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la consejería competente en"
     ]
   ],
   "cumplimentacion": [
@@ -55871,6 +55913,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-85",
+      "Artículo 85. Escrutinio provisional."
     ]
   ],
   "cumplimentados": [
@@ -56371,6 +56419,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-63",
+      "Artículo 63. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 16/2010, de 17 de d"
     ]
   ],
   "cuantificables": [
@@ -58267,6 +58327,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-42",
       "Artículo 42. Ejercicio de la explotación de algas y arg"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-125",
+      "Artículo 125. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-14",
+      "Artículo 14. Ejercicio a través de sociedades profesion"
     ]
   ],
   "cumpliran": [
@@ -64065,6 +64137,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-121",
       "Artículo 121. Mandato y cese de las personas representa"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title5",
+      "art-29",
+      "Artículo 29. Caracterización y delimitación de la compe"
     ]
   ],
   "cualificados": [
@@ -66573,6 +66657,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-84",
       "Artículo 84. Rehabilitación."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones de las y los miembros."
     ]
   ],
   "culpa": [
@@ -82185,6 +82275,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "cuartas": [
@@ -82841,6 +82937,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19. Asamblea general."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-29",
+      "Artículo 29. El Consejo Asesor del Patrimonio Cultural "
     ]
   ],
   "curador": [
@@ -86297,6 +86399,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de tramitación y concesión."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-14",
+      "Artículo 14. De las personas usuarias."
     ]
   ],
   "cumplirlos": [
@@ -87467,6 +87575,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-21",
       "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-44",
+      "Artículo 44. Pagos anticipados del precio de compravent"
     ]
   ],
   "curva": [
@@ -87703,6 +87817,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-12",
+      "Artículo 12. Control de consumos."
     ]
   ],
   "cursara": [
@@ -88757,6 +88877,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-13",
+      "Artículo 13. Determinaciones prohibidas a los instrumen"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales de las actuaciones de "
     ]
   ],
   "cualitativas": [
@@ -89053,6 +89191,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-143",
       "Artículo 143. Calificación y graduación de las infracci"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-13",
+      "Artículo 13. Registros de los productos."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales de las actuaciones de "
     ]
   ],
   "cumplimente": [
@@ -89807,6 +89957,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de personal."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-14",
+      "Artículo 14. Provisión de las vacantes del Pleno, del C"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-23",
+      "Artículo 23. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-27",
+      "Artículo 27. Empleo público."
     ]
   ],
   "cumpliria": [
@@ -94045,6 +94213,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "cuantitativo": [
@@ -95045,6 +95219,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "culposa": [
@@ -95673,6 +95853,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-132",
+      "Artículo 132. Procedimiento de elaboración de anteproye"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cuadernos": [
@@ -96187,6 +96379,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "cuarter": [
@@ -97713,6 +97911,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-37",
       "Artículo 37. Reuniones del Patronato."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "cumplian": [
@@ -100407,6 +100611,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2019-5483",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de creación."
     ]
   ],
   "cubriran": [
@@ -101033,6 +101243,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-76",
       "Artículo 76. Inspección."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-14",
+      "Artículo 14. Provisión de las vacantes del Pleno, del C"
     ]
   ],
   "cubre": [
@@ -101817,6 +102033,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-129",
       "Artículo 129. Adquisición."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-25",
+      "Artículo 25. Medidas cautelares o provisionales."
     ]
   ],
   "curacion": [
@@ -102305,6 +102527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
     ]
   ],
   "cultiven": [
@@ -104385,6 +104613,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "curvas": [
@@ -106887,6 +107121,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-39",
       "Artículo 39. Fijación de la base imponible y tarifa del"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "cup": [
@@ -107443,6 +107683,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen jurídico de las obras e infraestru"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre transmisiones patrimoniales "
     ]
   ],
   "cumplirla": [
@@ -107737,6 +107983,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los y las pacientes."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "cumplio": [
@@ -110295,6 +110547,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-154",
       "Artículo 154. Cuentadantes."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "cups": [
@@ -110521,6 +110779,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "cuanticas": [
@@ -111189,6 +111453,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-64",
+      "Artículo 64. Deberes de los ciudadanos y usuarios."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title5",
+      "art-16",
+      "Artículo 16. Adopción de animales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "cuali": [
@@ -112801,6 +113089,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-43",
       "Artículo 43. Examen de la persona que vaya a practicar "
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la consejería competente en"
     ]
   ],
   "cultivada": [
@@ -113177,6 +113471,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-27",
+      "Artículo 27. Empleo público."
     ]
   ],
   "cunicultura": [
@@ -113535,6 +113835,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-16",
       "Artículo 16. Disolución de los centros museísticos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-20",
+      "Artículo 20. De las escuelas de música y su régimen de "
     ]
   ],
   "cualificar": [
@@ -113815,6 +114127,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-110",
       "Artículo 110. Asiento de gallegos y gallegas en el exte"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-34",
+      "Artículo 34. Voto anticipado."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-77",
+      "Artículo 77. Voto presencial anticipado."
     ]
   ],
   "cursarla": [
@@ -114821,6 +115145,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-92",
       "Artículo 92. Funciones de representación."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "cursa": [
@@ -115797,6 +116127,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuentadantes."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "cualifica": [
@@ -116151,6 +116487,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de implantación de los grandes "
     ]
   ],
   "cuotaparticipes": [
@@ -116611,6 +116953,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de contratación de cuid"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
     ]
   ],
   "cundo": [
@@ -117551,6 +117899,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-41",
       "Artículo 41. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-141",
+      "Artículo 141. Régimen contable."
     ]
   ],
   "cumpliesen": [
@@ -118187,6 +118541,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "culinaria": [
@@ -118845,6 +119205,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
     ]
   ],
   "cultivando": [
@@ -119635,6 +120001,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-124",
       "Artículo 124. Formación y remisión de la Cuenta General"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "culos": [
@@ -119783,6 +120155,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas excepcionales en relación a los cré"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-138",
+      "Artículo 138. Régimen económico y Financiación."
     ]
   ],
   "cuartil": [
@@ -120847,6 +121225,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Internamiento o aislamiento de animales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
     ]
   ],
   "cuidarlas": [
@@ -121181,6 +121571,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-52",
       "Artículo 52. Atención y cuidado de las personas en situ"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title6",
+      "art-30",
+      "Artículo 30. Criterios de actuación."
     ]
   ],
   "cuasi": [
@@ -121785,6 +122187,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "cud": [
@@ -122185,6 +122593,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "cubrirlas": [
@@ -122775,6 +123189,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-431-28",
       "Artículo 431-28. Efectos del heredamiento en la apertur"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de ampliación de los grandes es"
     ]
   ],
   "cumpliendolas": [
@@ -122923,6 +123343,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-94",
       "Artículo 94. Sujetos responsables por llamadas al númer"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "cuadradosy": [
@@ -123001,6 +123427,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-225",
       "Artículo 225-1. Guardador de hecho."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-64",
+      "Artículo 64. Deberes de los ciudadanos y usuarios."
     ]
   ],
   "cuartilla": [
@@ -125335,6 +125767,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-90",
       "Artículo 90. Planes de conservación del patrimonio arqu"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-108",
+      "Artículo 108. Finalidad de la Investigación y la Innova"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-39",
+      "Artículo 39. Criterios de intervención en bienes cultur"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "culmine": [
@@ -125379,6 +125829,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-37",
       "Artículo 37. Adjudicación de los arrendamientos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-bis",
+      "Artículo 126 bis. Principios generales."
     ]
   ],
   "cuticula": [
@@ -126659,6 +127115,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ],
   "cunit": [
@@ -127201,6 +127669,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Incumplimiento del deber de conservación."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title5",
+      "art-29",
+      "Artículo 29. Deber de conservación."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "culares": [
@@ -127711,6 +128191,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ]
+  ],
+  "cuadrante": [
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-37",
+      "Artículo 37. El curso selectivo de formación básica."
     ]
   ]
 };

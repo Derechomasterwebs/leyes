@@ -483,6 +483,54 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-6",
+      "Artículo 6. Cooperación y asistencia a municipios."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de competencias."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-27",
+      "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title3",
+      "art-36",
+      "Artículo 36. Composición del Consejo."
     ]
   ],
   "zanjas": [
@@ -945,6 +993,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-4",
       "Artículo 4.º"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
     ]
   ],
   "zangger": [

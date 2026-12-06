@@ -1,0 +1,15 @@
+<!-- ART:art-19 -->
+# Artículo 19. Obligaciones de las personas víctimas de vulneración de derechos humanos.
+
+Las personas víctimas de vulneración de derechos humanos están obligadas a:
+
+a) Admitir, en todo momento, la verificación, por el organismo competente en materia de derechos humanos, de los datos y documentos aportados, así como facilitar cuanta información les fuese requerida, a los efectos de controlar y completar el expediente.
+
+b) Cumplir con los requisitos establecidos en la normativa general para obtener la condición de persona beneficiaria y con las obligaciones que para las mismas establece la citada normativa, en aquellos casos en los que la declaración de víctima lleve aparejado el reconocimiento a una compensación económica de las incluidas en la presente ley foral.
+
+c) Someterse a las actuaciones de comprobación a efectuar por la entidad concedente, así como al control que corresponde a la Hacienda Foral, en relación con las ayudas percibidas con cargo a los presupuestos generales de la Comunidad Foral de Navarra.
+
+<!-- ART:art-20 -->
+# Artículo 20. Incumplimiento de las condiciones y requisitos.
+
+El incumplimiento por parte de la persona víctima de vulneración de derechos humanos en los términos establecidos en la presente ley foral o la falsedad de los datos presentados determinará la pérdida del reconocimiento de víctima y, en su caso, la pérdida de la compensación económica o de las prestaciones reconocidas, previa tramitación del oportuno expediente incoado al efecto con audiencia de las personas interesadas. Ello conllevará la obligación de reintegrar a la Hacienda Foral las cantidades percibidas, más los correspondientes intereses legales que correspondan, sin perjuicio de las demás acciones que procedan.

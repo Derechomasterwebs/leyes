@@ -853,6 +853,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-36",
+      "Artículo 36. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-39",
+      "Artículo 39. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "rural": [
@@ -2651,6 +2675,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-36",
       "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-36",
+      "Artículo 36. Rutas de memoria democrática."
     ]
   ],
   "ruct": [
@@ -3243,6 +3273,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-26",
       "Artículo 26. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones de las y los miembros."
     ]
   ],
   "rubrica": [
@@ -4007,6 +4043,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-42",
       "Artículo 42. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-62",
+      "Artículo 62. Formato de los pliegos de recogida de firm"
     ]
   ],
   "rurales": [
@@ -6593,6 +6635,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title5",
+      "art-31",
+      "Artículo 31. Expropiación de los bienes culturales."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-51",
+      "Artículo 51. Declaración de ruina de los bienes cultura"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-70",
+      "Artículo 70. De los edificios para rehabilitar."
     ]
   ],
   "ruptura": [
@@ -9163,6 +9229,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "ruedas": [
@@ -13017,6 +13089,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-50",
+      "Artículo 50. Prohibición de instalación de elementos qu"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-52",
+      "Artículo 52. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-59",
+      "Artículo 59. Sanciones."
     ]
   ],
   "rumania": [
@@ -13197,6 +13305,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-48",
       "Artículo 48. Tipos de intervención."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-64",
+      "Artículo 64. Actividades arqueológicas y paleontológica"
     ]
   ],
   "ruralidad": [
@@ -14589,6 +14703,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
     ]
   ],
   "rutinaria": [
@@ -15073,6 +15193,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. El equipo de atención temprana: composición"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-71",
+      "Artículo 71. Monitor Deportivo."
     ]
   ],
   "runitaria": [
@@ -15239,6 +15365,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-130",
       "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-64",
+      "Artículo 64. Actividades arqueológicas y paleontológica"
     ]
   ],
   "ruderal": [
@@ -15335,6 +15467,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "rusas": [
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

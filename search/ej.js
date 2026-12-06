@@ -9677,6 +9677,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-48",
       "Artículo 48. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-71",
+      "Artículo 71. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-109",
+      "Artículo 109. Inicio e interrupción del plazo de prescr"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-59",
+      "Artículo 59. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-31",
+      "Artículo 31. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -25961,6 +25985,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-35",
       "Artículo 35. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-61",
+      "Artículo 61. Gestión del patrimonio de viviendas proteg"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-10",
+      "Artículo 10. Irrenunciabilidad y atribución de la compe"
     ]
   ],
   "ejecutarse": [
@@ -31855,6 +31891,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Patronato."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-40",
+      "Artículo 40. Derecho de tanteo y retracto."
     ]
   ],
   "ejecutoriedad": [
@@ -31989,6 +32031,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades y prerrogativas de la Administra"
     ]
   ],
   "ejecutan": [
@@ -32429,6 +32477,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-42",
       "Artículo 42. Municipios."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-39",
+      "Artículo 39. Consejo del Trabajo Autónomo de Aragón."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-33",
+      "Artículo 33. Municipios."
     ]
   ],
   "ejercerse": [
@@ -37453,6 +37519,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-38",
       "Artículo 38. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-24",
+      "Artículo 24. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
     ]
   ],
   "ejecutase": [
@@ -38653,6 +38731,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-39",
       "Artículo 39. Resoluciones de exención."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "ejecute": [
@@ -41515,6 +41605,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-37",
       "Artículo 37. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-6",
+      "Artículo 6. Sujetos."
     ]
   ],
   "ejerciten": [
@@ -42273,6 +42369,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. De la titularidad cinegética."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-11",
+      "Artículo 11. Acciones de fomento de la conciliación per"
     ]
   ],
   "ejercerlo": [
@@ -43329,6 +43431,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-26",
       "Artículo 26. Prelación entre aprovechamientos terapéuti"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title6",
+      "art-67",
+      "Artículo 67. Municipios sin Cuerpo de Policía Local."
     ]
   ],
   "ejemplaridad": [
@@ -44425,6 +44533,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-20",
       "Artículo 20. Acreditación y registro de entidades colab"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-15",
+      "Artículo 15. Aseguramiento de la responsabilidad civil."
     ]
   ],
   "ejerciente": [
@@ -45227,6 +45341,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-91",
       "Artículo 91. Adquisiciones sometidas a legislación espe"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de prevención de riesgos."
     ]
   ],
   "ejercitasen": [
@@ -46871,6 +46991,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de las personas ej"
     ]
   ],
   "ejerciera": [
@@ -47697,6 +47835,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Sectores culturales, creativos y deportivos"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de las personas ej"
     ]
   ],
   "ejecutorio": [
@@ -48983,6 +49157,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-72",
       "Artículo 72. Obligación del ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
     ]
   ],
   "ejercitos": [
@@ -51237,6 +51417,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "ejecutandose": [
@@ -51739,6 +51925,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios."
     ]
   ],
   "ejecutaren": [
@@ -52021,6 +52213,28 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ejecucio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-5",
+      "Artículo 5. Planes camerales canarios."
+    ]
+  ],
+  "ejemplarizacion": [
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones de las escalas."
     ]
   ]
 };

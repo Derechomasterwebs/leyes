@@ -266,5 +266,13 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "art-21",
       "Artículo 21. Régimen jurídico de la revocación de sanci"
     ]
+  ],
+  "rgano": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
   ]
 };

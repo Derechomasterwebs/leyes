@@ -877,6 +877,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las entidades gestoras de las "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenación del territorio y el urbanismo."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-13",
+      "Artículo 13. Auditorías energéticas."
     ]
   ],
   "ilicitas": [
@@ -4531,6 +4549,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-34",
       "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos y deberes electorales."
     ]
   ],
   "ilimitada": [
@@ -5847,6 +5871,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-134",
       "Artículo 134. Reconocimiento a la labor policial por da"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-29",
+      "Artículo 29. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title5",
+      "art-18",
+      "Artículo 18. Sanciones."
     ]
   ],
   "ilustrisima": [
@@ -9415,6 +9451,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-32",
       "Artículo 32. Indemnización de daños y perjuicios."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones de las entidades de gestión."
     ]
   ],
   "ilmo": [
@@ -10647,6 +10689,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ]
+  ],
+  "ilimitacion": [
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-24",
+      "Artículo 24. Títulos habilitantes."
     ]
   ]
 };

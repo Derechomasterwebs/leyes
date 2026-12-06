@@ -28103,6 +28103,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho de la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title2",
+      "art-5",
+      "Artículo 5. Red y Registro de Senderos Señalizados."
     ]
   ],
   "formados": [
@@ -28933,6 +28945,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-96",
       "Artículo 96. Agentes de cooperación para el desarrollo."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-22",
+      "Artículo 22. Censo electoral."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title6",
+      "art-64",
+      "Artículo 64. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-102",
+      "Artículo 102. Definición."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición del Punto de Encuentro Familiar"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto y régimen jurídico."
     ]
   ],
   "foro": [
@@ -46735,6 +46783,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-22",
       "Artículo 22. Contenido y ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title9",
+      "art-114",
+      "Artículo 114. Funciones."
     ]
   ],
   "formadas": [
@@ -47631,6 +47685,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-41",
       "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-45",
+      "Artículo 45. Participación profesional."
     ]
   ],
   "formal": [
@@ -49429,6 +49489,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Composición."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
     ]
   ],
   "formularan": [
@@ -51265,6 +51331,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de la Administración pública."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-64",
+      "Artículo 64. Actuaciones para incrementar el nivel de c"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title5",
+      "art-98",
+      "Artículo 98. Reutilización y transferencia de sistemas "
     ]
   ],
   "formalizados": [
@@ -55289,6 +55367,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-108",
+      "Artículo 108. Contenido de la convocatoria."
     ]
   ],
   "forense": [
@@ -63569,6 +63659,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "fortuitas": [
@@ -63673,6 +63769,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos y obligaciones de los/las titular"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "forjados": [
@@ -65263,6 +65365,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "formaba": [
@@ -68337,6 +68445,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-10",
       "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "fotografia": [
@@ -68981,6 +69095,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-29",
       "Artículo 29. Acreditación identificativa de la persona "
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-55",
+      "Artículo 55. Libro de registro de transacciones de bien"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-20",
+      "Artículo 20. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-33",
+      "Artículo 33. Acreditación y ejercicio del derecho de su"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-81",
+      "Artículo 81. Emisión del voto presencial ordinario."
     ]
   ],
   "formulase": [
@@ -69229,6 +69373,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-276",
       "Artículo 276. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 11/2008, de 3 de di"
     ]
   ],
   "forzadas": [
@@ -69336,6 +69486,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title3",
+      "art-23",
+      "Artículo 23. Aplicación del derecho internacional."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title3",
       "art-23",
       "Artículo 23. Aplicación del derecho internacional."
@@ -69695,6 +69851,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los poderes públicos."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title2",
+      "art-9",
+      "Artículo 9. Banco de ADN."
     ]
   ],
   "forenses": [
@@ -73839,6 +74007,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-22",
       "Artículo 22. Escrito de presentación de candidaturas y "
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-85",
+      "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-33",
+      "Artículo 33. Inicio."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-37",
+      "Artículo 37. Inicio."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-40",
+      "Artículo 40. Inicio."
     ]
   ],
   "fortalecimiento": [
@@ -75327,6 +75519,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones formativas."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-7",
+      "Artículo 7. Diseño."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-31",
+      "Artículo 31. Formación de formadores."
     ]
   ],
   "fotogrametria": [
@@ -76929,6 +77139,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-54",
+      "Artículo 54. Medidas de fomento."
     ]
   ],
   "fortuita": [
@@ -77915,6 +78131,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-23",
       "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-23",
+      "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
     ]
   ],
   "forjado": [
@@ -79027,6 +79255,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-20",
+      "Artículo 20. Protocolo de actuación sobre las fosas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title6",
+      "art-57",
+      "Artículo 57. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "fomentandose": [
@@ -79403,6 +79661,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "fosiles": [
@@ -80017,6 +80281,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-17",
+      "Artículo 17. Utilización de energía procedente de fuent"
     ]
   ],
   "formador": [
@@ -80439,6 +80721,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-120",
       "Artículo 120. Formación y enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-31",
+      "Artículo 31. Formación de formadores."
     ]
   ],
   "formadoras": [
@@ -81055,6 +81343,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-58",
       "Artículo 58. Investigaciones analíticas de la calidad d"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
     ]
   ],
   "foco": [
@@ -81525,6 +81819,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Las bibliotecas de los centros públicos de"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-15",
+      "Artículo 15. Las bibliotecas de los centros de enseñanz"
     ]
   ],
   "fortaleciendo": [
@@ -81785,6 +82085,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -85269,6 +85581,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-16",
       "Artículo 16. Reparación por trabajos forzados."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-21",
+      "Artículo 21. Coparticipación en las medidas de reparaci"
     ]
   ],
   "fotografica": [
@@ -85409,6 +85739,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-31",
       "Artículo 31. Procedimiento de modificación o de exclusi"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de declaración de los Bienes"
     ]
   ],
   "fonas": [
@@ -85753,6 +86089,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-20",
+      "Artículo 20. Artesanía agroalimentaria."
     ]
   ],
   "forrajeros": [
@@ -87275,6 +87623,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-131",
       "Artículo 131. Suspensión de la medida de acogimiento fa"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos previos a la venta de viviendas"
     ]
   ],
   "fondeos": [
@@ -88275,6 +88629,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-32",
       "Artículo 32. Clases de actas."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas voluntarias."
     ]
   ],
   "fogasa": [
@@ -89427,6 +89793,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. El patrimonio etnológico."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del patrimonio musical de la Re"
     ]
   ],
   "fobico": [
@@ -89473,6 +89845,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-13",
       "Artículo 13. La participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-34",
+      "Artículo 34. Promoción de la lectura."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores."
     ]
   ],
   "folkloricas": [
@@ -89869,6 +90253,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-100",
       "Artículo 100. Actuaciones socioeducativas dirigidas a l"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ],
   "foniatrica": [
@@ -89983,6 +90373,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
     ]
   ],
   "foranea": [
@@ -90017,6 +90413,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-74",
       "Artículo 74. Turismo foráneo."
+    ]
+  ],
+  "fomentarlo": [
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "forestarse": [
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ]
 };

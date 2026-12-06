@@ -7199,6 +7199,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
     ]
   ],
   "flujo": [
@@ -8733,6 +8739,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "fletamento": [
@@ -10693,6 +10705,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Flexibilización del régimen de incompatibil"
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-8",
+      "Artículo 8. Adaptación de los requisitos de higiene de "
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-11",
+      "Artículo 11. Acciones de fomento de la conciliación per"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito del empleo públic"
     ]
   ],
   "flexibles": [
@@ -11229,6 +11265,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. La senda social del sistema regional de I+D"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito del empleo públic"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-22",
+      "Artículo 22. Fines."
     ]
   ],
   "fluye": [
@@ -12859,6 +12931,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-6",
       "Artículo 6. Excepciones temporales al Reglamento Delega"
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de productores y establecimiento"
     ]
   ],
   "flexibilizaran": [
@@ -14039,6 +14117,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Fomento del transporte público."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-18",
+      "Artículo 18. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-22",
+      "Artículo 22. Vehículos de servicio público de transport"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-46",
+      "Artículo 46. Requisitos a flotas de transporte privado."
     ]
   ],
   "flojamente": [
@@ -16141,6 +16237,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de la autorización administrativa."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-37",
+      "Artículo 37. Concepto de venta directa."
     ]
   ],
   "fletadoras": [

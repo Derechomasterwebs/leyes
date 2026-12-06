@@ -1701,6 +1701,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales de las actuaciones de "
     ]
   ],
   "vulnerado": [
@@ -2117,6 +2129,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-25",
       "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-117",
+      "Artículo 117. Publicidad de las sanciones."
     ]
   ],
   "vuelva": [
@@ -2551,6 +2569,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-39",
+      "Artículo 39. Criterios de intervención en bienes cultur"
     ]
   ],
   "vulnera": [
@@ -2655,6 +2679,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-86",
       "Artículo 86. Funciones del Consejo Vasco de Políticas P"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-7",
+      "Artículo 7. Vulneración del derecho a la igualdad de op"
     ]
   ],
   "vulneracion": [
@@ -3889,6 +3919,66 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-80",
+      "Artículo 80. Inspección e incoación del procedimiento d"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al reconocimiento."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la reparación."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-11",
+      "Artículo 11. Resolución de las solicitudes."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title6",
+      "art-23",
+      "Artículo 23. Sensibilización."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "vulnerables": [
@@ -9149,6 +9239,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-69",
       "Artículo 69. Infracción administrativa."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso de las personas usuarias"
     ]
   ],
   "vuelvan": [
@@ -10517,6 +10619,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-23",
       "Artículo 23. Investigación de oficio."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "vulnerabilidades": [
@@ -11235,6 +11343,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-32",
       "Artículo 32. Responsabilidad y defensa jurídica."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "vuelto": [

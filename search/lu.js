@@ -6239,6 +6239,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-26",
+      "Artículo 26. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-54",
+      "Artículo 54. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "lugano": [
@@ -6999,6 +7023,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-7",
       "Artículo 7. El complemento específico."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-5",
+      "Artículo 5. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -10039,6 +10081,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-48",
       "Artículo 48. Principios del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en el ámbito educativo."
     ]
   ],
   "ludicas": [
@@ -10263,6 +10311,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title7",
+      "art-38",
+      "Artículo 38. Protección del derecho a la cultura, al tu"
     ]
   ],
   "lujo": [
@@ -10723,6 +10777,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-27",
       "Artículo 27. Compatibilidad de aprovechamientos terapéu"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-61",
+      "Artículo 61. Actividades de tiempo libre."
     ]
   ],
   "lusitania": [
@@ -11215,6 +11275,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "ludico": [
@@ -12807,6 +12879,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento de la igualdad y de la conciliació"
     ]
   ],
   "luminicas": [

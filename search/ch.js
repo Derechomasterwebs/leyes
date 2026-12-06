@@ -4125,6 +4125,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-20",
+      "Artículo 20. Acreditación profesional."
     ]
   ],
   "chmp": [
@@ -4893,6 +4899,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-43",
       "Artículo 43. Reconocimiento institucional y memoria de "
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title7",
+      "art-60",
+      "Artículo 60. Sensibilización."
     ]
   ],
   "chabolistas": [

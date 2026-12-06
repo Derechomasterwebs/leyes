@@ -636,5 +636,13 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "iaf": [
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ]
   ]
 };

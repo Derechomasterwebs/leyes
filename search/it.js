@@ -2051,6 +2051,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-92",
+      "Artículo 92. Ámbito de los nombramientos."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-61",
+      "Artículo 61. Actividades de tiempo libre."
     ]
   ],
   "italia": [
@@ -4569,6 +4581,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "itinere": [

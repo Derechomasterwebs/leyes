@@ -8307,6 +8307,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "balizadas": [
@@ -17543,6 +17549,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-8",
       "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-26",
+      "Artículo 26. Incentivos fiscales."
     ]
   ],
   "bastara": [
@@ -23045,6 +23057,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "bancaria": [
@@ -26607,6 +26631,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "basa": [
@@ -31871,6 +31901,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-17",
       "Artículo 17. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-60",
+      "Artículo 60. Plan Director de Instalaciones Deportivas "
     ]
   ],
   "bastantes": [
@@ -33601,6 +33637,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-13",
       "Artículo 13. Mecanismos de control."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-14",
+      "Artículo 14. Igualdad."
     ]
   ],
   "bandas": [
@@ -37255,6 +37297,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Personal Cuidador adscrito al Departamento "
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-33",
+      "Artículo 33. Centro de Innovación y Desarrollo Educativ"
     ]
   ],
   "bachillerato": [
@@ -41103,6 +41151,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-55",
       "Artículo 55. Funciones de la Policía local."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title6",
+      "art-69",
+      "Artículo 69. Funciones."
     ]
   ],
   "bastar": [
@@ -41783,6 +41837,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos de las personas usuarias de las b"
     ]
   ],
   "basicamente": [
@@ -42169,6 +42229,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-50",
       "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de salvaguarda."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-24",
+      "Artículo 24. Artesanos alimentarios."
     ]
   ],
   "baile": [
@@ -43287,6 +43359,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-35",
       "Artículo 35. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "barracas": [
@@ -43331,6 +43409,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "batida": [
@@ -43833,6 +43917,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-47",
       "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del presidente."
     ]
   ],
   "baterias": [
@@ -45273,6 +45363,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
     ]
   ],
   "basilea": [
@@ -45833,6 +45929,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Incentivos económicos."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento de la igualdad y de la conciliació"
     ]
   ],
   "barrera": [
@@ -47443,6 +47545,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-118",
       "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "baremada": [
@@ -47943,6 +48051,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "bajura": [
@@ -47987,6 +48101,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-38",
       "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 6/1995, de 28 de ju"
     ]
   ],
   "basuras": [
@@ -49447,6 +49567,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Orden de colocación de las banderas."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-13",
+      "Artículo 13. Selecciones de Castilla y León."
     ]
   ],
   "balancin": [
@@ -51865,6 +51991,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-161",
       "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-16",
+      "Artículo 16. Cultura."
     ]
   ],
   "banderolas": [
@@ -51934,6 +52066,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
@@ -53273,6 +53411,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitación del horario de cierre de los est"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "banderines": [
@@ -53555,6 +53699,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "ballet": [
@@ -53903,6 +54053,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Redes secundarias de fajas de gestión de b"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "bacteridiano": [
@@ -54187,6 +54349,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-54",
+      "Artículo 54. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-124",
+      "Artículo 124. Medidas de fomento."
     ]
   ],
   "batimetricos": [
@@ -54227,6 +54401,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-24",
       "Artículo 24. Reconocimiento de la denominación de orige"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "barrica": [
@@ -54467,6 +54647,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "baya": [
@@ -54837,6 +55023,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "balling": [
@@ -55729,6 +55921,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
     ]
   ],
   "baserca": [
@@ -56135,6 +56333,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Baremo para la valoración del desarrollo y "
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en materia de igualdad."
     ]
   ],
   "bajocubierta": [
@@ -56687,6 +56891,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y personas responsable"
+    ]
+  ],
+  "balizacion": [
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento de autorización y homologació"
+    ]
+  ],
+  "balearicos": [
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-33",
+      "Artículo 33. Instituciones consultivas."
+    ]
+  ],
+  "banqueta": [
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ]
 };

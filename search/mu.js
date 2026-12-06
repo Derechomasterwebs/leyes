@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-43",
       "Artículo 43. Desembarque."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "municipal": [
@@ -10159,6 +10165,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación."
     ]
   ],
   "muestreo": [
@@ -11597,6 +11609,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones del derecho de acceso."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ],
   "multidisciplinar": [
@@ -12995,6 +13019,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Elementos fundamentales."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-54",
+      "Artículo 54. Tarjeta de estacionamiento de vehículos pa"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-13",
+      "Artículo 13. De las personas beneficiarias."
     ]
   ],
   "multidisciplinares": [
@@ -13447,6 +13489,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-24",
       "Artículo 24. Reglamentación."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-21",
+      "Artículo 21. Los servicios operativos de intervención y"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesión de Director Deportivo o Directora"
     ]
   ],
   "mundial": [
@@ -15119,6 +15179,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Cierre y limitaciones de determinados estab"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-2",
+      "Artículo 2. Sobre el fomento, promoción y difusión de l"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-5",
+      "Artículo 5. Ayudas y líneas de crédito específicas."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-7",
+      "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-10",
+      "Artículo 10. Sobre el registro de músicos y formaciones"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-23",
+      "Artículo 23. De la financiación de las enseñanzas music"
     ]
   ],
   "mutuo": [
@@ -25025,6 +25127,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "multilaterales": [
@@ -32821,6 +32929,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "multiplo": [
@@ -33317,6 +33431,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "murales": [
@@ -33355,6 +33475,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-30",
       "Artículo 30. Superficie útil de exposición y venta al p"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "multiplicando": [
@@ -35793,6 +35919,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Artículo 17. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title3",
+      "art-41",
+      "Artículo 41. Competencias de la Consejería competente e"
     ]
   ],
   "murcia": [
@@ -37057,6 +37189,114 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-2",
+      "Artículo 2. Sobre el fomento, promoción y difusión de l"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-3",
+      "Artículo 3. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-4",
+      "Artículo 4. Creación y dotación de Infraestructuras."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-7",
+      "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-8",
+      "Artículo 8. Sobre el perfeccionamiento y excelencia mus"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-10",
+      "Artículo 10. Sobre el registro de músicos y formaciones"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-11",
+      "Artículo 11. Marco legal."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación del Consejo Asesor de la Música d"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del patrimonio musical de la Re"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-15",
+      "Artículo 15. De su protección y tutela."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro del patrimonio musical de la Regi"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-18",
+      "Artículo 18. Conservación, consolidación y mejora."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-20",
+      "Artículo 20. De las escuelas de música y su régimen de "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-23",
+      "Artículo 23. De la financiación de las enseñanzas music"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
     ]
   ],
   "municipalizacion": [
@@ -39339,6 +39579,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Pérdida de ingresos subvencionable."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-39",
+      "Artículo 39. Criterios de intervención en bienes cultur"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas de salvaguarda de los bienes cultu"
     ]
   ],
   "mutualista": [
@@ -40351,6 +40615,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29",
       "Artículo 29.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-23",
+      "Artículo 23. Licencias deportivas."
     ]
   ],
   "mutilaciones": [
@@ -40599,6 +40869,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "muface": [
@@ -41111,6 +41387,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29",
       "Artículo 29.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-23",
+      "Artículo 23. Licencias deportivas."
     ]
   ],
   "multiplicara": [
@@ -43805,6 +44087,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "multiplicacion": [
@@ -47177,6 +47465,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-13",
+      "Artículo 13. Las bibliotecas de titularidad municipal."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
     ]
   ],
   "multiculturales": [
@@ -49295,6 +49595,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-47",
       "Artículo 47. Fomento de las prácticas restaurativas com"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales de las actuaciones de "
     ]
   ],
   "multidonantes": [
@@ -50591,6 +50903,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnización."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "muchas": [
@@ -51113,6 +51431,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "musculatura": [
@@ -51165,6 +51489,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Mecenas. Titulares de los proyectos que rec"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-7",
+      "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-8",
+      "Artículo 8. Sobre el perfeccionamiento y excelencia mus"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-9",
+      "Artículo 9. Sobre auditorios y teatros donde se realiza"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-10",
+      "Artículo 10. Sobre el registro de músicos y formaciones"
     ]
   ],
   "muestreos": [
@@ -52217,6 +52571,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-46",
       "Artículo 46. Las mutaciones demaniales subjetivas."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
     ]
   ],
   "mutilado": [
@@ -52875,6 +53235,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "mutagenos": [
@@ -52977,6 +53343,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-8",
+      "Artículo 8. Sobre el perfeccionamiento y excelencia mus"
     ]
   ],
   "murciano": [
@@ -53093,6 +53465,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-45",
       "Artículo 45. Medidas de fomento del patrimonio históric"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-11",
+      "Artículo 11. Marco legal."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-62",
+      "Artículo 62. Tribunal médico."
     ]
   ],
   "multipantalla": [
@@ -54413,6 +54797,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-46",
       "Artículo 46. Las mutaciones demaniales subjetivas."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
     ]
   ],
   "musicas": [
@@ -55121,6 +55511,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title3",
+      "art-17",
+      "Artículo 17. Plan Integral de Atención Temprana."
     ]
   ],
   "muestreado": [
@@ -59477,6 +59873,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ],
   "multideportivos": [
@@ -59485,6 +59887,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Profesión de director o directora deportiv"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesión de Director Deportivo o Directora"
     ]
   ],
   "mutilar": [
@@ -59593,6 +60001,22 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "multidiscriminacion": [
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "multialfabetizacion": [
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
     ]
   ]
 };

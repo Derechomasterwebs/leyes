@@ -11615,6 +11615,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-53",
+      "Artículo 53. Personas legitimadas."
     ]
   ],
   "dada": [
@@ -13023,6 +13029,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-41",
       "Artículo 41. Remisión de la solicitud al órgano compete"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de fomento y promoción del volunta"
     ]
   ],
   "danoso": [
@@ -14507,6 +14525,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-41",
       "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "dados": [
@@ -15855,6 +15891,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios."
     ]
   ],
   "dacion": [
@@ -16331,6 +16373,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-48",
       "Artículo 48. Bonificaciones de la cuota tributaria en l"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title10",
+      "art-78",
+      "Artículo 78. Dación en pago de bienes del patrimonio cu"
     ]
   ],
   "danosa": [
@@ -16497,6 +16545,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la acción pública en materia"
     ]
   ],
   "dane": [
@@ -16685,6 +16739,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-51",
       "Artículo 51. Perros de caza."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
     ]
   ],
   "danar": [
@@ -17257,6 +17317,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-27",
       "Artículo 27. Revisión de efectos del silencio administr"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de las personas menores de edad"
     ]
   ],
   "danando": [
@@ -19861,6 +19927,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-29",
       "Artículo 29. Registro electrónico de proveedores de la "
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "daten": [
@@ -20039,6 +20111,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-38",
       "Artículo 38. Medidas específicas para el ámbito deporti"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "davis": [
@@ -22251,6 +22329,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "darlas": [

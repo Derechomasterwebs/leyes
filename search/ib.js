@@ -1379,6 +1379,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo de vehículos en circulación."
     ]
   ],
   "ibc": [
@@ -3021,6 +3039,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "ibicencos": [
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-33",
+      "Artículo 33. Instituciones consultivas."
     ]
   ]
 };

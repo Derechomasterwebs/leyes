@@ -4561,6 +4561,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-106",
+      "Artículo 106. Derecho al acceso a los servicios público"
     ]
   ],
   "iglesia": [
@@ -5271,6 +5277,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "ignorancia": [
@@ -5947,6 +5959,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbitos de intervención social."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-112",
+      "Artículo 112. Asistencia en el uso de medios electrónic"
     ]
   ],
   "igc": [
@@ -6583,6 +6607,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-68-bis",
       "Artículo 68 bis. Adecuación de las masas arboladas y de"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "ignore": [
@@ -7183,6 +7213,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación para la igualdad de oportunid"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-59",
+      "Artículo 59. Educación no formal."
     ]
   ],
   "igualitarias": [
@@ -7845,6 +7881,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-28",
       "Artículo 28. Clasificación de las figuras de promoción "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-24",
+      "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-26",
+      "Artículo 26. Titularidad de los bienes protegidos."
     ]
   ],
   "igualase": [
@@ -7899,6 +7947,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-28",
       "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
     ]
   ],
   "igf": [
@@ -8845,6 +8899,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-10",
       "Artículo 10. Regulación aplicable a los concursos de tr"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-74",
+      "Artículo 74. Contratación pública."
     ]
   ],
   "igtp": [
@@ -8853,6 +8913,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "igualad": [
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-21",
+      "Artículo 21. Medio rural."
     ]
   ]
 };

@@ -3109,6 +3109,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayuda y su cuantía."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de ampliación de los grandes es"
     ]
   ],
   "toxicas": [
@@ -9189,6 +9195,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-32",
       "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-62",
+      "Artículo 62. Derechos y garantías de las personas con d"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-61",
+      "Artículo 61. Valoración de la solicitud."
     ]
   ],
   "tomo": [
@@ -14327,6 +14351,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-31",
       "Artículo 31. Personas bajo custodia."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-23",
+      "Artículo 23. Aplicación del derecho internacional."
     ]
   ],
   "totalitarismos": [
@@ -16269,6 +16311,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo del Diálogo Social de Cataluña."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-94",
+      "Artículo 94. Resolución de las cuestiones que se vayan "
     ]
   ],
   "tomadora": [
@@ -21099,6 +21165,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
     ]
   ],
   "toga": [
@@ -21943,6 +22015,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-46-bis",
       "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "toxico": [
@@ -22837,6 +22915,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
     ]
   ],
   "toponimia": [
@@ -23031,6 +23115,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "topografico": [
@@ -23273,6 +23369,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-126",
       "Artículo 126. Tarifas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "topograficas": [
@@ -25889,6 +25991,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-75",
       "Artículo 75. Contratos de gestión de servicios públicos"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-100",
+      "Artículo 100. Desarrollo de la audiencia pública ciudad"
     ]
   ],
   "tomarsele": [
@@ -26793,6 +26901,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-80",
       "Artículo 80. Función de control."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-15",
+      "Artículo 15. Actividades que requieren autorización dem"
     ]
   ],
   "tolerancias": [
@@ -27413,6 +27527,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
     ]
   ],
   "tocante": [
@@ -27645,6 +27771,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento insular."
     ]
   ],
   "topograficamente": [
@@ -27931,6 +28063,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-61",
       "Artículo 61. Naturaleza."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "torre": [
@@ -28191,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación territorial."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "tomarlos": [
@@ -29041,6 +29185,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-8",
+      "Artículo 8. Parques móviles oficiales."
     ]
   ],
   "toleren": [
@@ -29187,6 +29337,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-138",
       "Artículo 138. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-54",
+      "Artículo 54. Sujetos responsables."
     ]
   ],
   "tomate": [
@@ -32783,6 +32939,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-31",
+      "Artículo 31. Régimen específico de las terrazas."
     ]
   ],
   "tormes": [

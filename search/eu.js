@@ -5121,6 +5121,48 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-22",
       "Artículo 22. Protección de datos."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-12",
+      "Artículo 12. Sacrificio y eutanasia."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-22",
+      "Artículo 22. Competencias y controles."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en materia de bienestar animal en "
     ]
   ],
   "euro": [
@@ -10661,6 +10703,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-12",
       "Artículo 12. Comisión de Coordinación en materia de Pat"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-59",
+      "Artículo 59. Órganos de gestión específicos y planes de"
     ]
   ],
   "euskaldunizacion": [
@@ -10795,6 +10843,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-51",
       "Artículo 51. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "eusumo": [

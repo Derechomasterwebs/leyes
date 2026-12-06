@@ -421,6 +421,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-68",
       "Artículo 68. Tramitación de infraestructuras de evacuac"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "eolicidad": [
@@ -913,6 +925,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-67",
       "Artículo 67. Admisión a trámite de solicitudes de autor"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-35",
+      "Artículo 35. Modificación de la Ley 8/2009, de 22 de di"
     ]
   ],
   "eolicas": [
@@ -1065,6 +1083,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-67",
       "Artículo 67. Admisión a trámite de solicitudes de autor"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "eod": [
@@ -1531,6 +1555,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-21",
       "Artículo 21. Crédito fiscal."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-35",
+      "Artículo 35. Modificación de la Ley 8/2009, de 22 de di"
     ]
   ],
   "eot": [

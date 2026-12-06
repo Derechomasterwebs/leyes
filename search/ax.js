@@ -98,5 +98,13 @@ window.BOE_SEARCH_SHARDS["ax"] = {
       "art-12",
       "Artículo 12. Exención del pago del canon del agua y del"
     ]
+  ],
+  "axial": [
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de intervención."
+    ]
   ]
 };

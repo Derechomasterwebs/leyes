@@ -1107,6 +1107,30 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-46",
+      "Artículo 46. Inscripción en el Registro Único de Partic"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-97",
+      "Artículo 97. Solicitud de la audiencia pública ciudadan"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-114",
+      "Artículo 114. Información del proceso de presupuestos p"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones."
     ]
   ],
   "western": [

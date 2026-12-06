@@ -6915,6 +6915,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "jefa": [
@@ -7187,6 +7193,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-132",
       "Artículo 132. Comité de Seguridad y Salud de la Ertzain"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-26",
+      "Artículo 26. Jefatura del Cuerpo de Policía Local."
     ]
   ],
   "jergas": [
@@ -7299,6 +7311,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-34",
       "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-31",
+      "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-14",
+      "Artículo 14. Denominación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "jeep": [
@@ -8167,6 +8197,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-143",
       "Artículo 143. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y composición."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-42",
+      "Artículo 42. Régimen de permutas."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-16",
+      "Artículo 16. Suplencia."
     ]
   ],
   "jerez": [
@@ -8519,6 +8573,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-67",
       "Artículo 67. Criterios generales."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-127",
+      "Artículo 127. Sustitución de los recursos administrativ"
     ]
   ],
   "jeringuillas": [

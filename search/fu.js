@@ -24277,6 +24277,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title5",
+      "art-32",
+      "Artículo 32. Acceso a los bienes culturales protegidos."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-94",
+      "Artículo 94. Resolución de las cuestiones que se vayan "
     ]
   ],
   "fundamento": [
@@ -28685,6 +28697,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento de concesión."
     ]
   ],
   "fundacion": [
@@ -31071,6 +31089,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-6",
       "Artículo 6. Entidades deportivas en fase de liquidación"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-8",
+      "Artículo 8. Fusión de cámaras."
     ]
   ],
   "futuros": [
@@ -33779,6 +33803,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto, características y finalidades."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-42",
+      "Artículo 42. Protección del derecho a la autonomía pers"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-70",
+      "Artículo 70. Contenido del Portal Web del Gobierno de N"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title4",
+      "art-54",
+      "Artículo 54. Derechos de las personas consumidoras."
     ]
   ],
   "funcionar": [
@@ -34663,6 +34705,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-39",
+      "Artículo 39. Consejo del Trabajo Autónomo de Aragón."
     ]
   ],
   "fumando": [
@@ -35557,6 +35605,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-11",
       "Artículo 11. Consumo de tabaco y asimilados."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "funiculares": [
@@ -38267,6 +38321,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Vigencia de las medidas en materia de trans"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "funciona": [
@@ -38563,6 +38629,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-18",
       "Artículo 18. Comisiones del pleno."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-19",
+      "Artículo 19. Concepto."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-31",
+      "Artículo 31. Activación, gestión y desactivación de los"
     ]
   ],
   "fundacional": [
@@ -41663,6 +41741,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-21",
       "Artículo 21. Evaluación psicopedagógica."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-67",
+      "Artículo 67. Vigilancia de la salud de la población."
     ]
   ],
   "funde": [
@@ -44245,6 +44329,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-64",
       "Artículo 64. Comunicaciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "fusionadas": [
@@ -44439,6 +44529,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-8",
+      "Artículo 8. Fusión de cámaras."
     ]
   ],
   "fundados": [
@@ -49463,6 +49559,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-51",
       "Artículo 51. El Plan Individualizado de Protección."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-38",
+      "Artículo 38. Clases y régimen."
     ]
   ],
   "fundamentarlo": [
@@ -49671,6 +49773,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-25",
       "Artículo 25. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
     ]
   ],
   "funcionarias": [
@@ -55249,6 +55357,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
     ]
   ],
   "funebres": [
@@ -55407,6 +55521,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento para el desarrollo de activid"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "fueloleos": [
@@ -58419,6 +58539,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación."
     ]
   ],
   "fuerteventura": [
@@ -58775,6 +58901,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "fundador": [
@@ -59065,6 +59197,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-67",
+      "Artículo 67. Definición y régimen jurídico."
     ]
   ],
   "fusione": [
@@ -59929,6 +60067,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de las que pueden ser destinatario"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-119",
+      "Artículo 119. Finalidad."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-13",
+      "Artículo 13. De las personas beneficiarias."
     ]
   ],
   "fundadora": [
@@ -60009,6 +60165,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-68",
       "Artículo 68. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-67",
+      "Artículo 67. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-68",
+      "Artículo 68. Creación y estatutos."
     ]
   ],
   "futbolisticas": [
@@ -62065,6 +62233,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title14",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "fundan": [
@@ -62801,6 +62975,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-153",
       "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "futbolistas": [
@@ -63713,6 +63893,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-27",
       "Artículo 27. El puesto de trabajo."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "fustes": [

@@ -3037,6 +3037,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-102",
       "Artículo 102. Adscripción."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto y naturaleza."
     ]
   ],
   "gozar": [
@@ -8317,6 +8323,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen económico, financiero y patrimonial"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "gocen": [
@@ -11191,6 +11209,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "gondola": [
@@ -12621,6 +12651,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-30",
       "Artículo 30. Retirada de simbología contraria a la memo"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-48",
+      "Artículo 48. Retirada o eliminación de símbolos."
     ]
   ],
   "gomero": [
@@ -12785,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-44",
+      "Artículo 44. Criterios de intervención en los bienes cu"
     ]
   ],
   "goteo": [
@@ -13043,6 +13109,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-47",
       "Artículo 47. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gonzalo": [
@@ -14447,6 +14519,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
   ],
   "gol": [

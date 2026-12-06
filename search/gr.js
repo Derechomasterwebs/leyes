@@ -12033,6 +12033,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen de prestación de servicios."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "grafica": [
@@ -13287,6 +13293,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrucción del procedimiento."
     ]
   ],
   "grabacion": [
@@ -15603,6 +15615,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-16",
+      "Artículo 16. La Secretaría General."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-33",
+      "Artículo 33. Secretaría."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesión de Director Deportivo o Directora"
     ]
   ],
   "grados": [
@@ -19309,6 +19345,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-46",
       "Artículo 46. Operadores agroambientales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-78",
+      "Artículo 78. Cualificación necesaria para el ejercicio "
     ]
   ],
   "grabarse": [
@@ -19353,6 +19395,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-30",
       "Artículo 30. Actas."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-27",
+      "Artículo 27. Actas."
     ]
   ],
   "graduaciones": [
@@ -20961,6 +21009,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-141",
       "Artículo 141. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-65",
+      "Artículo 65. Instrumentos de planificación para regular"
     ]
   ],
   "graduaran": [
@@ -21635,6 +21695,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-16",
       "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-60",
+      "Artículo 60. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -24687,6 +24753,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-25",
       "Artículo 25. Planificación estratégica y programación d"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de aprendizaje a lo largo de la "
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-23",
+      "Artículo 23. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "granel": [
@@ -25894,6 +25978,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
@@ -28797,6 +28887,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios técnicos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicios bibliotecarios básicos."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-31",
+      "Artículo 31. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-73",
+      "Artículo 73. Espacios y lugares públicos de información"
     ]
   ],
   "gramos": [
@@ -34353,6 +34461,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-92",
       "Artículo 92. Medidas fiscales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-37",
+      "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-41",
+      "Artículo 41. Información de la oferta, promoción y publ"
     ]
   ],
   "granalla": [
@@ -35865,6 +35991,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-50",
+      "Artículo 50. Derecho a la intimidad y a la confidencial"
     ]
   ],
   "graduara": [
@@ -36437,6 +36569,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-18",
       "Artículo 18. Participación y consulta a otras administr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 9/2010, de 4 de novi"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-68",
+      "Artículo 68. Graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -37587,6 +37731,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre el patrimonio."
     ]
   ],
   "grandezas": [
@@ -38717,6 +38867,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipología de instalaciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gravan": [
@@ -40805,6 +40967,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-9",
       "Artículo 9. Descripción del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-24",
+      "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-31",
+      "Artículo 31. Condiciones de utilización del símbolo grá"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
     ]
   ],
   "granada": [
@@ -41545,6 +41743,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Videovigilancia del Bienestar de"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-101",
+      "Artículo 101. Actas de las audiencias públicas ciudadan"
     ]
   ],
   "gruas": [
@@ -41895,6 +42099,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-27",
       "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "grua": [
@@ -42605,6 +42815,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-58",
       "Artículo 58. Registro electrónico de movimientos de dey"
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "graciosa": [
@@ -44183,6 +44399,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-104",
+      "Artículo 104. Previsiones de obligado cumplimiento para"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-115",
+      "Artículo 115. Concurrencia de responsabilidades y grada"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title5",
+      "art-18",
+      "Artículo 18. Sanciones."
     ]
   ],
   "grifos": [
@@ -44731,6 +44965,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-7",
+      "Artículo 7. Preparador Físico o Preparadora Física."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-73",
+      "Artículo 73. Preparador Físico."
     ]
   ],
   "grupaje": [
@@ -45255,6 +45525,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuación de Acogida y acompañamiento a la "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-71",
+      "Artículo 71. Monitor Deportivo."
     ]
   ],
   "grafes": [
@@ -45433,6 +45709,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-97",
+      "Artículo 97. Criterios para la graduación de las sancio"
     ]
   ],
   "gravasen": [
@@ -50227,6 +50509,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "graja": [
@@ -50407,6 +50701,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
     ]
   ],
   "granito": [
@@ -50515,6 +50821,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ]
+  ],
+  "gra": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "granulosus": [
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ]
 };

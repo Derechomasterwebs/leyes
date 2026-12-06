@@ -6491,6 +6491,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-14",
+      "Artículo 14. Las bibliotecas de los centros universitar"
     ]
   ],
   "herederos": [
@@ -7647,6 +7653,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-45",
       "Artículo 45. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de intervención."
     ]
   ],
   "hechas": [
@@ -13857,6 +13869,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-100",
       "Artículo 100. Normas específicas para las adquisiciones"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "hereditaria": [
@@ -15945,6 +15969,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-47",
       "Artículo 47. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "heterogenea": [
@@ -17713,6 +17743,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones del derecho de acceso."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "heladas": [
@@ -18389,6 +18437,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-100",
       "Artículo 100. Cuotas."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
     ]
   ],
   "hertzianas": [
@@ -19129,6 +19183,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "helio": [
@@ -20041,6 +20101,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-81",
       "Artículo 81. Atención de las urgencias y emergencias sa"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "helsinki": [
@@ -21929,6 +21995,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-110",
       "Artículo 110. Patrimonio bibliográfico de Galicia."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "hematologicos": [
@@ -22497,6 +22569,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-43",
       "Artículo 43. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-44",
+      "Artículo 44. Patrimonio bibliográfico de Canarias."
     ]
   ],
   "heredante": [
@@ -23181,6 +23259,32 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-136",
       "Artículo 136. Ascensos honoríficos."
+    ]
+  ],
+  "hesperides": [
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad de las Hes"
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad de l"
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de actos y negocios jurídicos."
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la puesta en funcionamien"
     ]
   ]
 };

@@ -5707,6 +5707,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de protección de la mujer embaraza"
     ]
   ],
   "utiles": [
@@ -11501,6 +11507,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-30",
       "Artículo 30. Actas."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-27",
+      "Artículo 27. Actas."
     ]
   ],
   "utilizada": [
@@ -16001,6 +16013,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-25",
       "Artículo 25. Condiciones de accesibilidad y seguridad d"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-48",
+      "Artículo 48. Acceso y utilización de bienes y servicios"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-62",
+      "Artículo 62. Actuaciones en el patrimonio edificado exi"
     ]
   ],
   "utensilios": [
@@ -16465,6 +16495,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones de las personas profesionales"
     ]
   ],
   "utilizo": [
@@ -17099,6 +17147,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-12",
       "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title5",
+      "art-29",
+      "Artículo 29. Deber de conservación."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-50",
+      "Artículo 50. Código de buen gobierno."
     ]
   ],
   "utiliza": [
@@ -18329,6 +18395,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-77",
       "Artículo 77. Acceso por turno libre."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-34",
+      "Artículo 34. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-18",
+      "Artículo 18. Mención de añada y variedad en vinos sin d"
     ]
   ],
   "utilidades": [
@@ -18607,6 +18685,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-68",
       "Artículo 68. Principios de la administración electrónic"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-20",
+      "Artículo 20. Acreditación profesional."
     ]
   ],
   "utilizable": [
@@ -19927,6 +20011,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-16",
       "Artículo 16. Reparación por trabajos forzados."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-21",
+      "Artículo 21. Coparticipación en las medidas de reparaci"
     ]
   ],
   "utcuts": [
@@ -20283,6 +20373,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorio y capitalidad."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ],
   "utrera": [

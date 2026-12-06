@@ -18197,6 +18197,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-108",
       "Artículo 108. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "efectue": [
@@ -23847,6 +23853,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-31",
       "Artículo 31. Procedimiento para ordenar la retirada de "
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-48",
+      "Artículo 48. Retirada o eliminación de símbolos."
     ]
   ],
   "eficazmente": [
@@ -24647,6 +24665,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los titulares del derecho a la "
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "eficientes": [
@@ -26151,6 +26175,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-9",
       "Artículo 9. Nuevos traspasos de funciones y servicios d"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-12",
+      "Artículo 12. Inventario de productos alimentarios tradi"
     ]
   ],
   "efectuarlas": [
@@ -26443,6 +26473,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "efectuo": [
@@ -27105,6 +27141,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-103",
       "Artículo 103. Cese en el puesto."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-125",
+      "Artículo 125. El Consejo de Administración."
     ]
   ],
   "efluente": [
@@ -28127,6 +28169,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-19",
       "Artículo 19. Contaminación visual o perceptiva."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-13",
+      "Artículo 13. Las bibliotecas de titularidad municipal."
     ]
   ],
   "efectuare": [

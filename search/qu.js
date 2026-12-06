@@ -8989,6 +8989,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-35",
       "Artículo 35. Iniciativa y aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-18",
+      "Artículo 18. Bienes Catalogados Inmateriales."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento en caso de inicia"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-42",
+      "Artículo 42. Sección de las personas físicas."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-43",
+      "Artículo 43. Sección de las entidades ciudadanas."
     ]
   ],
   "quality": [
@@ -9359,6 +9389,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "quinientos": [
@@ -17177,6 +17219,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación de la política."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-18",
+      "Artículo 18. Bienes Catalogados Inmateriales."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title4",
+      "art-24",
+      "Artículo 24. Actuaciones en materia de protección."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-6",
+      "Artículo 6. Planificación autonómica y local."
     ]
   ],
   "quintos": [
@@ -17593,6 +17659,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-31",
       "Artículo 31. Pérdida de la condición de Presidenta o Pr"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen de funcionamiento de la Asamblea G"
     ]
   ],
   "quieran": [
@@ -19095,6 +19167,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
     ]
   ],
   "quedado": [
@@ -25377,6 +25455,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-141",
       "Artículo 141. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "quebrantado": [
@@ -28683,6 +28785,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-152",
+      "Artículo 152. Sanciones."
     ]
   ],
   "quincena": [
@@ -29329,6 +29437,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-77",
+      "Artículo 77. Evaluación de tecnologías sanitarias."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "quirurgicas": [
@@ -29697,6 +29817,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-26",
       "Artículo 26. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "queriendo": [
@@ -30625,6 +30757,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "qualifications": [
@@ -31185,6 +31323,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-35",
+      "Artículo 35. Constitución de las mesas electorales, vot"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-82",
+      "Artículo 82. Cierre de la mesa de consulta."
     ]
   ],
   "quemador": [
@@ -33321,6 +33477,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-217",
       "Artículo 217. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-35",
+      "Artículo 35. Ámbito de aplicación."
     ]
   ],
   "quo": [
@@ -34455,6 +34623,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-52",
       "Artículo 52. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "quemas": [
@@ -34529,6 +34703,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-55-bis",
       "Artículo 55 bis. Procedimiento sancionador especial par"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "quinquenios": [

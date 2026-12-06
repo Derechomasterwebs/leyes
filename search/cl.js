@@ -751,6 +751,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-10",
+      "Artículo 10. Reserva de denominaciones."
     ]
   ],
   "clasificacion": [
@@ -2965,6 +2971,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-91",
       "Artículo 91. Secciónes deportivas de entidades no depor"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías de protección del patrimonio cu"
     ]
   ],
   "clausulas": [
@@ -6808,6 +6826,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -17493,6 +17517,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-38",
+      "Artículo 38. Clases y régimen."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipologías de Club Deportivo."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-44",
+      "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 3/2012, de 2 de abr"
     ]
   ],
   "climatica": [
@@ -19845,6 +19893,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición y funciones de los centros de in"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-55",
+      "Artículo 55. Información juvenil."
     ]
   ],
   "clave": [
@@ -20953,6 +21007,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-126",
       "Artículo 126. Adscripción."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-18",
+      "Artículo 18. Resolución de autorización demanial."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-20",
+      "Artículo 20. Transmisibilidad y subrogación de las auto"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-24",
+      "Artículo 24. Resolución de concesión demanial."
     ]
   ],
   "claras": [
@@ -21357,6 +21429,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de vida."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones de las escalas."
     ]
   ],
   "clasificaciones": [
@@ -25487,6 +25571,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-65",
       "Artículo 65. Reparación de suelos contaminados."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de medidas cautelares."
     ]
   ],
   "claro": [
@@ -27785,6 +27875,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-13",
+      "Artículo 13. Auditorías energéticas."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-18",
+      "Artículo 18. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "clinicas": [
@@ -32351,6 +32465,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificaciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-87",
+      "Artículo 87. Ahorro energético y fomento de materiales "
     ]
   ],
   "climaticamente": [
@@ -33781,6 +33901,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinaciones sobre suelo urbano con urba"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación de las viviendas por su grad"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-22",
+      "Artículo 22. Escalas y categorías."
     ]
   ],
   "clasifiquen": [
@@ -34373,6 +34505,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-26",
       "Artículo 26. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento insular."
     ]
   ],
   "climaticos": [
@@ -35161,6 +35299,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho al medio ambiente y la sostenibili"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "cloro": [
@@ -35791,6 +35935,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
     ]
   ],
   "clarificar": [
@@ -36043,6 +36193,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "clinicoestadistica": [
@@ -36307,6 +36463,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-66",
       "Artículo 66. Fomento de la calidad diferenciada."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-5",
+      "Artículo 5. La promoción y reconocimiento de los produc"
     ]
   ],
   "clerigos": [
@@ -36435,6 +36597,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-142",
       "Artículo 142. Obligaciones de los titulares de las inst"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "clasificando": [
@@ -36967,6 +37135,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Las personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas voluntarias."
     ]
   ],
   "clausurar": [
@@ -37017,6 +37191,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-73",
       "Artículo 73. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-23",
+      "Artículo 23. Extinción."
     ]
   ],
   "clasicos": [
@@ -37187,6 +37367,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cl2020m": [
@@ -37379,6 +37565,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-16",
+      "Artículo 16. Áreas de Salud."
     ]
   ],
   "climatizado": [
@@ -38155,6 +38347,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cl2015m": [
@@ -38975,6 +39173,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cl2006m": [
@@ -39711,6 +39915,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-78",
       "Artículo 78. Modificación del capítulo IV del título XV"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-18",
+      "Artículo 18. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-20",
+      "Artículo 20. Competiciones deportivas oficiales."
     ]
   ],
   "clasista": [
@@ -39849,6 +40065,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-22",
       "Artículo 22. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-16",
+      "Artículo 16. Colaboración de las empresas, de los agent"
     ]
   ],
   "clareo": [
@@ -39913,6 +40135,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-19",
       "Artículo 19. Creación y composición."
+    ]
+  ],
+  "clasificacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "clasicas": [
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ]
 };

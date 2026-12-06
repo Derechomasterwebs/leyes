@@ -10865,6 +10865,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "edificar": [
@@ -13567,6 +13579,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title5",
+      "art-31",
+      "Artículo 31. Composición, competencias, organización y "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-35",
+      "Artículo 35. Pacto social por la lectura."
     ]
   ],
   "editorial": [
@@ -14283,6 +14307,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "editor": [
@@ -17619,6 +17649,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-28",
       "Artículo 28. El Centro de Publicaciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "editaran": [
@@ -18343,6 +18379,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-63",
+      "Artículo 63. Normas de aplicación directa que mejoran l"
     ]
   ],
   "editando": [
@@ -18977,6 +19031,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. Concepto de viviendas colaborativas de int"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-45",
+      "Artículo 45. Régimen de los bienes culturales de protec"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-11",
+      "Artículo 11. Principios reguladores de la intervención "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-62",
+      "Artículo 62. Actuaciones en el patrimonio edificado exi"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-69",
+      "Artículo 69. Del suelo para edificar."
     ]
   ],
   "edificatorio": [
@@ -19219,6 +19309,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al disfrute de una vivienda digna y"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantías administrativas en edificación, "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-14",
+      "Artículo 14. Fianza medioambiental."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-65",
+      "Artículo 65. Instrumentos de planificación para regular"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-85",
+      "Artículo 85. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-106",
+      "Artículo 106. El procedimiento sancionador."
     ]
   ],
   "editado": [
@@ -19495,6 +19627,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-61",
       "Artículo 61. Información a la Asamblea Regional."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-39",
+      "Artículo 39. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-44",
+      "Artículo 44. Patrimonio bibliográfico de Canarias."
     ]
   ],
   "educador": [
@@ -19713,6 +19863,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Personal Educador Infantil. Incremento del "
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-7",
+      "Artículo 7. Preparador Físico o Preparadora Física."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición del Punto de Encuentro Familiar"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-73",
+      "Artículo 73. Preparador Físico."
     ]
   ],
   "educadores": [
@@ -19949,6 +20123,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso al entorno de las persona"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title2",
+      "art-12",
+      "Artículo 12. Gestión, Participación y Autorización."
     ]
   ],
   "ede": [
@@ -20781,6 +20967,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-20",
+      "Artículo 20. Condiciones de implantación de aplicación "
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes legales."
     ]
   ],
   "editen": [
@@ -21815,6 +22019,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-59",
       "Artículo 59. Planeamiento urbanístico y patrimonio cult"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de implantación de los grandes "
     ]
   ],
   "edificada": [
@@ -22355,6 +22565,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-48",
       "Artículo 48. Protección de las personas jóvenes."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "edu": [
@@ -22893,6 +23115,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivo de las actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ordenación territorial de la ac"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos de pequeña dimensión, som"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-16",
+      "Artículo 16. Establecimientos de pequeña y mediana dime"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-19",
+      "Artículo 19. Calificación del uso turístico en suelo rú"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-24",
+      "Artículo 24. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes legales."
     ]
   ],
   "edafologia": [
@@ -23421,6 +23685,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "educarlo": [
@@ -23939,6 +24209,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso al entorno de las persona"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de las personas usuarias, pro"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación del perro en formación para"
     ]
   ],
   "edic": [
@@ -23999,6 +24287,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Dimensión."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edi": [
@@ -24331,6 +24631,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-69",
+      "Artículo 69. Actuaciones de promoción de la salud y edu"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-7",
+      "Artículo 7. Preparador Físico o Preparadora Física."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edulcorado": [
@@ -24559,6 +24877,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-54",
       "Artículo 54. Coordinación y control."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-10",
+      "Artículo 10. Sensibilización."
     ]
   ],
   "educacionales": [
@@ -24659,6 +24983,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-77",
       "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "educarla": [
@@ -24993,6 +25323,22 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "educandolos": [
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ]
+  ],
+  "edentulos": [
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
     ]
   ]
 };

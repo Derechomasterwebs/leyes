@@ -4293,6 +4293,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección de la salud y seguridad de las "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
     ]
   ],
   "ofrecer": [
@@ -13515,6 +13527,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-18",
       "Artículo 18. Presupuesto."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-70",
+      "Artículo 70. Contenido del Portal Web del Gobierno de N"
     ]
   ],
   "ofrecerse": [
@@ -15947,6 +15965,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Listas de contratación de personal temporal"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-30",
+      "Artículo 30. Atención de las urgencias y emergencias."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de las plataformas tecnológicas."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-38",
+      "Artículo 38. Fines de la venta directa."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los municipios y resto de "
     ]
   ],
   "ofrecido": [
@@ -17073,6 +17115,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -21453,6 +21501,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-87",
       "Artículo 87. Admisibilidad y validez de las pujas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title6",
+      "art-74",
+      "Artículo 74. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title6",
+      "art-76",
+      "Artículo 76. Precio."
     ]
   ],
   "ofreceran": [
@@ -22187,6 +22247,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-129",
       "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a redes electrónicas."
     ]
   ],
   "ofreciera": [
@@ -22329,6 +22407,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-116",
       "Artículo 116. Seguimiento del acogimiento."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-30",
+      "Artículo 30. Inventario de activos de información."
     ]
   ],
   "ofrecidas": [
@@ -25781,6 +25865,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-45",
       "Artículo 45. Impulso y tramitación."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-18",
+      "Artículo 18. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "oficialia": [
@@ -26523,6 +26613,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-81",
       "Artículo 81. Presentación y etiquetado de bienes y serv"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title6",
+      "art-74",
+      "Artículo 74. Órgano competente y procedimiento."
     ]
   ],
   "ofreciese": [
@@ -27195,6 +27291,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-30",
       "Artículo 30. Centros de gestión unificada."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-29",
+      "Artículo 29. Mediador de emprendimiento."
     ]
   ],
   "ofrecerla": [
@@ -28055,6 +28163,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "off": [
@@ -28979,6 +29093,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
     ]
   ],
   "ofimatica": [
@@ -30003,6 +30123,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
     ]
   ],
   "oftalmologica": [

@@ -4597,6 +4597,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones de las personas usuarias de l"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones de las personas usuarias de l"
     ]
   ],
   "guardadoras": [
@@ -6095,6 +6101,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-52",
+      "Artículo 52. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "guardador": [
@@ -6489,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-129",
       "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-20",
+      "Artículo 20. Tipos de actuaciones."
     ]
   ],
   "guardara": [
@@ -7031,6 +7055,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-1",
       "Artículo 1. Complemento de productividad extraordinario"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación."
     ]
   ],
   "guardar": [
@@ -12545,6 +12575,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de las personas ej"
     ]
   ],
   "guarderia": [
@@ -13071,6 +13107,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-25",
       "Artículo 25. Medios humanos y materiales."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones del Consejo de la Juventud del P"
     ]
   ],
   "guipuzcoa": [
@@ -15661,6 +15703,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "guardas": [
@@ -18579,6 +18633,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-162",
       "Artículo 162. Principios que rigen en la ejecución de l"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-32",
+      "Artículo 32. El Plan de Salud."
     ]
   ],
   "guardados": [
@@ -18813,6 +18873,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "guerrillera": [
@@ -20553,6 +20625,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "guarnecida": [

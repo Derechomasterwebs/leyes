@@ -565,6 +565,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-59",
+      "Artículo 59. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "iran": [
@@ -3733,6 +3751,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-35",
       "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-65",
+      "Artículo 65. Disposiciones generales."
     ]
   ],
   "irregulares": [
@@ -7405,6 +7429,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-64",
       "Artículo 64. Recursos de alzada y de reposición."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "irrelevante": [
@@ -8017,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-183",
       "Artículo 183. Sanciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-127",
+      "Artículo 127. Potestad sancionadora."
     ]
   ],
   "irrecurribles": [
@@ -8727,6 +8763,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-18",
       "Artículo 18. Caducidad del título habilitante."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "irrogarian": [
@@ -8821,6 +8863,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-97",
       "Artículo 97. Irrenunciabilidad y límites a la participa"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-10",
+      "Artículo 10. Irrenunciabilidad y atribución de la compe"
     ]
   ],
   "irreducibles": [
@@ -8855,6 +8903,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-39",
+      "Artículo 39. Criterios de intervención en bienes cultur"
     ]
   ],
   "irrogar": [
@@ -9227,6 +9281,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-97",
       "Artículo 97. Irrenunciabilidad y límites a la participa"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-10",
+      "Artículo 10. Irrenunciabilidad y atribución de la compe"
     ]
   ],
   "irrelevantes": [
@@ -9445,6 +9505,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "irrogados": [
@@ -10029,6 +10095,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-13",
       "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-12",
+      "Artículo 12. Deducciones fiscales."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "irrogase": [
@@ -10249,6 +10327,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "irrecuperable": [
@@ -10913,6 +10997,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-28",
       "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
     ]
   ],
   "irrevocablemente": [
@@ -12081,6 +12171,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-17",
       "Artículo 17. Eutanasia de animales."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title8",
+      "art-62",
+      "Artículo 62. Criterios para la intervención en el patri"
     ]
   ],
   "irreformable": [
@@ -12239,6 +12335,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "irec": [

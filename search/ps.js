@@ -1491,6 +1491,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-27",
       "Artículo 27. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "psicologica": [
@@ -2506,6 +2512,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
@@ -3605,6 +3617,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Ratios mínimas de profesionales de la salu"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title2",
+      "art-12",
+      "Artículo 12. Gestión, Participación y Autorización."
     ]
   ],
   "psicologico": [
@@ -5121,6 +5139,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-38",
       "Artículo 38. Ordenación de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-64",
+      "Artículo 64. Deberes de los ciudadanos y usuarios."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-68",
+      "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-60",
+      "Artículo 60. Segunda actividad por disminución de las a"
     ]
   ],
   "psiquicamente": [
@@ -5623,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "psiquicas": [
@@ -6369,6 +6411,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación para el impulso de "
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-34",
+      "Artículo 34. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-58",
+      "Artículo 58. Puestos de segunda actividad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-60",
+      "Artículo 60. Segunda actividad por disminución de las a"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-33",
+      "Artículo 33. Interrupción de la intervención."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "psiquicos": [
@@ -6947,6 +7043,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-11",
       "Artículo 11. Indemnizaciones por daños físicos o psíqui"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "psicotecnicas": [
@@ -7141,6 +7243,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-36",
+      "Artículo 36. Los sistemas de selección."
     ]
   ],
   "ps40": [
@@ -7547,6 +7655,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas contra el acoso escolar."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-8",
+      "Artículo 8. Modalidades de intervención."
     ]
   ],
   "psicofisica": [
@@ -8239,6 +8353,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-30",
       "Artículo 30. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-57",
+      "Artículo 57. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-60",
+      "Artículo 60. Segunda actividad por disminución de las a"
     ]
   ],
   "psicofisicas": [
@@ -10231,6 +10357,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-27",
       "Artículo 27. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-18",
+      "Artículo 18. Los Derechos de las personas profesionales"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios informadores."
     ]
   ],
   "psicofisico": [
@@ -11357,6 +11501,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "psicomotriz": [
@@ -11901,6 +12051,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Composición."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad de l"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición del Punto de Encuentro Familiar"
     ]
   ],
   "psicofarmacos": [
@@ -13087,6 +13255,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición del Punto de Encuentro Familiar"
     ]
   ],
   "psicometricas": [
@@ -13245,6 +13425,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-91",
       "Artículo 91. Formación inicial del profesorado."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title3",
+      "art-16",
+      "Artículo 16. Comisión Técnica de Atención Temprana."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
     ]
   ],
   "psico": [
@@ -13505,6 +13697,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-44",
       "Artículo 44. Centros municipales de apoyo a la mujer."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "psicoactivos": [
@@ -13909,6 +14107,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "pss": [
@@ -13991,6 +14195,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-42",
       "Artículo 42. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-41",
+      "Artículo 41. Movilidad."
     ]
   ],
   "psicofamiliar": [
@@ -14165,11 +14375,23 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para el acceso a la atención"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "psicomotores": [
     [
       "BOE-A-2023-5958",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-8708",
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
@@ -14217,6 +14439,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Personal con puestos de trabajo de Educador"
+    ]
+  ],
+  "psicosociofamiliar": [
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación del Decreto 159/2003, de 31 d"
+    ]
+  ],
+  "psicogeriatricas": [
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación del Decreto 149/2013, de 5 de"
     ]
   ]
 };

@@ -17895,6 +17895,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-68",
+      "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title6",
+      "art-57",
+      "Artículo 57. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "obstaculizar": [
@@ -28955,6 +28973,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-14",
       "Artículo 14. Solicitud. Alta en la plataforma e inicio "
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "obran": [
@@ -29191,6 +29215,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-33",
       "Artículo 33. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a datos que obran en poder de la Dir"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-72",
+      "Artículo 72. Punto de Acceso General Electrónico."
     ]
   ],
   "obstaculos": [
@@ -30341,6 +30377,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-60",
+      "Artículo 60. Graduación de las sanciones."
     ]
   ],
   "obtenga": [
@@ -32921,6 +32963,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-45",
       "Artículo 45. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "obrantes": [
@@ -36945,6 +36999,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-42",
+      "Artículo 42. Régimen de permutas."
     ]
   ],
   "objetividad": [
@@ -51551,6 +51611,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-35",
       "Artículo 35. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-13",
+      "Artículo 13. Relaciones entre las personas voluntarias "
     ]
   ],
   "obtuviese": [
@@ -53761,6 +53827,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-99",
       "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title5",
+      "art-52",
+      "Artículo 52. Prórroga de plazo por causa de fuerza mayo"
     ]
   ],
   "obli": [
@@ -54605,6 +54677,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-17",
+      "Artículo 17. Utilización de energía procedente de fuent"
     ]
   ],
   "observen": [
@@ -55327,6 +55405,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-85",
       "Artículo 85. Restablecimiento de la legalidad."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-49",
+      "Artículo 49. Entorno de los bienes culturales inmuebles"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del patrimonio musical de la Re"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones de las personas profesionales"
     ]
   ],
   "obre": [
@@ -58813,6 +58921,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "obrase": [
@@ -60655,6 +60769,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-91",
       "Artículo 91. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "observaren": [
@@ -61169,6 +61295,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-40",
+      "Artículo 40. Derecho de tanteo y retracto."
     ]
   ],
   "obsolescencia": [
@@ -62401,6 +62533,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "obstaculicen": [
@@ -63065,6 +63203,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-97",
       "Artículo 97. Irrenunciabilidad y límites a la participa"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-31",
+      "Artículo 31. Espacios y lugares públicos de información"
     ]
   ],
   "obteniendo": [
@@ -63523,6 +63667,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-20",
+      "Artículo 20. Artesanía agroalimentaria."
     ]
   ],
   "obedecieren": [
@@ -63905,6 +64055,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-26",
       "Artículo 26. Jerarquía, autoridad y subordinación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-25",
+      "Artículo 25. Sujetos responsables."
     ]
   ],
   "obtuviere": [
@@ -64447,6 +64609,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-44",
       "Artículo 44. Constitución, transformación y extinción d"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-34",
+      "Artículo 34. Derechos de retención, prórroga forzosa, c"
     ]
   ],
   "obstaculizarles": [
@@ -64693,6 +64861,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-62",
       "Artículo 62. Comercio exterior."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-59",
+      "Artículo 59. Concurrencia de infracciones."
     ]
   ],
   "obstaculizado": [
@@ -66591,6 +66765,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-28",
       "Artículo 28. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de competencias."
     ]
   ],
   "obtienen": [
@@ -70449,6 +70629,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-95",
+      "Artículo 95. Infracciones leves."
     ]
   ],
   "observadora": [
@@ -70469,6 +70655,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-42",
+      "Artículo 42. Estatuto de asociación o entidad observado"
     ]
   ],
   "obstetrico": [
@@ -72147,6 +72339,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones complementarias de implantación"
     ]
   ],
   "observandose": [
@@ -73089,6 +73287,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Nulidad en el procedimiento de elaboración "
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "observo": [
@@ -73589,6 +73793,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "obtenerlas": [
@@ -75437,6 +75647,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-78",
       "Artículo 78. Testimonios de la historia social."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title8",
+      "art-61",
+      "Artículo 61. Contenido del patrimonio industrial."
     ]
   ],
   "obturacion": [
@@ -75521,6 +75737,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "obstaculizare": [
@@ -76537,6 +76759,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria de personas trans menor"
+    ]
+  ],
+  "obviado": [
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-27",
+      "Artículo 27. Sujetos."
+    ]
+  ],
+  "obturarla": [
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ]
+  ],
+  "obturaciones": [
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ]
 };

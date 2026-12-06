@@ -13241,6 +13241,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-70",
+      "Artículo 70. Depósito de bienes de interés arqueológico"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-74",
+      "Artículo 74. Hallazgos de bienes de interés arqueológic"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "halle": [
@@ -15461,6 +15485,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-16",
       "Artículo 16. Enajenación de bienes."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "hacerlo": [
@@ -24759,6 +24789,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-23",
       "Artículo 23. Suspensión temporal de la amortización de "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de Animales de Compañía."
     ]
   ],
   "habilitadas": [
@@ -27713,6 +27749,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-120",
+      "Artículo 120. Definiciones."
     ]
   ],
   "habilitantes": [
@@ -33683,6 +33725,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Responsabilidades de los titulares de docu"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación de las viviendas por su grad"
     ]
   ],
   "haberla": [
@@ -34201,6 +34249,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-69",
       "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
     ]
   ],
   "habil": [
@@ -36471,6 +36525,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-82",
       "Artículo 82. Pérdida."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación de las viviendas protegidas "
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-57",
+      "Artículo 57. Modalidades de vigilancia, inspección y co"
     ]
   ],
   "habituales": [
@@ -39683,6 +39749,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-108",
+      "Artículo 108. Derecho a la presentación de escritos y d"
     ]
   ],
   "habidas": [
@@ -42709,6 +42781,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-56",
       "Artículo 56. Autorizaciones de las actividades arqueoló"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-146",
+      "Artículo 146. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-70",
+      "Artículo 70. Depósito de bienes de interés arqueológico"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "habilitada": [
@@ -45261,6 +45351,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-60",
+      "Artículo 60. Derechos específicos en la atención sanita"
     ]
   ],
   "haciendas": [
@@ -47032,6 +47128,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
     ],
     [
       "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
@@ -50981,6 +51083,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-162",
       "Artículo 162. Principios que rigen en la ejecución de l"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-30",
+      "Artículo 30. Infraestructuras públicas para el desarrol"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento de la igualdad y de la conciliació"
     ]
   ],
   "habersela": [
@@ -52187,6 +52301,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-34",
       "Artículo 34. Umbrales económicos del procedimiento abie"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos y deberes de las entidades de vol"
     ]
   ],
   "habrian": [
@@ -52705,6 +52825,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Extinción, revocación, anulación y suspens"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-23",
+      "Artículo 23. Extinción."
     ]
   ],
   "habida": [
@@ -54221,6 +54347,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-15",
       "Artículo 15. Medidas en el ámbito de la contratación pú"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-121",
+      "Artículo 121. Declaración de vivienda desocupada."
     ]
   ],
   "hayanse": [
@@ -54507,6 +54639,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivo de las actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-19",
+      "Artículo 19. Hacinamiento."
     ]
   ],
   "harinas": [
@@ -55195,6 +55333,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-120",
+      "Artículo 120. Definiciones."
     ]
   ],
   "habiendolos": [
@@ -57225,6 +57369,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-18",
       "Artículo 18. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "hallada": [
@@ -57825,6 +57975,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones de las administraciones pública"
     ]
   ],
   "hallaran": [
@@ -58827,6 +58983,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de vida."
     ]
   ],
   "habilitaran": [
@@ -60981,6 +61149,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-85",
       "Artículo 85. Situaciones administrativas."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistemas de acceso."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-23",
+      "Artículo 23. Personal Inspector."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-24",
+      "Artículo 24. Obligaciones de los inspeccionados."
     ]
   ],
   "habilitarlos": [
@@ -62335,6 +62521,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-42",
       "Artículo 42. Agenda Urbana de Extremadura."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "hacerla": [
@@ -63087,6 +63279,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones formales de los obligados trib"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-52",
+      "Artículo 52. Obligaciones de los agentes y agencias inm"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "hablantes": [
@@ -63655,6 +63859,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-22",
+      "Artículo 22. Consumo."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho de la ciudadanía."
     ]
   ],
   "haberlas": [
@@ -65147,6 +65363,60 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-79",
       "Artículo 79. Proteger el derecho a la vivienda y a la v"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-18",
+      "Artículo 18. Uso habitacional adecuado."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-117",
+      "Artículo 117. Objeto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-119",
+      "Artículo 119. Finalidad."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-120",
+      "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-121",
+      "Artículo 121. Declaración de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-124",
+      "Artículo 124. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-bis",
+      "Artículo 126 bis. Principios generales."
     ]
   ],
   "habilitare": [
@@ -65641,6 +65911,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-99",
+      "Artículo 99. Convocatoria de audiencia pública ciudadan"
     ]
   ],
   "habitando": [
@@ -65799,6 +66075,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
     ]
   ],
   "habito": [
@@ -66113,6 +66395,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-54",
       "Artículo 54. Derecho al deporte."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-15",
+      "Artículo 15. Las bibliotecas de los centros de enseñanz"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-16",
+      "Artículo 16. Programa de Deporte en Edad Escolar."
     ]
   ],
   "hacerle": [
@@ -66813,6 +67119,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-74",
+      "Artículo 74. Hallazgos de bienes de interés arqueológic"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-12",
+      "Artículo 12. Hallazgo de restos humanos."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title6",
+      "art-57",
+      "Artículo 57. Clasificación de las infracciones."
     ]
   ],
   "hablen": [
@@ -67407,6 +67737,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de vivienda habitual."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-120",
+      "Artículo 120. Definiciones."
     ]
   ],
   "hac": [
@@ -67735,6 +68071,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
     ]
   ],
   "hacerlos": [
@@ -68079,6 +68421,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-68",
       "Artículo 68. Contenido del Registro de Transparencia."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "habilitarla": [
@@ -69441,6 +69795,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-61",
+      "Artículo 61. Actividades de tiempo libre."
     ]
   ],
   "halar": [
@@ -70003,6 +70363,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al disfrute de una vivienda digna y"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "habitaculos": [
@@ -70151,6 +70517,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas en el ámbito de la vivienda."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title2",
+      "art-9",
+      "Artículo 9. Del deber de colaboración en materia de viv"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-18",
+      "Artículo 18. Uso habitacional adecuado."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-19",
+      "Artículo 19. Hacinamiento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-20",
+      "Artículo 20. Detección de la situación de hacinamiento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
     ]
   ],
   "hablado": [
@@ -70469,6 +70877,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "habilitarian": [
@@ -71229,6 +71643,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-32",
       "Artículo 32. Concursos y juegos de conocimiento, estrat"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "haciendolas": [
@@ -71899,6 +72319,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Cauces de intervención en la actuación del"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-41",
+      "Artículo 41. Competencias municipales."
     ]
   ],
   "hangares": [
@@ -72471,6 +72897,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "hapticos": [
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
     ]
   ]
 };

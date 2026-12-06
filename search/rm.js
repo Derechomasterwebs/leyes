@@ -78,5 +78,21 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "art-26",
       "Artículo 26. Revisión de los costes de comercialización"
     ]
+  ],
+  "rminos": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "rmino": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
   ]
 };

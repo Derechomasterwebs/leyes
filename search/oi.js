@@ -4465,6 +4465,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-141",
       "Artículo 141. Principios generales sobre la adopción na"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-47",
+      "Artículo 47. Atención a las comunidades asturianas en e"
     ]
   ],
   "oiran": [

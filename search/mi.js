@@ -13105,6 +13105,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Límite de autorización de gastos financiado"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-128",
+      "Artículo 128. La Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
     ]
   ],
   "mientras": [
@@ -34191,6 +34209,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre transmisiones patrimoniales "
     ]
   ],
   "minorias": [
@@ -34745,6 +34769,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-13",
+      "Artículo 13. Las bibliotecas de titularidad municipal."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "microfilmes": [
@@ -40897,6 +40945,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
     ]
   ],
   "miras": [
@@ -41091,6 +41145,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesión de Entrenador o Entrenadora."
     ]
   ],
   "ministras": [
@@ -42795,6 +42855,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de apoyo y fomento para la prevenc"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-8",
+      "Artículo 8. Promoción de la prevención de riesgos labor"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-16",
+      "Artículo 16. Principio general."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de inversión de interés autonó"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-23",
+      "Artículo 23. Plataforma del emprendimiento y del trabaj"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-24",
+      "Artículo 24. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas de apoyo a la internacionalización"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-38",
+      "Artículo 38. Consejo Asesor del Emprendimiento de Aragó"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title7",
+      "art-45",
+      "Artículo 45. Registro de autónomos y microempresas cons"
     ]
   ],
   "miento": [
@@ -44263,6 +44383,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento, pago y compatibilidad."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
     ]
   ],
   "minimizacion": [
@@ -47517,6 +47643,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificaciones en los créditos del capítul"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
     ]
   ],
   "mililitros": [
@@ -50647,6 +50779,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ],
   "minimice": [
@@ -51749,6 +51887,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Unidad de Enfermedades Raras-metabolopatías"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
     ]
   ],
   "mida": [
@@ -52293,6 +52443,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "minoritarias": [
@@ -52469,6 +52625,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
     ]
   ],
   "minimizaran": [
@@ -52881,6 +53043,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-60",
       "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
     ]
   ],
   "mimeticas": [
@@ -53263,6 +53431,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "milimetro": [
@@ -53849,6 +54023,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-13",
+      "Artículo 13. Fomento del relevo generacional."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de inversión de interés autonó"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
     ]
   ],
   "mitos": [
@@ -55117,6 +55321,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-115",
       "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "mitigarlos": [
@@ -55343,6 +55553,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación, empleo y espíritu emprendedor."
     ]
   ],
   "midan": [
@@ -57201,6 +57423,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "microorganismos": [
@@ -57779,6 +58007,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "mieles": [
@@ -58231,6 +58465,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-28",
       "Artículo 28. Colonias felinas urbanas."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación."
     ]
   ],
   "mimos": [
@@ -58711,6 +58951,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "microbios": [
@@ -58883,6 +59129,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title12",
       "art-121",
       "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Operadores Alimentarios del Pri"
     ]
   ],
   "mitocondrial": [
@@ -61025,6 +61277,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
     ]
   ],
   "ministracion": [
@@ -62067,6 +62325,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-131",
       "Artículo 131. Procedimiento de rendición de cuentas."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "micoticas": [
@@ -62917,6 +63181,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title12",
       "art-186",
       "Artículo 186. Infracciones en materia de recursos silve"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-39",
+      "Artículo 39. Productos objeto de la venta directa."
     ]
   ],
   "miocardiopatia": [
@@ -63449,6 +63719,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-162",
       "Artículo 162. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-5",
+      "Artículo 5. Planes camerales canarios."
     ]
   ],
   "mica": [
@@ -63487,6 +63769,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "mista": [
@@ -63565,6 +63853,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "militen": [
@@ -64153,6 +64447,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-143",
       "Artículo 143. Competencia sancionadora."
+    ]
+  ],
+  "minimizacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "microactividad": [
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de las plataformas tecnológicas."
+    ]
+  ],
+  "minimizarlo": [
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-103",
+      "Artículo 103. Objeto y finalidades."
     ]
   ]
 };

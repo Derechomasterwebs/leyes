@@ -14981,6 +14981,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-26",
       "Artículo 26. Centros para alojamiento temporal."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "albaranes": [
@@ -23117,6 +23123,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Condiciones laborales básicas del profesora"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-46",
+      "Artículo 46. Derechos específicos."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "altas": [
@@ -24411,6 +24429,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-103",
       "Artículo 103. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrucción del procedimiento."
     ]
   ],
   "alegado": [
@@ -30921,6 +30945,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-88",
       "Artículo 88. Otros reglamentos."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-77",
+      "Artículo 77. Voto presencial anticipado."
     ]
   ],
   "alertas": [
@@ -31739,6 +31769,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-73",
+      "Artículo 73. Laboratorios e infraestructuras sanitarias"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-74",
+      "Artículo 74. Actuaciones en materia de protección de la"
     ]
   ],
   "alteren": [
@@ -35023,6 +35065,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-47",
       "Artículo 47. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title4",
+      "art-27",
+      "Artículo 27. Contratación de actuaciones con terceros."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-54",
+      "Artículo 54. Extinción y liquidación de organismos públ"
     ]
   ],
   "alegar": [
@@ -42783,6 +42837,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Información de la planificación y programa"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title6",
+      "art-27",
+      "Artículo 27. Relaciones institucionales, intercamerales"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-50",
+      "Artículo 50. Plan de actuación inicial."
     ]
   ],
   "alijen": [
@@ -47411,6 +47477,84 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-55",
       "Artículo 55. Funciones de la Policía local."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-14",
+      "Artículo 14. Denominación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-19",
+      "Artículo 19. Uniformidad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-20",
+      "Artículo 20. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-26",
+      "Artículo 26. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-32",
+      "Artículo 32. Órganos de selección."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-37",
+      "Artículo 37. El curso selectivo de formación básica."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-48",
+      "Artículo 48. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title6",
+      "art-71",
+      "Artículo 71. Organización, funcionamiento y régimen est"
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-16",
+      "Artículo 16. Valoración de la solicitud de referéndum."
     ]
   ],
   "alcalde": [
@@ -50509,6 +50653,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-58",
       "Artículo 58. Investigaciones analíticas de la calidad d"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title6",
+      "art-76",
+      "Artículo 76. Precio."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-18",
+      "Artículo 18. Bienes Catalogados Inmateriales."
     ]
   ],
   "alentara": [
@@ -50849,6 +51011,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-10",
       "Artículo 10. Instrumentos de colaboración."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-110",
+      "Artículo 110. Fase de debate y valoración de las propue"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-19",
+      "Artículo 19. Informe final."
     ]
   ],
   "alineados": [
@@ -52429,6 +52603,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title4",
+      "art-44",
+      "Artículo 44. Espacio Participativo Propio."
     ]
   ],
   "alegados": [
@@ -53019,6 +53205,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-61",
       "Artículo 61. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-10",
+      "Artículo 10. Instrucción del procedimiento."
     ]
   ],
   "alusiones": [
@@ -55085,6 +55277,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. El Pleno."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistemas de acceso."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "alzado": [
@@ -56199,6 +56409,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "alzando": [
@@ -56809,6 +57025,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-26",
       "Artículo 26. Prelación entre aprovechamientos terapéuti"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title5",
+      "art-32",
+      "Artículo 32. Acceso a los bienes culturales protegidos."
     ]
   ],
   "alzara": [
@@ -58863,6 +59085,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-122",
+      "Artículo 122. Medidas y procedimientos de intermediació"
     ]
   ],
   "alcanzasen": [
@@ -60241,6 +60469,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
     ]
   ],
   "aland": [
@@ -67419,6 +67653,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
     ]
   ],
   "aliviar": [
@@ -73453,6 +73693,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Medidas dirigidas a la producción y su des"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title5",
+      "art-26",
+      "Artículo 26. Salud y seguridad laboral."
     ]
   ],
   "alcanzando": [
@@ -74023,6 +74269,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-37",
+      "Artículo 37. Listas de espera."
     ]
   ],
   "alava": [
@@ -75773,6 +76025,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-40",
       "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-14",
+      "Artículo 14. De las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-20",
+      "Artículo 20. Tipos de actuaciones."
     ]
   ],
   "alcaldes": [
@@ -76591,6 +76855,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-96",
+      "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "alterados": [
@@ -77147,6 +77423,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición y funcionamiento de la comisió"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-74",
+      "Artículo 74. Hallazgos de bienes de interés arqueológic"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-31",
+      "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title3",
+      "art-41",
+      "Artículo 41. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
     ]
   ],
   "aldeas": [
@@ -78213,6 +78513,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-56",
       "Artículo 56. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes Territoriales de Protección Civil d"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-26",
+      "Artículo 26. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-66",
+      "Artículo 66. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-21",
+      "Artículo 21. Convocatoria."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-58",
+      "Artículo 58. Iniciativa de ámbito municipal."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-59",
+      "Artículo 59. Iniciativa ciudadana."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-99",
+      "Artículo 99. Convocatoria de audiencia pública ciudadan"
     ]
   ],
   "aldea": [
@@ -80151,6 +80493,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-32",
       "Artículo 32. Funciones de las entidades gestoras de las"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 9/2010, de 4 de novi"
     ]
   ],
   "alzar": [
@@ -85105,6 +85453,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "almagro": [
@@ -85373,6 +85733,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-32",
       "Artículo 32. Evaluación y seguimiento de actuaciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "aludidos": [
@@ -86291,6 +86657,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas provisionales durante la instrucci"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de medidas cautelares."
     ]
   ],
   "alzo": [
@@ -87145,6 +87523,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipología de instalaciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "aljibes": [
@@ -87875,6 +88265,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-23",
       "Artículo 23. Productos no conformes."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-14",
+      "Artículo 14. Productos no conformes."
     ]
   ],
   "alambiques": [
@@ -90759,6 +91155,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
     ]
   ],
   "albergar": [
@@ -91379,6 +91787,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-103",
       "Artículo 103. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "alimentarias": [
@@ -93639,6 +94053,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de Punto de Encuentro Familiar."
     ]
   ],
   "alzarse": [
@@ -94947,6 +95367,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-16",
       "Artículo 16. Determinación del importe de las subvencio"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la educación unive"
     ]
   ],
   "alumnas": [
@@ -96497,6 +96929,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas e itinerarios."
     ]
   ],
   "alternando": [
@@ -97317,6 +97755,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-47",
+      "Artículo 47. Adecuación del ordenamiento urbanístico, t"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-63",
+      "Artículo 63. Normas de aplicación directa que mejoran l"
     ]
   ],
   "alfabeto": [
@@ -97433,6 +97895,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "alfabetico": [
@@ -98677,6 +99145,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title4",
+      "art-43",
+      "Artículo 43. Espacio digital de participación."
     ]
   ],
   "alinear": [
@@ -99827,6 +100301,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "alimentada": [
@@ -100641,6 +101121,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-11",
+      "Artículo 11. Participación por sorteo."
     ]
   ],
   "alfanumerica": [
@@ -101325,6 +101811,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido del libro del edificio."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-64",
+      "Artículo 64. Actividades arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-66",
+      "Artículo 66. Autorización de actividades arqueológicas "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-49",
+      "Artículo 49. El Libro del Edificio."
     ]
   ],
   "almacenan": [
@@ -101585,6 +102089,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-54",
       "Artículo 54. Actividades potencialmente contaminantes d"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del Decreto 60/2009, de 26 de "
     ]
   ],
   "aluden": [
@@ -104435,6 +104945,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Autorizaciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alcoholemia": [
@@ -105241,6 +105757,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de los servicios de los ecosistema"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
     ]
   ],
   "aloja": [
@@ -105431,6 +105953,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Principio de igualdad en la actividad físic"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-13",
+      "Artículo 13. Las bibliotecas de titularidad municipal."
     ]
   ],
   "ala": [
@@ -107067,6 +107595,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "aluminios": [
@@ -107119,6 +107653,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-22",
       "Artículo 22. Organización y principios del procedimient"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "alfanumericos": [
@@ -107199,6 +107739,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22",
       "Artículo 22. El Sistema de información de tierras de Ga"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "alferez": [
@@ -107569,6 +108115,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Programas para la juventud."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
     ]
   ],
   "aleado": [
@@ -108749,6 +109301,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alimentarlos": [
@@ -108781,6 +109339,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "albergado": [
@@ -110283,6 +110847,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-75",
       "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "alevosia": [
@@ -110577,6 +111147,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "algebraica": [
@@ -111357,6 +111933,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "aliento": [
@@ -113259,6 +113841,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Relación de las personas voluntarias con l"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-43",
+      "Artículo 43. Voluntariado."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras con la protección c"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-3",
+      "Artículo 3. Voluntariado."
     ]
   ],
   "altruistas": [
@@ -114011,6 +114611,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-4",
+      "Artículo 4. Turismo rural."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
     ]
   ],
   "alumbrada": [
@@ -114165,6 +114777,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-27",
       "Artículo 27. Actividad clandestina, oferta ilegal e int"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-13",
+      "Artículo 13. Determinaciones prohibidas a los instrumen"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-14",
+      "Artículo 14. Clasificación de los establecimientos turí"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
     ]
   ],
   "alineando": [
@@ -116685,6 +117315,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios y valores de la acción voluntari"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas voluntarias."
     ]
   ],
   "alces": [
@@ -117215,6 +117863,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
     ]
   ],
   "alcanzaria": [
@@ -118339,6 +118993,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ],
   "albudeite": [
@@ -119083,6 +119749,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Las comarcas de Aragón."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-96",
+      "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "altipuertos": [
@@ -119605,6 +120283,54 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen general."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-4",
+      "Artículo 4. Turismo rural."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento insular."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-14",
+      "Artículo 14. Clasificación de los establecimientos turí"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-17",
+      "Artículo 17. Establecimientos alojativos integrados en "
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-18",
+      "Artículo 18. Establecimientos alojativos en suelo rústi"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-21",
+      "Artículo 21. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
     ]
   ],
   "albergarlos": [
@@ -119773,6 +120499,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "alberguismo": [
@@ -119945,6 +120677,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Otorgamiento de autorizaciones administrati"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
     ]
   ],
   "alpha": [
@@ -120285,6 +121023,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
+  ],
+  "alfajarin": [
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
+    ]
+  ],
+  "alberguistas": [
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipología de instalaciones."
+    ]
+  ],
+  "alterativo": [
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-13",
+      "Artículo 13. Modificaciones de trazado."
     ]
   ]
 };

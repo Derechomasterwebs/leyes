@@ -8877,6 +8877,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Personal con puestos de trabajo de Educador"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "equivalentes": [
@@ -16635,6 +16647,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones del personal al servicio del"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
     ]
   ],
   "equiparable": [
@@ -17099,6 +17117,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-74",
       "Artículo 74. Reducción voluntaria del complemento espec"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "equiparado": [
@@ -18111,6 +18135,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-66",
       "Artículo 66. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title3",
+      "art-20",
+      "Artículo 20. Eliminación de la brecha salarial de géner"
     ]
   ],
   "equitativos": [
@@ -18281,6 +18317,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-42",
       "Artículo 42. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-6",
+      "Artículo 6. Características del patrimonio cultural inm"
     ]
   ],
   "equiparara": [
@@ -18433,6 +18475,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito del empleo públic"
     ]
   ],
   "equiparados": [
@@ -18885,6 +18933,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-13",
+      "Artículo 13. De las personas beneficiarias."
     ]
   ],
   "equiparadas": [
@@ -20027,6 +20081,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones de la Atención Social Especializ"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las provincias."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los municipios y resto de "
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-43",
+      "Artículo 43. Obligaciones del sector residencial en edi"
     ]
   ],
   "equivaler": [
@@ -20581,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "equivaldria": [
@@ -20671,6 +20749,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "equivoca": [
@@ -20901,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "equino": [
@@ -21779,6 +21869,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "equipada": [
@@ -22913,6 +23009,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "equidistribucion": [
@@ -23985,6 +24087,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-29",
       "Artículo 29. Asunción de responsabilidades."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-104",
+      "Artículo 104. Derecho a una buena administración."
     ]
   ],
   "equitacion": [
@@ -25247,6 +25355,22 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "equinococica": [
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento de la unidad de vinculación"
+    ]
+  ],
+  "equinococcus": [
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ]
 };

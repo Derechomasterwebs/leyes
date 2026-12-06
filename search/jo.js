@@ -4431,6 +4431,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "jove": [

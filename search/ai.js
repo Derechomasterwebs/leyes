@@ -6373,6 +6373,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
     ]
   ],
   "aireacion": [

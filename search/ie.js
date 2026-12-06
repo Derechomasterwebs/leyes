@@ -433,6 +433,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-60",
       "Artículo 60. Entidades acreditadas, aprobación y ejecuc"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-36",
+      "Artículo 36. Control."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-36",
+      "Artículo 36. Delegación de tareas de control."
     ]
   ],
   "iet": [
@@ -829,6 +841,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-113",
       "Artículo 113. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
     ]
   ],
   "ie2024": [
@@ -975,6 +993,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "iee": [

@@ -21751,6 +21751,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-59",
+      "Artículo 59. Reparación de daños y ejecución forzosa."
     ]
   ],
   "publicitarias": [
@@ -22533,6 +22539,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-18",
       "Artículo 18. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-51",
+      "Artículo 51. Divulgación y sensibilización sobre sosten"
     ]
   ],
   "publicara": [
@@ -26265,6 +26277,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-55",
       "Artículo 55. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-31",
+      "Artículo 31. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title5",
+      "art-19",
+      "Artículo 19. Régimen sancionador."
     ]
   ],
   "publicado": [
@@ -29699,6 +29723,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-44",
+      "Artículo 44. Acuerdos y sensibilización sobre la inform"
     ]
   ],
   "pura": [
@@ -30211,6 +30241,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "puntual": [
@@ -32329,6 +32365,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "publicandose": [
@@ -32787,6 +32829,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-27",
       "Artículo 27. Instrumentos de ordenación de los puestos "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-114",
+      "Artículo 114. La información al servicio de la salud."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title6",
+      "art-60",
+      "Artículo 60. Las escuelas de animación y tiempo libre j"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "publicaciones": [
@@ -36653,6 +36713,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-6701",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones de las administraciones pública"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de Interés Cultural Inmaterial Comp"
     ]
   ],
   "pueblo": [
@@ -38999,6 +39083,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-30",
       "Artículo 30. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-36",
+      "Artículo 36. Delegación de tareas de control."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
     ]
   ],
   "publicarlo": [
@@ -40973,6 +41069,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -41343,6 +41445,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "puentes": [
@@ -41891,6 +41999,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-22",
+      "Artículo 22. Duración, horario y calendario."
     ]
   ],
   "publicitarios": [
@@ -43443,6 +43557,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "puros": [
@@ -49437,6 +49569,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-34",
+      "Artículo 34. Servicios de admisión."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-111",
+      "Artículo 111. Sanciones por infracciones graves."
     ]
   ],
   "publicitadas": [
@@ -50593,6 +50737,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "publiciten": [
@@ -50955,6 +51105,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-36",
       "Artículo 36. Valoración de ofertas y resolución de conc"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "puras": [
@@ -51907,6 +52063,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-44",
       "Artículo 44. Coordinación con el ministerio competente "
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes de las personas usuarias."
     ]
   ],
   "puntuaciones": [
@@ -53391,6 +53553,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "pugna": [
@@ -55097,6 +55265,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ],
   "purisima": [
@@ -56749,6 +56929,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Digitalización e Inteligencia Artificial ("
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-9",
+      "Artículo 9. Sobre auditorios y teatros donde se realiza"
     ]
   ],
   "pulseras": [
@@ -57011,6 +57197,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "pulmonares": [
@@ -57503,6 +57695,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios de actuación de la Comisión de "
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "punicion": [
@@ -57551,6 +57749,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
+  ],
+  "publicita": [
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
+    ]
+  ],
+  "pulpar": [
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ]
 };

@@ -4359,6 +4359,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-15",
       "Artículo 15. Avocación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-48",
+      "Artículo 48. Tutela."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-13",
+      "Artículo 13. Avocación."
     ]
   ],
   "avocado": [
@@ -4403,6 +4415,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-15",
       "Artículo 15. Avocación."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-13",
+      "Artículo 13. Avocación."
     ]
   ],
   "avocar": [
@@ -4645,6 +4663,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-94",
       "Artículo 94. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-13",
+      "Artículo 13. Avocación."
     ]
   ],
   "avalada": [
@@ -5435,6 +5459,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-83",
       "Artículo 83. Avales prestados por las agencias e instit"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
     ]
   ],
   "avanza": [
@@ -6661,6 +6691,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-113",
+      "Artículo 113. Tecnologías de la información y comunicac"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-116",
+      "Artículo 116. Regulación de los procesos asistenciales "
     ]
   ],
   "avalista": [
@@ -10929,6 +10971,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-40",
       "Artículo 40. Clasificación de los polígonos de activida"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y composición."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-31",
+      "Artículo 31. Activación, gestión y desactivación de los"
     ]
   ],
   "avanzar": [
@@ -12565,6 +12619,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-50",
       "Artículo 50. Organización."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "avenidas": [
@@ -14631,6 +14691,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -15531,6 +15603,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-104",
       "Artículo 104. Actuaciones de investigación."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
     ]
   ],
   "avalistas": [
@@ -19301,6 +19379,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-40",
       "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "avise": [
@@ -19357,6 +19441,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-623-13",
       "Artículo 623-13. Duración."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-15",
+      "Artículo 15. Inicio del procedimiento en caso de inicia"
     ]
   ],
   "avanzando": [
@@ -19759,6 +19849,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-14",
       "Artículo 14. Personal encargado del aparato."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas voluntarias."
     ]
   ],
   "avenida": [
@@ -21913,6 +22009,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-61",
       "Artículo 61. Competencias en materia de investigación b"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title6",
+      "art-56",
+      "Artículo 56. Para hacer efectivo el derecho a la partic"
     ]
   ],
   "aversion": [
@@ -22743,6 +22845,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "avistamientos": [

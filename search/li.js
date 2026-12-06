@@ -5845,6 +5845,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-115",
       "Artículo 115. Retribuciones complementarias en la Ertza"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "libremente": [
@@ -22409,6 +22415,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. División sexual del trabajo y oportunidade"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-9",
+      "Artículo 9. Fomento, desarrollo tecnológico e innovació"
     ]
   ],
   "ligados": [
@@ -31269,6 +31287,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
+    ],
+    [
+      "BOE-A-2019-5739",
+      "title1",
+      "articulo-unico-modificacion-del-anexo-de-personal-estatutari",
+      "Artículo único. Modificación del Anexo de Personal Esta"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-78",
+      "Artículo 78. Cualificación necesaria para el ejercicio "
     ]
   ],
   "limiten": [
@@ -33569,6 +33599,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-26",
       "Artículo 26. Liquidación y exacción de las cuotas."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-13",
+      "Artículo 13. Estatuto de los consejeros comarcales."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "limitativo": [
@@ -38395,6 +38437,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-38",
       "Artículo 38. Ordenación de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "linguistica": [
@@ -40175,6 +40229,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-71",
       "Artículo 71. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración y cooperación en materia de pa"
     ]
   ],
   "libres": [
@@ -41691,6 +41751,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-13",
+      "Artículo 13. Las bibliotecas de titularidad municipal."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title6",
+      "art-59",
+      "Artículo 59. Derecho a ser oído y escuchado e informado"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-23",
+      "Artículo 23. Oferta del sistema integrado de aprendizaj"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-26",
+      "Artículo 26. Formación e integración lingüística en idi"
     ]
   ],
   "litoral": [
@@ -42973,6 +43075,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-16",
+      "Artículo 16. Cultura."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-44",
+      "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2019-5483",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "licuados": [
@@ -51619,6 +51739,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Información de los contratos."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-17",
+      "Artículo 17. Utilización de energía procedente de fuent"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-18",
+      "Artículo 18. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "licitadores": [
@@ -52949,6 +53081,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-16",
+      "Artículo 16. Cultura."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-38",
+      "Artículo 38. Medios de comunicación social."
     ]
   ],
   "litigiosas": [
@@ -53221,6 +53365,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title3",
+      "art-11",
+      "Artículo 11. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-121",
+      "Artículo 121. El arbitraje, la conciliación y la mediac"
     ]
   ],
   "licitadoras": [
@@ -53577,6 +53733,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas complementarias en materia de contr"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-74",
+      "Artículo 74. Contratación pública."
     ]
   ],
   "licite": [
@@ -54555,6 +54717,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones propias del deporte, ámbito fun"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "licitante": [
@@ -54769,6 +54961,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas complementarias en materia de contr"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-74",
+      "Artículo 74. Contratación pública."
     ]
   ],
   "liberatorios": [
@@ -56145,6 +56343,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Adscripción a las Cámaras."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "libranzas": [
@@ -56299,6 +56503,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 6/2011, de 23 de ma"
     ]
   ],
   "litro": [
@@ -62187,6 +62397,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-15",
       "Artículo 15. Precios públicos y tasas municipales."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "literatura": [
@@ -62531,6 +62747,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-73",
       "Artículo 73. Lengua gallega en el exterior."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Asesor Dental."
     ]
   ],
   "licitos": [
@@ -68653,6 +68875,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-55",
       "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "liberado": [
@@ -71061,6 +71289,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-31",
       "Artículo 31. Definiciones relativas a las áreas en polí"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "limpias": [
@@ -72067,6 +72301,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-27",
+      "Artículo 27. Violencia, racismo, xenofobia e intoleranc"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes de los deportistas."
     ]
   ],
   "ligas": [
@@ -72507,6 +72765,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-87",
       "Artículo 87. Integridad en el deporte."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-78",
+      "Artículo 78. Cualificación necesaria para el ejercicio "
     ]
   ],
   "liga": [
@@ -73387,6 +73651,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-26",
       "Artículo 26. De la Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-16",
+      "Artículo 16. La Secretaría General."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-17",
+      "Artículo 17. Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-33",
+      "Artículo 33. Secretaría."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta arbitral de igualdad de oportunidade"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-79",
+      "Artículo 79. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-80",
+      "Artículo 80. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "liquidan": [
@@ -76773,6 +77085,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
     ]
   ],
   "limitativos": [
@@ -78509,6 +78827,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 8/2008, de 10 de ju"
     ]
   ],
   "limito": [
@@ -80455,6 +80785,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
     ]
   ],
   "licuado": [
@@ -82315,6 +82663,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-37",
       "Artículo 37. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades de venta local."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-22",
+      "Artículo 22. Ejercicio profesional a través de platafor"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-7",
+      "Artículo 7. Diseño."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-75",
+      "Artículo 75. Requisitos generales para la prestación de"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-93",
+      "Artículo 93. Infracciones graves."
     ]
   ],
   "liberalizadas": [
@@ -84367,6 +84745,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-28",
       "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "licenciatario": [
@@ -84773,6 +85157,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-16",
+      "Artículo 16. La Secretaría General."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-33",
+      "Artículo 33. Secretaría."
     ]
   ],
   "licenciaturas": [
@@ -85003,6 +85399,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-21",
       "Artículo 21. Distinciones de calidad."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "licitas": [
@@ -85607,6 +86009,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-51",
       "Artículo 51. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "licitadas": [
@@ -89951,6 +90359,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos fundamentales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title10",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "limpien": [
@@ -91391,6 +91805,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "lisimetricas": [
@@ -92919,6 +93339,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "licor": [
@@ -93035,6 +93461,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes de actuación."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title5",
+      "art-31",
+      "Artículo 31. Composición, competencias, organización y "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-35",
+      "Artículo 35. Pacto social por la lectura."
     ]
   ],
   "lidiados": [
@@ -94181,6 +94619,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas de acceso a los medios de transport"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
     ]
   ],
   "lig": [
@@ -94497,6 +94941,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
     ]
   ],
   "linden": [
@@ -94565,6 +95015,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "lietor": [
@@ -94607,6 +95063,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
     ]
   ],
   "litigasen": [
@@ -95161,6 +95623,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "litotricia": [

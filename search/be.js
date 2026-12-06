@@ -6585,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación del Consejo Asesor de la Música d"
     ]
   ],
   "beneficas": [
@@ -7127,6 +7133,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-47",
+      "Artículo 47. Destino de los objetos o productos inmovil"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-57",
+      "Artículo 57. Destino de los productos sometidos a inmov"
     ]
   ],
   "benefico": [
@@ -12097,6 +12121,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-83",
       "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-18",
+      "Artículo 18. Conservación, consolidación y mejora."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-68",
+      "Artículo 68. Graduación de las sanciones."
     ]
   ],
   "beneficencia": [
@@ -12725,6 +12761,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones formales de los obligados trib"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "belico": [
@@ -12907,6 +12955,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-24",
       "Artículo 24. Resoluciones de formalización del acogimie"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-27",
+      "Artículo 27. Planes especiales."
     ]
   ],
   "beneficia": [
@@ -13561,6 +13615,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-39",
       "Artículo 39. Recursos de las Cámaras."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "benefician": [
@@ -14065,6 +14125,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "beneficiados": [
@@ -16665,6 +16731,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-10",
       "Artículo 10. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-152",
+      "Artículo 152. Sanciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-86",
+      "Artículo 86. Sanciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -17257,6 +17341,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-50",
       "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
     ]
   ],
   "becario": [
@@ -19025,6 +19115,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "benissanet": [
@@ -19561,6 +19657,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "beps": [
@@ -20947,6 +21073,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
+    ]
+  ],
+  "bertsolarismo": [
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías de protección del patrimonio cu"
     ]
   ]
 };

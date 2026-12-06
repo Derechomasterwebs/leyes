@@ -1075,6 +1075,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title5",
       "art-32",
       "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad de l"
     ]
   ],
   "station": [
@@ -1473,6 +1479,30 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ]
+  ],
+  "stico": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "sticas": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "stica": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

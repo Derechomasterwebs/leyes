@@ -7727,6 +7727,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-condiciones-de-acceso-a-los-establecimientos-",
       "Artículo único. Condiciones de acceso a los establecimi"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title5",
+      "art-15",
+      "Artículo 15. Animales abandonados y extraviados."
     ]
   ],
   "abandono": [
@@ -10025,6 +10037,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Neutralidad, imparcialidad e integridad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes en el ejercicio profesional."
     ]
   ],
   "abono": [
@@ -22505,6 +22529,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas del sistema educativo público de A"
     ]
   ],
   "abarca": [
@@ -23377,6 +23407,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Economía circular y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
     ]
   ],
   "abstenerse": [
@@ -25351,6 +25387,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-33",
       "Artículo 33. Abstención."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-26",
+      "Artículo 26. Adopción de acuerdos."
     ]
   ],
   "abstendran": [
@@ -28723,6 +28765,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
     ]
   ],
   "abiertas": [
@@ -30191,6 +30239,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Estatutos de la entidad gestora."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "abiotica": [
@@ -30891,6 +30945,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-102",
       "Artículo 102. Cooperativas, empresas y asociaciones emp"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "absolutos": [
@@ -31163,6 +31229,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-115",
       "Artículo 115. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abarcar": [
@@ -34471,6 +34543,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-118",
       "Artículo 118. Libertad sindical."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-13",
+      "Artículo 13. Extinción de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "absorbidas": [
@@ -35821,6 +35905,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-13",
+      "Artículo 13. Auditorías energéticas."
     ]
   ],
   "abarcara": [
@@ -36869,6 +36965,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-86",
       "Artículo 86. Registro de Expedientes Sancionadores en m"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de aprendizaje a lo largo de la "
     ]
   ],
   "abone": [
@@ -38907,6 +39009,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-52",
       "Artículo 52. Compensaciones económicas a favor de ayunt"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "abonables": [
@@ -39157,6 +39265,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-49",
       "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title3",
+      "art-17",
+      "Artículo 17. Plan Integral de Atención Temprana."
     ]
   ],
   "abstenciones": [
@@ -40913,6 +41027,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-32",
       "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de las personas ej"
     ]
   ],
   "abreviado": [
@@ -43473,6 +43593,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de actuación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "abstendra": [
@@ -47817,6 +47955,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-26",
       "Artículo 26. De los programas de voluntariado."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación de cámaras."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-31",
+      "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2019-5483",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de creación."
     ]
   ],
   "abreviados": [
@@ -48513,6 +48669,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-146",
       "Artículo 146. Uniones, federaciones y confederaciones d"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-30",
+      "Artículo 30. Obligaciones de los operadores alimentario"
     ]
   ],
   "abrevadero": [
@@ -49793,6 +49955,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-118",
       "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "abuelos": [
@@ -50029,6 +50197,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-118",
       "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "abastecimientos": [
@@ -50935,6 +51109,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Ayudas y medidas."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-72",
+      "Artículo 72. Actuaciones de salud pública del Sespa y s"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-34",
+      "Artículo 34. Fase de recuperación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "abogadas": [
@@ -51551,6 +51743,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-75",
       "Artículo 75. Identificación de instalaciones de residuo"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title8",
+      "art-62",
+      "Artículo 62. Criterios para la intervención en el patri"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
     ]
   ],
   "abusividad": [
@@ -52251,6 +52455,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento, pago y compatibilidad."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición."
     ]
   ],
   "abastecerse": [
@@ -56653,6 +56863,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-100",
       "Artículo 100. Normas específicas para las adquisiciones"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
     ]
   ],
   "abogacias": [
@@ -56885,6 +57101,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Niveles de las actividades."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-13",
+      "Artículo 13. Determinaciones prohibidas a los instrumen"
     ]
   ],
   "abriendo": [
@@ -57745,6 +57967,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-13",
       "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "abridoras": [
@@ -57969,6 +58197,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-45",
       "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abandonada": [
@@ -58103,6 +58343,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-67",
       "Artículo 67. Objeto de los polígonos agroforestales."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
     ]
   ],
   "abastezcan": [
@@ -58913,6 +59159,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-43",
       "Artículo 43. De las retribuciones del personal laboral "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "abocadas": [
@@ -59359,6 +59611,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-156-4",
       "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "abordado": [
@@ -59441,6 +59699,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "abstracto": [
@@ -60525,6 +60789,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-68",
       "Artículo 68. De la aprobación."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 1/2002, de 28 de fe"
     ]
   ],
   "abonaren": [
@@ -62215,6 +62485,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "absorberse": [
@@ -63471,6 +63747,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "abastecedores": [
@@ -63563,6 +63845,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-36",
       "Artículo 36. Acciones de formación y divulgación."
+    ]
+  ],
+  "abades": [
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ]
 };

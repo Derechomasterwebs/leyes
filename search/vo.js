@@ -12021,6 +12021,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-29",
       "Artículo 29. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-26",
+      "Artículo 26. Adopción de acuerdos."
     ]
   ],
   "volviendo": [
@@ -12773,6 +12779,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-14",
       "Artículo 14. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-71",
+      "Artículo 71. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-61",
+      "Artículo 61. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-109",
+      "Artículo 109. Inicio e interrupción del plazo de prescr"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-59",
+      "Artículo 59. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title4",
+      "art-31",
+      "Artículo 31. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -16687,6 +16723,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-109",
       "Artículo 109. Establecimiento de oficinas autonómicas t"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-11",
+      "Artículo 11. Apoyo a proyectos innovadores o con vocaci"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-20",
+      "Artículo 20. De las escuelas de música y su régimen de "
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "volcanicas": [
@@ -17507,6 +17567,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-6",
       "Artículo 6. Voluntariedad del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-5821",
+      "title1",
+      "art-4",
+      "Artículo 4. Voluntariedad de la colegiación."
     ]
   ],
   "volado": [
@@ -20213,6 +20285,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-121",
       "Artículo 121. Creación y extinción."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-32",
+      "Artículo 32. Campaña institucional."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-74",
+      "Artículo 74. Campaña institucional."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-79",
+      "Artículo 79. Votación presencial ordinaria por medios e"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-80",
+      "Artículo 80. Constitución de las mesas de consulta."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-117",
+      "Artículo 117. Votación de los proyectos y las propuesta"
     ]
   ],
   "votarse": [
@@ -21131,6 +21233,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de delimitación de las áreas"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-35",
+      "Artículo 35. Constitución de las mesas electorales, vot"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-26",
+      "Artículo 26. Sistema de expresión."
     ]
   ],
   "volantes": [
@@ -24437,6 +24551,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-135-bis",
       "Artículo 135 bis. Votación telemática."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-25",
+      "Artículo 25. Papeletas y actas de un referéndum municip"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-70",
+      "Artículo 70. Papeletas y actas de una consulta ciudadan"
     ]
   ],
   "voluntades": [
@@ -26959,6 +27085,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento insular."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
     ]
   ],
   "volumetrias": [

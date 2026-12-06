@@ -3281,6 +3281,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "rigiendose": [
@@ -4075,6 +4081,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-62",
       "Artículo 62. Agentes de movilidad."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-4295",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4296",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
     ]
   ],
   "rinones": [
@@ -5563,6 +5593,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos económicos y laborales."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title3",
+      "art-22",
+      "Artículo 22. Gobierno de las Illes Balears."
     ]
   ],
   "ritmo": [
@@ -10461,6 +10503,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-24",
       "Artículo 24. Información sobre concesión de servicios p"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-93",
+      "Artículo 93. Retribuciones."
     ]
   ],
   "rite": [
@@ -11567,6 +11615,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-20",
       "Artículo 20. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-108",
+      "Artículo 108. Finalidad de la Investigación y la Innova"
     ]
   ],
   "riqueza": [
@@ -15109,6 +15163,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios del marco tributario en materia "
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-30",
+      "Artículo 30. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-25",
+      "Artículo 25. Registro de expedientes."
     ]
   ],
   "ritmos": [
@@ -15297,6 +15375,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-13",
+      "Artículo 13. Determinaciones prohibidas a los instrumen"
     ]
   ],
   "rindan": [
@@ -18471,6 +18555,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
     ]
   ],
   "riola": [
@@ -20993,6 +21083,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-163",
       "Artículo 163. Del aprovechamiento de los recursos pesqu"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "risk": [

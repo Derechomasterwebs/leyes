@@ -8737,6 +8737,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-26",
       "Artículo 26. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
     ]
   ],
   "billetes": [
@@ -10361,6 +10367,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Plan estratégico de prevención de las pérd"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo de vehículos en circulación."
     ]
   ],
   "biblioteca": [
@@ -13601,6 +13613,102 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-37",
       "Artículo 37. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-7",
+      "Artículo 7. El sistema bibliotecario de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-8",
+      "Artículo 8. La Biblioteca de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-14",
+      "Artículo 14. Las bibliotecas de los centros universitar"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-15",
+      "Artículo 15. Las bibliotecas de los centros de enseñanz"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-16",
+      "Artículo 16. Las bibliotecas especializadas."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-17",
+      "Artículo 17. Las bibliotecas administrativas."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-19",
+      "Artículo 19. Directorio de bibliotecas de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-20",
+      "Artículo 20. Mapa de bibliotecas públicas de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title5",
+      "art-31",
+      "Artículo 31. Composición, competencias, organización y "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-39",
+      "Artículo 39. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title8",
+      "art-42",
+      "Artículo 42. Recursos humanos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-49",
+      "Artículo 49. Depósito forzoso de fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-60",
+      "Artículo 60. Órganos competentes."
     ]
   ],
   "bibliografico": [
@@ -14961,6 +15069,72 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-14",
+      "Artículo 14. Las bibliotecas de los centros universitar"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-20",
+      "Artículo 20. Mapa de bibliotecas públicas de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-21",
+      "Artículo 21. La Red de Bibliotecas Públicas de Canarias"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title8",
+      "art-43",
+      "Artículo 43. Financiación de la Red de Bibliotecas Públ"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-44",
+      "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-46",
+      "Artículo 46. Catálogo colectivo del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-48",
+      "Artículo 48. Depósitos bibliográficos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-49",
+      "Artículo 49. Depósito forzoso de fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "biometricos": [
@@ -18233,6 +18407,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos y diversidad en la actividad físi"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "bibliotecaria": [
@@ -18523,6 +18703,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-21",
       "Artículo 21. De los servicios."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-39",
+      "Artículo 39. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-40",
+      "Artículo 40. Competencias de los cabildos insulares."
     ]
   ],
   "bibliotecarias": [
@@ -18585,6 +18777,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-24",
       "Artículo 24. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "bibliograficas": [
@@ -18803,6 +19001,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-44",
+      "Artículo 44. Patrimonio bibliográfico de Canarias."
     ]
   ],
   "bibliotecarios": [
@@ -19351,6 +19555,102 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicios bibliotecarios básicos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-7",
+      "Artículo 7. El sistema bibliotecario de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-12",
+      "Artículo 12. Las bibliotecas de titularidad insular."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-13",
+      "Artículo 13. Las bibliotecas de titularidad municipal."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-20",
+      "Artículo 20. Mapa de bibliotecas públicas de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-21",
+      "Artículo 21. La Red de Bibliotecas Públicas de Canarias"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos de integración en la Red de Bib"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title5",
+      "art-31",
+      "Artículo 31. Composición, competencias, organización y "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-39",
+      "Artículo 39. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-40",
+      "Artículo 40. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-41",
+      "Artículo 41. Competencias municipales."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title8",
+      "art-42",
+      "Artículo 42. Recursos humanos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title8",
+      "art-43",
+      "Artículo 43. Financiación de la Red de Bibliotecas Públ"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "bicentenario": [
@@ -21239,6 +21539,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Consejo de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-127",
+      "Artículo 127. Régimen de funcionamiento del Consejo de "
     ]
   ],
   "bimestre": [
@@ -21631,6 +21937,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-32",
       "Artículo 32. Economía circular."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-11",
+      "Artículo 11. Principios reguladores de la intervención "
     ]
   ],
   "biorresiduos": [
@@ -23441,6 +23753,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-51",
+      "Artículo 51. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-109",
+      "Artículo 109. Requerimientos éticos de la Investigación"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title7",
+      "art-110",
+      "Artículo 110. Coordinación y cooperación."
     ]
   ],
   "bilingue": [
@@ -24177,6 +24507,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
     ]
   ],
   "biopsicosocial": [
@@ -24235,6 +24571,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos específicos de la ate"
     ]
   ],
   "biotecnologico": [
@@ -24787,6 +25129,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-95",
       "Artículo 95. Censo de Instalaciones Deportivas."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title4",
+      "art-13",
+      "Artículo 13. Movilidad sostenible."
     ]
   ],
   "bianualmente": [
@@ -24837,6 +25203,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyecto de vida, historia de vida y plan d"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-54",
+      "Artículo 54. Medidas de fomento."
     ]
   ],
   "bioetica": [
@@ -25785,6 +26157,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-62",
       "Artículo 62. Medidas de bioseguridad durante la ejecuci"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-76",
+      "Artículo 76. La política medioambiental en los centros "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
     ]
   ],
   "bifobico": [
@@ -26561,6 +26945,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenación del territorio y el urbanismo."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-21",
+      "Artículo 21. Uso de combustibles alternativos en vehícu"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-43",
+      "Artículo 43. Obligaciones del sector residencial en edi"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones graves."
     ]
   ],
   "biosfera": [
@@ -27521,6 +27935,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-21",
       "Artículo 21. De los servicios."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-8",
+      "Artículo 8. La Biblioteca de Canarias."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title9",
+      "art-48",
+      "Artículo 48. Depósitos bibliográficos."
     ]
   ],
   "bibliometria": [
@@ -27721,6 +28159,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. La Junta Interinsular de Archivos."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-32",
+      "Artículo 32. El Plan de Salud."
     ]
   ],
   "bizkaia": [
@@ -28861,6 +29305,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "bia": [
@@ -29037,6 +29487,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-11",
+      "Artículo 11. Principios reguladores de la intervención "
     ]
   ],
   "bici": [
@@ -29153,6 +29609,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-23",
+      "Artículo 23. Restricciones a la circulación de vehículo"
     ]
   ],
   "biosimilar": [
@@ -29737,6 +30199,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-18",
       "Artículo 18. Del Consejo de Gobierno de La Rioja."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-10",
+      "Artículo 10. Controles de sanidad animal."
     ]
   ],
   "bisabuelo": [
@@ -30939,6 +31407,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Participación de la comunidad educativa en"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-54",
+      "Artículo 54. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-87",
+      "Artículo 87. Ahorro energético y fomento de materiales "
     ]
   ],
   "bigote": [
@@ -32277,6 +32757,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
     ]
   ],
   "bibloteca": [
@@ -32533,6 +33019,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos relacionados con la autonomía de d"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho a la autonomía de decisión."
     ]
   ],
   "bilirrubina": [
@@ -32927,6 +33419,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ],
   "bibliografias": [
@@ -33151,6 +33649,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Guía técnica para la adecuación y la rehabi"
+    ]
+  ],
+  "bicimco": [
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías del patrimonio cultural inmater"
+    ]
+  ],
+  "bicim": [
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías del patrimonio cultural inmater"
     ]
   ]
 };

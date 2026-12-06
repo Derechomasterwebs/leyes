@@ -1305,6 +1305,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-2",
       "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "ipeem": [
@@ -1889,6 +1895,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-3",
       "Artículo 3. Informes de situación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del Decreto 60/2009, de 26 de "
     ]
   ],
   "ip03": [
@@ -1903,6 +1915,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-3",
       "Artículo 3. Informes de situación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del Decreto 60/2009, de 26 de "
     ]
   ],
   "iprin": [

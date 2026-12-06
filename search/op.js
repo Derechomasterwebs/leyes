@@ -3477,6 +3477,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las entidades de iniciativa"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "optimizacion": [
@@ -12017,6 +12029,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes locales de Economía Circular."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución extrajudicial de conflictos de t"
     ]
   ],
   "operadores": [
@@ -18745,6 +18763,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-4",
       "Artículo 4. Tramitación de emergencia."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-23",
+      "Artículo 23. Extinción."
     ]
   ],
   "optara": [
@@ -22697,6 +22721,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22",
       "Artículo 22. Seguimiento ambiental de las actuaciones d"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-47",
+      "Artículo 47. Destino de los objetos o productos inmovil"
     ]
   ],
   "opte": [
@@ -32149,6 +32179,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-142",
       "Artículo 142. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "opera": [
@@ -32757,6 +32793,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de ayudas de Estado aplicable a las"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
     ]
   ],
   "operarse": [
@@ -33273,6 +33315,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-48",
       "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-22",
+      "Artículo 22. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-36",
+      "Artículo 36. Los sistemas de selección."
     ]
   ],
   "oponer": [
@@ -34513,6 +34567,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-73",
       "Artículo 73. Derechos de las asociaciones de personas c"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-18",
+      "Artículo 18. Resolución de autorización demanial."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-24",
+      "Artículo 24. Resolución de concesión demanial."
     ]
   ],
   "optase": [
@@ -42327,6 +42393,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-55",
       "Artículo 55. Planificación y organización de los proced"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes de los centros y profesionales san"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-78",
+      "Artículo 78. Uso racional de los medicamentos y product"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-34",
+      "Artículo 34. Optimización de recursos, sostenibilidad y"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title8",
+      "art-21",
+      "Artículo 21. Divulgación y formación."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "oponible": [
@@ -43509,6 +43611,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-47",
       "Artículo 47. Creación."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-6",
+      "Artículo 6. Población infantil cubierta por el PADI-Com"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-9",
+      "Artículo 9. Provisión de los servicios de atención dent"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de sostenibilidad."
     ]
   ],
   "opusieron": [
@@ -43607,6 +43727,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-26",
       "Artículo 26. Responsabilidad de las patronas y los patr"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "optasen": [
@@ -44993,6 +45125,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-107",
       "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-13",
+      "Artículo 13. De las personas beneficiarias."
     ]
   ],
   "optare": [
@@ -45611,6 +45749,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-64",
+      "Artículo 64. Medidas de promoción y protección."
     ]
   ],
   "opcionales": [
@@ -46499,6 +46643,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
     ]
   ],
   "operantes": [
@@ -47455,6 +47605,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-84",
       "Artículo 84. Fomento de la cultura."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenación del territorio y el urbanismo."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-13",
+      "Artículo 13. Auditorías energéticas."
     ]
   ],
   "opiaceos": [
@@ -47967,6 +48129,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-123",
       "Artículo 123. Cooperativas de crédito."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title3",
+      "art-45",
+      "Artículo 45. Colaboración, cooperación y coordinación c"
     ]
   ],
   "opticas": [
@@ -48119,6 +48287,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "optimistas": [
@@ -48805,6 +48979,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title28",
       "art-645",
       "Artículo 645."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title6",
+      "art-56",
+      "Artículo 56. Para hacer efectivo el derecho a la partic"
     ]
   ],
   "operables": [
@@ -48831,6 +49011,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-66",
       "Artículo 66. Gestión de la accesibilidad universal y de"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title8",
+      "art-113",
+      "Artículo 113. Tecnologías de la información y comunicac"
     ]
   ],
   "oponentes": [

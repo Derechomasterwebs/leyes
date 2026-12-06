@@ -3999,6 +3999,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title9",
       "art-110",
       "Artículo 110. Medidas provisionales en el procedimiento"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "onda": [
@@ -4523,6 +4535,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-27",
       "Artículo 27. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-4",
+      "Artículo 4. Información empresarial."
     ]
   ],
   "ondas": [
@@ -5513,6 +5531,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "onu": [

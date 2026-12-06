@@ -12075,6 +12075,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-5",
       "Artículo 5. Medidas concretas aplicables a las cooperat"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del Decreto 15/2010, de 4 de "
     ]
   ],
   "motivo": [
@@ -21737,6 +21743,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios informadores."
     ]
   ],
   "monitorizacion": [
@@ -22513,6 +22531,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-54",
       "Artículo 54. Adopción de medidas adicionales en el prog"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-32",
+      "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-5",
+      "Artículo 5. De la vigilancia y seguimiento de la salud "
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-18",
+      "Artículo 18. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "modulos": [
@@ -36845,6 +36899,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-25",
       "Artículo 25. Presidencia de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-127",
+      "Artículo 127. Régimen de funcionamiento del Consejo de "
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de la Presidenta o del President"
     ]
   ],
   "motivar": [
@@ -39335,6 +39401,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-11",
       "Artículo 11. Medidas para la mejora de la gestión de ay"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-13",
+      "Artículo 13. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 1/2002, de 28 de fe"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-12",
+      "Artículo 12. Uso general común de los montes demaniales"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-13",
+      "Artículo 13. Eficacia."
     ]
   ],
   "montante": [
@@ -41981,6 +42071,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23",
       "Artículo 23. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title3",
+      "art-34",
+      "Artículo 34. Inadmisibilidad."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-33",
+      "Artículo 33. Interrupción de la intervención."
     ]
   ],
   "motivarlo": [
@@ -44725,6 +44839,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones del Consejo de Salud de Área."
     ]
   ],
   "monumental": [
@@ -45015,6 +45135,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido de la declaración."
     ]
   ],
   "montana": [
@@ -56209,6 +56341,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-13",
       "Artículo 13. Información y publicidad."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-20",
+      "Artículo 20. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-41",
+      "Artículo 41. Acreditación y actuación del personal de i"
     ]
   ],
   "montadas": [
@@ -58027,6 +58171,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los titulares del derecho a la "
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de Punto de Encuentro Familiar."
     ]
   ],
   "motivando": [
@@ -58365,6 +58515,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Tramitación del Programa Anual de Particip"
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title3",
+      "art-11",
+      "Artículo 11. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title3",
+      "art-22",
+      "Artículo 22. Acuerdos directos de acción concertada."
     ]
   ],
   "monte": [
@@ -63409,6 +63571,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-11",
+      "Artículo 11. Inventario."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-21",
+      "Artículo 21. Uso de combustibles alternativos en vehícu"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "moldes": [
@@ -64401,6 +64587,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title3",
+      "art-35",
+      "Artículo 35. Ámbito de aplicación."
     ]
   ],
   "modificase": [
@@ -64559,6 +64751,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-104",
       "Artículo 104. El grado personal."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-52",
+      "Artículo 52. Supuestos de adopción de medidas provision"
     ]
   ],
   "monopolisticas": [
@@ -66101,6 +66299,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-26",
       "Artículo 26. Personas jóvenes."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-22",
+      "Artículo 22. Ejercicio profesional a través de platafor"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "monitor": [
@@ -66457,6 +66673,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones propias del deporte, ámbito fun"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesión de Director Deportivo o Directora"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-10",
+      "Artículo 10. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-12",
+      "Artículo 12. Declaración responsable y protección de me"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-69",
+      "Artículo 69. Profesiones reguladas de la actividad físi"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-71",
+      "Artículo 71. Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "monitoras": [
@@ -66677,6 +66941,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones propias del deporte, ámbito fun"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-6",
+      "Artículo 6. Profesión de Director Deportivo o Directora"
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-10",
+      "Artículo 10. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-12",
+      "Artículo 12. Declaración responsable y protección de me"
     ]
   ],
   "montreal": [
@@ -67481,6 +67775,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-40",
+      "Artículo 40. Derecho de tanteo y retracto."
     ]
   ],
   "motivaciones": [
@@ -67753,6 +68053,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-25",
       "Artículo 25. Información de las ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mojones": [
@@ -68491,6 +68803,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Modulación de los niveles de alerta por la"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-15",
+      "Artículo 15. Modulación del autocontrol."
     ]
   ],
   "motivaba": [
@@ -70859,6 +71177,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-110",
       "Artículo 110. Colaboración social."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso de las personas usuarias"
     ]
   ],
   "modernizar": [
@@ -72697,6 +73021,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-17",
+      "Artículo 17. Acceso prioritario."
     ]
   ],
   "morbilidad": [
@@ -72951,6 +73287,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-89",
       "Artículo 89. Sistema de Información en Salud Pública de"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios informadores."
     ]
   ],
   "monoparental": [
@@ -74221,6 +74569,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-55",
       "Artículo 55. Vigencia y complementariedad de los planes"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-43",
+      "Artículo 43. Criterios específicos de intervención en l"
     ]
   ],
   "modularse": [
@@ -74945,6 +75311,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
     ]
   ],
   "motos": [
@@ -76137,6 +76509,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-74",
       "Artículo 74. Los elementos organizativos básicos."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización administrativa."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title3",
+      "art-34",
+      "Artículo 34. Estructura orgánica de las Direcciones Gen"
     ]
   ],
   "mostrasen": [
@@ -77835,6 +78219,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros para el alojamiento temporal de an"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-31",
+      "Artículo 31. Régimen específico de las terrazas."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas titulares de "
     ]
   ],
   "mostrar": [
@@ -79433,6 +79841,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-36",
+      "Artículo 36. Suspensión, plan de viabilidad y disolució"
     ]
   ],
   "modal": [
@@ -80341,6 +80755,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
     ]
   ],
   "monitorizados": [
@@ -81317,6 +81737,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen general."
     ]
   ],
   "moralidad": [
@@ -81821,6 +82247,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "monitorizables": [
@@ -81893,6 +82325,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-61",
       "Artículo 61. Competencias de quienes sean titulares de "
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "mostrarse": [
@@ -82739,6 +83177,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-104",
+      "Artículo 104. Previsiones de obligado cumplimiento para"
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title5",
+      "art-18",
+      "Artículo 18. Sanciones."
     ]
   ],
   "moluscos": [
@@ -83179,6 +83629,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. Definición."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "molido": [
@@ -83297,6 +83753,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-100",
       "Artículo 100. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-27",
+      "Artículo 27. Licencias y autorizaciones sobre bienes in"
     ]
   ],
   "montajes": [
@@ -83423,6 +83885,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. Directrices de eficiencia energética."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenación del territorio y el urbanismo."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "modificandolas": [
@@ -83585,6 +84059,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-51",
+      "Artículo 51. Declaración de ruina de los bienes cultura"
     ]
   ],
   "mostraren": [
@@ -83853,6 +84333,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-28",
       "Artículo 28. Contenido."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "morro": [
@@ -85191,6 +85677,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-30",
       "Artículo 30. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-52",
+      "Artículo 52. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-25",
+      "Artículo 25. Medidas cautelares o provisionales."
     ]
   ],
   "motorizadas": [
@@ -85265,6 +85769,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-61",
       "Artículo 61. Movilidad sostenible en las áreas generado"
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "modificare": [
@@ -87281,6 +87797,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
     ]
   ],
   "moderado": [
@@ -88373,6 +88895,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-49",
       "Artículo 49. Reserva natural."
+    ],
+    [
+      "BOE-A-2019-5738",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la declaración como víctima."
     ]
   ],
   "monitorizada": [
@@ -88735,6 +89263,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias de la Consejería competente en"
     ]
   ],
   "monitorizado": [
@@ -88965,6 +89505,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-40",
       "Artículo 40. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos para la anticipación a los ri"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-33",
+      "Artículo 33. Municipios."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title3",
+      "art-45",
+      "Artículo 45. Colaboración, cooperación y coordinación c"
     ]
   ],
   "monarquia": [
@@ -89681,6 +90239,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-43",
       "Artículo 43. Herramientas de gestión territorial y urba"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title3",
+      "art-13",
+      "Artículo 13. Trámite de audiencia e información pública"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-38",
+      "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-40",
+      "Artículo 40. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-46",
+      "Artículo 46. Autorizaciones preceptivas previas a la li"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-47",
+      "Artículo 47. Adecuación del ordenamiento urbanístico, t"
     ]
   ],
   "molestar": [
@@ -90745,6 +91339,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-56",
       "Artículo 56. Red de sendas litorales."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento insular."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-8",
+      "Artículo 8. Voluntariado en el ámbito de la protección "
     ]
   ],
   "molinos": [
@@ -91425,6 +92031,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-108",
       "Artículo 108. Endeudamiento."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-67",
+      "Artículo 67. Financiación de los proyectos arqueológico"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title12",
+      "art-82",
+      "Artículo 82. Transparencia de la iniciativa social."
     ]
   ],
   "moldeados": [
@@ -91517,6 +92135,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "molturar": [
@@ -91681,6 +92305,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-89",
       "Artículo 89. Objetivos perseguidos."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-6",
+      "Artículo 6. Control oficial."
     ]
   ],
   "monografia": [
@@ -92169,6 +92805,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-51",
       "Artículo 51. Procedimiento de homologación de rutas."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones públicas delegadas."
     ]
   ],
   "mome203": [
@@ -93509,6 +94151,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
     ]
   ],
   "moverlos": [
@@ -93903,6 +94557,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-58",
       "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "montaran": [
@@ -94121,6 +94787,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "monarca": [
@@ -94245,6 +94917,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-149",
       "Artículo 149. El control contable y los principios cont"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title6",
+      "art-85",
+      "Artículo 85. Relación de Puestos de Trabajo y Plantilla"
     ]
   ],
   "motoricas": [
@@ -95983,6 +96661,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "montbui": [
@@ -96321,6 +97005,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-85",
+      "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-37",
+      "Artículo 37. Ámbito objetivo de aplicación."
     ]
   ],
   "monocloropropano": [
@@ -97909,6 +98617,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ]
+  ],
+  "mozota": [
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
+    ]
+  ],
+  "modernizara": [
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-31",
+      "Artículo 31. Tramitación digital."
+    ]
+  ],
+  "monosilabos": [
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-25",
+      "Artículo 25. Papeletas y actas de un referéndum municip"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-70",
+      "Artículo 70. Papeletas y actas de una consulta ciudadan"
     ]
   ]
 };

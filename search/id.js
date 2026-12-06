@@ -15087,6 +15087,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. Deberes."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title6",
+      "art-58",
+      "Artículo 58. Derecho a la libertad de expresión."
     ]
   ],
   "identificarse": [
@@ -19507,6 +19519,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas voluntarias."
     ]
   ],
   "idoneo": [
@@ -20627,6 +20645,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-33",
       "Artículo 33. Las personas destinatarias de la acción vo"
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos y deberes de las entidades de vol"
     ]
   ],
   "idae": [
@@ -23677,6 +23701,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-15",
       "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "idiomas": [
@@ -26935,6 +26965,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-47",
+      "Artículo 47. Medios de transporte público."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "ida": [
@@ -29133,6 +29175,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identificandose": [
@@ -30069,6 +30117,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-150",
       "Artículo 150. Selección de familias adoptantes y prepar"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-58",
+      "Artículo 58. Instalaciones deportivas de interés autonó"
     ]
   ],
   "ideales": [
@@ -30679,6 +30739,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title8",
+      "art-62",
+      "Artículo 62. Criterios para la intervención en el patri"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-18",
+      "Artículo 18. Centros de documentación."
     ]
   ],
   "identification": [
@@ -31773,6 +31851,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-50",
+      "Artículo 50. Derecho a la intimidad y a la confidencial"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-16",
+      "Artículo 16. De los derechos de las personas usuarias."
     ]
   ],
   "identificarlas": [
@@ -32025,6 +32127,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-18",
       "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "ideacion": [
@@ -32341,6 +32449,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18. Identificaciones y acreditaciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "idem": [
@@ -32571,6 +32685,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title5",
+      "art-55",
+      "Artículo 55. Información juvenil."
     ]
   ],
   "ideologicos": [
@@ -32615,6 +32735,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "ideduero": [
@@ -32859,6 +32997,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-44",
       "Artículo 44. Derecho a la identidad de género."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios."
     ]
   ],
   "identificaron": [
@@ -33377,6 +33521,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones de reutilización de la informa"
+    ]
+  ],
+  "identificacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

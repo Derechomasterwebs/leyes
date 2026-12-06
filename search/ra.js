@@ -7007,6 +7007,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-4",
+      "Artículo 4. El Consejo Agroalimentario del Principado d"
     ]
   ],
   "raza": [
@@ -10073,6 +10085,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-24",
       "Artículo 24. Reglamentación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "ratificara": [
@@ -13883,6 +13907,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-45",
       "Artículo 45. Liquidación del presupuesto, balance anual"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-98",
+      "Artículo 98. Sanciones."
     ]
   ],
   "racionalizacion": [
@@ -20559,6 +20589,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-37",
       "Artículo 37. Plan estratégico de políticas de juventud "
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-13",
+      "Artículo 13. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-126",
+      "Artículo 126. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-21",
+      "Artículo 21. Armamento y medios técnicos."
     ]
   ],
   "rastrojeras": [
@@ -27023,6 +27071,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Habilitación excepcional de las juntas dire"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas provisionales."
     ]
   ],
   "ratificase": [
@@ -28219,6 +28273,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
     ]
   ],
   "razonadamente": [
@@ -28833,6 +28893,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-21",
       "Artículo 21. Efectos de la falta de remisión de informa"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-118",
+      "Artículo 118. Ejecución de las sanciones."
     ]
   ],
   "ratio": [
@@ -30259,6 +30325,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rangos": [
@@ -31897,6 +31969,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-87",
+      "Artículo 87. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-129",
+      "Artículo 129. Principios de buena regulación."
     ]
   ],
   "ramos": [
@@ -33361,6 +33445,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8",
       "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "razonamiento": [
@@ -35091,6 +35181,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "rapido": [
@@ -37867,6 +37963,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-57",
       "Artículo 57. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-60",
+      "Artículo 60. Plan Director de Instalaciones Deportivas "
     ]
   ],
   "radica": [
@@ -39139,6 +39247,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Definición."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "radicara": [
@@ -39435,6 +39549,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-137",
       "Artículo 137. Deberes. Código de conducta."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title2",
+      "art-6",
+      "Artículo 6. Cooperación y asistencia a municipios."
     ]
   ],
   "radioelectrico": [
@@ -41799,6 +41919,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de prevención de riesgos."
     ]
   ],
   "racionalmente": [
@@ -42371,6 +42497,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-56",
       "Artículo 56. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "ratificando": [
@@ -43477,6 +43615,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Consejería competente en"
     ]
   ],
   "razone": [
@@ -43533,6 +43677,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-38",
       "Artículo 38. Decretos ley."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-115",
+      "Artículo 115. Presentación y contenido de las propuesta"
     ]
   ],
   "razonandolo": [
@@ -47555,6 +47705,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-67",
       "Artículo 67. Rampas para el acceso diario de embarcacio"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-44",
+      "Artículo 44. Espacios públicos urbanizados y edificacio"
     ]
   ],
   "radios": [
@@ -48321,6 +48477,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Unidad de Enfermedades Raras-metabolopatías"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-59",
+      "Artículo 59. Derechos específicos de grupos especiales "
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
     ]
   ],
   "radioactivas": [
@@ -50793,6 +50973,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-47",
+      "Artículo 47. Adecuación del ordenamiento urbanístico, t"
     ]
   ],
   "ratificandolo": [
@@ -55413,6 +55599,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "rastreos": [
@@ -55465,6 +55657,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-65",
       "Artículo 65. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title9",
+      "art-25",
+      "Artículo 25. Medidas cautelares o provisionales."
     ]
   ],
   "rac": [
@@ -55841,6 +56045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-20",
       "Artículo 20. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
     ]
   ],
   "radiofonicas": [
@@ -58735,6 +58945,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title3",
+      "art-11",
+      "Artículo 11. Controles de salud pública."
     ]
   ],
   "radiooperador": [
@@ -60433,6 +60649,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-123",
       "Artículo 123. Concurrencia con el orden jurisdiccional "
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title4",
+      "art-27",
+      "Artículo 27. Censo de entidades de voluntariado."
     ]
   ],
   "radiantes": [
@@ -63749,6 +63971,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre las estancias en establecimi"
+    ]
+  ],
+  "ramificaciones": [
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-2",
+      "Artículo 2. Sobre el fomento, promoción y difusión de l"
+    ]
+  ],
+  "rana": [
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ]
 };

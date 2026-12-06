@@ -1101,6 +1101,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "xenofobo": [

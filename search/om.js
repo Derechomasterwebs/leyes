@@ -3075,6 +3075,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-71",
       "Artículo 71. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones graves."
     ]
   ],
   "omitido": [
@@ -3773,6 +3785,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-141",
       "Artículo 141. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho real de retracto."
     ]
   ],
   "omitida": [
@@ -4589,6 +4607,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-60",
       "Artículo 60. Derecho de participación en la elaboración"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 1/2002, de 28 de fe"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-132",
+      "Artículo 132. Procedimiento de elaboración de anteproye"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-133",
+      "Artículo 133. Participación de la ciudadanía en el proc"
     ]
   ],
   "omfn": [
@@ -5503,6 +5539,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-16",
       "Artículo 16. Venta de productos y prestación de servici"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-28",
+      "Artículo 28. Relación con la ciudadanía."
     ]
   ],
   "omt": [

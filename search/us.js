@@ -5527,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-59",
+      "Artículo 59. Objetivo y modalidades."
     ]
   ],
   "usados": [
@@ -7795,6 +7801,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-76",
       "Artículo 76. Lenguas de servicio, relación y trabajo."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos y obligaciones del público."
     ]
   ],
   "usando": [
@@ -9371,6 +9383,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-13",
       "Artículo 13. Participación cultural en el rural."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title6",
+      "art-32",
+      "Artículo 32. Uso obligatorio de medios electrónicos."
     ]
   ],
   "usuaria": [
@@ -10647,6 +10665,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "usufructuario": [
@@ -12215,6 +12239,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-18",
+      "Artículo 18. Resolución de autorización demanial."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-24",
+      "Artículo 24. Resolución de concesión demanial."
     ]
   ],
   "usual": [
@@ -12847,6 +12883,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-19",
       "Artículo 19. Homologaciones de material para la práctic"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "usa": [
@@ -13175,6 +13217,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Censo de personas desaparecidas."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-12",
+      "Artículo 12. Accesibilidad y claridad de la identificac"
     ]
   ],
   "usurarios": [
@@ -14685,6 +14733,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-34",
       "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "usurpados": [

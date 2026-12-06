@@ -4257,6 +4257,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones generales."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-20",
+      "Artículo 20. Condiciones de implantación de aplicación "
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
     ]
   ],
   "ubicaciones": [
@@ -4691,6 +4709,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-24",
       "Artículo 24. Centros, servicios y establecimientos sani"
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title2",
+      "art-25",
+      "Artículo 25. Centros y aulas de educación de personas a"
     ]
   ],
   "ubiquen": [
@@ -6381,6 +6405,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "ubicada": [
@@ -7647,6 +7677,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-92",
       "Artículo 92. Implantación de energías renovables."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-28",
+      "Artículo 28. Sujeción a autorización."
     ]
   ],
   "ubicado": [
@@ -9267,6 +9303,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title2",
+      "art-12",
+      "Artículo 12. Gestión, Participación y Autorización."
     ]
   ],
   "ubicara": [

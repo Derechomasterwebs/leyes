@@ -8695,6 +8695,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-7",
+      "Artículo 7. Vehículos de servicio público."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-8",
+      "Artículo 8. Parques móviles oficiales."
     ]
   ],
   "ecologicas": [
@@ -16389,6 +16401,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "ecoturisticas": [
@@ -16899,6 +16917,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-100",
       "Artículo 100. Actividades complementarias relacionadas "
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title2",
+      "art-4",
+      "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title8",
+      "art-77",
+      "Artículo 77. Cualificación necesaria para el ejercicio "
     ]
   ],
   "echarle": [
@@ -17055,6 +17091,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "ecv": [
@@ -17719,6 +17761,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-161",
       "Artículo 161. Auditoría de cumplimiento."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title1",
+      "art-5",
+      "Artículo 5. Planes camerales canarios."
     ]
   ],
   "ecotoxicologica": [
@@ -17837,6 +17891,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-4",
       "Artículo 4. Otorgamiento de autorizaciones administrati"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title7",
+      "art-88",
+      "Artículo 88. Requisitos específicos de calidad exigible"
     ]
   ],
   "ecoarqueologicas": [

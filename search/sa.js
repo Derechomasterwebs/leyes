@@ -13217,6 +13217,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-80",
       "Artículo 80. Clasificación y calificación de las infrac"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-58",
+      "Artículo 58. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "salido": [
@@ -20611,6 +20635,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "sacrificio": [
@@ -25059,6 +25089,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "sanitaria": [
@@ -43469,6 +43505,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-45",
       "Artículo 45. Caracterización."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "salvaguardando": [
@@ -43903,6 +43945,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Personas mayores, con diversidad funcional"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-30",
+      "Artículo 30. Confidencialidad."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y principios orientadores."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de actuación."
     ]
   ],
   "satisfacerla": [
@@ -44675,6 +44735,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-45",
       "Artículo 45. Derecho al desarrollo y crecimiento en el "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
     ]
   ],
   "saldos": [
@@ -50181,6 +50253,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones de protección de las autoridades"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-48",
+      "Artículo 48. Infracciones leves."
     ]
   ],
   "sake": [
@@ -50885,6 +50969,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Establecimientos de salones recreativos, ci"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-52",
+      "Artículo 52. Uso preferente de alojamientos y espacios "
     ]
   ],
   "sabia": [
@@ -53015,6 +53105,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades colaboradoras en la gestión de la"
+    ],
+    [
+      "BOE-A-2019-7958",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad de las Hes"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación del Consejo Asesor de la Música d"
     ]
   ],
   "salvoconductos": [
@@ -56101,6 +56203,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-23",
       "Artículo 23. Cotos de caza."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-24",
+      "Artículo 24. Funcionamiento de los órganos de gobierno "
     ]
   ],
   "salvaguardia": [
@@ -61625,6 +61733,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
     ]
   ],
   "sad": [
@@ -62469,6 +62589,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-11",
       "Artículo 11. Políticas de movilidad y transporte."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de implantación de los grandes "
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title1",
+      "art-1",
+      "Artículo 1. Políticas públicas."
     ]
   ],
   "saca": [
@@ -63713,6 +63845,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-123",
       "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -63889,6 +64027,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-31",
       "Artículo 31. Protección."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "sanciona": [
@@ -64987,6 +65131,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. La ciencia, la tecnología y la innovación a"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-61",
+      "Artículo 61. Apoyo en el proceso de toma de decisiones."
     ]
   ],
   "sabores": [
@@ -65661,6 +65811,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-59",
+      "Artículo 59. Concurrencia de infracciones."
     ]
   ],
   "sanos": [
@@ -65957,6 +66113,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-32",
       "Artículo 32. Fomento de la economía social en el medio "
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de venta y de cría con fi"
     ]
   ],
   "sanas": [
@@ -66061,6 +66223,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "salvaguarde": [
@@ -68127,6 +68295,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title5",
+      "art-65",
+      "Artículo 65. Órganos competentes para el ejercicio de l"
     ]
   ],
   "sareb": [
@@ -69527,6 +69701,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-74",
       "Artículo 74. Turismo foráneo."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 6/1995, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
     ]
   ],
   "salamanca": [
@@ -71985,6 +72171,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "salmo": [
@@ -74951,6 +75143,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-21",
       "Artículo 21. Emisión de los informes o certificados de "
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso al Registro de la CAPV del Patrimon"
     ]
   ],
   "sancipes": [
@@ -75741,6 +75939,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-99",
       "Artículo 99. Cupos especiales de reserva."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-89",
+      "Artículo 89. Definición."
     ]
   ],
   "satelital": [
@@ -76347,6 +76551,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "sanchez": [
@@ -76641,6 +76851,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-17",
       "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "sarraceno": [
@@ -78899,6 +79115,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sabina": [
@@ -79011,6 +79233,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de circularidad en la contratación"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-24",
+      "Artículo 24. Puntos de atención al emprendedor."
     ]
   ],
   "salobrar": [
@@ -79889,6 +80117,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "saludde": [
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-73",
+      "Artículo 73. Laboratorios e infraestructuras sanitarias"
     ]
   ]
 };

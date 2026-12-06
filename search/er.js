@@ -5587,6 +5587,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "eruptivos": [
@@ -6587,6 +6593,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-6",
       "Artículo 6. El Presidente del Instituto de Finanzas de "
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-91",
+      "Artículo 91. Naturaleza."
     ]
   ],
   "erroneamente": [
@@ -7315,6 +7327,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas tributarias y de compensación de l"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "erigidos": [
@@ -8715,6 +8733,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-41",
       "Artículo 41. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title6",
+      "art-125",
+      "Artículo 125. Revocación de actos administrativos y rec"
     ]
   ],
   "errp": [
@@ -8831,6 +8855,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-13",
       "Artículo 13. Operadores críticos."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la acción pública en materia"
     ]
   ],
   "erl": [

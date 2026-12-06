@@ -18907,6 +18907,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-84",
       "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "gestionan": [
@@ -24395,6 +24401,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-59",
       "Artículo 59. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-50",
+      "Artículo 50. Prohibición de instalación de elementos qu"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title6",
+      "art-65",
+      "Artículo 65. Práctica de la actividad físico-deportiva "
     ]
   ],
   "generalista": [
@@ -29387,6 +29411,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-62",
+      "Artículo 62. Derechos relacionados con la prestación de"
     ]
   ],
   "generalizada": [
@@ -30333,6 +30363,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios de apoyo en el proceso del empre"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-71",
+      "Artículo 71. La sede electrónica."
     ]
   ],
   "generada": [
@@ -31891,6 +31933,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Estrategia pública integral de prevención d"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
     ]
   ],
   "geotermicos": [
@@ -35993,6 +36041,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Comisión interdepartamental de políticas d"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-24",
+      "Artículo 24. Tipos de entidades de participación juveni"
     ]
   ],
   "generado": [
@@ -37437,6 +37491,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-55",
       "Artículo 55. Envejecimiento saludable."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "generadora": [
@@ -37775,6 +37835,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-22",
       "Artículo 22. Gestión sostenible del regadío."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios y valores de la acción voluntari"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "gestiones": [
@@ -46239,6 +46311,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-12",
+      "Artículo 12. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-39",
+      "Artículo 39. El concurso."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de los planes de promoción de la"
     ]
   ],
   "gestacion": [
@@ -46697,6 +46787,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen de prestación de servicios."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de protección de la mujer embaraza"
     ]
   ],
   "gestiona": [
@@ -49769,6 +49865,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-72",
+      "Artículo 72. Actuaciones de salud pública del Sespa y s"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-128",
+      "Artículo 128. La Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-140",
+      "Artículo 140. Gestión."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-141",
+      "Artículo 141. Régimen contable."
     ]
   ],
   "gestionaran": [
@@ -50479,6 +50599,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-78",
       "Artículo 78. Reglas básicas de utilización."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-61-quater",
+      "Artículo 61 quater. Gestión del Fondo de Garantía de Ad"
     ]
   ],
   "gestoria": [
@@ -51035,6 +51161,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de remanentes de créditos."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "generaria": [
@@ -51453,6 +51591,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-43",
       "Artículo 43. Competencia y procedimiento para la desafe"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-32",
+      "Artículo 32. Gestión de las figuras de calidad."
     ]
   ],
   "genericamente": [
@@ -51677,6 +51821,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 6/2011, de 23 de ma"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-10",
+      "Artículo 10. Irrenunciabilidad y atribución de la compe"
     ]
   ],
   "geoportal": [
@@ -52015,6 +52171,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-64",
+      "Artículo 64. Actividades arqueológicas y paleontológica"
     ]
   ],
   "geodesia": [
@@ -52391,6 +52553,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-39",
+      "Artículo 39. Otras iniciativas educativas sobre memoria"
     ]
   ],
   "geofisicos": [
@@ -54221,6 +54389,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
     ]
   ],
   "geologico": [
@@ -55937,6 +56111,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitudes de declaración de proyecto prio"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes en materia de protección civil."
     ]
   ],
   "generaron": [
@@ -57407,6 +57587,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title7",
+      "art-68",
+      "Artículo 68. Tipos de infracciones."
     ]
   ],
   "geometricos": [
@@ -58913,6 +59099,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Infracciones."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
     ]
   ],
   "generalizaran": [
@@ -59919,6 +60111,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Utilidad pública."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "geoquimicos": [
@@ -61083,6 +61281,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Nomenclátor Geográfico Nacional."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-18",
+      "Artículo 18. Resolución de autorización demanial."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-24",
+      "Artículo 24. Resolución de concesión demanial."
     ]
   ],
   "georreferenciada": [
@@ -61579,6 +61789,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "genuina": [
@@ -62571,6 +62787,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de la solicitud de autorización"
     ]
   ],
   "geltru": [
@@ -66159,6 +66381,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-73",
       "Artículo 73. Políticas activas de empleo."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title2",
+      "art-13",
+      "Artículo 13. Fomento del relevo generacional."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-26",
+      "Artículo 26. Incentivos fiscales."
     ]
   ],
   "genica": [
@@ -66883,6 +67123,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "geies": [
@@ -68181,6 +68427,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-79",
       "Artículo 79. Normas especiales en la gestión presupuest"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "gestionarlas": [
@@ -68219,6 +68471,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo a los planes de acción para el foment"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title7",
+      "art-41",
+      "Artículo 41. Competencias municipales."
     ]
   ],
   "gec": [
@@ -68399,6 +68657,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "geolocalizada": [
@@ -68711,6 +68975,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-46-bis",
       "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "geolocalizados": [
@@ -68923,6 +69193,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ]
+  ],
+  "genuinas": [
+    [
+      "BOE-A-2019-7278",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del patrimonio musical de la Re"
     ]
   ]
 };

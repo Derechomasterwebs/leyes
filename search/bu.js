@@ -8015,6 +8015,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title7",
+      "art-67",
+      "Artículo 67. Formación deportiva."
     ]
   ],
   "buscador": [
@@ -9287,6 +9293,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-14",
+      "Artículo 14. Igualdad."
     ]
   ],
   "butlleti": [
@@ -10359,6 +10371,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-9",
       "Artículo 9. Directorio de Bibliotecas de Extremadura."
+    ],
+    [
+      "BOE-A-2019-8709",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los poderes públicos."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-19",
+      "Artículo 19. Directorio de bibliotecas de Canarias."
     ]
   ],
   "bursatiles": [
@@ -11085,6 +11109,102 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios informadores."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-5",
+      "Artículo 5. De la vigilancia y seguimiento de la salud "
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-6",
+      "Artículo 6. Población infantil cubierta por el PADI-Com"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-9",
+      "Artículo 9. Provisión de los servicios de atención dent"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-10",
+      "Artículo 10. Provisión de puestos de trabajo en las Uni"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos y obligaciones para concurrir l"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención integral a la salud del niño y co"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Asesor Dental."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "buscando": [
@@ -11669,6 +11789,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de aprendizaje a lo largo de la "
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividad deportiva popular."
     ]
   ],
   "buscaran": [
@@ -12236,6 +12374,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
     ],
     [
       "BOE-A-2022-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6773",
       "title1",
       "art-4",
       "Artículo 4. Principios y valores de las bibliotecas."
@@ -13021,6 +13171,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. El sector público vasco como agente de coop"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
     ]
   ],
   "burocraticas": [
@@ -13095,6 +13251,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-20",
       "Artículo 20. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-16",
+      "Artículo 16. Principio general."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-17",
+      "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title6",
+      "art-34",
+      "Artículo 34. Contenido del Plan Estratégico del Emprend"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los operadores."
     ]
   ],
   "bujias": [
@@ -13403,6 +13589,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-69",
       "Artículo 69. Derechos en materia de administración elec"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title2",
+      "art-8",
+      "Artículo 8. Redacción del Plan Integral de la Juventud "
     ]
   ],
   "buzon": [
@@ -13525,6 +13717,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. Pases de pesca."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-15",
+      "Artículo 15. De los derechos de las personas beneficiar"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title4",
+      "art-70",
+      "Artículo 70. Contenido del Portal Web del Gobierno de N"
     ]
   ],
   "buscadores": [
@@ -13747,6 +13951,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-13",
       "Artículo 13. Seguimiento de la práctica odontológica."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title1",
+      "art-5",
+      "Artículo 5. De la vigilancia y seguimiento de la salud "
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Asesor Dental."
     ]
   ],
   "butroe": [
@@ -14267,6 +14483,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-19",
       "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "buscaren": [
@@ -14697,6 +14919,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-15",
+      "Artículo 15. De los derechos de las personas beneficiar"
     ]
   ],
   "bubalus": [
@@ -14849,6 +15077,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
     ]
   ],
   "buk": [
@@ -14953,6 +15187,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización comarcal. Órganos."
     ]
   ],
   "bustillo": [
@@ -15135,6 +15381,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de juven"
     ]
   ],
   "bulimia": [
@@ -15343,6 +15595,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "bufes": [
@@ -15549,6 +15807,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ]
+  ],
+  "burgales": [
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-24",
+      "Artículo 24. Deporte autóctono."
     ]
   ]
 };

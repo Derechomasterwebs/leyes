@@ -3483,5 +3483,9 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2020-10492": {
     "fechaAct": "20251220T114225Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2019-3912": {
+    "fechaAct": "20251220T112027Z",
+    "motivo": "sin fecha informada"
   }
 };

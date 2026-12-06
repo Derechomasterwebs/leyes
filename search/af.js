@@ -16001,6 +16001,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen general de los espectáculos y acti"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "afiliado": [
@@ -16745,6 +16763,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-38",
       "Artículo 38. Patrimonio."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title4",
+      "art-31",
+      "Artículo 31. Miembros del Consejo de la Juventud del Pr"
     ]
   ],
   "afirmativo": [
@@ -17239,6 +17263,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-13",
       "Artículo 13. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-19",
+      "Artículo 19. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido del decreto de convocatoria."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title2",
+      "art-27",
+      "Artículo 27. Actas."
     ]
   ],
   "afectarse": [
@@ -17463,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-46",
       "Artículo 46. Las mutaciones demaniales subjetivas."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title13",
+      "art-90",
+      "Artículo 90. Afectación de las sanciones."
     ]
   ],
   "afiliados": [
@@ -18215,6 +18263,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-68",
       "Artículo 68. Titulaciones deportivas y derecho a la seg"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen presupuestario."
     ]
   ],
   "afectarles": [
@@ -19441,6 +19495,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-29",
       "Artículo 29. Naturaleza del Programa de Libre Determina"
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes legales."
+    ],
+    [
+      "BOE-A-2019-6662",
+      "title3",
+      "art-11",
+      "Artículo 11. Iniciación del procedimiento."
     ]
   ],
   "afectaran": [
@@ -21201,6 +21273,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-40",
       "Artículo 40. Afectaciones concurrentes y especiales."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-41",
+      "Artículo 41. Información de la oferta, promoción y publ"
     ]
   ],
   "afectarlo": [
@@ -21521,6 +21599,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación activa y autonomía profesiona"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aforamiento": [
@@ -23251,6 +23335,48 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title1",
+      "art-1",
+      "Artículo 1. Políticas públicas."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de sostenibilidad."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-4",
+      "Artículo 4. Techo de vehículos en circulación."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso restringido a determinados espacios."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title3",
+      "art-10",
+      "Artículo 10. Programa de actuaciones de sostenibilidad."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "afirmada": [
@@ -24369,6 +24495,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-73",
       "Artículo 73. Régimen interno."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-85",
+      "Artículo 85. Escrutinio provisional."
     ]
   ],
   "aforo": [
@@ -25703,6 +25835,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-19",
       "Artículo 19. Clubes deportivos asturianos."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-9",
+      "Artículo 9. Sobre auditorios y teatros donde se realiza"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-20",
+      "Artículo 20. De las escuelas de música y su régimen de "
     ]
   ],
   "aficion": [
@@ -26377,6 +26521,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes de movilidad."
     ]
   ],
   "afecciones": [
@@ -27347,6 +27497,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-31",
       "Artículo 31. Derecho a la información y participación."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho de la ciudadanía."
     ]
   ],
   "afectaren": [
@@ -27491,6 +27647,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-11",
       "Artículo 11. Aprobación definitiva de las áreas de prom"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-35",
+      "Artículo 35. Constitución de las mesas electorales, vot"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-84",
+      "Artículo 84. Validez de las papeletas."
     ]
   ],
   "afirme": [
@@ -27717,6 +27885,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-94",
       "Artículo 94. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos previos a la venta de viviendas"
     ]
   ],
   "afirmativas": [
@@ -28823,6 +28997,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios técnicos."
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "afianzar": [
@@ -29155,6 +29335,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15. Reconocimientos a la colaboración privada "
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-9",
+      "Artículo 9. Sobre auditorios y teatros donde se realiza"
     ]
   ],
   "afinidades": [
@@ -30545,6 +30731,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones del Sistema Integrado de Protec"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title9",
+      "art-114",
+      "Artículo 114. Funciones."
     ]
   ],
   "africa": [
@@ -32043,6 +32235,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "afrontando": [
@@ -32597,6 +32795,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho de la ciudadanía."
     ]
   ],
   "afd612": [
@@ -33641,6 +33845,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-330",
       "Artículo 330. Actuaciones sujetas a licencia."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title9",
+      "art-67",
+      "Artículo 67. Financiación de los proyectos arqueológico"
     ]
   ],
   "afilado": [

@@ -5853,6 +5853,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-49",
       "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas del sistema sanitario público de A"
     ]
   ],
   "etnologico": [
@@ -6551,6 +6557,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title4",
+      "art-23",
+      "Artículo 23. Actuaciones en materia de educación."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title5",
+      "art-31",
+      "Artículo 31. Propuestas e iniciativas."
     ]
   ],
   "eticos": [
@@ -9643,6 +9667,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title2",
+      "art-13",
+      "Artículo 13. Las bibliotecas de titularidad municipal."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinatarios de reparación y reconocimien"
     ]
   ],
   "etilico": [
@@ -10331,6 +10373,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title3",
+      "art-36",
+      "Artículo 36. Rutas de memoria democrática."
     ]
   ],
   "etias": [
@@ -11821,6 +11869,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "etnicidad": [
@@ -12179,6 +12233,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-11",
+      "Artículo 11. Participación por sorteo."
     ]
   ],
   "etanol": [
@@ -12371,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones generales de las personas ope"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los operadores."
     ]
   ],
   "etnia": [
@@ -12955,6 +13021,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title3",
+      "art-14",
+      "Artículo 14. Igualdad."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-9",
+      "Artículo 9. Provisión de los servicios de atención dent"
     ]
   ],
   "etnicos": [
@@ -13937,6 +14033,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-73",
       "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title8",
+      "art-21",
+      "Artículo 21. Divulgación y formación."
     ]
   ],
   "etologia": [
@@ -13963,6 +14083,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-10",
       "Artículo 10. Investigación en materia de pesca continen"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "etnograficos": [
@@ -14331,6 +14457,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
     ]
   ],
   "etileno": [
@@ -14667,6 +14799,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias y actuaciones en el ámbito sa"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-10",
+      "Articulo 10. Unidades de atención temprana (UAT)."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y funciones de las unidades de"
     ]
   ],
   "etilometros": [
@@ -14733,6 +14895,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-28",
       "Artículo 28. Clasificación de las figuras de promoción "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-24",
+      "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de las figuras de calidad di"
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen jurídico y protección."
     ]
   ],
   "etnozootecnia": [
@@ -14773,6 +14953,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-43",
       "Artículo 43. Fiestas de interés turístico de la Comunid"
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de declaración de los Bienes"
     ]
   ],
   "etbe": [
@@ -15157,6 +15343,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-80",
       "Artículo 80. Información sobre bienes y servicios."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "eta": [
@@ -15347,6 +15539,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-28",
       "Artículo 28. Patrimonio inmueble."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title2",
+      "art-9",
+      "Artículo 9. Documentación e inventario del patrimonio c"
     ]
   ],
   "etaria": [

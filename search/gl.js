@@ -2713,6 +2713,36 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-32",
       "Artículo 32. Memoria Anual."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-8708",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención temprana."
     ]
   ],
   "glp": [

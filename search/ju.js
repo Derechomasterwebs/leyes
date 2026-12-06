@@ -27901,6 +27901,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas de reincorporación de funcionarios"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-53",
+      "Artículo 53. Recompensas y honores."
     ]
   ],
   "justifique": [
@@ -32291,6 +32297,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-14",
       "Artículo 14. Racionalización de la intervención adminis"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y conceptos."
     ]
   ],
   "juntas": [
@@ -36185,6 +36197,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-81",
       "Artículo 81. Objetivos de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-51",
+      "Artículo 51. Retribuciones."
     ]
   ],
   "justificando": [
@@ -45303,6 +45321,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-124",
+      "Artículo 124. Composición, estructura y funcionamiento."
     ]
   ],
   "jurisdiccionalmente": [
@@ -48327,6 +48351,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones de los Equipos Interdisciplinare"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación de Cuerpos de Policía Local."
     ]
   ],
   "jurada": [
@@ -48809,6 +48839,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Justificación de las ayudas recibidas en v"
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title4",
+      "art-34",
+      "Artículo 34. Requisitos de acceso."
     ]
   ],
   "justificante": [
@@ -57093,6 +57129,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "juicios": [
@@ -58531,6 +58573,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas de reincorporación de profesionales"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "jurista": [
@@ -58795,6 +58843,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-54",
+      "Artículo 54. Deberes específicos."
     ]
   ],
   "justificarla": [
@@ -60471,6 +60525,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Del personal."
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-132",
+      "Artículo 132. Procedimiento de elaboración de anteproye"
     ]
   ],
   "jurados": [
@@ -60977,6 +61037,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2019-5734",
+      "title2",
+      "art-23",
+      "Artículo 23. Modalidades."
     ]
   ],
   "juan": [
@@ -62433,6 +62499,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-6",
+      "Artículo 6. Características del patrimonio cultural inm"
     ]
   ],
   "justificarlos": [
@@ -66395,6 +66467,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-61",
       "Artículo 61. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "justificarselo": [
@@ -66469,6 +66547,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ]
+  ],
+  "justificacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "juren": [
+    [
+      "BOE-A-2019-5581",
+      "title2",
+      "art-18",
+      "Artículo 18. Proceso de recogida de firmas."
     ]
   ]
 };

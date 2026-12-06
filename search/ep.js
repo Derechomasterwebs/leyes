@@ -1275,6 +1275,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-9",
       "Artículo 9. Descripción del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "epidemiologica": [
@@ -4709,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
     ]
   ],
   "epidemiologicas": [
@@ -4963,6 +4999,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-35",
       "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title5",
+      "art-67",
+      "Artículo 67. Vigilancia de la salud de la población."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title10",
+      "art-149",
+      "Artículo 149. Infracciones muy graves."
     ]
   ],
   "epidemiologicos": [
@@ -5361,6 +5409,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-36",
       "Artículo 36. Efectos del confinamiento por ministerio d"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-16",
+      "Artículo 16. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-18",
+      "Artículo 18. Distritos de Salud."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-25",
+      "Artículo 25. Actividades de salud laboral."
     ]
   ],
   "epizootias": [
@@ -6221,6 +6293,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos relacionados con la documentación"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "epidemiologia": [
@@ -6561,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-30",
+      "Artículo 30. Atención de las urgencias y emergencias."
     ]
   ],
   "epresa": [
@@ -8183,6 +8273,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title8",
+      "art-50",
+      "Artículo 50. Perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de los perros de asistencia."
     ]
   ],
   "epsar": [

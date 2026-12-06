@@ -169,6 +169,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-130",
       "Artículo 130. Atención educativa."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-37",
+      "Artículo 37. Listas de espera."
     ]
   ],
   "doce": [
@@ -15621,6 +15633,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-20",
       "Artículo 20. Habilitación y vinculación de los créditos"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-33",
+      "Artículo 33. Municipios."
+    ],
+    [
+      "BOE-A-2019-5575",
+      "title3",
+      "art-40",
+      "Artículo 40. Financiación."
     ]
   ],
   "doctorado": [
@@ -24451,6 +24475,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-64",
+      "Artículo 64. Convocatoria de la consulta ciudadana."
     ]
   ],
   "domiciliario": [
@@ -25041,6 +25071,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Aplicación presupuestaria y financiación."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones de asistencia sanitaria."
     ]
   ],
   "dotados": [
@@ -27321,6 +27357,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Dotación."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-57",
+      "Artículo 57. Régimen de protección del patrimonio cultu"
     ]
   ],
   "dotada": [
@@ -28657,6 +28699,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-49",
       "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "domestico": [
@@ -30227,6 +30275,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Abogacía General de la Junta de Extre"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title1",
+      "art-3",
+      "Artículo 3. Fundamentos."
     ]
   ],
   "documentales": [
@@ -31997,6 +32051,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Participación y coordinación territorial."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-61",
+      "Artículo 61. Derecho a formular sugerencias y quejas."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-126-quater",
+      "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-104",
+      "Artículo 104. Previsiones de obligado cumplimiento para"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
     ]
   ],
   "documentar": [
@@ -34905,6 +34983,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-22",
+      "Artículo 22. Asistencia sociosanitaria."
     ]
   ],
   "domiciliada": [
@@ -38781,6 +38865,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-37",
       "Artículo 37. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre transmisiones patrimoniales "
     ]
   ],
   "dotar": [
@@ -40393,6 +40483,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-34",
       "Artículo 34. De la conservación, restauración y otras i"
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-9",
+      "Artículo 9. Autocontrol."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title5",
+      "art-31",
+      "Artículo 31. Autocontrol."
     ]
   ],
   "documentada": [
@@ -41187,6 +41301,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-35",
       "Artículo 35. Baja de bienes en la colección."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-64",
+      "Artículo 64. Deberes de los ciudadanos y usuarios."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
     ]
   ],
   "dolosa": [
@@ -41927,6 +42059,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title8",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title10",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title9",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones graves."
     ]
   ],
   "dotandola": [
@@ -42985,6 +43147,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-39",
       "Artículo 39. Recursos de las Cámaras."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title5",
+      "art-25",
+      "Artículo 25. Financiación de las cámaras."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "documenten": [
@@ -46059,6 +46233,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Las personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-120",
+      "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de actuación."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title3",
+      "art-16",
+      "Artículo 16. De los derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-28",
+      "Artículo 28. Expediente."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-35",
+      "Artículo 35. Seguridad."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-37",
+      "Artículo 37. Listas de espera."
     ]
   ],
   "domicilios": [
@@ -47061,6 +47277,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-29",
       "Artículo 29. Proceso y criterios de acceso a las plazas"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-59",
+      "Artículo 59. Objetivo y modalidades."
     ]
   ],
   "dotado": [
@@ -49585,6 +49807,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-23",
       "Artículo 23. Contratación transparente y que fomente la"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "doctorados": [
@@ -50265,6 +50493,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-77",
       "Artículo 77. Responsabilidad de las entidades deportiva"
+    ],
+    [
+      "BOE-A-2019-7278",
+      "title4",
+      "art-21",
+      "Artículo 21. De la titularidad de las escuelas de músic"
     ]
   ],
   "domesticos": [
@@ -52975,6 +53209,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-78",
       "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "dolencias": [
@@ -53345,6 +53585,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-69",
       "Artículo 69. Sistemas de certificación voluntarios gene"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
     ]
   ],
   "documentes": [
@@ -53747,6 +53993,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38",
       "Artículo 38. Tipo de gravamen aplicable a las escritura"
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title7",
+      "art-51",
+      "Artículo 51. Declaración de ruina de los bienes cultura"
     ]
   ],
   "dolosas": [
@@ -56015,6 +56267,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-60",
       "Artículo 60. Deberes relativos al ámbito familiar, educ"
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title1",
+      "art-10",
+      "Artículo 10. Sensibilización."
     ]
   ],
   "donantes": [
@@ -58705,6 +58969,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-55",
       "Artículo 55. Envejecimiento saludable."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
     ]
   ],
   "dotacional": [
@@ -59427,6 +59697,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Programación de puestos escolares."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title10",
+      "art-124",
+      "Artículo 124. Medidas de fomento."
     ]
   ],
   "dorado": [
@@ -60929,6 +61205,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Transparencia y control de las acciones de"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "domain": [
@@ -61699,6 +61981,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-28",
       "Artículo 28. Clasificación de las figuras de promoción "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-24",
+      "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title3",
+      "art-26",
+      "Artículo 26. Titularidad de los bienes protegidos."
     ]
   ],
   "doctorales": [
@@ -62063,6 +62357,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-50",
       "Artículo 50. Autorregulación y corregulación."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección."
     ]
   ],
   "dorso": [
@@ -62457,6 +62757,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "dominacion": [
@@ -63643,6 +63949,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Adiestramiento de animales de compañía."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "dotarlo": [
@@ -65447,6 +65759,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "donar": [
@@ -65825,6 +66143,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-56",
       "Artículo 56. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "documentando": [
@@ -65985,6 +66309,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-42",
       "Artículo 42. Municipios."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de las plataformas tecnológicas."
     ]
   ],
   "dorados": [
@@ -66447,6 +66777,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title6",
+      "art-34",
+      "Artículo 34. Criterios generales de intervención sobre "
     ]
   ],
   "downstream": [
@@ -67483,6 +67819,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-78",
       "Artículo 78. Sistema integral de gestión del conocimien"
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones públicas delegadas."
     ]
   ],
   "doblamiento": [
@@ -67565,6 +67907,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "dose": [
@@ -67639,6 +67987,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Pagos anticipados del precio de la viviend"
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title4",
+      "art-44",
+      "Artículo 44. Pagos anticipados del precio de compravent"
     ]
   ],
   "doblados": [
@@ -67797,6 +68151,28 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-63",
       "Artículo 63. Captación de inversiones productivas."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
+    ]
+  ],
+  "documentacio": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "doloroso": [
+    [
+      "BOE-A-2019-6613",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción de la unidad de vinculación form"
     ]
   ]
 };

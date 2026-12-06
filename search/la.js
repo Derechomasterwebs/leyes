@@ -9493,6 +9493,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-110",
       "Artículo 110. Protección de la salud reproductiva y de "
+    ],
+    [
+      "BOE-A-2019-7283",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de protección de la mujer embaraza"
     ]
   ],
   "laborables": [
@@ -9999,6 +10005,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-25",
       "Artículo 25. Horarios de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-22",
+      "Artículo 22. Duración, horario y calendario."
     ]
   ],
   "laborable": [
@@ -10187,6 +10205,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-15",
       "Artículo 15. Contabilización de las transferencias inte"
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-40",
+      "Artículo 40. Horario de los establecimientos públicos e"
     ]
   ],
   "labores": [
@@ -11763,6 +11787,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno en los lugare"
     ]
   ],
   "lagunas": [
@@ -13697,6 +13727,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina Dental Comunitaria en el Servicio "
     ]
   ],
   "laser": [
@@ -14481,6 +14517,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
     ]
   ],
   "lanzamientos": [
@@ -15173,6 +15215,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-56",
       "Artículo 56. Comunidades de vivienda colaborativa."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title3",
+      "art-19",
+      "Artículo 19. Hacinamiento."
     ]
   ],
   "lamina": [
@@ -15433,6 +15481,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-56",
       "Artículo 56. Obligaciones de impermeabilización de los "
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "lateral": [
@@ -18077,6 +18131,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-91",
       "Artículo 91. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2019-3705",
+      "title5",
+      "art-71",
+      "Artículo 71. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -24447,6 +24513,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-119",
       "Artículo 119. Deducciones."
+    ],
+    [
+      "BOE-A-2019-7281",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de aplicación."
     ]
   ],
   "latiguillos": [
@@ -25897,6 +25969,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-268",
       "Artículo 268. Deber de conservación."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
     ]
   ],
   "lampuguera": [
@@ -26979,6 +27057,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligación de implantación de estructuras "
+    ]
+  ],
+  "laatencion": [
+    [
+      "BOE-A-2019-7841",
+      "title4",
+      "art-62",
+      "Artículo 62. Derechos relacionados con la prestación de"
     ]
   ]
 };

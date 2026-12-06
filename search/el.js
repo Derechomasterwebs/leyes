@@ -7145,6 +7145,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-45",
       "Artículo 45. Liquidación del presupuesto, balance anual"
+    ],
+    [
+      "BOE-A-2019-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan Integral de la Juventud del Principado"
     ]
   ],
   "elaboracion": [
@@ -10887,6 +10893,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title9",
+      "art-126",
+      "Artículo 126. Funciones del Consejo de Administración."
     ]
   ],
   "elaboraran": [
@@ -17569,6 +17581,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2019-7223",
+      "title2",
+      "art-33",
+      "Artículo 33. Municipios."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-9",
+      "Artículo 9. Autocontrol."
+    ],
+    [
+      "BOE-A-2019-6778",
+      "title3",
+      "art-22",
+      "Artículo 22. Ejercicio profesional a través de platafor"
     ]
   ],
   "eliminar": [
@@ -28953,6 +28983,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. El Pleno."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los consejeros."
+    ],
+    [
+      "BOE-A-2019-7788",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Eje."
     ]
   ],
   "electorales": [
@@ -38203,6 +38245,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
     ]
   ],
   "elabora": [
@@ -38757,6 +38805,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-40",
       "Artículo 40. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "elevada": [
@@ -40939,6 +40999,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-68",
+      "Artículo 68. Composición."
     ]
   ],
   "electricidad": [
@@ -43749,6 +43815,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-35",
       "Artículo 35. Derecho de sufragio activo y pasivo."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos y deberes electorales."
     ]
   ],
   "elevaran": [
@@ -45669,6 +45741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Elección y funciones de la Vicepresidencia"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-14",
+      "Artículo 14. Provisión de las vacantes del Pleno, del C"
     ]
   ],
   "elija": [
@@ -51669,6 +51747,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo del Diálogo Social de Cataluña."
+    ],
+    [
+      "BOE-A-2019-7224",
+      "title5",
+      "art-64",
+      "Artículo 64. Actuaciones para incrementar el nivel de c"
+    ],
+    [
+      "BOE-A-2019-5483",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen estatutario."
     ]
   ],
   "elevando": [
@@ -55141,6 +55231,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-43",
       "Artículo 43. Manejo de restos de cultivo."
+    ],
+    [
+      "BOE-A-2019-5581",
+      "title3",
+      "art-37",
+      "Artículo 37. Ámbito objetivo de aplicación."
     ]
   ],
   "elevaciones": [
@@ -55921,6 +56017,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2019-7841",
+      "title3",
+      "art-31",
+      "Artículo 31. Modelo de Red Integrada de Servicios."
+    ],
+    [
+      "BOE-A-2019-5580",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas voluntarias."
     ]
   ],
   "elegibilidad": [
@@ -56843,6 +56957,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Supuestos especiales de responsabilidad so"
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-4",
+      "Artículo 4. Información empresarial."
     ]
   ],
   "elevadas": [
@@ -57445,6 +57565,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Tramitación del Programa Anual de Particip"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-128",
+      "Artículo 128. Planificación normativa."
     ]
   ],
   "eliminarse": [
@@ -57627,6 +57753,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-65",
       "Artículo 65. Eliminación de los documentos."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title3",
+      "art-20",
+      "Artículo 20. Medición y análisis normativo de cargas ad"
     ]
   ],
   "elevandose": [
@@ -57981,6 +58113,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-86",
       "Artículo 86. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title2",
+      "art-20",
+      "Artículo 20. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-58",
+      "Artículo 58. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "electroliticos": [
@@ -60779,6 +60929,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2019-10600",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "elevan": [
@@ -61201,6 +61357,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones de caza, pesca y montes."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "electromagneticas": [
@@ -61499,6 +61661,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-183",
       "Artículo 183. Cuota."
+    ],
+    [
+      "BOE-A-2019-7221",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "elprimer": [
@@ -61703,6 +61877,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-22",
       "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2019-6703",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title2",
+      "art-10",
+      "Artículo 10. Desarrollo y promoción de los productos al"
     ]
   ],
   "electromovilidad": [
@@ -61873,6 +62059,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-44",
+      "Artículo 44. Medidas cautelares."
     ]
   ],
   "eludiendo": [
@@ -62099,6 +62291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-34",
       "Artículo 34. Participación en el ámbito deportivo."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title7",
+      "art-39",
+      "Artículo 39. Deporte adaptado."
     ]
   ],
   "elipsoide": [
@@ -63119,6 +63317,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24. Mapa de usos agroforestales de Galicia."
+    ],
+    [
+      "BOE-A-2019-6774",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title6",
+      "art-39",
+      "Artículo 39. Productos objeto de la venta directa."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5481",
+      "title7",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "elevo": [
@@ -63257,6 +63479,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
     ]
   ],
   "elenco": [
@@ -64609,6 +64837,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "eligio": [
@@ -64783,6 +65017,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Retirada de simbología contraria a la memo"
+    ],
+    [
+      "BOE-A-2019-5480",
+      "title4",
+      "art-48",
+      "Artículo 48. Retirada o eliminación de símbolos."
     ]
   ],
   "eludirlo": [
@@ -66039,6 +66279,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Presentación, tramitación y resolución ini"
+    ],
+    [
+      "BOE-A-2019-6773",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca, clasificación y def"
     ]
   ],
   "eligieron": [
@@ -66325,6 +66571,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-7220",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "electrovalvulas": [
@@ -66379,6 +66631,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-120",
       "Artículo 120. Procedimiento de formulación y aprobación"
+    ],
+    [
+      "BOE-A-2019-4299",
+      "title7",
+      "art-128",
+      "Artículo 128. Planificación normativa."
     ]
   ],
   "eludido": [
@@ -66473,6 +66731,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-54",
       "Artículo 54. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2019-7957",
+      "title11",
+      "art-86",
+      "Artículo 86. Prescripción de las infracciones."
     ]
   ],
   "eligiese": [

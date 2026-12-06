@@ -1221,6 +1221,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title1",
       "art-3",
       "Artículo 3. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title4",
+      "art-25",
+      "Artículo 25. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "sgipyme": [

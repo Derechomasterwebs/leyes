@@ -4969,6 +4969,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2019-4452",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
     ]
   ],
   "blancas": [
@@ -5163,6 +5169,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "blandas": [
@@ -5693,6 +5705,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title5",
+      "art-25",
+      "Artículo 25. Financiación de las cámaras."
     ]
   ],
   "blecida": [
@@ -5905,6 +5923,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title18",
       "art-89",
       "Artículo 89. Vehículos excluidos."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title5",
+      "art-50",
+      "Artículo 50. Código de buen gobierno."
     ]
   ],
   "blindado": [
@@ -6255,6 +6279,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-163",
       "Artículo 163. El agente urbanizador de titularidad pú­b"
+    ],
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ],
   "blindar": [
@@ -6345,6 +6375,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-43",
       "Artículo 43. Símbolo de accesibilidad para la movilidad"
+    ]
+  ],
+  "blicas": [
+    [
+      "BOE-A-2019-8792",
+      "title1",
+      "art-10",
+      "Artículo 10. De los instrumentos de planificación singu"
     ]
   ]
 };

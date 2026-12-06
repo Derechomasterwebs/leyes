@@ -3769,6 +3769,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title29",
       "art-29",
       "Artículo 29.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title3",
+      "art-23",
+      "Artículo 23. Licencias deportivas."
     ]
   ],
   "isciii": [

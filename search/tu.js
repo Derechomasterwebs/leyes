@@ -6621,6 +6621,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a la asistencia personalizada, con"
+    ],
+    [
+      "BOE-A-2019-7787",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "tutorizado": [
@@ -8037,6 +8043,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-96",
       "Artículo 96. Guarda."
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-20",
+      "Artículo 20. Tipos de actuaciones."
     ]
   ],
   "tutor": [
@@ -17301,6 +17313,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-26",
       "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title2",
+      "art-9",
+      "Artículo 9. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-61",
+      "Artículo 61. Apoyo en el proceso de toma de decisiones."
     ]
   ],
   "turistico": [
@@ -20869,6 +20893,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-125",
       "Artículo 125. Captación y apoyo a familias acogedoras."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title10",
+      "art-61",
+      "Artículo 61. Apoyo en el proceso de toma de decisiones."
     ]
   ],
   "tuteladas": [
@@ -21303,6 +21333,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-115",
       "Artículo 115. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title6",
+      "art-30",
+      "Artículo 30. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-7785",
+      "title6",
+      "art-36",
+      "Artículo 36. Viviendas para la promoción de la autonomí"
+    ],
+    [
+      "BOE-A-2019-5824",
+      "title4",
+      "art-20",
+      "Artículo 20. Tipos de actuaciones."
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 10/2013, de 27 de n"
     ]
   ],
   "tutelando": [
@@ -21353,6 +21407,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-7279",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones públicas delegadas."
     ]
   ],
   "turistica": [
@@ -23445,6 +23505,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-24",
       "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2019-6613",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho de acceso en los tra"
     ]
   ],
   "turba": [
@@ -24229,6 +24295,96 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-37",
       "Artículo 37. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title2",
+      "art-9",
+      "Artículo 9. Extinción."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-13",
+      "Artículo 13. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-15",
+      "Artículo 15. Presidencia."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title3",
+      "art-16",
+      "Artículo 16. La Secretaría General."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-22",
+      "Artículo 22. Censo electoral."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-23",
+      "Artículo 23. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title4",
+      "art-24",
+      "Artículo 24. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title6",
+      "art-27",
+      "Artículo 27. Relaciones institucionales, intercamerales"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-28",
+      "Artículo 28. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title7",
+      "art-31",
+      "Artículo 31. El Pleno."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-34",
+      "Artículo 34. Tutela."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-35",
+      "Artículo 35. Autorizaciones."
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-36",
+      "Artículo 36. Suspensión, plan de viabilidad y disolució"
+    ],
+    [
+      "BOE-A-2019-8706",
+      "title8",
+      "art-37",
+      "Artículo 37. Presupuestos, cuentas anuales y transparen"
     ]
   ],
   "tutelantes": [
@@ -25575,6 +25731,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-6612",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "turbinacion": [
@@ -26885,6 +27047,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2019-3915",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas."
     ]
   ],
   "tundido": [
@@ -27369,6 +27537,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2019-4455",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "tupinambo": [
@@ -28717,6 +28891,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2019-6779",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones."
     ]
   ],
   "tumores": [
@@ -28897,6 +29077,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-3997",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "tuerca": [
