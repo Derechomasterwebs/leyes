@@ -478,5 +478,13 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "art-5",
       "Artículo 5."
     ]
+  ],
+  "pm25": [
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
+    ]
   ]
 };

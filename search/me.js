@@ -8161,6 +8161,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-7",
+      "Artículo 7. Buques."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "medidas": [
@@ -41917,6 +41929,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "mensajes": [
@@ -44031,6 +44049,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Formación y capacitación del profesorado."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
     ]
   ],
   "memorias": [
@@ -45805,6 +45829,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienes inventariados."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del Patrimonio Documental de Extr"
     ]
   ],
   "mediacion": [
@@ -58071,6 +58119,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "medicion": [
@@ -63377,6 +63431,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. Funciones de asistencia y cooperación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-34",
+      "Artículo 34. Planificación insular."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-80",
+      "Artículo 80. Definición."
     ]
   ],
   "medicina": [
@@ -65153,6 +65219,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
     ]
   ],
   "meteorologica": [
@@ -67249,6 +67321,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuota tributaria y tipo de gravamen."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "metodologias": [
@@ -77093,6 +77171,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
     ]
   ],
   "mediando": [
@@ -77731,6 +77815,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-69",
+      "Artículo 69. Responsabilidad administrativa."
     ]
   ],
   "mencionar": [
@@ -86265,6 +86361,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
     ]
   ],
   "medicinales": [
@@ -86825,6 +86927,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-18",
+      "Artículo 18. Hospitales y clínicas veterinarias."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-57",
+      "Artículo 57. Concepto."
     ]
   ],
   "metodologica": [
@@ -87813,6 +87933,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-44",
       "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles guagua-taxi y de vehículos de alt"
     ]
   ],
   "menguadas": [
@@ -88625,6 +88751,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Utilización de las nuevas tecnologías de la"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-47",
+      "Artículo 47. Del doble precio."
     ]
   ],
   "mencione": [
@@ -93455,6 +93593,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos generales para el ingreso."
     ]
   ],
   "merman": [
@@ -98717,6 +98867,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-48",
       "Artículo 48. Personal directivo."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-111",
+      "Artículo 111. Competencia."
     ]
   ],
   "metas": [
@@ -99639,6 +99795,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "medallistas": [
@@ -99799,6 +99961,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mezclado": [
@@ -100673,6 +100841,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-10",
       "Artículo 10. Fines."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-162",
+      "Artículo 162. Fines y objetivos de la Agencia."
     ]
   ],
   "medien": [
@@ -101647,6 +101821,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-153",
       "Artículo 153. Funciones de la inspección educativa."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-53",
+      "Artículo 53. Las lenguas extranjeras."
     ]
   ],
   "medicas": [
@@ -104051,6 +104231,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-7",
+      "Artículo 7. Receta veterinaria para animales de producc"
     ]
   ],
   "mediata": [
@@ -106995,6 +107181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-106",
       "Artículo 106. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-88",
+      "Artículo 88. Acuerdo de fusión."
     ]
   ],
   "meros": [
@@ -107517,6 +107709,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-45",
       "Artículo 45. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "mejorado": [
@@ -108301,6 +108499,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-39",
+      "Artículo 39. Licencias de edificación."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "metodologico": [
@@ -109701,6 +109911,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title7",
+      "art-48",
+      "Artículo 48. Constitución, funciones y composición del "
     ]
   ],
   "mencionando": [
@@ -112391,6 +112607,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "metabolicas": [
@@ -116203,6 +116425,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title13",
       "art-107",
       "Artículo 107. Potestad sancionadora de los entes locale"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-47",
+      "Artículo 47. Control de ruidos."
     ]
   ],
   "mejoramiento": [
@@ -116547,6 +116775,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-95",
       "Artículo 95. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-121",
+      "Artículo 121. Concepto y caracteres."
     ]
   ],
   "mezcladas": [
@@ -119259,6 +119499,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-21",
       "Artículo 21. Designación de la persona mediadora."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Centro de Mediación Familiar"
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title4",
+      "art-25",
+      "Artículo 25. Registro de Mediadores Familiares."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencia."
     ]
   ],
   "mecanicamente": [
@@ -120017,6 +120281,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-44",
       "Artículo 44. Moción de censura."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-123",
+      "Artículo 123. Gratuidad de los servicios complementario"
     ]
   ],
   "meriendas": [
@@ -120337,6 +120607,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "metabolica": [
@@ -121793,6 +122069,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-43",
+      "Artículo 43. Fomento de la competitividad, la calidad y"
     ]
   ],
   "mediatico": [
@@ -121813,6 +122095,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-26",
       "Artículo 26. Fomento de los festivales andaluces."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "meteorizacion": [
@@ -122059,6 +122347,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "merecedora": [
@@ -122197,6 +122491,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mejillon": [
@@ -122545,6 +122845,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-56",
       "Artículo 56. Convenio de inclusión sociolaboral con com"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema educativo andaluz."
     ]
   ],
   "mentalidad": [
@@ -124769,6 +125075,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-135",
       "Artículo 135. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-22",
+      "Artículo 22. Cooperación y colaboración entre empresas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-137",
+      "Artículo 137. Fomento del cooperativismo."
     ]
   ],
   "medevac": [
@@ -126335,6 +126653,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-42",
       "Artículo 42. Derechos específicos."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-13",
+      "Artículo 13. La persona titular de la consellería compe"
     ]
   ],
   "metrologicos": [
@@ -129141,6 +129465,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-18",
       "Artículo 18. Información y difusión."
+    ]
+  ],
+  "medicado": [
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de información."
     ]
   ]
 };

@@ -1735,6 +1735,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title13",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title2",
+      "art-7",
+      "Artículo 7. Incompatibilidades."
     ]
   ],
   "ods": [

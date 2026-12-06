@@ -6093,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
     ]
   ],
   "laboratorios": [
@@ -11431,6 +11437,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-93",
       "Artículo 93. Carácter y proyecto educativo de los centr"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema educativo andaluz."
     ]
   ],
   "lagos": [
@@ -18197,6 +18209,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-12",
+      "Artículo 12. El trabajo para la casa y conceptos asimi­"
     ]
   ],
   "lapso": [
@@ -18905,6 +18929,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-176",
       "Artículo 176. Ejecución forzosa. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title6",
+      "art-33",
+      "Artículo 33. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title5",
+      "art-40",
+      "Artículo 40. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-61",
+      "Artículo 61. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -21443,6 +21485,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-29",
       "Artículo 29. Contrato programa."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title6",
+      "art-24",
+      "Artículo 24. Obligación de financiación de películas y "
     ]
   ],
   "lacustres": [
@@ -22795,6 +22843,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "lanzados": [
@@ -24133,6 +24187,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
     ]
   ],
   "lavabos": [
@@ -24779,6 +24839,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "lasesa": [
@@ -27139,6 +27205,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
     ]
   ],
   "laxantes": [

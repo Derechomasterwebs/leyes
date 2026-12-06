@@ -5743,6 +5743,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-23",
+      "Artículo 23. Consentimiento para la realización de anál"
     ]
   ],
   "utiles": [
@@ -8721,6 +8727,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de especialidad tradicional gar"
     ]
   ],
   "utilizan": [
@@ -16235,6 +16247,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los transportes."
     ]
   ],
   "utensilios": [
@@ -17579,6 +17597,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-59",
       "Artículo 59. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "utiliza": [
@@ -18869,6 +18893,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-50",
       "Artículo 50. Requisitos generales para el ingreso."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias básicas de las enseñanzas obl"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos generales para el ingreso."
     ]
   ],
   "utilidades": [
@@ -19195,6 +19231,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas para la accesibilidad de personas "
     ]
   ],
   "utilizable": [

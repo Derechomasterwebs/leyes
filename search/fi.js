@@ -53315,6 +53315,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-26",
       "Artículo 26. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-46",
+      "Artículo 46. Acta de la Asamblea."
     ]
   ],
   "fijo": [
@@ -62773,6 +62779,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-64",
       "Artículo 64. Concepto."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-9",
+      "Artículo 9. Duración del mandato de los miembros del Co"
     ]
   ],
   "fijando": [
@@ -66725,6 +66737,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Concepto de entidad que gestiona un patrim"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-42",
+      "Artículo 42. Registros de los productos."
     ]
   ],
   "financieramente": [
@@ -67929,6 +67947,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-30",
       "Artículo 30. Régimen del ejercicio del derecho petición"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-135",
+      "Artículo 135. Concepto y caracteres."
     ]
   ],
   "fiscalizacion": [
@@ -70259,6 +70283,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-59",
       "Artículo 59. Autopromotor."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "firmara": [
@@ -71035,6 +71065,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-48",
       "Artículo 48. Desafectación."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title2",
+      "art-12",
+      "Artículo 12. Reunión inicial informativa."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title2",
+      "art-15",
+      "Artículo 15. Acta final de la mediación familiar."
     ]
   ],
   "fiscalizador": [
@@ -82771,6 +82813,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-29",
+      "Artículo 29. Exhibición de precios."
     ]
   ],
   "fidelizacion": [
@@ -85257,6 +85305,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Utilización de las nuevas tecnologías de la"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "financien": [
@@ -86437,6 +86491,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-47",
       "Artículo 47. Lugar de celebración."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-41",
+      "Artículo 41. Forma de convocatoria de la Asamblea Gener"
     ]
   ],
   "filial": [
@@ -97477,6 +97537,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Estatuto personal."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
     ]
   ],
   "ficticios": [
@@ -97941,6 +98007,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Del régimen de control de las subvenciones"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-99",
+      "Artículo 99. Liquidación."
     ]
   ],
   "fiscalizara": [
@@ -100333,6 +100405,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Normativa específica para cada nivel."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
     ]
   ],
   "fideicomiso": [
@@ -101401,6 +101479,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación de la Universitat Internaciona"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title7",
+      "art-29",
+      "Artículo 29. Presupuesto."
     ]
   ],
   "finalizando": [
@@ -102955,6 +103039,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-121",
       "Artículo 121. Orden de prelación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "fiscalizando": [
@@ -109633,6 +109723,72 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-101",
       "Artículo 101. Convenios de gestión forestal suscritos p"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title2",
+      "art-6",
+      "Artículo 6. Asesoramiento y divulgación en materia de s"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-20",
+      "Artículo 20. Principios a considerar en la defensa fito"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales de comercialización "
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-27",
+      "Artículo 27. Medios biológicos de defensa fitosanitaria"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-28",
+      "Artículo 28. Otros medios de defensa fitosanitaria."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-29",
+      "Artículo 29. Racionalización del uso de los medios de d"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitaciones en lo relativo a los medios d"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "fiae": [
@@ -110699,6 +110855,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-66",
       "Artículo 66. Competencia."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-12",
+      "Artículo 12. Detección de plagas."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas fitosanitarias."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejecución de las medidas fitosanitarias."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales de comercialización "
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-28",
+      "Artículo 28. Otros medios de defensa fitosanitaria."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "ficticia": [
@@ -111145,6 +111349,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-53",
       "Artículo 53. Remuneración."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-58",
+      "Artículo 58. Remuneración."
     ]
   ],
   "firmandola": [
@@ -112633,6 +112843,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-146",
       "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-139",
+      "Artículo 139. Infracciones."
     ]
   ],
   "financiandose": [
@@ -113283,6 +113499,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos de los profesionales de los servic"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fideicomisaria": [
@@ -115703,6 +115925,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligaciones relativas a la producción y c"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-22",
+      "Artículo 22. Producción y comercialización de productos"
     ]
   ],
   "filiaciones": [
@@ -117973,6 +118201,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos para la circulación del material"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "fisicojuridicos": [
@@ -119277,6 +119511,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-52",
       "Artículo 52. Proyección nacional e internacional del Si"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyección internacional del Sistema Andal"
     ]
   ],
   "filologicos": [

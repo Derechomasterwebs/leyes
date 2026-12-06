@@ -32293,6 +32293,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho de rectificación y acción de cesac"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-45",
+      "Artículo 45. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-134",
+      "Artículo 134. Concepto y caracteres."
     ]
   ],
   "ejecutoriedad": [
@@ -39325,6 +39349,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Suspensión y ejecución de intervenciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-44",
+      "Artículo 44. Ejecución subsidiaria."
     ]
   ],
   "ejecute": [
@@ -42259,6 +42289,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-47",
+      "Artículo 47. Impugnación de los acuerdos de la Asamblea"
     ]
   ],
   "ejerciten": [
@@ -43095,6 +43131,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-27",
       "Artículo 27. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones genéricas."
     ]
   ],
   "ejercerlo": [
@@ -44313,6 +44355,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-51",
       "Artículo 51. Licencia de aprovechamiento."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "ejemplaridad": [
@@ -44687,6 +44735,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-5",
       "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-56",
+      "Artículo 56. Sanciones accesorias."
     ]
   ],
   "ejercientes": [
@@ -46391,6 +46445,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-100",
       "Artículo 100. Adjudicación en pago."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-44",
+      "Artículo 44. Derecho de voto."
     ]
   ],
   "ejercitasen": [
@@ -51605,6 +51665,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "articulo-ochenta-y-nueve",
       "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de tanteo y retracto."
     ]
   ],
   "ejercitantes": [
@@ -53019,6 +53085,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-553-33",
       "Artículo 553-32. Suspensión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad."
     ]
   ],
   "ejercitable": [
@@ -53497,6 +53569,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-18",
       "Artículo 18. Reconocimientos públicos."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ejecutaren": [

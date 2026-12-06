@@ -16079,6 +16079,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-116",
       "Artículo 116. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-33",
+      "Artículo 33. Expulsión de los socios."
     ]
   ],
   "afiliado": [
@@ -18859,6 +18865,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-66",
       "Artículo 66. Competencia."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title2",
+      "art-16",
+      "Artículo 16. Audiencia a terceros."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la protección e información y obl"
     ]
   ],
   "afronta": [
@@ -21383,6 +21401,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-31",
       "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Mujeres jóvenes."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "afloren": [
@@ -24127,6 +24163,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-44",
       "Artículo 44. Régimen comercial y de horarios."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-24",
+      "Artículo 24. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas de gran afluencia turística."
     ]
   ],
   "afirmada": [
@@ -31933,6 +31999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
     ]
   ],
   "afianzando": [
@@ -33621,6 +33693,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-49",
       "Artículo 49. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-44",
+      "Artículo 44. Mujeres mayores."
     ]
   ],
   "afrontando": [
@@ -35667,6 +35745,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de los planes."
     ]
   ],
   "afirmandolo": [
@@ -35729,6 +35813,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-42",
       "Artículo 42. Contenido."
+    ]
+  ],
+  "aforadores": [
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-27",
+      "Artículo 27. Prohibiciones por razón del sitio o lugar."
     ]
   ]
 };

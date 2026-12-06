@@ -21389,6 +21389,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-35",
       "Artículo 35. Estudio y conservación del medio y de las "
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-42",
+      "Artículo 42. Repoblación piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "puro": [
@@ -32935,6 +32953,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes del alumnado."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
     ]
   ],
   "publicandose": [
@@ -42357,6 +42393,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-41",
       "Artículo 41. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-59",
+      "Artículo 59. Coordinación del transporte insular integr"
     ]
   ],
   "puentes": [
@@ -42947,6 +42989,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-27",
+      "Artículo 27. Prohibiciones por razón del sitio o lugar."
     ]
   ],
   "publicitarios": [
@@ -44649,6 +44697,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "puros": [
@@ -50033,6 +50087,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-162",
       "Artículo 162. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-115",
+      "Artículo 115. Transmisión de derechos."
     ]
   ],
   "publicitados": [
@@ -51079,6 +51139,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-61",
       "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
     ]
   ],
   "puntales": [
@@ -51347,6 +51413,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-24",
       "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-141",
+      "Artículo 141. Descalificación de la sociedad cooperativ"
     ]
   ],
   "purificado": [
@@ -52105,6 +52177,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía del suministro."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-9",
+      "Artículo 9. Potencia de transformación."
     ]
   ],
   "publiciten": [
@@ -53647,6 +53731,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de información."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "puntuaciones": [
@@ -54265,6 +54361,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-25",
       "Artículo 25. Deberes de los padres y madres o tutores y"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-29",
+      "Artículo 29. Participación de las familias en el proces"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación de las asociaciones."
     ]
   ],
   "puntuaran": [
@@ -56631,6 +56739,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-32",
       "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de productos fitosanitarios."
     ]
   ],
   "pulgas": [
@@ -58127,6 +58241,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-34",
       "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "putos": [
@@ -58787,6 +58907,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "publicables": [
@@ -59843,6 +59969,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-100",
       "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
     ]
   ],
   "puntuando": [

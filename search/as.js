@@ -7107,6 +7107,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Garantía de la información asistencial."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-31",
+      "Artículo 31. Funcionarios en prácticas."
     ]
   ],
   "asistencia": [
@@ -30153,6 +30159,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Dotación, mantenimiento y uso del equipamie"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-73",
+      "Artículo 73. Puestos de trabajo."
     ]
   ],
   "aspecto": [
@@ -41965,6 +41977,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-160",
       "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-80",
+      "Artículo 80. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-105",
+      "Artículo 105. Socios trabajadores en situación de prueb"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-131",
+      "Artículo 131. Sociedades cooperativas de trabajo asocia"
     ]
   ],
   "asumiendo": [
@@ -57939,6 +57981,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title3",
+      "art-20",
+      "Artículo 20. Abstención y recusación del mediador famil"
     ]
   ],
   "asistenciales": [
@@ -65693,6 +65741,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-140",
       "Artículo 140. El orientador en Educación infantil y Edu"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan Estratégico para la Igualdad de Mujere"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-138",
+      "Artículo 138. Equipos de ciclo y de orientación."
     ]
   ],
   "asesoria": [
@@ -66969,6 +67029,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-57",
       "Artículo 57. Evaluación, calidad y excelencia."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-45",
+      "Artículo 45. Permuta."
     ]
   ],
   "asignen": [
@@ -85449,6 +85515,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-9",
+      "Artículo 9. Preferencia en el acceso a redes de transpo"
     ]
   ],
   "asimiladas": [
@@ -94189,6 +94267,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-48",
       "Artículo 48. Asistencia de la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title4",
+      "art-12",
+      "Artículo 12. Recursos económicos del Instituto."
     ]
   ],
   "ascienda": [
@@ -94793,6 +94877,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-171",
+      "Artículo 171. Edificios destinados a centros docentes p"
     ]
   ],
   "asciendan": [
@@ -97175,6 +97265,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto legal de sociedad cooperativa y pr"
     ]
   ],
   "asumiendolas": [
@@ -101411,6 +101513,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Consejo Asesor de Cooperación al Desarroll"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-36",
+      "Artículo 36. Deberes generales de los operadores agroal"
     ]
   ],
   "aseis": [
@@ -102775,6 +102889,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-160",
       "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-82",
+      "Artículo 82. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-102",
+      "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-132",
+      "Artículo 132. Concepto y caracteres."
     ]
   ],
   "aseguraba": [
@@ -104063,6 +104201,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos del local."
     ]
   ],
   "asesoras": [
@@ -104653,6 +104797,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-34",
       "Artículo 34. Causas de abstención."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title4",
+      "art-61",
+      "Artículo 61. Observatorio Andaluz de la Igualdad de Gén"
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-8",
+      "Artículo 8. Las comisiones y los grupos de trabajo."
     ]
   ],
   "asumirse": [
@@ -105555,6 +105711,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-38",
       "Artículo 38. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title3",
+      "art-143",
+      "Artículo 143. Uniones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title3",
+      "art-144",
+      "Artículo 144. Federaciones de sociedades cooperativas."
     ]
   ],
   "asociase": [
@@ -105667,6 +105835,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "asincronamente": [
@@ -107199,6 +107373,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-13",
       "Artículo 13. Cuota líquida. Bonificaciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos."
     ]
   ],
   "asesoren": [
@@ -107449,6 +107629,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
     ]
   ],
   "asociandolos": [
@@ -109823,6 +110009,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-49",
       "Artículo 49. Régimen especial."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asimetria": [
@@ -110161,6 +110353,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los operadores agroalimenta"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-27",
+      "Artículo 27. Producción integrada."
     ]
   ],
   "asas": [
@@ -110809,6 +111007,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
     ]
   ],
   "aspiradoras": [
@@ -112137,6 +112353,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Cooperación y auxilio interadministrativo."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de la Junta de Gobierno."
     ]
   ],
   "aspiracion": [
@@ -112387,6 +112609,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-195",
       "Artículo 195. Funciones del secretario."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "asocie": [
@@ -112473,6 +112701,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-147",
       "Artículo 147. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-126",
+      "Artículo 126. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title3",
+      "art-144",
+      "Artículo 144. Federaciones de sociedades cooperativas."
     ]
   ],
   "asilvestrado": [
@@ -112911,6 +113151,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Agrupación de montes."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title3",
+      "art-145",
+      "Artículo 145. Normas comunes a las Uniones y Federacion"
     ]
   ],
   "asesoraran": [
@@ -113021,6 +113267,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-113",
       "Artículo 113. Incorporación a la docencia en centros pú"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-97",
+      "Artículo 97. Servicios de inspección de los transportes"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title3",
+      "art-14",
+      "Artículo 14. Servicios sociales comunitarios."
     ]
   ],
   "asignandose": [
@@ -114075,6 +114333,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-57",
       "Artículo 57. Planes sectoriales de orientación comercia"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-57",
+      "Artículo 57. Concepto."
     ]
   ],
   "asturianos": [
@@ -114437,6 +114707,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-59",
       "Artículo 59. Actividades feriales."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title5",
+      "art-34",
+      "Artículo 34. Promoción interna, movilidad y turno libre"
     ]
   ],
   "asturianas": [
@@ -115775,6 +116051,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Planes de evaluación de la función docente."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title5",
+      "art-36",
+      "Artículo 36. La Escuela de Seguridad Pública del Princi"
     ]
   ],
   "asumiere": [
@@ -117125,6 +117407,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-49-quater",
       "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto legal de sociedad cooperativa y pr"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-112",
+      "Artículo 112. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-121",
+      "Artículo 121. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-122",
+      "Artículo 122. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-123",
+      "Artículo 123. Concepto y caracteres."
     ]
   ],
   "asesorias": [
@@ -117307,6 +117637,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-15",
       "Artículo 15. Instrucciones y autorizaciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación del profesorado."
     ]
   ],
   "asegurarle": [
@@ -118027,6 +118363,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación de violencia d"
     ]
   ],
   "ascension": [
@@ -120147,6 +120501,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-35",
       "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de servicio público."
     ]
   ],
   "asistirse": [
@@ -120769,6 +121129,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Priorización de la prevención y protección "
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asimilarle": [
@@ -122123,6 +122489,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Participación de la juventud e infancia."
+    ]
+  ],
+  "asimi": [
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-12",
+      "Artículo 12. El trabajo para la casa y conceptos asimi­"
     ]
   ]
 };

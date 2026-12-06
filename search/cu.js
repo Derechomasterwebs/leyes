@@ -29851,6 +29851,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto de bebidas espirituosas con indic"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-46",
+      "Artículo 46. La actuación inspectora."
     ]
   ],
   "cubierto": [
@@ -46675,6 +46687,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-91",
       "Artículo 91. Gratuidad o reducción del precio público d"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-67",
+      "Artículo 67. Estancias para el perfeccionamiento de idi"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-123",
+      "Artículo 123. Gratuidad de los servicios complementario"
     ]
   ],
   "cuentan": [
@@ -48733,6 +48757,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-51",
       "Artículo 51. Contenido y organización de la oferta."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del director o directora."
     ]
   ],
   "curricular": [
@@ -53015,6 +53045,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-11",
       "Artículo 11. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-30",
+      "Artículo 30. Excepciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-25",
+      "Artículo 25. Orden Anual de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
     ]
   ],
   "culminara": [
@@ -53691,6 +53739,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Sistema Educativo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-6",
+      "Artículo 6. Igualdad de derechos y deberes."
     ]
   ],
   "cumplimentaran": [
@@ -56977,6 +57031,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-82",
       "Artículo 82. Régimen jurídico de los negocios patrimoni"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-27",
+      "Artículo 27. Deberes referidos a los documentos de cont"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-89",
+      "Artículo 89. Documentos de control."
     ]
   ],
   "cuantificables": [
@@ -59017,6 +59083,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-20",
       "Artículo 20. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-50",
+      "Artículo 50. Elección."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-133",
+      "Artículo 133. Concepto y caracteres."
     ]
   ],
   "cumpliran": [
@@ -60413,6 +60491,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-101",
       "Artículo 101. Comparecencias."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title4",
+      "art-64",
+      "Artículo 64. Publicidad destinada a las personas facult"
     ]
   ],
   "cuidado": [
@@ -67533,6 +67617,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-10",
+      "Artículo 10. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-70",
+      "Artículo 70. Transmisión de las aportaciones."
     ]
   ],
   "culpa": [
@@ -82915,6 +83011,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Tramitación de los Proyectos de Ordenación"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-59",
+      "Artículo 59. Jornada y horario."
     ]
   ],
   "custodien": [
@@ -83379,6 +83481,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las Administraciones Públi"
     ]
   ],
   "cuartas": [
@@ -84619,6 +84727,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-22",
+      "Artículo 22. Capacidad para otorgar carta de nupcias o "
     ]
   ],
   "curatela": [
@@ -85497,6 +85611,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones de violencia ejercida contra la"
     ]
   ],
   "cuantificaran": [
@@ -88853,6 +88973,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
     ]
   ],
   "curva": [
@@ -90571,6 +90697,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-58",
       "Artículo 58. Análisis de la demanda y grado de satisfac"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto de vino de calidad producido en r"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-36",
+      "Artículo 36. Deberes generales de los operadores agroal"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-40",
+      "Artículo 40. Aseguramiento de la trazabilidad de los pr"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-42",
+      "Artículo 42. Registros de los productos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "cumplimente": [
@@ -97075,6 +97237,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16-ter",
       "Artículo 16 ter. Recusación."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones administrativas."
     ]
   ],
   "cuantificar": [
@@ -97617,6 +97785,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-28",
       "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-28",
+      "Artículo 28. Obligaciones y responsabilidades de los so"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja voluntaria."
     ]
   ],
   "cuadernos": [
@@ -103451,6 +103637,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-33",
+      "Artículo 33. Acceso a la categoría de subinspector."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-51",
+      "Artículo 51. Duración, cese y vacantes."
     ]
   ],
   "cubre": [
@@ -104319,6 +104517,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-103",
       "Artículo 103. Adquisición de títulos representativos de"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-30",
+      "Artículo 30. Los Archivos Centrales."
     ]
   ],
   "curacion": [
@@ -104917,6 +105121,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Explotaciones de acuicultura."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "cuartel": [
@@ -107165,6 +107375,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-55",
+      "Artículo 55. Clases de infracciones."
     ]
   ],
   "culturas": [
@@ -107683,6 +107899,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-38",
       "Artículo 38. Turismo joven."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la programación general de la "
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "cuidando": [
@@ -108227,6 +108461,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "cubicos": [
@@ -110869,6 +111109,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-57",
       "Artículo 57. Obligaciones de los titulares de estableci"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "cunetas": [
@@ -111999,6 +112245,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. El plan director."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-20",
+      "Artículo 20. Igualdad de oportunidades en la Educación "
     ]
   ],
   "cuadriciclos": [
@@ -112429,6 +112681,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. De las infracciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "cuantitativamente": [
@@ -112533,6 +112791,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derechos, deberes e incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-quinquies",
+      "Artículo 79 quinquies. Proporcionalidad de las autoriza"
     ]
   ],
   "cumplimentarlo": [
@@ -115681,6 +115945,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-76",
       "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title6",
+      "art-30",
+      "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title5",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "cualitativamente": [
@@ -116203,6 +116479,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. Pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-26",
+      "Artículo 26. Protocolo de actuación."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-18",
+      "Artículo 18. Comunicaciones al Parlamento."
     ]
   ],
   "cultivada": [
@@ -117669,6 +117957,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-16",
       "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
     ]
   ],
   "custodian": [
@@ -118487,6 +118781,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-90",
       "Artículo 90. Residencias escolares y escuelas-hogar."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-120",
+      "Artículo 120. Residencias escolares."
     ]
   ],
   "cursa": [
@@ -118591,6 +118891,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-22",
       "Artículo 22. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-76",
+      "Artículo 76. Estancias para el perfeccionamiento de idi"
     ]
   ],
   "cumulativamente": [
@@ -119321,6 +119627,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-45",
+      "Artículo 45. Cumplimientos específicos."
     ]
   ],
   "cuadrilateros": [
@@ -120661,6 +120973,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-50",
       "Artículo 50. Cuidadoras y cuidadores de personas depend"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuidadoras y cuidadores de personas depend"
     ]
   ],
   "cundo": [
@@ -121661,6 +121985,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-15",
+      "Artículo 15. Farmacéutico responsable de establecimient"
     ]
   ],
   "cumpliesen": [
@@ -121841,6 +122171,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones genéricas."
     ]
   ],
   "culposos": [
@@ -123093,6 +123429,60 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-48",
       "Artículo 48. Intervención sobre las personas."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro de productores y comerciantes de v"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones a la circulación de vegetales."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-10",
+      "Artículo 10. Zonas libres de plagas."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-12",
+      "Artículo 12. Detección de plagas."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-13",
+      "Artículo 13. Declaración oficial de la existencia de un"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-19",
+      "Artículo 19. Indemnizaciones en la lucha obligatoria."
     ]
   ],
   "cultivando": [
@@ -124133,6 +124523,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-64",
       "Artículo 64. Extinción de la concesión."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones de los Consejos Escolares de Loc"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-39",
+      "Artículo 39. Funciones."
     ]
   ],
   "cuartil": [
@@ -125933,6 +126335,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-68",
       "Artículo 68. Formación."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-43",
+      "Artículo 43. Igualdad en las políticas sociales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuidadoras y cuidadores de personas depend"
     ]
   ],
   "cuasi": [
@@ -131915,6 +132341,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones leves."
     ]
   ],
   "cugat": [
@@ -132209,6 +132641,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Deberes de los titulares de derechos reales"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los titulares."
     ]
   ],
   "cuorums": [
@@ -132825,6 +133263,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
     ]
   ],
   "cultual": [
@@ -133173,6 +133617,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "culminadas": [

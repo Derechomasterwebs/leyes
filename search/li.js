@@ -5935,6 +5935,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "libremente": [
@@ -21927,6 +21933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación de los servicios."
     ]
   ],
   "liderazgo": [
@@ -33235,6 +33247,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-119",
       "Artículo 119. Extinción."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-99",
+      "Artículo 99. Liquidación."
     ]
   ],
   "liquidables": [
@@ -34199,6 +34217,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-133",
+      "Artículo 133. Concepto y caracteres."
     ]
   ],
   "limitativo": [
@@ -36575,6 +36599,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-80",
       "Artículo 80. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-8",
+      "Artículo 8. Bases del concurso público."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto legal de sociedad cooperativa y pr"
     ]
   ],
   "liquidar": [
@@ -53065,6 +53101,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-11",
+      "Artículo 11. Código de Conducta Comercial."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación de los servicios."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title1",
+      "art-3",
+      "Artículo 3. Fin y funciones."
     ]
   ],
   "licitadores": [
@@ -54871,6 +54925,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-166",
       "Artículo 166. Consejo Regional de Economía Social de Ca"
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-7",
+      "Artículo 7. Confidencialidad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-110",
+      "Artículo 110. Cuestiones contenciosas."
     ]
   ],
   "licitadoras": [
@@ -55299,6 +55365,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Impulso de la incorporación de los medios "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación de los servicios."
     ]
   ],
   "licite": [
@@ -57119,6 +57191,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-52",
       "Artículo 52. Reserva de contratos a centros especiales "
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación y asignación de frecuencias d"
     ]
   ],
   "liberada": [
@@ -64981,6 +65059,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-37",
       "Artículo 37. Derecho sobre los tejidos o muestras bioló"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-28",
+      "Artículo 28. Obligaciones y responsabilidades de los so"
     ]
   ],
   "liquidadoras": [
@@ -67191,6 +67275,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las Directrices de Ordenac"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-30",
+      "Artículo 30. Excepciones."
     ]
   ],
   "liquidatorios": [
@@ -67669,6 +67759,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Subvenciones."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-68",
+      "Artículo 68. Remuneración de las aportaciones."
     ]
   ],
   "litigar": [
@@ -69699,6 +69801,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-28",
+      "Artículo 28. Obligaciones y responsabilidades de los so"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "librara": [
@@ -86953,6 +87067,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-152",
       "Artículo 152. Infracciones y sanciones en materia de li"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico administrativo de la activ"
     ]
   ],
   "liberaliza": [
@@ -88383,6 +88503,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Principios generales."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de valoración."
     ]
   ],
   "licenciada": [
@@ -89539,6 +89665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Temporalidad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación de los servicios."
     ]
   ],
   "limitarlos": [
@@ -89741,6 +89873,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Procesos electorales y de referéndum."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-8",
+      "Artículo 8. Bases del concurso público."
     ]
   ],
   "liderados": [
@@ -91301,6 +91439,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-116",
       "Artículo 116. Documentación soporte."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-81",
+      "Artículo 81. Daños y gastos producidos."
     ]
   ],
   "libretas": [
@@ -93011,6 +93155,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos legales."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ],
   "liberal": [
@@ -94617,6 +94767,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-57",
       "Artículo 57. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-99",
+      "Artículo 99. Obligaciones para con los servicios de ins"
     ]
   ],
   "limpiara": [
@@ -96533,6 +96689,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Financiación del Plan gallego de investiga"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-2",
+      "Artículo 2. Los estudios de opinión."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro de Estudios de Opinión"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-16",
+      "Artículo 16. Elaboración de los estudios de opinión ele"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-17",
+      "Artículo 17. Plan de trabajo de los estudios de opinión"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-18",
+      "Artículo 18. Comunicaciones al Parlamento."
     ]
   ],
   "licuables": [
@@ -97343,6 +97529,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-143",
       "Artículo 143. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas de producción."
     ]
   ],
   "lim": [
@@ -98733,6 +98925,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "liderando": [
@@ -99531,6 +99735,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Centros e institutos de investigación."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-33",
+      "Artículo 33. Centros e institutos de investigación."
     ]
   ],
   "limpiezas": [
@@ -100059,6 +100269,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-131",
       "Artículo 131. Reintroducción de especies extinguidas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-25",
+      "Artículo 25. Supuestos de elaboración."
     ]
   ],
   "limitadora": [

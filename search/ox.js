@@ -1171,6 +1171,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oxidante": [

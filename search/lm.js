@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["lm"] = {
       "title2",
       "art-10",
       "Artículo 10. Determinación del límite máximo de residuo"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lmrs": [

@@ -29239,6 +29239,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención psicológica."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-12",
+      "Artículo 12. El trabajo para la casa y conceptos asimi­"
     ]
   ],
   "viceversa": [
@@ -51061,6 +51079,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Profesiones propias del deporte y ámbito fu"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-27",
+      "Artículo 27. Principios del sistema de selección."
     ]
   ],
   "viviendas": [
@@ -55049,6 +55073,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-126",
+      "Artículo 126. El Plan de Centro."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-16",
+      "Artículo 16. Botiquín de urgencia."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-43",
+      "Artículo 43. Fomento de la competitividad, la calidad y"
     ]
   ],
   "viniendo": [
@@ -56413,6 +56455,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-96",
       "Artículo 96. Iniciación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
     ]
   ],
   "vital": [
@@ -59523,6 +59571,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-115",
       "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-24",
+      "Artículo 24. Socios de trabajo."
     ]
   ],
   "viables": [
@@ -61873,6 +61927,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Implantación de equipamientos en suelo rúst"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-31",
+      "Artículo 31. Planificación territorial."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "visitas": [
@@ -65255,6 +65321,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Escenarios para concursos de pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viaductos": [
@@ -71779,6 +71857,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-75",
       "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Mujeres jóvenes."
     ]
   ],
   "vidrio": [
@@ -72285,6 +72369,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-78",
+      "Artículo 78. Definición."
     ]
   ],
   "videomagneticos": [
@@ -72853,6 +72943,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Estatuto personal."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-8",
+      "Artículo 8. Estatuto personal de los miembros del Conse"
     ]
   ],
   "videocasetes": [
@@ -75939,6 +76035,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-43",
       "Artículo 43. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-18",
+      "Artículo 18. Edición y adaptación de materiales."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-22",
+      "Artículo 22. Puntos de encuentro."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-26",
+      "Artículo 26. Servicio de atención psicológica a hombres"
     ]
   ],
   "viven": [
@@ -81777,6 +81897,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-59",
       "Artículo 59. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-37",
+      "Artículo 37. Vigilancia de la contaminación acústica."
     ]
   ],
   "vive": [
@@ -82127,6 +82253,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-50",
       "Artículo 50. Concepto de riesgo de desprotección."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias básicas de las enseñanzas obl"
     ]
   ],
   "violentos": [
@@ -82903,6 +83041,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-184",
+      "Artículo 184. Contribución al proceso educativo."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "virus": [
@@ -83463,6 +83619,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-72",
       "Artículo 72. Virus de la inmunodeficiencia humana."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "visibilidad": [
@@ -89077,6 +89239,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-76-bis",
       "Artículo 76 bis. Responsabilidad de las administracione"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "visibilizando": [
@@ -92099,6 +92267,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los usuarios de viviendas pro"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ],
   "videollamada": [
@@ -92513,6 +92687,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Tipología de equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Superficie de exposición y venta al públic"
     ]
   ],
   "vinagre": [
@@ -96055,6 +96235,90 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-7",
+      "Artículo 7. Medición y evaluación de ruidos y vibracion"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de perturbación. Normas generales."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-12",
+      "Artículo 12. Niveles de vibraciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-28",
+      "Artículo 28. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-48",
+      "Artículo 48. Trabajos en la vía pública, obras públicas"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-51",
+      "Artículo 51. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-52",
+      "Artículo 52. Comportamiento de la ciudadanía."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-54",
+      "Artículo 54. Inspección de los vehículos a motor."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-55",
+      "Artículo 55. Clases de infracciones."
     ]
   ],
   "vientos": [
@@ -96749,6 +97013,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "vitalizantes": [
@@ -97123,6 +97393,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "virgen": [
@@ -98671,6 +98959,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-36",
       "Artículo 36. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto de órgano de gestión."
     ]
   ],
   "visitados": [
@@ -101943,6 +102255,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
     ]
   ],
   "violento": [
@@ -102203,6 +102521,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-40",
       "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "visitara": [
@@ -103587,6 +103911,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-50",
       "Artículo 50. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-8",
+      "Artículo 8. Conceptos de denominación de origen y de in"
     ]
   ],
   "vinedos": [
@@ -104377,6 +104707,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto de vino de calidad producido en r"
     ]
   ],
   "viticolas": [
@@ -105985,6 +106321,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-71",
       "Artículo 71. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
     ]
   ],
   "vitoria": [
@@ -107385,6 +107727,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. La Presidencia."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-3",
+      "Artículo 3. Viceconsejeros."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title5",
+      "art-34",
+      "Artículo 34. Potestad sancionadora."
     ]
   ],
   "visceras": [
@@ -108077,6 +108431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas de producción."
     ]
   ],
   "viticultora": [
@@ -108995,6 +109355,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viticultoras": [
@@ -109735,6 +110107,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "videollamadas": [
@@ -111207,6 +111585,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-119",
       "Artículo 119. Visita, comprobación y medidas provisiona"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-149",
+      "Artículo 149. Visita a los centros docentes."
     ]
   ],
   "visaran": [
@@ -111693,6 +112077,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-134",
       "Artículo 134. Cooperación con las universidades."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-175",
+      "Artículo 175. Cooperación con las universidades andaluz"
     ]
   ],
   "vilagarcia": [
@@ -113355,6 +113745,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-92",
       "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-11",
+      "Artículo 11. El Consejo Asesor Internacional."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title3",
+      "art-12",
+      "Artículo 12. Servicio Social Integral y Especializado e"
     ]
   ],
   "violando": [
@@ -113501,6 +113909,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-47",
       "Artículo 47. Prestación económica única por daños y sec"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación de violencia d"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación periódica para mujeres que sufr"
     ]
   ],
   "vibracion": [
@@ -113593,6 +114019,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
     ]
   ],
   "virolas": [
@@ -115939,6 +116377,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Auxiliares de Policía."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-23",
+      "Artículo 23. Vigilantes municipales."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-24",
+      "Artículo 24. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-30",
+      "Artículo 30. Normativa aplicable."
     ]
   ],
   "virtudes": [
@@ -116227,6 +116701,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-131",
+      "Artículo 131. El equipo directivo de los centros públic"
     ]
   ],
   "videocamaras": [
@@ -116493,6 +116973,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-47",
       "Artículo 47. Protección de datos."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
     ]
   ],
   "viral": [
@@ -116811,6 +117297,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Miembros."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-3",
+      "Artículo 3. Viceconsejeros."
+    ],
+    [
+      "BOE-A-2007-17498",
+      "title1",
+      "articulo-unico",
+      "Artículo Único."
     ]
   ],
   "viroides": [
@@ -119951,6 +120449,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-50",
       "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-8",
+      "Artículo 8. Conceptos de denominación de origen y de in"
     ]
   ],
   "violaceo": [
@@ -120341,6 +120845,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas de promoción de igualdad de trato "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "villares": [
@@ -121031,6 +121541,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-57",
       "Artículo 57. La organización y el funcionamiento de los"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-90",
+      "Artículo 90. Órganos de gobierno."
     ]
   ],
   "vinicas": [
@@ -122987,6 +123503,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
     ]
   ],
   "vincularlos": [
@@ -123583,6 +124111,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-116",
       "Artículo 116. Acceso a los museos."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Superficie de exposición y venta al públic"
     ]
   ],
   "visarlos": [
@@ -123867,6 +124401,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos superiores del Gobierno."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-3",
+      "Artículo 3. Viceconsejeros."
     ]
   ],
   "viajera": [
@@ -124221,6 +124767,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-33-quinquies",
       "Artículo 33 quinquies. Vicedirector."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-131",
+      "Artículo 131. El equipo directivo de los centros públic"
     ]
   ],
   "vibratoria": [
@@ -124731,6 +125283,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
     ]
   ],
   "vibratorios": [
@@ -124739,6 +125297,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades con música, entretenimiento u "
     ]
   ],
   "vinuesa": [
@@ -124779,6 +125349,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "vivencial": [
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación del profesorado."
     ]
   ]
 };

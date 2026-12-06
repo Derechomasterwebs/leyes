@@ -7343,6 +7343,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
     ]
   ],
   "materia": [
@@ -10279,6 +10285,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-75",
       "Artículo 75. Puerto base."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mantiene": [
@@ -20497,6 +20509,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseño de subestaciones."
     ]
   ],
   "maniobra": [
@@ -26693,6 +26717,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-85",
       "Artículo 85. Objetivos de las ayudas y subvenciones par"
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-6",
+      "Artículo 6. La Presidencia."
     ]
   ],
   "matricula": [
@@ -35505,6 +35535,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
     ]
   ],
   "manejo": [
@@ -59219,6 +59255,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-142",
       "Artículo 142. Servicio de comedor escolar."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-123",
+      "Artículo 123. Gratuidad de los servicios complementario"
     ]
   ],
   "matrimonio": [
@@ -61845,6 +61887,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-45",
       "Artículo 45. Federación de Cofradías."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-128",
+      "Artículo 128. Concepto y caracteres."
     ]
   ],
   "mandatarios": [
@@ -73341,6 +73389,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Observatorio de Igualdad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-103",
+      "Artículo 103. Extinción."
     ]
   ],
   "manifestadas": [
@@ -78331,6 +78385,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Carencia de recursos económicos."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-26",
+      "Artículo 26. Servicio de atención psicológica a hombres"
     ]
   ],
   "madres": [
@@ -82987,6 +83053,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesión de datos genéticos."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mantenidos": [
@@ -85285,6 +85375,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-47",
+      "Artículo 47. Áreas o materias instrumentales."
     ]
   ],
   "marginal": [
@@ -91011,6 +91107,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación de la Administració"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-76",
+      "Artículo 76. Fondo de Formación y Promoción."
     ]
   ],
   "marcan": [
@@ -93795,6 +93897,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-19",
       "Artículo 19. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-37",
+      "Artículo 37. Servicios mancomunados de Archivos."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación."
     ]
   ],
   "manifestados": [
@@ -98733,6 +98847,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title6",
+      "art-21",
+      "Artículo 21. Relaciones con el Parlamento."
     ]
   ],
   "maquetas": [
@@ -99597,6 +99717,78 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-12",
+      "Artículo 12. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-21",
+      "Artículo 21. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-22",
+      "Artículo 22. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos del local."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-43",
+      "Artículo 43. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-53",
+      "Artículo 53. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "mapas": [
@@ -103213,6 +103405,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Políticas sociales."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "maltratadas": [
@@ -103251,6 +103449,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-124",
+      "Artículo 124. Reducción del precio público de determina"
     ]
   ],
   "maria": [
@@ -105359,6 +105563,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "masiva": [
@@ -105757,6 +105967,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
     ]
   ],
   "materializar": [
@@ -112915,6 +113131,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-69",
       "Artículo 69. Consejo Extremeño de Pesca."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "marcaran": [
@@ -114553,6 +114775,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño, elaboración y difusión de campañas."
     ]
   ],
   "masculinos": [
@@ -116391,6 +116619,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-85",
       "Artículo 85. De las circunstancias modificativas de la "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-139",
+      "Artículo 139. Infracciones."
     ]
   ],
   "manuel": [
@@ -118359,6 +118593,60 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-34",
       "Artículo 34. Bienes comunes de los cónyuges."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen legal supletorio valenciano."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-22",
+      "Artículo 22. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-23",
+      "Artículo 23. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-25",
+      "Artículo 25. El contenido de la carta de nupcias o capi"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-26",
+      "Artículo 26. Momento del otorgamiento de la carta de nu"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-27",
+      "Artículo 27. Requisitos formales de la carta de nupcias"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-28",
+      "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-29",
+      "Artículo 29. Los derechos concedidos por terceros en la"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "marisquera": [
@@ -119401,6 +119689,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-44",
       "Artículo 44. Planes para la Inclusión Social."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia profesional."
     ]
   ],
   "materializaciones": [
@@ -119703,6 +119997,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title12",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
     ]
   ],
   "mantuviera": [
@@ -122911,6 +123211,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-60",
+      "Artículo 60. Pruebas específicas para la obtención del "
     ]
   ],
   "matricule": [
@@ -124771,6 +125077,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title30",
       "art-655",
       "Artículo 655."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
     ]
   ],
   "mandada": [
@@ -126001,6 +126313,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-2",
+      "Artículo 2. Precisiones sobre el ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio simultáneo de actividad comercial"
     ]
   ],
   "manejen": [
@@ -127703,6 +128027,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-139",
       "Artículo 139. Equipos de ciclo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-13",
+      "Artículo 13. Ordenación de la función pública docente."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-138",
+      "Artículo 138. Equipos de ciclo y de orientación."
     ]
   ],
   "mamparas": [
@@ -127821,6 +128157,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de elaboración de los reglam"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de impacto de género."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-31",
+      "Artículo 31. Empleo en el sector público andaluz."
     ]
   ],
   "mascado": [
@@ -129333,6 +129681,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-41",
       "Artículo 41. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-42",
+      "Artículo 42. Registros de los productos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "manipular": [
@@ -130103,6 +130463,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "marquista": [
@@ -130475,6 +130853,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen de responsabilidad industrial."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title4",
+      "art-21",
+      "Artículo 21. Empresas instaladoras y mantenedoras."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones."
     ]
   ],
   "materializara": [
@@ -132199,6 +132589,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-35",
       "Artículo 35. Efectos."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title7",
+      "art-48",
+      "Artículo 48. Constitución, funciones y composición del "
     ]
   ],
   "mantenerlas": [
@@ -132567,6 +132963,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-102",
       "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-55",
+      "Artículo 55. Destino de los productos sometidos a inmov"
     ]
   ],
   "matematico": [
@@ -132623,6 +133025,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias básicas de las enseñanzas obl"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-48",
+      "Artículo 48. Estrategias y medidas de apoyo y refuerzo."
     ]
   ],
   "maderas": [
@@ -133431,6 +133845,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-41",
+      "Artículo 41. Identificación de los productos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "maltrato": [
@@ -135267,6 +135693,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-35",
       "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-51",
+      "Artículo 51. Sistemas de alarma."
     ]
   ],
   "manuscritos": [
@@ -136729,6 +137161,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-50",
+      "Artículo 50. Prescripción de infracciones."
     ]
   ],
   "matroneria": [
@@ -138325,6 +138763,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-54",
       "Artículo 54. Relación con el Espacio Europeo de Investi"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-20",
+      "Artículo 20. Relación con el Espacio Europeo del Conoci"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-13",
+      "Artículo 13. Ordenación de la función pública docente."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-138",
+      "Artículo 138. Equipos de ciclo y de orientación."
     ]
   ],
   "masivos": [
@@ -139531,6 +139987,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-104-bis",
       "Artículo 104 bis. Las empresas de transformación."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-37",
+      "Artículo 37. Registro de Industrias Agroalimentarias."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-24",
+      "Artículo 24. Registro Oficial de Establecimientos y Ser"
     ]
   ],
   "macroprudenciales": [
@@ -142967,6 +143441,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-26",
+      "Artículo 26. Farmacéutico sustituto."
     ]
   ],
   "mancha": [
@@ -146205,6 +146685,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Tratamiento del género en las denominacione"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes de acción tutorial."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "manteniendolos": [
@@ -147033,6 +147525,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-69",
       "Artículo 69. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia profesional."
     ]
   ],
   "maltratarlos": [
@@ -149739,6 +150237,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "malanga": [
@@ -150487,6 +150991,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-13",
       "Artículo 13. Condiciones de accesibilidad para el acces"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación social."
     ]
   ],
   "matricularan": [
@@ -150887,6 +151397,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-49",
       "Artículo 49. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-55",
+      "Artículo 55. Clases de infracciones."
     ]
   ],
   "manuscrito": [
@@ -151635,6 +152151,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-25",
       "Artículo 25. Definición y tipología."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-53",
+      "Artículo 53. Inspección, vigilancia y control."
     ]
   ],
   "manipularse": [
@@ -153391,6 +153913,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación periódica para mujeres que sufr"
     ]
   ],
   "magistral": [
@@ -153501,6 +154029,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-56",
       "Artículo 56. La función docente."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-25",
+      "Artículo 25. Otras medidas para el uso racional de medi"
     ]
   ],
   "manejan": [
@@ -154366,6 +154906,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
   "mantillos": [
     [
       "BOE-A-2002-22649",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-8525",
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
@@ -155421,6 +155967,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-23",
       "Artículo 23. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-bis",
+      "Artículo 50 bis. Deporte y actividad deportiva."
     ]
   ],
   "mantequilla": [
@@ -155661,6 +156213,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-95",
       "Artículo 95. Centros docentes."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones para el ahorro de energía y l"
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo Escolar de Castilla-La Mancha."
     ]
   ],
   "marchena": [
@@ -155729,6 +156293,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación de violencia d"
     ]
   ],
   "marchantes": [
@@ -160233,6 +160815,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-109",
       "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "maximizandose": [
@@ -160593,6 +161181,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-142",
       "Artículo 142. Servicio de comedor escolar."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-50",
+      "Artículo 50. Servicios complementarios de la enseñanza."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-124",
+      "Artículo 124. Reducción del precio público de determina"
     ]
   ],
   "madrugada": [
@@ -161633,6 +162239,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas de sensibilización y difusión."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-56",
+      "Artículo 56. Asistencia extraordinaria."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-73",
+      "Artículo 73. Criterios de activación."
     ]
   ],
   "manifes": [
@@ -162869,6 +163487,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-46",
       "Artículo 46. Los archivos de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-37",
+      "Artículo 37. Servicios mancomunados de Archivos."
     ]
   ],
   "maltratos": [
@@ -165189,6 +165813,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
     ]
   ],
   "matorralizacion": [
@@ -166329,6 +166965,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-88",
       "Artículo 88. Servicios de la Red."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-26",
+      "Artículo 26. Servicio de atención psicológica a hombres"
     ]
   ],
   "maltratada": [
@@ -166385,6 +167027,14 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "matri": [
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-12",
+      "Artículo 12. El trabajo para la casa y conceptos asimi­"
     ]
   ]
 };

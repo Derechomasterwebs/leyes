@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "rrillos": [

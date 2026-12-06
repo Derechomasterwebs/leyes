@@ -2153,6 +2153,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto de la planificación energética regi"
     ]
   ],
   "ganancias": [
@@ -29165,6 +29171,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-ter",
+      "Artículo 79 ter. Disposición y capacidad de los garajes"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-95",
+      "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "galvanicos": [
@@ -30631,6 +30661,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-ter",
+      "Artículo 79 ter. Disposición y capacidad de los garajes"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-95",
+      "Artículo 95. Requisitos."
     ]
   ],
   "gaseosas": [
@@ -34069,6 +34123,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "gallegas": [
@@ -35497,6 +35557,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
     ]
   ],
   "garantista": [
@@ -36481,6 +36547,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-25",
       "Artículo 25. Bibliotecas centrales de red urbana munici"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "gananciales": [
@@ -47191,6 +47263,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones del sistema de prevención."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-20",
+      "Artículo 20. Principios de actuación y régimen de obten"
     ]
   ],
   "gastronomico": [
@@ -48775,6 +48853,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "gasistica": [
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-15",
+      "Artículo 15. Planificación eléctrica y gasística."
     ]
   ]
 };

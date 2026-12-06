@@ -4105,6 +4105,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-20",
+      "Artículo 20. Radiofármacos de aplicación veterinaria."
     ]
   ],
   "israel": [
@@ -4193,6 +4199,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-16",
+      "Artículo 16. Determinación de necesidades básicas."
     ]
   ],
   "isletas": [
@@ -4755,6 +4767,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-7",
       "Artículo 7. Memoria de las actividades."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-19",
+      "Artículo 19. Declaración de utilidad pública e interés "
     ]
   ],
   "isabelle": [

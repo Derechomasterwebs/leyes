@@ -35645,6 +35645,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Inscripción registral. Sociedad irregular."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title4",
+      "art-64",
+      "Artículo 64. Publicidad destinada a las personas facult"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-123",
+      "Artículo 123. Concepto y caracteres."
     ]
   ],
   "fabricacion": [
@@ -41567,6 +41579,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-52",
+      "Artículo 52. Mujeres del medio rural y pesquero."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title5",
+      "art-42",
+      "Artículo 42. Actividad administrativa de apoyo y contro"
     ]
   ],
   "facilmente": [
@@ -46411,6 +46435,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Finalidades."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-52",
+      "Artículo 52. Punto de Coordinación de las Órdenes de Pr"
     ]
   ],
   "favoreceran": [
@@ -49873,6 +49903,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-23",
+      "Artículo 23. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -53453,6 +53501,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-64",
       "Artículo 64. Naturaleza y funciones del registro de ent"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-53",
+      "Artículo 53. Puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicio de mediación familiar."
     ]
   ],
   "facilitadas": [
@@ -54091,6 +54151,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Reparación por daños materiales."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-36",
+      "Artículo 36. Deberes generales de los operadores agroal"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-55",
+      "Artículo 55. Destino de los productos sometidos a inmov"
     ]
   ],
   "favorecera": [
@@ -55481,6 +55553,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Ordenación e inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-24",
+      "Artículo 24. Registro Oficial de Establecimientos y Ser"
     ]
   ],
   "fabricado": [
@@ -59089,6 +59173,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
     ]
   ],
   "fachada": [
@@ -59565,6 +59661,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-12",
       "Artículo 12. Ejecución de las obras de construcción de "
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos del local."
     ]
   ],
   "facial": [
@@ -65721,6 +65823,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-62",
+      "Artículo 62. Responsabilidad."
     ]
   ],
   "falsas": [
@@ -67683,6 +67797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "faltaran": [
@@ -69787,6 +69907,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "facultativos": [
@@ -73009,6 +73135,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-61",
       "Artículo 61. Falta de colaboración y obstaculización."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-122",
+      "Artículo 122. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-123",
+      "Artículo 123. Concepto y caracteres."
     ]
   ],
   "favorecen": [
@@ -73305,6 +73443,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "falseando": [
@@ -73583,6 +73733,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "facilitador": [
@@ -74845,6 +75001,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de información."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
     ]
   ],
   "falseen": [
@@ -75689,6 +75857,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40-ter",
       "Artículo 40 ter. Garantía de acceso a estudios universi"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-23",
+      "Artículo 23. Consentimiento para la realización de anál"
     ]
   ],
   "fair": [
@@ -76351,6 +76525,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-57",
+      "Artículo 57. Concepto."
     ]
   ],
   "fallecimientos": [
@@ -78499,6 +78679,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "fabricarse": [
@@ -81419,6 +81605,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
     ]
   ],
   "facultarse": [
@@ -82147,6 +82345,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-63",
+      "Artículo 63. Prohibiciones y regulación de supuestos ex"
     ]
   ],
   "facturando": [
@@ -82911,6 +83115,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del artículo 75 del texto refu"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-66",
+      "Artículo 66. Condiciones."
     ]
   ],
   "faltan": [
@@ -88403,6 +88613,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y funciones."
     ]
   ],
   "facultar": [
@@ -89707,6 +89923,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad de los agentes."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title7",
+      "art-30",
+      "Artículo 30. Control administrativo."
     ]
   ],
   "facilitarlos": [
@@ -90357,6 +90579,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-21",
       "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-19",
+      "Artículo 19. Predetracción del ajuar doméstico al falle"
     ]
   ],
   "faenen": [
@@ -91255,6 +91483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-39",
       "Artículo 39. Obligaciones de las personas interesadas."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección y sanción."
     ]
   ],
   "facto": [
@@ -91387,6 +91621,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "faene": [
@@ -92541,6 +92781,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-12",
       "Artículo 12. De las obligaciones de las personas en rel"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de las acciones de I+D+i en el ámb"
     ]
   ],
   "facultando": [
@@ -92963,6 +93209,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-29",
       "Artículo 29. Calidad en el empleo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-26",
+      "Artículo 26. Calidad en el empleo."
     ]
   ],
   "factibilidad": [
@@ -93073,6 +93331,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-55",
+      "Artículo 55. Destino de los productos sometidos a inmov"
     ]
   ],
   "farmacologica": [
@@ -93267,6 +93531,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-52",
+      "Artículo 52. Centros sociosanitarios."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-54",
+      "Artículo 54. Centros penitenciarios."
     ]
   ],
   "farmacologicas": [
@@ -93659,6 +93935,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "falsificada": [
@@ -95425,6 +95707,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-35",
       "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-25",
+      "Artículo 25. Otras medidas para el uso racional de medi"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-43",
+      "Artículo 43. Funciones."
     ]
   ],
   "farmacoterapia": [
@@ -95463,6 +95757,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-42",
       "Artículo 42. Centros de servicios sociales de carácter "
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-43",
+      "Artículo 43. Funciones."
     ]
   ],
   "farmacoterapeutica": [
@@ -95573,6 +95873,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-32",
       "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-43",
+      "Artículo 43. Funciones."
     ]
   ],
   "farmacocinetica": [
@@ -95647,6 +95959,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones."
     ]
   ],
   "farmacoeconomica": [
@@ -95807,6 +96125,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-39",
       "Artículo 39. Circunstancias agravantes y atenuantes"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "facturae": [
@@ -96627,6 +96957,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "favoritismos": [
@@ -97013,6 +97349,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-37",
       "Artículo 37. Derecho de información."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title10",
+      "art-34",
+      "Artículo 34. Control parlamentario."
     ]
   ],
   "faltaron": [
@@ -97435,6 +97777,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-44",
       "Artículo 44. Otras actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-56",
+      "Artículo 56. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-57",
+      "Artículo 57. Procedimiento administrativo sancionador."
     ]
   ],
   "fallara": [

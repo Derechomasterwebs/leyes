@@ -9509,6 +9509,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Daños en las viviendas de las personas fís"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-19",
+      "Artículo 19. Traslados provisionales."
     ]
   ],
   "dueno": [
@@ -12749,6 +12755,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-47",
       "Artículo 47. Prestación económica única por daños y sec"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-15",
+      "Artículo 15. Selección del profesorado."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-22",
+      "Artículo 22. Promoción profesional."
     ]
   ],
   "duplicadas": [
@@ -13911,6 +13929,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de aprovechamiento de energías re"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-9",
+      "Artículo 9. Preferencia en el acceso a redes de transpo"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title3",
+      "art-17",
+      "Artículo 17. Políticas públicas de ahorro y eficiencia "
     ]
   ],
   "duchas": [
@@ -15593,6 +15629,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-68",
       "Artículo 68. Imposición de sanciones accesorias, correl"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-44",
+      "Artículo 44. Desempeño provisional de funciones."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-28",
+      "Artículo 28. Imposición de sanciones accesorias y reinc"
     ]
   ],
   "dura": [
@@ -17479,6 +17527,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-30-bis",
       "Artículo 30 bis. Títulos habilitantes y prestación del "
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones de las Administraciones Pública"
     ]
   ],
   "duque": [
@@ -18983,6 +19037,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-34",
       "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "durables": [

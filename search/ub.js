@@ -4931,6 +4931,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-37",
       "Artículo 37. Autorización de los titulares de las estac"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-11",
+      "Artículo 11. Las fuentes de energía renovables y la pla"
     ]
   ],
   "ubiquen": [
@@ -8037,6 +8043,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-48",
+      "Artículo 48. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad."
     ]
   ],
   "ubicado": [
@@ -9229,6 +9247,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-21",
       "Artículo 21. Estacionamientos."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-19",
+      "Artículo 19. La planificación."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-55",
+      "Artículo 55. Asistencia especializada."
     ]
   ],
   "ubicar": [
@@ -9819,6 +9849,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ubicara": [

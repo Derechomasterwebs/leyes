@@ -25895,6 +25895,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Vinos de mesa con derecho a la mención «vi"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-10",
+      "Artículo 10. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-24",
+      "Artículo 24. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
     ]
   ],
   "ordena": [
@@ -28337,6 +28367,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-21",
       "Artículo 21. Protocolos de los medios de comunicación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-139",
+      "Artículo 139. Departamentos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-144",
+      "Artículo 144. Servicios de apoyo a la educación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-10",
+      "Artículo 10. Convenios de autorregulación."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y competencias."
     ]
   ],
   "ordenara": [
@@ -32775,6 +32829,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones de la jefatura del Cuerpo."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-102",
+      "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de todas las entidades organi"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-51",
+      "Artículo 51. Derechos."
     ]
   ],
   "organizarse": [
@@ -34249,6 +34327,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Los directores deportivos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-101",
+      "Artículo 101. Principios generales de las enseñanzas de"
     ]
   ],
   "ordenando": [
@@ -42945,6 +43029,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-52",
+      "Artículo 52. Principios generales de la educación prima"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-55",
+      "Artículo 55. Principios generales de la educación secun"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro de Estudios de Opinión"
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones de los Consejos Escolares de Loc"
     ]
   ],
   "ordenarle": [
@@ -47591,6 +47699,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-8",
+      "Artículo 8. Conceptos de fondo y colección."
     ]
   ],
   "organizaran": [
@@ -54641,6 +54755,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-153",
+      "Artículo 153. Finalidades y ámbitos de la evaluación."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-48",
+      "Artículo 48. Voluntariado de protección civil."
     ]
   ],
   "oralmente": [
@@ -55171,6 +55303,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del presidente o presidenta del "
     ]
   ],
   "oral": [
@@ -66347,6 +66485,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Finalidades."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-12",
+      "Artículo 12. Niveles de vibraciones."
     ]
   ],
   "ortopedias": [
@@ -69343,6 +69487,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificaciones de la acción concertada."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "originarian": [
@@ -73135,6 +73285,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-30",
+      "Artículo 30. Revocación de la autorización de los banco"
     ]
   ],
   "ordenaciones": [
@@ -75025,6 +75181,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
       "Artículo primero. Modificación parcial de la Ley 15/199"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-6",
+      "Artículo 6. Reglamento de participación."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-15",
+      "Artículo 15. Comités organizadores."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-24",
+      "Artículo 24. Inscripciones y su variación."
     ]
   ],
   "organizada": [
@@ -77803,6 +77989,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-14",
+      "Artículo 14. Excepciones a la compensación del trabajo "
     ]
   ],
   "originaran": [
@@ -78899,6 +79091,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-34",
+      "Artículo 34. Planificación insular."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-19",
+      "Artículo 19. Presupuestos de la inscripción."
     ]
   ],
   "ordenare": [
@@ -80153,6 +80357,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-103",
       "Artículo 103. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "originando": [
@@ -81263,6 +81479,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-41",
       "Artículo 41. Mapa de servicios sociales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109",
+      "Artículo 109. Medidas accesorias."
     ]
   ],
   "orientativo": [
@@ -82015,6 +82237,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-28",
       "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-13",
+      "Artículo 13. Criterios de valoración del trabajo para l"
     ]
   ],
   "ornamentales": [
@@ -82979,6 +83207,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8-ter",
       "Artículo 8 ter. Investigación y debate público sobre la"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-18",
+      "Artículo 18. Fines de la investigación biomédica en gen"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-12",
+      "Artículo 12. Potenciación de la investigación sobre la "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
     ]
   ],
   "ortogonal": [
@@ -83181,6 +83427,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-94",
       "Artículo 94. Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title5",
+      "art-65",
+      "Artículo 65. Igualdad de trato en el acceso al uso de b"
     ]
   ],
   "organohalogenados": [
@@ -84099,6 +84351,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-29",
       "Artículo 29. La información juvenil."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title3",
+      "art-16",
+      "Artículo 16. Asesoramiento y asistencia jurídica, socia"
     ]
   ],
   "ortopedica": [
@@ -84529,6 +84787,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-145",
       "Artículo 145. Características de la evaluación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-156",
+      "Artículo 156. Evaluaciones de diagnóstico."
     ]
   ],
   "orientadora": [
@@ -84633,6 +84897,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-94",
       "Artículo 94. Principios generales."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "organigrama": [
@@ -84995,6 +85265,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Observatorio Gallego para la Negociación C"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-ter",
+      "Artículo 50 ter. Cultura."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-18",
+      "Artículo 18. Persona titular de la Dirección General de"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias del Consejo de Gobierno."
     ]
   ],
   "orquestas": [
@@ -86231,6 +86519,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos de la mediación familiar."
     ]
   ],
   "orlada": [
@@ -86561,6 +86855,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-46",
       "Artículo 46. Finalidades de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-11",
+      "Artículo 11. El Plan Director."
     ]
   ],
   "ortofotografias": [
@@ -87493,6 +87811,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title4",
+      "art-17",
+      "Artículo 17. Accesibilidad."
     ]
   ],
   "originaren": [
@@ -89841,6 +90165,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-144",
+      "Artículo 144. Servicios de apoyo a la educación."
     ]
   ],
   "orlas": [
@@ -90481,6 +90811,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Información y sensibilización de los actor"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "ordenarlo": [
@@ -91543,6 +91885,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "ortograficamente": [
@@ -92605,6 +92953,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-23",
       "Artículo 23. Orientación individual y familiar."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "orbe": [
@@ -92791,6 +93145,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Calidad de los servicios."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del presidente o presidenta del "
     ]
   ],
   "organoleptica": [
@@ -92933,6 +93293,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los titulares."
     ]
   ],
   "ordenarlos": [
@@ -93519,6 +93885,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-34",
       "Artículo 34. Instrumentos para la Internacionalización."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-18",
+      "Artículo 18. Centros de emergencia."
     ]
   ],
   "ortografia": [
@@ -93603,6 +93975,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-56",
       "Artículo 56. Incorporaciones de crédito de los organis­"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "orde": [

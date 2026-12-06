@@ -11925,6 +11925,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Conectividad del curso."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-27",
+      "Artículo 27. Prohibiciones por razón del sitio o lugar."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-33",
+      "Artículo 33. Franqueo de obstáculos. Rejillas y otros d"
     ]
   ],
   "director": [
@@ -25331,6 +25343,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Marco institucional de la salud."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia profesional."
     ]
   ],
   "direccion": [
@@ -34275,6 +34293,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Constitución, sesiones y actas."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y funcionamiento."
     ]
   ],
   "dicte": [
@@ -50241,6 +50265,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-3",
+      "Artículo 3. El principio de igualdad como fundamento de"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-9",
+      "Artículo 9. Las cargas del matrimonio. Concepto."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-12",
+      "Artículo 12. El trabajo para la casa y conceptos asimi­"
     ]
   ],
   "discriminacion": [
@@ -57699,6 +57741,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Enfoque de género en el Presupuesto."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
     ]
   ],
   "distinta": [
@@ -87851,6 +87899,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho de sufragio activo."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title8",
+      "art-30",
+      "Artículo 30. Patrimonio."
     ]
   ],
   "disponga": [
@@ -90221,6 +90275,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Deberes de los titulares de derechos reales"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-24",
+      "Artículo 24. Acceso a documentos privados."
     ]
   ],
   "discriminadas": [
@@ -97127,6 +97193,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones de colaboración."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-25",
+      "Artículo 25. Otras medidas para el uso racional de medi"
     ]
   ],
   "discontinuo": [
@@ -99723,6 +99795,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "digital": [
@@ -107495,6 +107573,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-90",
       "Artículo 90. Servicio de centro de día."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de perturbación. Normas generales."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-48",
+      "Artículo 48. Trabajos en la vía pública, obras públicas"
     ]
   ],
   "dividir": [
@@ -108597,6 +108693,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-49-quinquies",
       "Artículo 49 quinquies. Protección de la salud pública a"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
     ]
   ],
   "divorcio": [
@@ -111931,6 +112033,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-111",
       "Artículo 111. Disolución por transcurso del término."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-31",
+      "Artículo 31. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-71",
+      "Artículo 71. Liquidación y reembolso de las aportacione"
     ]
   ],
   "disfrutadas": [
@@ -113883,6 +114015,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-51",
       "Artículo 51. Vacaciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-40",
+      "Artículo 40. Permiso de paternidad."
     ]
   ],
   "distribuirse": [
@@ -116645,6 +116783,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-34",
       "Artículo 34. Evaluación de la Administración."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
     ]
   ],
   "disciplinario": [
@@ -126351,6 +126495,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Adopción de acuerdos del Consejo."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-6",
+      "Artículo 6. Reglamento de participación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-52",
+      "Artículo 52. Funcionamiento."
     ]
   ],
   "dictamenes": [
@@ -127873,6 +128035,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Medios de información para la participación"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-50",
+      "Artículo 50. Red de información a las mujeres."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-39",
+      "Artículo 39. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-10",
+      "Artículo 10. Conflicto en el acceso a redes."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "discrepen": [
@@ -130789,6 +130981,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-3",
+      "Artículo 3. Viceconsejeros."
     ]
   ],
   "dirigirla": [
@@ -133301,6 +133499,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-67",
       "Artículo 67. Causas de disolución de la mancomunidad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
     ]
   ],
   "dispuestas": [
@@ -140973,6 +141183,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-23",
       "Artículo 23. Evaluación del impacto de género."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-63",
+      "Artículo 63. El Letrado Asesor."
     ]
   ],
   "diputacion": [
@@ -144563,6 +144779,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-3",
+      "Artículo 3. Viceconsejeros."
     ]
   ],
   "disuelta": [
@@ -145195,6 +145429,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-52",
       "Artículo 52. Liquidación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-98",
+      "Artículo 98. Reactivación de la sociedad disuelta."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-99",
+      "Artículo 99. Liquidación."
     ]
   ],
   "discurra": [
@@ -145677,6 +145923,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-45",
       "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "digna": [
@@ -149279,6 +149531,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-16",
       "Artículo 16. Materias objeto de dictamen."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-8",
+      "Artículo 8. Secciones de crédito."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-63",
+      "Artículo 63. El Letrado Asesor."
     ]
   ],
   "dictaminadoras": [
@@ -164761,6 +165025,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-37",
       "Artículo 37. Igualdad de oportunidades en el marco de l"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-12",
+      "Artículo 12. Potenciación de la investigación sobre la "
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-15",
+      "Artículo 15. Campañas de sensibilización."
     ]
   ],
   "diferidas": [
@@ -169059,6 +169347,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-99",
       "Artículo 99. Emisión de valores."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de armas y uniforme."
     ]
   ],
   "distorsionada": [
@@ -169497,6 +169791,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-37",
       "Artículo 37. Igualdad de oportunidades en el marco de l"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-bis",
+      "Artículo 50 bis. Deporte y actividad deportiva."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación permanente del profesorado."
     ]
   ],
   "dispuestos": [
@@ -171435,6 +171741,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Modalidades de atención."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-35",
+      "Artículo 35. Marca de excelencia en igualdad."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la prestación de los"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-28",
+      "Artículo 28. Marcas de calidad diferenciada."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-4",
+      "Artículo 4. De las cooperativas de consumidores y usuar"
     ]
   ],
   "divida": [
@@ -174695,6 +175025,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-20",
+      "Artículo 20. Planificación y reserva de frecuencias."
     ]
   ],
   "dictarla": [
@@ -175377,6 +175713,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-11",
       "Artículo 11. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-18",
+      "Artículo 18. Edición y adaptación de materiales."
     ]
   ],
   "distorsion": [
@@ -175625,6 +175973,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de la política de vivi"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title4",
+      "art-62",
+      "Artículo 62. Información, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-57",
+      "Artículo 57. Procedimiento administrativo sancionador."
     ]
   ],
   "dispensarle": [
@@ -183357,6 +183717,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-7",
+      "Artículo 7. Confidencialidad."
     ]
   ],
   "difieran": [
@@ -187227,6 +187593,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-87",
       "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones."
     ]
   ],
   "distorsionen": [
@@ -188847,6 +189219,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-34",
       "Artículo 34. Escuela Regional de Animación y Tiempo Lib"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación de la totalidad de las y los pro"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-33",
+      "Artículo 33. Diseño e implantación de dispositivos de a"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseño de subestaciones."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas en el ámbito laboral."
     ]
   ],
   "disfunciones": [
@@ -193777,6 +194173,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-69",
+      "Artículo 69. Por disminución de aptitudes psicofísicas."
     ]
   ],
   "distribuyan": [
@@ -194469,6 +194871,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-39",
       "Artículo 39. Obligaciones de las personas interesadas."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-57",
+      "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-51",
+      "Artículo 51. Obligaciones de los operadores agroaliment"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "disenos": [
@@ -200413,6 +200839,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-46",
+      "Artículo 46. Organización y conservación de la document"
     ]
   ],
   "dicta": [
@@ -201189,6 +201621,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-37",
       "Artículo 37. Tipicidad y prescripción."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-32",
+      "Artículo 32. Normas de disciplina social."
     ]
   ],
   "din": [
@@ -201637,6 +202075,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-17",
       "Artículo 17. Régimen tributario."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-40",
+      "Artículo 40. Permiso de paternidad."
     ]
   ],
   "digitalizados": [
@@ -203349,6 +203793,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-111",
       "Artículo 111. Disolución por transcurso del término."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-96",
+      "Artículo 96. Causas de disolución."
     ]
   ],
   "diputadas": [
@@ -203687,6 +204137,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección, designación y nombramiento de los"
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-3",
+      "Artículo 3. Designación proporcional."
     ]
   ],
   "distribuyendo": [
@@ -209111,6 +209567,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-89",
       "Artículo 89. Requisitos para el acceso al empleo públic"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-87",
+      "Artículo 87. Prescripción de las faltas."
     ]
   ],
   "dividan": [
@@ -213877,6 +214339,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-14",
       "Artículo 14. Educación infantil, primaria y secundaria "
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title2",
+      "art-6",
+      "Artículo 6. Dispensación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title3",
+      "art-14",
+      "Artículo 14. Servicios sociales comunitarios."
     ]
   ],
   "disciplinarios": [
@@ -216911,6 +217391,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-22",
       "Artículo 22. Régimen del personal directivo profesional"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-39",
+      "Artículo 39. Asambleas Generales mediante Delegados."
     ]
   ],
   "discriminados": [
@@ -222163,6 +222649,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-51",
       "Artículo 51. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-85",
+      "Artículo 85. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-86",
+      "Artículo 86. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title3",
+      "art-143",
+      "Artículo 143. Uniones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title3",
+      "art-144",
+      "Artículo 144. Federaciones de sociedades cooperativas."
     ]
   ],
   "diputada": [
@@ -222465,6 +222975,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
     ]
   ],
   "disenar": [
@@ -224255,6 +224777,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-18",
       "Artículo 18. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "articulo-82-documentacion-social",
+      "Artículo. 82. Documentación social."
     ]
   ],
   "dificultado": [
@@ -225031,6 +225559,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-52",
       "Artículo 52. Proyección nacional e internacional del Si"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas para la accesibilidad de personas "
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title2",
+      "art-7",
+      "Artículo 7. Sensibilización, divulgación y participació"
     ]
   ],
   "diferirse": [
@@ -227247,6 +227787,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-114-bis",
       "Artículo 114 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro de casos."
     ]
   ],
   "dispensar": [
@@ -228957,6 +229503,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-31",
+      "Artículo 31. Comunicaciones de interés público."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "diferenciarse": [
@@ -230043,6 +230601,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos generales."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-8",
+      "Artículo 8. Conceptos de denominación de origen y de in"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dictan": [
@@ -231349,6 +231925,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-23",
       "Artículo 23. Conciliación de la vida laboral, familiar "
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-19",
+      "Artículo 19. Premio al ahorro y eficiencia energética."
     ]
   ],
   "disponente": [
@@ -231513,6 +232095,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-91",
       "Artículo 91. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-16",
+      "Artículo 16. Actos dispositivos sobre la vivienda habit"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-18",
+      "Artículo 18. Los terceros adquirentes de la vivienda ha"
     ]
   ],
   "dividiendo": [
@@ -233835,6 +234429,42 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-29",
       "Artículo 29. Adaptación de la flota de las empresas aut"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los transportes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-62",
+      "Artículo 62. Tipos de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-64",
+      "Artículo 64. Disposiciones específicas sobre el transpo"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-67",
+      "Artículo 67. Definición."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "difundido": [
@@ -234047,6 +234677,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-23",
+      "Artículo 23. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "disuelve": [
@@ -234169,6 +234811,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-16",
       "Artículo 16. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-28",
+      "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ],
   "dispusiese": [
@@ -235655,6 +236309,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-135",
       "Artículo 135. Colaboración con otras entidades."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-132",
+      "Artículo 132. El director o directora de los centros pú"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-134",
+      "Artículo 134. Reconocimiento de la función directiva."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-143",
+      "Artículo 143. Las zonas educativas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-145",
+      "Artículo 145. Inspección del sistema educativo."
     ]
   ],
   "distinguidos": [
@@ -238535,6 +239213,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Ordenación e inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-12",
+      "Artículo 12. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "dictamine": [
@@ -239007,6 +239697,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-118",
       "Artículo 118. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-102",
+      "Artículo 102. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-133",
+      "Artículo 133. Concepto y caracteres."
     ]
   ],
   "diese": [
@@ -240519,6 +241221,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-15",
+      "Artículo 15. Farmacéutico responsable de establecimient"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
     ]
   ],
   "dispensan": [
@@ -241393,6 +242107,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistema de información."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
     ]
   ],
   "distingan": [
@@ -241683,6 +242403,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-35",
       "Artículo 35. Condecoraciones, premios, honores y distin"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-28",
+      "Artículo 28. Condecoraciones, honores y distinciones."
     ]
   ],
   "discrepara": [
@@ -242943,6 +243669,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios para la catalogación, descataloga"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-43",
+      "Artículo 43. Criterios especiales."
     ]
   ],
   "disfrutado": [
@@ -243503,6 +244241,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-36",
       "Artículo 36. Bienes sujetos a depósito bibliográfico de"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-39",
+      "Artículo 39. Conciliación en el empleo público."
     ]
   ],
   "divorciado": [
@@ -243571,6 +244315,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-143",
       "Artículo 143. Socios no adscritos a ninguna promoción."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-33",
+      "Artículo 33. Transmisión de cotitularidad."
     ]
   ],
   "disminuyendo": [
@@ -243795,6 +244545,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-17498",
+      "title1",
+      "articulo-unico",
+      "Artículo Único."
     ]
   ],
   "dispensarios": [
@@ -244455,6 +245211,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-26",
       "Artículo 26. Configuración."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-54",
+      "Artículo 54. Creación de oficinas de atención a las víc"
     ]
   ],
   "diga": [
@@ -244651,6 +245413,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-20",
       "Artículo 20. Garantías de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-131",
+      "Artículo 131. Sociedades cooperativas de trabajo asocia"
     ]
   ],
   "digestion": [
@@ -244797,6 +245571,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de promoción y aprovechamiento de "
     ]
   ],
   "diligenciada": [
@@ -245193,6 +245979,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-129",
       "Artículo 129. Selección de persona o familia acogedora."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-10",
+      "Artículo 10. Deber de información económica entre los c"
     ]
   ],
   "dirigiendose": [
@@ -247809,6 +248607,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-89",
+      "Artículo 89. Documentos de control."
     ]
   ],
   "diligenciar": [
@@ -248131,6 +248935,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-109",
       "Artículo 109. Aprobación de las normas."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de programación y de producción"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-32",
+      "Artículo 32. Garantías de pluralismo."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho de rectificación y acción de cesac"
     ]
   ],
   "divulgarla": [
@@ -248411,6 +249233,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-64",
       "Artículo 64. Procedimiento de licencia de actividad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "dilatorio": [
@@ -248463,6 +249291,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ],
   "dispusieren": [
@@ -248773,6 +249607,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-58",
       "Artículo 58. Funciones de la presidenta o presidente de"
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la mediación familiar."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-37",
+      "Artículo 37. Gestión de riesgos ordinarios."
     ]
   ],
   "dictase": [
@@ -249637,6 +250483,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "discrepe": [
@@ -249791,6 +250643,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title2",
+      "art-15",
+      "Artículo 15. Acta final de la mediación familiar."
     ]
   ],
   "discrepa": [
@@ -255763,6 +256621,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-65",
       "Artículo 65. Medidas para facilitar la detección de la "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño, elaboración y difusión de campañas."
     ]
   ],
   "distinguirse": [
@@ -257093,6 +257963,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-12",
       "Artículo 12. Evaluación y seguimiento de la actuación i"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas en el ámbito laboral."
     ]
   ],
   "dilucidaran": [
@@ -258339,6 +259215,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-12",
+      "Artículo 12. Detección de plagas."
     ]
   ],
   "diplom": [
@@ -258873,6 +259755,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Causas de pérdida o de suspensión de la gar"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-20",
+      "Artículo 20. Radiofármacos de aplicación veterinaria."
     ]
   ],
   "distintivas": [
@@ -259651,6 +260545,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-19",
+      "Artículo 19. Inspección educativa."
     ]
   ],
   "discutidos": [
@@ -261011,6 +261911,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
     ]
   ],
   "dinamizar": [
@@ -261823,6 +262729,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-56",
       "Artículo 56. Servicios de información y atención a las "
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title3",
+      "art-27",
+      "Artículo 27. Fines de las asociaciones de madres y padr"
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title3",
+      "art-28",
+      "Artículo 28. Las Asociaciones de alumnos y alumnas."
     ]
   ],
   "didactica": [
@@ -263841,6 +264759,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la protección e información y obl"
     ]
   ],
   "difusas": [
@@ -265513,6 +266437,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-31",
       "Artículo 31. La educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-56",
+      "Artículo 56. Medidas de atención a la diversidad."
     ]
   ],
   "didactico": [
@@ -266037,6 +266967,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-12",
       "Artículo 12. Fines."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes del alumnado."
     ]
   ],
   "disenadas": [
@@ -266771,6 +267707,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Planes municipales de igualdad de oportuni"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
     ]
   ],
   "difunden": [
@@ -266971,6 +267913,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto de archivo."
     ]
   ],
   "disidentes": [
@@ -267201,6 +268149,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-42",
       "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "disminuyendose": [
@@ -267397,6 +268351,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-90",
       "Artículo 90. Objeto de los conciertos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones obligatorias."
     ]
   ],
   "disenando": [
@@ -267863,6 +268823,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-26",
       "Artículo 26. Integración social de mujeres en riesgo de"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-52",
+      "Artículo 52. Centros sociosanitarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-21",
+      "Artículo 21. Alojamientos alternativos específicos."
     ]
   ],
   "distribuirlos": [
@@ -268517,6 +269495,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización."
     ]
   ],
   "dismenorrea": [
@@ -271551,6 +272535,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-38",
       "Artículo 38. Tipos de créditos."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-21",
+      "Artículo 21. Mapas de ruido. Objeto y contenido."
     ]
   ],
   "discursos": [
@@ -274563,6 +275553,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "difiriese": [
@@ -275093,6 +276089,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. La Ciencia, la Tecnología y la Innovación c"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title2",
+      "art-6",
+      "Artículo 6. El conocimiento como bien público."
     ]
   ],
   "disparidad": [
@@ -275389,6 +276391,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-13",
       "Artículo 13. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-35",
+      "Artículo 35. Planificación municipal."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-40",
+      "Artículo 40. Aparcamientos disuasorios."
     ]
   ],
   "divulga": [
@@ -275887,6 +276901,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-156",
       "Artículo 156. Régimen económico y normativa supletoria."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-133",
+      "Artículo 133. Concepto y caracteres."
     ]
   ],
   "disminuiran": [
@@ -276493,6 +277513,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-20",
       "Artículo 20. Especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "disa": [
@@ -277309,6 +278335,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-39",
       "Artículo 39. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "diocesanos": [
@@ -277727,6 +278759,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes de cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento de Integración en el Sistema"
     ]
   ],
   "disenadores": [
@@ -278699,6 +279737,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-102",
       "Artículo 102. Seguimiento de las medidas."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-18",
+      "Artículo 18. Los terceros adquirentes de la vivienda ha"
     ]
   ],
   "distinga": [
@@ -278857,6 +279901,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-37",
       "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la actuación pública y de inf"
     ]
   ],
   "diseccion": [
@@ -279093,6 +280143,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-74",
       "Artículo 74. Acción de cesación y rectificación de la p"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title5",
+      "art-66",
+      "Artículo 66. Acción de cesación y rectificación de la p"
     ]
   ],
   "dispensandose": [
@@ -282625,6 +283681,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
     ]
   ],
   "diluyente": [
@@ -282905,6 +283967,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-27",
+      "Artículo 27. Los municipios."
     ]
   ],
   "distracciones": [
@@ -283561,6 +284629,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "dinastia": [
@@ -284443,6 +285523,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-51",
       "Artículo 51. Modos de disolución."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ],
   "distintiva": [
@@ -285271,6 +286363,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Mantenimiento de los servicios sociales inc"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-43",
+      "Artículo 43. Actividades con música, entretenimiento u "
     ]
   ],
   "diurna": [
@@ -285959,6 +287057,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-9",
+      "Artículo 9. Potencia de transformación."
     ]
   ],
   "dimensionaran": [
@@ -287149,6 +288253,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-7",
+      "Artículo 7. Receta veterinaria para animales de producc"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-10",
+      "Artículo 10. Receta electrónica."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "disociada": [
@@ -287277,6 +288399,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-10",
       "Artículo 10. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dispensadoras": [
@@ -287303,6 +288431,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-224-2",
       "Artículo 224-2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
     ]
   ],
   "dis": [
@@ -288471,6 +289605,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación del Colegio Oficial."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "discreta": [
@@ -288897,6 +290055,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-69",
+      "Artículo 69. Por disminución de aptitudes psicofísicas."
     ]
   ],
   "dificultarle": [
@@ -289177,6 +290341,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de especialidad tradicional gar"
     ]
   ],
   "dista": [
@@ -289903,6 +291073,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "diligentes": [
@@ -290197,6 +291373,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
     ]
   ],
   "diferenciaciones": [
@@ -290673,6 +291855,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-73",
       "Artículo 73. Tribunal médico."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-76",
+      "Artículo 76. Tribunal médico."
     ]
   ],
   "disparar": [
@@ -291851,6 +293039,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-17",
       "Artículo 17. Propuesta de resolución del reconocimiento"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-63",
+      "Artículo 63. El Letrado Asesor."
     ]
   ],
   "disentimiento": [
@@ -293785,6 +294979,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-20",
       "Artículo 20. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-40",
+      "Artículo 40. Cultura andaluza."
     ]
   ],
   "diseminadas": [
@@ -294887,6 +296087,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-22",
       "Artículo 22. Funciones institucionales y de representac"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-7",
+      "Artículo 7. El pleno."
     ]
   ],
   "dispara": [
@@ -296245,6 +297457,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-66",
       "Artículo 66. Órganos de participación y seguimiento."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas para el profesorado."
     ]
   ],
   "distinguidamente": [
@@ -296667,6 +297885,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Investigación en violencia machista dig"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-12",
+      "Artículo 12. Potenciación de la investigación sobre la "
     ]
   ],
   "disponerla": [
@@ -296895,6 +298119,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-102",
       "Artículo 102. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-86",
+      "Artículo 86. Proyecto de fusión."
     ]
   ],
   "divorcian": [
@@ -297875,6 +299105,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-47",
       "Artículo 47. Autorización de intervenciones en bienes m"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-9",
+      "Artículo 9. Planificación."
     ]
   ],
   "diligenciacion": [
@@ -299165,6 +300401,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito Personal."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "disfuncionalidad": [

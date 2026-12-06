@@ -227,6 +227,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title5",
       "art-30",
       "Artículo 30. Incentivos del personal docente en investi"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-20",
+      "Artículo 20. Igualdad de oportunidades en la Educación "
     ]
   ],
   "pdgfr": [

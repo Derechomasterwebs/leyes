@@ -2495,6 +2495,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-3",
       "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-27",
+      "Artículo 27. Prohibiciones por razón del sitio o lugar."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-33",
+      "Artículo 33. Franqueo de obstáculos. Rejillas y otros d"
     ]
   ],
   "azucarado": [

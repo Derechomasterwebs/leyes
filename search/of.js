@@ -14441,6 +14441,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-107",
+      "Artículo 107. Oferta de enseñanzas para personas adulta"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-7",
+      "Artículo 7. Convocatoria."
     ]
   ],
   "ofertadas": [
@@ -16571,6 +16583,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-48",
       "Artículo 48. Actuaciones."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-71",
+      "Artículo 71. Pruebas de acceso."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ofrecido": [
@@ -22209,6 +22233,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias del Plan."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-95",
+      "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-47",
+      "Artículo 47. Del doble precio."
     ]
   ],
   "ofreceran": [
@@ -23099,6 +23141,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-50",
+      "Artículo 50. Servicios complementarios de la enseñanza."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title3",
+      "art-13",
+      "Artículo 13. Centros comarcales de información y servic"
     ]
   ],
   "ofreciera": [
@@ -24757,6 +24811,72 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-12",
+      "Artículo 12. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-21",
+      "Artículo 21. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-22",
+      "Artículo 22. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos del local."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-43",
+      "Artículo 43. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-53",
+      "Artículo 53. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "oferte": [
@@ -28623,6 +28743,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-72",
+      "Artículo 72. Sistema Andaluz de Cualificaciones Profesi"
     ]
   ],
   "ofrecerla": [
@@ -29059,6 +29185,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-85",
       "Artículo 85. Tramitación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-58",
+      "Artículo 58. Lenguas extranjeras."
     ]
   ],
   "ofrecerles": [
@@ -29807,6 +29939,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-76-ter",
       "Artículo 76 ter. Responsabilidad de las administracione"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "off": [
@@ -30803,6 +30959,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofimatica": [
@@ -31197,6 +31359,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-135",
       "Artículo 135. Colaboración con otras entidades."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-184",
+      "Artículo 184. Contribución al proceso educativo."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
     ]
   ],
   "ofreciesen": [
@@ -31255,6 +31429,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-25",
+      "Artículo 25. Otras medidas para el uso racional de medi"
     ]
   ],
   "ofenden": [
@@ -31327,6 +31513,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-47",
+      "Artículo 47. Criterios básicos."
     ]
   ],
   "ofensor": [
@@ -31403,6 +31595,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-47",
+      "Artículo 47. Progresión entre categorías profesionales."
     ]
   ],
   "oficioso": [

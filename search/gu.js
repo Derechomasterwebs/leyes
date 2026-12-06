@@ -7403,6 +7403,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones en materia de Educación."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title2",
+      "art-17",
+      "Artículo 17. De los grupos de trabajo del Consejo Galle"
     ]
   ],
   "guardar": [
@@ -13641,6 +13647,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title4",
+      "art-26",
+      "Artículo 26. Fomento de la cooperación no gubernamental"
     ]
   ],
   "guipuzcoa": [
@@ -15867,6 +15879,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-48",
       "Artículo 48. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-49",
+      "Artículo 49. Infraestructuras."
     ]
   ],
   "guiada": [
@@ -16417,6 +16435,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-4",
+      "Artículo 4. Directrices y planes sectoriales de impulso"
     ]
   ],
   "guardas": [
@@ -16953,6 +16977,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-45",
       "Artículo 45. Vigilancia."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-46",
+      "Artículo 46. De la vigilancia."
     ]
   ],
   "guinovart": [
@@ -17205,6 +17235,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-24",
       "Artículo 24. Homogeneización de las medidas fiscales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-76-bis",
+      "Artículo 76 bis. Transporte escolar o de menores."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title5",
+      "art-40",
+      "Artículo 40. Autoprotección en los centros educativos."
     ]
   ],
   "guarismos": [
@@ -19319,6 +19367,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema educativo andaluz."
     ]
   ],
   "guardiamarina": [
@@ -19685,6 +19739,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "guarnicion": [
@@ -20447,6 +20507,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-13",
+      "Artículo 13. Distancias mínimas."
     ]
   ],
   "guiandoles": [
@@ -22043,6 +22109,20 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "guagua": [
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles guagua-taxi y de vehículos de alt"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
     ]
   ]
 };

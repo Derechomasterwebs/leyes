@@ -4781,6 +4781,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-54",
       "Artículo 54. Declaración de la situación de desamparo."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
     ]
   ],
   "omfn": [

@@ -24457,6 +24457,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligación de intervención y comunicación."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-81",
+      "Artículo 81. Principios."
     ]
   ],
   "fundamento": [
@@ -26825,6 +26837,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title12",
       "art-121",
       "Artículo 121. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-24",
+      "Artículo 24. Inscripciones y su variación."
     ]
   ],
   "funcionalmente": [
@@ -31485,6 +31503,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-101",
       "Artículo 101. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-92",
+      "Artículo 92. Fusión de las sociedades cooperativas con "
     ]
   ],
   "futuros": [
@@ -36445,6 +36469,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "funiculares": [
@@ -39583,6 +39613,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-11",
       "Artículo 11. Coordinación."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
     ]
   ],
   "fundacional": [
@@ -50305,6 +50347,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Interés de las personas menores de edad y d"
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la mediación familiar."
     ]
   ],
   "fundamenten": [
@@ -50733,6 +50781,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-17",
+      "Artículo 17. Traslados voluntarios."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestación del servicio público de radio y"
     ]
   ],
   "fundamentadas": [
@@ -54521,6 +54581,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-104",
       "Artículo 104. El acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-85",
+      "Artículo 85. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-86",
+      "Artículo 86. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-88",
+      "Artículo 88. Acuerdo de fusión."
     ]
   ],
   "funcionen": [
@@ -55435,6 +55513,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Duración, prórroga y revocación de la calif"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-30",
+      "Artículo 30. Revocación de la autorización de los banco"
     ]
   ],
   "futbol": [
@@ -55997,6 +56081,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligación de formar Inventario."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
     ]
   ],
   "fusiones": [
@@ -56773,6 +56863,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-27",
       "Artículo 27. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-92",
+      "Artículo 92. Fusión de las sociedades cooperativas con "
     ]
   ],
   "funcionariado": [
@@ -57051,6 +57147,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-24",
       "Artículo 24. Composición de la Comisión Regional de Coo"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-46",
+      "Artículo 46. Concepto."
     ]
   ],
   "fundo": [
@@ -58953,6 +59055,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de actuación."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "funerarios": [
@@ -60533,6 +60641,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-11",
       "Artículo 11. Del régimen económico, patrimonial, presup"
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title4",
+      "art-13",
+      "Artículo 13. Patrimonio."
     ]
   ],
   "fumadoras": [
@@ -62821,6 +62935,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-107",
       "Artículo 107. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-91",
+      "Artículo 91. Escritura e inscripción de la fusión."
     ]
   ],
   "funcione": [
@@ -66375,6 +66495,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title12",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "funcionarizacion": [

@@ -6681,6 +6681,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Capacitación y responsabilidad social empre"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción empresarial."
     ]
   ],
   "tutorizado": [
@@ -8271,6 +8277,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-49",
       "Artículo 49. Entidades tutoras de la pesca y entidades "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-140",
+      "Artículo 140. Equipos docentes."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-141",
+      "Artículo 141. La tutoría."
     ]
   ],
   "tutor": [
@@ -17781,6 +17799,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito material de la mediación familiar."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-20",
+      "Artículo 20. Pisos tutelados."
     ]
   ],
   "turistico": [
@@ -21427,6 +21457,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-23",
+      "Artículo 23. Capacidad para otorgar carta de nupcias o "
     ]
   ],
   "tuteladas": [
@@ -24803,6 +24839,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-126",
       "Artículo 126. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-6",
+      "Artículo 6. Mandato."
     ]
   ],
   "tutelante": [
@@ -26431,6 +26473,54 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-38",
       "Artículo 38. Derecho al empleo y la formación ocupacion"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-22",
+      "Artículo 22. Promoción profesional."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-138",
+      "Artículo 138. Equipos de ciclo y de orientación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-141",
+      "Artículo 141. La tutoría."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-144",
+      "Artículo 144. Servicios de apoyo a la educación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes de acción tutorial."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas específicas en el ámbito de la for"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "tutoras": [
@@ -28847,6 +28937,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-87",
       "Artículo 87. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas sensibles."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
     ]
   ],
   "tundido": [
@@ -29999,6 +30107,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "tuercas": [
@@ -31501,6 +31615,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tumor": [

@@ -120,5 +120,13 @@ window.BOE_SEARCH_SHARDS["bp"] = {
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
+  ],
+  "bpt": [
+    [
+      "BOE-A-2007-13686",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos generales para el ingreso."
+    ]
   ]
 };

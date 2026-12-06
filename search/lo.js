@@ -9213,6 +9213,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "logicas": [
@@ -14959,6 +14965,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-18",
       "Artículo 18. Áreas destinadas a actividades productivas"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades sujetas a la Ley."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-42",
+      "Artículo 42. Áreas logísticas."
     ]
   ],
   "logren": [
@@ -21593,6 +21611,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-37",
+      "Artículo 37. Paradas preferentes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-38",
+      "Artículo 38. Estaciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "lo3": [
@@ -22581,6 +22617,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "logo": [
@@ -25025,6 +25079,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title7",
+      "art-48",
+      "Artículo 48. Constitución, funciones y composición del "
     ]
   ],
   "loteria": [
@@ -25515,6 +25575,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance de la transparencia."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-23",
+      "Artículo 23. Consentimiento para la realización de anál"
     ]
   ],
   "lonas": [
@@ -25749,6 +25815,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Propiedad de los envíos postales."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "logrando": [

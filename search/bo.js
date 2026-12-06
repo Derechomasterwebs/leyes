@@ -12193,6 +12193,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-13",
+      "Artículo 13. Ayudas y Subvenciones."
     ]
   ],
   "bombeo": [
@@ -13387,6 +13393,60 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-16",
+      "Artículo 16. Botiquín de urgencia."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de información."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos generales."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title2",
+      "art-7",
+      "Artículo 7. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición y disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-37",
+      "Artículo 37. Vinculación de los botiquines."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de los botiquines."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "bocas": [
@@ -13691,6 +13751,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
     ]
   ],
   "bombones": [
@@ -19311,6 +19377,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Base liquidable."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
     ]
   ],
   "bolonia": [
@@ -22307,6 +22379,60 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-16",
+      "Artículo 16. Botiquín de urgencia."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos generales."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición y disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-37",
+      "Artículo 37. Vinculación de los botiquines."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-38",
+      "Artículo 38. Dispensación."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-39",
+      "Artículo 39. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de los botiquines."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-41",
+      "Artículo 41. Cierre."
     ]
   ],
   "borrado": [
@@ -25467,6 +25593,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-41",
       "Artículo 41. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno y dirección."
     ]
   ],
   "bombardeo": [
@@ -25829,6 +25967,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones graves."
+    ]
+  ],
+  "bonifique": [
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-13",
+      "Artículo 13. Ayudas y Subvenciones."
     ]
   ]
 };

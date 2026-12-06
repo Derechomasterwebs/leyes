@@ -529,6 +529,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-77",
+      "Artículo 77. Fondo de Reembolso."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-115",
+      "Artículo 115. Transmisión de derechos."
     ]
   ],
   "iprem": [

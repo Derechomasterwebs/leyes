@@ -1763,6 +1763,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-27",
       "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "arsenales": [
@@ -13987,6 +13993,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Cooperación técnica."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-33",
+      "Artículo 33. Eje Transinsular de Infraestructuras de Tr"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "articule": [
@@ -18201,6 +18231,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. La formación especializada, la investigaci"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "articularan": [
@@ -38741,6 +38777,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de contratación."
     ]
   ],
   "aranceles": [
@@ -39259,6 +39301,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la reestructuración interna del "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-137",
+      "Artículo 137. Fomento del cooperativismo."
     ]
   ],
   "arbitrarse": [
@@ -39489,6 +39537,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-124",
       "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109",
+      "Artículo 109. Medidas accesorias."
     ]
   ],
   "arbitrara": [
@@ -40025,6 +40079,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-44",
       "Artículo 44. Emancipación juvenil."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-135",
+      "Artículo 135. Composición y competencias."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-21",
+      "Artículo 21. Alojamientos alternativos específicos."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas escolares."
     ]
   ],
   "armonizadas": [
@@ -41427,6 +41499,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Instituto de la Juventud de la Región de Mu"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title4",
+      "art-15",
+      "Artículo 15. Licencia de pesca."
     ]
   ],
   "armonizada": [
@@ -43797,6 +43875,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-21",
       "Artículo 21. De la rectificación de errores."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-29",
+      "Artículo 29. Exhibición de precios."
     ]
   ],
   "armamento": [
@@ -44573,6 +44657,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Armamento."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-8",
+      "Artículo 8. Armamento y medios técnicos."
     ]
   ],
   "aritmetico": [
@@ -45579,6 +45675,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-36",
       "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-30",
+      "Artículo 30. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-22",
+      "Artículo 22. Acceso a los documentos públicos."
     ]
   ],
   "arquitectura": [
@@ -52259,6 +52367,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. Entrega y depósito."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto y carácter."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-29",
+      "Artículo 29. Titulación."
     ]
   ],
   "arrendamientos": [
@@ -54017,6 +54137,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-39",
       "Artículo 39. Transportes privados complementarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-74",
+      "Artículo 74. Definición y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "arquitectonicas": [
@@ -59797,6 +59935,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Sistema de información geográfica de Aragón"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
     ]
   ],
   "armonia": [
@@ -61343,6 +61487,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación relativa a las obligaciones fo"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad."
     ]
   ],
   "archivarse": [
@@ -65839,6 +65989,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Demanialidad prevalente."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "aragones": [
@@ -71159,6 +71315,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-18",
       "Artículo 18. Cooperación en la prestación del servicio "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-174",
+      "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-175",
+      "Artículo 175. Cooperación con las universidades andaluz"
     ]
   ],
   "armonico": [
@@ -73185,6 +73353,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-35",
+      "Artículo 35. Alteración de fondos, márgenes y riberas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "arborea": [
@@ -75487,6 +75673,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-29",
+      "Artículo 29. Plan Andaluz de Investigación, Desarrollo "
     ]
   ],
   "armonizando": [
@@ -77223,6 +77415,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades sujetas a la Ley."
     ]
   ],
   "arboladas": [
@@ -81653,6 +81851,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-95",
+      "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "arrojan": [
@@ -84211,6 +84421,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10. La propuesta de actuación."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción de las energías renova"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-14",
+      "Artículo 14. Energías renovables en edificios e instala"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de promoción de la energía solar."
     ]
   ],
   "armonica": [
@@ -89521,6 +89755,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-112",
+      "Artículo 112. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title4",
+      "art-13",
+      "Artículo 13. Patrimonio."
     ]
   ],
   "arrendando": [
@@ -93093,6 +93339,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y estructura de los Cuerpos de P"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "armazon": [
@@ -94053,6 +94317,90 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Órgano de dirección, coordinación y cooper"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-16",
+      "Artículo 16. Salidas de documentos."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-17",
+      "Artículo 17. Reintegración de documentos."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-22",
+      "Artículo 22. Acceso a los documentos públicos."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-24",
+      "Artículo 24. Acceso a documentos privados."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-26",
+      "Artículo 26. El Sistema Archivístico de Extremadura."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-28",
+      "Artículo 28. Órganos del Sistema."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-39",
+      "Artículo 39. Los Archivos Privados."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento de Integración en el Sistema"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-46",
+      "Artículo 46. Organización y conservación de la document"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-50",
+      "Artículo 50. Obligaciones."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-51",
+      "Artículo 51. Derechos."
     ]
   ],
   "arrecife": [
@@ -94569,6 +94917,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-35",
       "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas fitosanitarias."
     ]
   ],
   "arrancado": [
@@ -96967,6 +97321,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-41",
       "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "arti": [
@@ -97489,6 +97849,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "articulo102": [
@@ -98385,6 +98763,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "arbitrarias": [
@@ -98967,6 +99369,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Órgano de dirección, coordinación y cooper"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-25",
+      "Artículo 25. Difusión del Patrimonio Documental de Extr"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-28",
+      "Artículo 28. Órganos del Sistema."
     ]
   ],
   "archivisticos": [
@@ -106067,6 +106481,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas generales de promoción de las energ"
     ]
   ],
   "arpa": [
@@ -106231,6 +106651,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-45",
       "Artículo 45. Los archivos de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-16",
+      "Artículo 16. Salidas de documentos."
     ]
   ],
   "arriesgados": [
@@ -107601,6 +108027,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-56",
       "Artículo 56. Planes sectoriales de coordinación artesan"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-2",
+      "Artículo 2. Precisiones sobre el ámbito de aplicación."
     ]
   ],
   "aromatizado": [
@@ -111083,6 +111515,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "arribados": [

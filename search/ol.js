@@ -2029,6 +2029,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oleoducto": [
@@ -2173,6 +2179,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "olografa": [
@@ -3631,6 +3643,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title7",
       "art-62",
       "Artículo 62. Prohibición de construcción de nuevos puer"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oligoelementos": [
@@ -3651,6 +3669,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "olavide": [

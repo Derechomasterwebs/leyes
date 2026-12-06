@@ -5949,6 +5949,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-27",
       "Artículo 27. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro de Estudios de Opinión"
     ]
   ],
   "etnologico": [
@@ -9919,6 +9925,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
     ]
   ],
   "etilico": [
@@ -12149,6 +12161,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos de las máquinas expendedoras."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales de comercialización "
     ]
   ],
   "etnica": [
@@ -12893,6 +12917,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-20",
       "Artículo 20. Consumo."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title5",
+      "art-25",
+      "Artículo 25. Apoyo a la transferencia del conocimiento."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección y sanción."
     ]
   ],
   "etanol": [
@@ -13109,6 +13145,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "etnia": [
@@ -13897,6 +13939,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-73",
       "Artículo 73. Etnia gitana."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-46",
+      "Artículo 46. Inclusión social."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema educativo andaluz."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
     ]
   ],
   "etnicos": [
@@ -15999,6 +16077,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto de especialidad tradicional garan"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de especialidad tradicional gar"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "etnozootecnia": [
@@ -16489,6 +16591,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "eta": [

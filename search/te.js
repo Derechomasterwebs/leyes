@@ -30261,6 +30261,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-73",
       "Artículo 73. Organización."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-33",
+      "Artículo 33. Diseño e implantación de dispositivos de a"
     ]
   ],
   "terrorismo": [
@@ -44723,6 +44729,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title2",
+      "art-17",
+      "Artículo 17. De los grupos de trabajo del Consejo Galle"
     ]
   ],
   "tercio": [
@@ -46859,6 +46871,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-28",
       "Artículo 28. Promoción de la investigación, el desarrol"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto y carácter."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-12",
+      "Artículo 12. Potenciación de la investigación sobre la "
     ]
   ],
   "tematica": [
@@ -54509,6 +54533,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-42",
       "Artículo 42. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-34",
+      "Artículo 34. Prescripción."
     ]
   ],
   "temas": [
@@ -56753,6 +56783,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Derechos de las personas en relación con l"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-141",
+      "Artículo 141. Descalificación de la sociedad cooperativ"
     ]
   ],
   "testigo": [
@@ -74489,6 +74525,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-71",
       "Artículo 71. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-109",
+      "Artículo 109. Sucesión de empresas, contratas y concesi"
     ]
   ],
   "terreno": [
@@ -77925,6 +77967,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title2",
+      "art-15",
+      "Artículo 15. Acta final de la mediación familiar."
     ]
   ],
   "tecnicamente": [
@@ -80357,6 +80405,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-62",
+      "Artículo 62. Responsabilidad."
     ]
   ],
   "telecomunicacion": [
@@ -84599,6 +84653,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title6",
+      "art-25",
+      "Artículo 25. Acceso social."
     ]
   ],
   "termica": [
@@ -88361,6 +88421,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-75",
       "Artículo 75. Obligaciones de las Administraciones públi"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-24",
+      "Artículo 24. Dispositivo de alarma."
     ]
   ],
   "teatros": [
@@ -92117,6 +92183,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Empleo en el sector público canario."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-31",
+      "Artículo 31. Empleo en el sector público andaluz."
     ]
   ],
   "termalismo": [
@@ -92841,6 +92913,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-62",
       "Artículo 62. Criterios de otorgamiento de las concesion"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title5",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "templo": [
@@ -96467,6 +96551,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-6",
+      "Artículo 6. Mandato."
     ]
   ],
   "tenerlos": [
@@ -96853,6 +96943,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-48",
       "Artículo 48. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-42",
+      "Artículo 42. Registros de los productos."
     ]
   ],
   "ternas": [
@@ -99143,6 +99239,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-42",
       "Artículo 42. Teletrabajo y trabajo en el domicilio."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-39",
+      "Artículo 39. Conciliación en el empleo público."
     ]
   ],
   "terrorista": [
@@ -103645,6 +103747,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
     ]
   ],
   "tensiones": [
@@ -104013,6 +104121,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos de la mediación familiar."
     ]
   ],
   "tenedora": [
@@ -105351,6 +105477,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-80",
       "Artículo 80. Derechos de adquisición preferente."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-94",
+      "Artículo 94. Transformación de sociedad cooperativa en "
     ]
   ],
   "tenderse": [
@@ -105395,6 +105527,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Composición de la Administración electoral"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
     ]
   ],
   "tendiendo": [
@@ -105505,6 +105643,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-51",
       "Artículo 51. Coherencia y coordinación de los instrumen"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-162",
+      "Artículo 162. Fines y objetivos de la Agencia."
     ]
   ],
   "tercerista": [
@@ -107877,6 +108021,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-44",
       "Artículo 44. Acceso electrónico a la Administración de "
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-57",
+      "Artículo 57. Servicio de atención de llamadas de urgenc"
     ]
   ],
   "temeraria": [
@@ -117523,6 +117673,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades con música, entretenimiento u "
     ]
   ],
   "teleformacion": [
@@ -118961,6 +119129,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "tentativa": [
@@ -119511,6 +119685,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tenerife": [
@@ -120167,6 +120347,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación y categorización de suelos c"
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title3",
+      "art-9",
+      "Artículo 9. Financiación de la capitalidad."
     ]
   ],
   "termia": [
@@ -121043,6 +121271,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-113",
       "Artículo 113. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación inicial del profesorado."
     ]
   ],
   "tempranamente": [
@@ -121689,6 +121923,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. de los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico de las empresas filiales "
     ]
   ],
   "terapias": [
@@ -123257,6 +123497,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento de declaración de incumplimie"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 9/2001, de 17 de ju"
     ]
   ],
   "teletransmision": [
@@ -124941,6 +125187,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "telescopicas": [
@@ -126811,6 +127063,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-7",
+      "Artículo 7. Receta veterinaria para animales de producc"
     ]
   ],
   "terremoto": [
@@ -127523,6 +127781,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-35",
       "Artículo 35. Iniciativas de desarrollo local e innovaci"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "televisivos": [
@@ -127801,6 +128065,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de los servicios de radio y tele"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación y asignación de frecuencias d"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-7",
+      "Artículo 7. Convocatoria."
     ]
   ],
   "tenadas": [
@@ -128475,6 +128757,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de programación y de producción"
     ]
   ],
   "televenta": [
@@ -129285,6 +129573,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Estatuto personal."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-8",
+      "Artículo 8. Estatuto personal de los miembros del Conse"
     ]
   ],
   "tender": [
@@ -129887,6 +130181,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Régimen específico de las terrazas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-43",
+      "Artículo 43. Actividades con música, entretenimiento u "
     ]
   ],
   "testamentos": [
@@ -130755,6 +131055,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-167",
       "Artículo 167. Declaración de principios de tolerancia c"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-47",
+      "Artículo 47. Transferencias."
     ]
   ],
   "techadas": [
@@ -131117,6 +131423,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-54",
       "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
     ]
   ],
   "terneros": [
@@ -133261,6 +133573,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "termi": [
@@ -137141,6 +137459,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-16",
       "Artículo 16. Formación en materia agraria, agroalimenta"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-174",
+      "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
     ]
   ],
   "testimonian": [
@@ -137693,6 +138017,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ]
+  ],
+  "terminase": [
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-6",
+      "Artículo 6. Mandato."
+    ]
+  ],
+  "tergiversen": [
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ]
 };

@@ -2213,6 +2213,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-51",
       "Artículo 51. Competencia."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición y actuación."
     ]
   ],
   "lgtbifobico": [

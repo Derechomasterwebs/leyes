@@ -19329,6 +19329,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho y deber de colaboración."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-35",
+      "Artículo 35. Servicios para la asistencia ciudadana."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-37",
+      "Artículo 37. Servicios esenciales y complementarios."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-46",
+      "Artículo 46. Servicios de socorro, rescate y salvamento"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-47",
+      "Artículo 47. Funciones."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-68",
+      "Artículo 68. Medidas excepcionales."
     ]
   ],
   "solidos": [
@@ -35787,6 +35835,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Archivo electrónico."
     ]
   ],
   "solvencia": [
@@ -39017,6 +39071,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios."
     ]
   ],
   "solidez": [
@@ -40811,6 +40871,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "solicitaran": [
@@ -49431,6 +49497,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-31",
       "Artículo 31. Servicio de mediación."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title3",
+      "art-15",
+      "Artículo 15. Causas de abstención."
     ]
   ],
   "sometan": [
@@ -57253,6 +57325,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-27",
       "Artículo 27. Sujetos legitimados."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del presidente o presidenta del "
     ]
   ],
   "solicitan": [
@@ -64375,6 +64453,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Planeamiento territorial y urbanístico."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "someterla": [
@@ -66435,6 +66525,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-25",
       "Artículo 25. Los asociados."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-34",
+      "Artículo 34. Asociados."
     ]
   ],
   "socialmente": [
@@ -69971,6 +70067,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-16",
       "Artículo 16. Reconocimiento de museos y colecciones mus"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-31",
+      "Artículo 31. Funcionarios en prácticas."
     ]
   ],
   "sobrevaloracion": [
@@ -71129,6 +71231,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Comisión de cuentas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-114",
+      "Artículo 114. Auditoría de cuentas en las sociedades co"
     ]
   ],
   "sobrepase": [
@@ -71953,6 +72061,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-15",
       "Artículo 15. Control permanente."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencia."
     ]
   ],
   "sobrepasara": [
@@ -75401,6 +75515,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la reestructuración interna del "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-79",
+      "Artículo 79. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-106",
+      "Artículo 106. Régimen de trabajo de los socios trabajad"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-107-bis",
+      "Artículo 107 bis. Reducción del anticipo societario por"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-120",
+      "Artículo 120. Régimen económico."
     ]
   ],
   "solucionar": [
@@ -76021,6 +76165,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-42",
       "Artículo 42. Calidad normativa y evaluación del impacto"
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación familiar."
     ]
   ],
   "solicitarlos": [
@@ -80267,6 +80417,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de los pacientes menores de edad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-40",
+      "Artículo 40. Convocatoria de la Asamblea General."
     ]
   ],
   "solar": [
@@ -82005,6 +82161,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-53",
       "Artículo 53. Operaciones de liquidación."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información previa."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109-bis",
+      "Artículo 109 bis. Infractores no residentes."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-100",
+      "Artículo 100. Régimen jurídico de los liquidadores."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-101",
+      "Artículo 101. Balance final."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-102",
+      "Artículo 102. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-103",
+      "Artículo 103. Extinción."
     ]
   ],
   "soportaron": [
@@ -83525,6 +83717,78 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-60",
       "Artículo 60. Del uso social y educativo en los montes."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-7",
+      "Artículo 7. Medición y evaluación de ruidos y vibracion"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-11",
+      "Artículo 11. Niveles sonoros en el ambiente exterior y "
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-15",
+      "Artículo 15. Planificación acústica. Objeto. Obligatori"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-23",
+      "Artículo 23. Planes acústicos de acción municipal. Obje"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-29",
+      "Artículo 29. Zonas de protección acústica especial. Def"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades con música, entretenimiento u "
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-44",
+      "Artículo 44. Ruido producido por medios de transporte."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-48",
+      "Artículo 48. Trabajos en la vía pública, obras públicas"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-54",
+      "Artículo 54. Inspección de los vehículos a motor."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-55",
+      "Artículo 55. Clases de infracciones."
     ]
   ],
   "soja": [
@@ -84075,6 +84339,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-27",
       "Artículo 27. Reservas de sonidos de origen natural."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de programación y de producción"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-19",
+      "Artículo 19. Áreas de reserva de sonidos de origen natu"
     ]
   ],
   "solidarios": [
@@ -86343,6 +86637,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-107",
       "Artículo 107. Escuela de Capacitación Náutico-pesquera "
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-48",
+      "Artículo 48. Red gallega de acogida."
     ]
   ],
   "socioformativo": [
@@ -86837,6 +87137,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-71",
       "Artículo 71. Principios de la financiación."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-43",
+      "Artículo 43. De la pesca intensiva."
     ]
   ],
   "solicitare": [
@@ -89719,6 +90025,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas para la accesibilidad de personas "
     ]
   ],
   "sobrevengan": [
@@ -91159,6 +91471,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-53",
       "Artículo 53. Estatutos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-107-bis",
+      "Artículo 107 bis. Reducción del anticipo societario por"
     ]
   ],
   "soberana": [
@@ -91851,6 +92169,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos sociales básicos con perspectiva "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-32",
+      "Artículo 32. Planificación autonómica estratégica."
     ]
   ],
   "socioambiental": [
@@ -92689,6 +93019,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Denominación."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50",
+      "Artículo 50. Planeamiento urbanístico, vivienda y trans"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-19",
+      "Artículo 19. Casas de acogida."
     ]
   ],
   "sod": [
@@ -95647,6 +95989,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-62",
       "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title5",
+      "art-32",
+      "Artículo 32. Ingreso Aragonés de Inserción."
     ]
   ],
   "sobreexplotados": [
@@ -96175,6 +96523,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-ter",
+      "Artículo 50 ter. Cultura."
     ]
   ],
   "sonorama": [
@@ -96633,6 +96987,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-115",
       "Artículo 115. Ascendientes."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-19",
+      "Artículo 19. Predetracción del ajuar doméstico al falle"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-21",
+      "Artículo 21. Derecho de preferente adjudicación del uso"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ],
   "sobresalgan": [
@@ -96689,6 +97061,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-102",
       "Artículo 102. Aprovechamiento de proyecto de edificació"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del artículo 39 de la Ley 9/2"
     ]
   ],
   "sotanos": [
@@ -97425,6 +97803,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-14",
+      "Artículo 14. Energías renovables en edificios e instala"
     ]
   ],
   "solemnidades": [
@@ -97859,6 +98255,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas de producción."
     ]
   ],
   "soportarla": [
@@ -98681,6 +99083,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. El Tribunal Catalán de Defensa de la Compet"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title10",
+      "art-34",
+      "Artículo 34. Control parlamentario."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-27",
+      "Artículo 27. Libro de Reclamaciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
     ]
   ],
   "sordociegas": [
@@ -100787,6 +101213,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
     ]
   ],
   "solapa": [
@@ -102495,6 +102927,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-64",
       "Artículo 64. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-26",
+      "Artículo 26. Farmacovigilancia."
     ]
   ],
   "someterlo": [
@@ -105041,6 +105485,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-28",
       "Artículo 28. Del Instituto de la Juventud de la Región "
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title3",
+      "art-17",
+      "Articulo 17. Reservas de la Biosfera."
     ]
   ],
   "socioeducativas": [
@@ -107059,6 +107509,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-41",
       "Artículo 41. Actuaciones en la vía pública."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de programación y de producción"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico de las empresas filiales "
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-6",
+      "Artículo 6. Título habilitante y forma de otorgamiento."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-8",
+      "Artículo 8. Bases del concurso público."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-20",
+      "Artículo 20. Planificación y reserva de frecuencias."
     ]
   ],
   "sostenido": [
@@ -107313,6 +107805,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-36",
       "Artículo 36. Finalidad de la ordenación forestal."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones de violencia ejercida contra la"
     ]
   ],
   "sociosanitaria": [
@@ -110013,6 +110511,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-59",
       "Artículo 59. Procedimiento y competencia."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-54",
+      "Artículo 54. Inspección de los vehículos a motor."
     ]
   ],
   "sobrevenidamente": [
@@ -110839,6 +111343,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Fuentes sonoras domésticas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la actuación pública y de inf"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-21",
+      "Artículo 21. Mapas de ruido. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-51",
+      "Artículo 51. Sistemas de alarma."
     ]
   ],
   "soportarlos": [
@@ -111233,6 +111773,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-50",
       "Artículo 50. Medidas de restauración de la legalidad."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-25",
+      "Artículo 25. Supuestos de elaboración."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-29",
+      "Artículo 29. Zonas de protección acústica especial. Def"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "socioculturales": [
@@ -111955,6 +112525,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-44",
+      "Artículo 44. Mujeres mayores."
     ]
   ],
   "solados": [
@@ -113449,6 +114037,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "solventes": [
@@ -115559,6 +116153,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-114",
       "Artículo 114. Notificaciones."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-24",
+      "Artículo 24. Inscripciones y su variación."
     ]
   ],
   "sobrefinanciacion": [
@@ -116293,6 +116893,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-54",
+      "Artículo 54. Comisos."
     ]
   ],
   "solipedos": [
@@ -116649,6 +117255,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-44",
+      "Artículo 44. Mujeres mayores."
     ]
   ],
   "sofritos": [
@@ -117371,6 +117983,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-78",
+      "Artículo 78. Definición y requisitos mínimos."
     ]
   ],
   "sobrepeso": [
@@ -121475,6 +122093,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
     ]
   ],
   "sordociegos": [
@@ -121961,6 +122585,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligaciones relativas a la producción y c"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-22",
+      "Artículo 22. Producción y comercialización de productos"
     ]
   ],
   "sobreutilizacion": [
@@ -124505,6 +125135,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-67",
       "Artículo 67. Medidas para erradicar la violencia ejerci"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones de violencia ejercida contra la"
     ]
   ],
   "solicitandoles": [
@@ -125099,6 +125735,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Transmisión de órdenes y resoluciones para "
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-62",
+      "Artículo 62. Cumplimiento de órdenes."
     ]
   ],
   "soldada": [
@@ -125623,6 +126265,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de utilidad pública e interés "
     ]
   ],
   "soli": [
@@ -127063,6 +127711,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-29",
       "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
     ]
   ],
   "socioambientalmente": [
@@ -129253,6 +129913,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
     ]
   ],
   "sonico": [

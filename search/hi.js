@@ -28491,6 +28491,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de los servicios por las sociedades"
     ]
   ],
   "hipotecante": [
@@ -32095,6 +32101,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Subsanación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-109",
+      "Artículo 109. Sucesión de empresas, contratas y concesi"
     ]
   ],
   "hipocarbonicos": [
@@ -32671,6 +32683,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-22",
+      "Artículo 22. Acceso a los documentos públicos."
     ]
   ],
   "higienicas": [
@@ -36309,6 +36327,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-43",
       "Artículo 43. Destino del tributo."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-21",
+      "Artículo 21. Promoción de cultivos energéticos en el ám"
     ]
   ],
   "hidrogeologicas": [
@@ -41545,6 +41569,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-56",
       "Artículo 56. Digitalización para la descarbonización de"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "historias": [
@@ -42967,6 +42997,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hibernacion": [
@@ -43723,6 +43759,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-48",
       "Artículo 48. Otorgamiento de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "hidrografico": [
@@ -48155,6 +48197,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de programación y de producción"
     ]
   ],
   "historiografia": [
@@ -48839,6 +48887,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
     ]
   ],
   "historiae": [
@@ -50027,6 +50081,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "higrotermico": [

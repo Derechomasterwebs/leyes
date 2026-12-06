@@ -6443,6 +6443,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-19",
       "Artículo 19. Cuentas de las entidades vinculadas y de l"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación de los po"
     ]
   ],
   "documentos": [
@@ -8807,6 +8813,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-33",
+      "Artículo 33. Objeto de la donación «propter nuptias». L"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-36",
+      "Artículo 36. La restitución subsiguiente a la revocació"
     ]
   ],
   "donaciones": [
@@ -21235,6 +21259,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-28",
       "Artículo 28. Promoción de la investigación, el desarrol"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto y carácter."
     ]
   ],
   "dobles": [
@@ -24569,6 +24599,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
     ]
   ],
   "domingo": [
@@ -24925,6 +24961,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificaciones relativas a los plazos de pr"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
     ]
   ],
   "domiciliario": [
@@ -32999,6 +33041,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-22",
+      "Artículo 22. Acceso a los documentos públicos."
     ]
   ],
   "documentar": [
@@ -35219,6 +35267,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. De las federaciones de entidades gallegas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-quinquies",
+      "Artículo 79 quinquies. Proporcionalidad de las autoriza"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-90",
+      "Artículo 90. Vehículos no domiciliados en Canarias."
     ]
   ],
   "dolencia": [
@@ -36021,6 +36081,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-46",
+      "Artículo 46. De la vigilancia."
     ]
   ],
   "domiciliada": [
@@ -36905,6 +36977,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-107",
       "Artículo 107. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-58",
+      "Artículo 58. Autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
     ]
   ],
   "documentaran": [
@@ -37681,6 +37765,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-92",
       "Artículo 92. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-36",
+      "Artículo 36. Acta de inspección."
     ]
   ],
   "doloso": [
@@ -43475,6 +43565,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones administrativas."
     ]
   ],
   "dotandola": [
@@ -54183,6 +54279,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-33",
+      "Artículo 33. Objeto de la donación «propter nuptias». L"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-36",
+      "Artículo 36. La restitución subsiguiente a la revocació"
     ]
   ],
   "donativo": [
@@ -54535,6 +54649,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-36",
+      "Artículo 36. La restitución subsiguiente a la revocació"
     ]
   ],
   "donataria": [
@@ -56221,6 +56341,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "documentandose": [
@@ -56661,6 +56787,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico administrativo de la activ"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-35",
+      "Artículo 35. Facultades de los inspectores fitosanitari"
     ]
   ],
   "domina": [
@@ -57903,6 +58041,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-23",
+      "Artículo 23. Sustitución en la dispensación."
     ]
   ],
   "domesticas": [
@@ -58643,6 +58787,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-39",
+      "Artículo 39. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-21-bis",
+      "Artículo 21 bis. Comportamientos en la vía pública y en"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y exclusiones."
     ]
   ],
   "donantes": [
@@ -59455,6 +59647,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-19",
       "Artículo 19. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios."
     ]
   ],
   "dote": [
@@ -60213,6 +60411,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro de Estudios de Opinión"
     ]
   ],
   "dor": [
@@ -62609,6 +62813,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
     ]
   ],
   "docup": [
@@ -63851,6 +64061,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-29",
       "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-28",
+      "Artículo 28. Plazo de conservación de las muestras."
     ]
   ],
   "domain": [
@@ -64735,6 +64951,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-46",
       "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-8",
+      "Artículo 8. Conceptos de denominación de origen y de in"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento de las deno"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "doctorales": [
@@ -64845,6 +65091,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-24",
       "Artículo 24. Formación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-12",
+      "Artículo 12. Potenciación de la investigación sobre la "
     ]
   ],
   "dominios": [
@@ -65681,6 +65933,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Principio de igualdad en la educación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación periódica para mujeres que sufr"
     ]
   ],
   "dozava": [
@@ -66105,6 +66369,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Constitución."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title9",
+      "art-33",
+      "Artículo 33. Comités profesionales."
     ]
   ],
   "donasen": [
@@ -66459,6 +66729,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "dobladas": [
@@ -66547,6 +66823,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "doblada": [
@@ -67223,6 +67505,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-135",
       "Artículo 135. Representación de los trabajadores."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-26",
+      "Artículo 26. Servicio de atención psicológica a hombres"
     ]
   ],
   "domesticadas": [
@@ -69125,6 +69413,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ],
   "dona": [
@@ -71457,6 +71751,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "dotaos": [
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-57",
+      "Artículo 57. Concepto."
     ]
   ]
 };

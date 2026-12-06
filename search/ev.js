@@ -19257,6 +19257,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-27",
+      "Artículo 27. Principios del sistema de selección."
     ]
   ],
   "evaluarse": [
@@ -20431,6 +20437,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-13",
       "Artículo 13. Consejo Asesor de Comercio del Principado "
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-20",
+      "Artículo 20. Consejo de la Policía de Galicia."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title7",
+      "art-48",
+      "Artículo 48. Constitución, funciones y composición del "
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-68",
+      "Artículo 68. Medidas excepcionales."
     ]
   ],
   "evaluadas": [
@@ -21087,6 +21111,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de planes y programas someti"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-167",
+      "Artículo 167. Código ético."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño, elaboración y difusión de campañas."
     ]
   ],
   "evaluables": [
@@ -24185,6 +24221,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-56",
       "Artículo 56. Personas responsables."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-12",
+      "Artículo 12. Potenciación de la investigación sobre la "
     ]
   ],
   "evacuaran": [
@@ -29293,6 +29335,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de los proyectos que se tien"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
     ]
   ],
   "evaluadores": [
@@ -29763,6 +29811,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-24",
       "Artículo 24. Reglas de la evaluación ex ante."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
     ]
   ],
   "evaluarlos": [
@@ -32367,6 +32421,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Lenguaje no sexista e imagen pública en me"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
     ]
   ],
   "eventualidad": [
@@ -33213,6 +33285,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-42",
       "Artículo 42. Actuaciones de responsabilidad social de l"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "evidenciase": [
@@ -33935,6 +34013,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -35759,6 +35843,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido mínimo del Plan gallego de inves"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-81",
+      "Artículo 81. Organización."
     ]
   ],
   "evitase": [
@@ -36295,6 +36385,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Otros recursos para la prevención y la inc"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "eventulaes": [

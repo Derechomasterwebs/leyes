@@ -3345,6 +3345,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-30",
       "Artículo 30. Funcionamiento de la Asamblea."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los miembros del Cons"
     ]
   ],
   "rubrica": [
@@ -6875,6 +6881,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-36",
       "Artículo 36. Demolición de bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-19",
+      "Artículo 19. Traslados provisionales."
     ]
   ],
   "ruptura": [
@@ -7705,6 +7717,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-46",
+      "Artículo 46. Inclusión social."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos de la mediación familiar."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-93",
+      "Artículo 93. Definición y regulación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-22",
+      "Artículo 22. Puntos de encuentro."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicio de mediación familiar."
     ]
   ],
   "ruinosas": [
@@ -12573,6 +12615,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-115",
       "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-21",
+      "Artículo 21. Mapas de ruido. Objeto y contenido."
     ]
   ],
   "ruinas": [
@@ -13791,6 +13839,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-50",
       "Artículo 50. Medidas de restauración de la legalidad."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad."
     ]
   ],
   "rumania": [
@@ -15521,6 +15581,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-54",
+      "Artículo 54. Asistencia básica."
     ]
   ],
   "rubios": [
@@ -16275,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "ruralidades": [

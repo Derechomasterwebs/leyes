@@ -11425,6 +11425,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-43",
+      "Artículo 43. Asistencia y representación."
     ]
   ],
   "geograficos": [
@@ -19099,6 +19105,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-87",
       "Artículo 87. Modificación del Decreto legislativo 1/200"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title7",
+      "art-27",
+      "Artículo 27. Principios presupuestarios."
     ]
   ],
   "gestionan": [
@@ -20225,6 +20237,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-75",
       "Artículo 75. Mutilaciones genitales femeninas."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "genetico": [
@@ -25575,6 +25593,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones atribuidas a los órganos de parti"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones genéricas."
     ]
   ],
   "gestionado": [
@@ -27609,6 +27633,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-49-quinquies",
       "Artículo 49 quinquies. Protección de la salud pública a"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "generasen": [
@@ -30325,6 +30355,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-47",
+      "Artículo 47. Áreas o materias instrumentales."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-53",
+      "Artículo 53. Adopción de medidas cautelares y preventiv"
     ]
   ],
   "generalizado": [
@@ -31053,6 +31095,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Vinos de calidad producidos en regiones de"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-137",
+      "Artículo 137. Fomento del cooperativismo."
     ]
   ],
   "generada": [
@@ -32701,6 +32749,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "geotermicos": [
@@ -38493,6 +38553,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-24",
+      "Artículo 24. Contenido de los planes acústicos de acció"
     ]
   ],
   "generadora": [
@@ -38897,6 +38969,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-53",
       "Artículo 53. Aprovechamientos para uso propio de los ve"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-31",
+      "Artículo 31. Universidades."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-22",
+      "Artículo 22. Infracciones muy graves."
     ]
   ],
   "gestiones": [
@@ -49757,6 +49841,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-59",
       "Artículo 59. Servicios de acogida sustitutoria del hoga"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "genocidio": [
@@ -52153,6 +52249,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los Cabildos Insulares."
     ]
   ],
   "gestoria": [
@@ -52793,6 +52901,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-149",
       "Artículo 149. Evaluación de los centros y de los servic"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-123",
+      "Artículo 123. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title3",
+      "art-17",
+      "Artículo 17. Políticas públicas de ahorro y eficiencia "
     ]
   ],
   "generaria": [
@@ -53277,6 +53397,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title3",
+      "art-30",
+      "Artículo 30. Fines y funciones de los órganos de gestió"
     ]
   ],
   "genericamente": [
@@ -53543,6 +53687,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación de candidaturas."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "geoportal": [
@@ -57771,6 +57921,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-77",
       "Artículo 77. Exigibilidad de las aportaciones de las pe"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-52",
+      "Artículo 52. Mujeres del medio rural y pesquero."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico administrativo de la activ"
     ]
   ],
   "generarse": [
@@ -58175,6 +58337,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-53",
       "Artículo 53. Iniciativas de desarrollo local e innovaci"
+    ],
+    [
+      "BOE-A-2007-17498",
+      "title1",
+      "articulo-unico",
+      "Artículo Único."
     ]
   ],
   "generaron": [
@@ -60177,6 +60345,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "generalist": [
@@ -60975,6 +61149,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
     ]
   ],
   "generalizacion": [
@@ -61499,6 +61679,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-51",
       "Artículo 51. Expediente electrónico."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "generalizaran": [
@@ -62311,6 +62509,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen jurídico de los bancos de ADN huma"
     ]
   ],
   "gerontologica": [
@@ -62595,6 +62805,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geoquimicos": [
@@ -64845,6 +65073,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-38",
       "Artículo 38. Profesiones turísticas."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y competencias."
     ]
   ],
   "gestcuotas": [
@@ -65897,6 +66131,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-35",
       "Artículo 35. Contabilidad en los contratos de gestión d"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-89",
+      "Artículo 89. Documentos de control."
     ]
   ],
   "gestionarlo": [
@@ -66883,6 +67123,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-42",
+      "Artículo 42. Criterios para el sistema de incentivación"
     ]
   ],
   "geotecnica": [
@@ -68383,6 +68629,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-104",
       "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y competencias."
     ]
   ],
   "geriatricas": [
@@ -70995,6 +71247,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geoestacionarios": [
@@ -71811,6 +72069,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-4",
+      "Artículo 4. Génesis del régimen económico matrimonial v"
     ]
   ],
   "gestionaba": [
@@ -72475,6 +72739,40 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ]
+  ],
+  "genenar": [
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-57",
+      "Artículo 57. Imagen de la mujer y del hombre."
+    ]
+  ],
+  "germania": [
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición de la germanía y efectos del c"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ]
 };

@@ -13857,6 +13857,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-145",
       "Artículo 145. Características de la evaluación."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-35",
+      "Artículo 35. Finalidades y ámbito de aplicación."
     ]
   ],
   "creadas": [
@@ -27617,6 +27623,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-49-bis",
       "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title4",
+      "art-33",
+      "Artículo 33. Tipificación de infracciones."
     ]
   ],
   "crisis": [
@@ -30907,6 +30937,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-60",
       "Artículo 60. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-6",
+      "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
     ]
   ],
   "creaciones": [
@@ -32333,6 +32375,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "cruzadas": [
@@ -36999,6 +37053,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "creativa": [
@@ -37333,6 +37399,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-22",
       "Artículo 22. Fines."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias básicas de las enseñanzas obl"
     ]
   ],
   "crediticios": [
@@ -37775,6 +37847,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "crece": [
@@ -42229,6 +42307,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-6",
+      "Artículo 6. Clases de servicios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
     ]
   ],
   "creativos": [
@@ -47045,6 +47135,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-54",
       "Artículo 54. Relación con el Espacio Europeo de Investi"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crue": [

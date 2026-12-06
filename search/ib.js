@@ -1463,6 +1463,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-7",
       "Artículo 7. Sistema electoral."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación del Colegio Oficial."
     ]
   ],
   "ibc": [

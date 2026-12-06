@@ -28303,6 +28303,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras medidas de apoyo profesional."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas para el profesorado."
     ]
   ],
   "justifique": [
@@ -36701,6 +36707,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-40",
       "Artículo 40. Retribuciones."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "justificando": [
@@ -46077,6 +46089,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. El director general o directora general."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-11",
+      "Artículo 11. Nombramiento."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento."
     ]
   ],
   "jurisdiccionalmente": [
@@ -59995,6 +60019,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Toma de posesión."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
     ]
   ],
   "justificarla": [
@@ -61863,6 +61893,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title14",
       "art-151",
       "Artículo 151. Suspensión condicional y remisión de la s"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-30",
+      "Artículo 30. Excepciones al deber de indicación directa"
     ]
   ],
   "jurados": [
@@ -62471,6 +62513,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-23",
       "Artículo 23. Jurados ciudadanos."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-11",
+      "Artículo 11. Representación equilibrada en los órganos "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-ter",
+      "Artículo 50 ter. Cultura."
     ]
   ],
   "juan": [
@@ -63949,6 +64003,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-20",
       "Artículo 20. Tiendas de conveniencia."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "justos": [
@@ -65497,6 +65557,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Acatamiento a la Constitución y al Estatut"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-6",
+      "Artículo 6. Acatamiento a la Constitución y al Estatuto"
     ]
   ],
   "justica": [
@@ -66791,6 +66857,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
     ]
   ],
   "jubile": [

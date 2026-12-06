@@ -6451,6 +6451,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la actuación pública y de inf"
     ]
   ],
   "aireacion": [

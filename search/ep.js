@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-25",
       "Artículo 25. Historia clínica."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "epoca": [
@@ -4991,6 +4997,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-62",
       "Artículo 62. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-43",
+      "Artículo 43. De la pesca intensiva."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "epidemiologicas": [
@@ -6419,6 +6437,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-30",
+      "Artículo 30. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-38",
+      "Artículo 38. Estado sanitario de las poblaciones."
     ]
   ],
   "episiotomia": [
@@ -6889,6 +6919,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-24",
       "Artículo 24. Deberes de los servicios asistenciales."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-9",
+      "Artículo 9. Desarrollo de la estructura orgánica del In"
     ]
   ],
   "epidemiologico": [
@@ -7651,6 +7687,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-131",
       "Artículo 131. Contratación urgente de personal."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-38",
+      "Artículo 38. Estado sanitario de las poblaciones."
     ]
   ],
   "epizootico": [

@@ -5759,6 +5759,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-51",
       "Artículo 51. Apoyo económico por otras Administraciones"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción de las energías renova"
     ]
   ],
   "beneficioso": [
@@ -7367,6 +7373,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-128",
       "Artículo 128. Cesión gratuita de derechos incorporales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-74",
+      "Artículo 74. Definición y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-56",
+      "Artículo 56. Medidas cautelares respecto a productos pe"
     ]
   ],
   "benefico": [
@@ -13307,6 +13325,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-24",
+      "Artículo 24. Pliego de condiciones."
     ]
   ],
   "belico": [
@@ -13677,6 +13707,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto de especialidad tradicional garan"
     ]
   ],
   "becada": [
@@ -14663,6 +14699,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-173",
       "Artículo 173. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-129",
+      "Artículo 129. Concepto y caracteres."
     ]
   ],
   "beber": [
@@ -17799,6 +17847,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-81",
+      "Artículo 81. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title7",
+      "art-32",
+      "Artículo 32. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -18603,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-21",
       "Artículo 21. Profesoras y profesores adjuntos."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-23",
+      "Artículo 23. Becas de investigación."
     ]
   ],
   "bev": [
@@ -18701,6 +18773,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-48",
       "Artículo 48. Otorgamiento de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "bellezas": [
@@ -19833,6 +19911,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "beneficiaros": [
@@ -19883,6 +19967,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title5",
+      "art-38",
+      "Artículo 38. Pago anticipado de subvenciones."
     ]
   ],
   "besaran": [
@@ -21231,6 +21321,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-46",
       "Artículo 46. Solidaridad y cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
     ]
   ],
   "bethencourt": [

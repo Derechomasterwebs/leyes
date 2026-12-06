@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-52",
       "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-33",
+      "Artículo 33. Instrumentos de apoyo a la realización de "
     ]
   ],
   "totalidad": [
@@ -25297,6 +25303,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-113",
       "Artículo 113. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-25",
+      "Artículo 25. Libro Oficial de Movimientos."
     ]
   ],
   "totalizacion": [
@@ -26447,6 +26459,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-56",
+      "Artículo 56. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "totalizados": [
@@ -28945,6 +28963,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones de sensibilización y formación"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-13",
+      "Artículo 13. Ayudas y Subvenciones."
     ]
   ],
   "torre": [
@@ -30133,6 +30157,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-47",
+      "Artículo 47. Control de ruidos."
     ]
   ],
   "toleren": [
@@ -30321,6 +30351,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-60",
       "Artículo 60. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-80",
+      "Artículo 80. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-20",
+      "Artículo 20. Sujetos responsables."
     ]
   ],
   "tomate": [
@@ -33819,6 +33861,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-48",
       "Artículo 48. Tratamiento de las infracciones en las ord"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y exclusiones."
     ]
   ],
   "totalitarismo": [
@@ -37495,6 +37543,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseño de subestaciones."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-9",
+      "Artículo 9. Potencia de transformación."
     ]
   ],
   "toneres": [
@@ -37695,6 +37755,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseño de subestaciones."
     ]
   ],
   "topicos": [
@@ -37821,6 +37887,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "tozo": [

@@ -5821,6 +5821,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-122",
       "Artículo 122. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades sujetas a la Ley."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-quater",
+      "Artículo 79 quater. Requisitos técnicos de calidad y co"
     ]
   ],
   "aeroportuarias": [
@@ -15123,6 +15141,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aemet": [

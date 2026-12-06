@@ -17331,6 +17331,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "significar": [
@@ -17507,6 +17513,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Normativa específica para cada nivel."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
     ]
   ],
   "simulacion": [
@@ -34147,6 +34159,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de simultaneidad y preferencia."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-87",
+      "Artículo 87. Simultaneidad de estudios."
     ]
   ],
   "significativa": [
@@ -35293,6 +35311,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "similar": [
@@ -37827,6 +37851,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-48",
       "Artículo 48. Deberes."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-62",
+      "Artículo 62. Derecho de sindicación."
     ]
   ],
   "sigilo": [
@@ -39013,6 +39043,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-26",
       "Artículo 26. Concurrencia de promociones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-42",
+      "Artículo 42. Delimitación de las actividades promociona"
     ]
   ],
   "singularmente": [
@@ -42351,6 +42387,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-19",
       "Artículo 19. Criterios de determinación de la cuantía d"
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "significativas": [
@@ -45425,6 +45467,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales de organización y actu"
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales."
     ]
   ],
   "siendole": [
@@ -48613,6 +48661,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title7",
+      "art-27",
+      "Artículo 27. Principios presupuestarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-64",
+      "Artículo 64. Disposiciones específicas sobre el transpo"
     ]
   ],
   "situa": [
@@ -54119,6 +54179,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-23",
       "Artículo 23. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de especialidad tradicional gar"
     ]
   ],
   "simple": [
@@ -59501,6 +59573,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-70",
       "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-100",
+      "Artículo 100. Régimen jurídico de los liquidadores."
     ]
   ],
   "silvicultura": [
@@ -60061,6 +60139,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Planes y programas sometidos a evaluación a"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "siquiera": [
@@ -64797,6 +64881,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones de los depósitos de medicamentos"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "significativamente": [
@@ -72123,6 +72225,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "siembra": [
@@ -72839,6 +72953,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-26",
+      "Artículo 26. Límites máximos de residuos."
     ]
   ],
   "sillas": [
@@ -77779,6 +77899,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-5",
+      "Artículo 5. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
     ]
   ],
   "situen": [
@@ -78489,6 +78627,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-134",
       "Artículo 134. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-20",
+      "Artículo 20. Planificación y reserva de frecuencias."
     ]
   ],
   "simplificada": [
@@ -79853,6 +79997,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-31",
+      "Artículo 31. Clases de planes."
     ]
   ],
   "sismicidad": [
@@ -80851,6 +81001,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-15",
       "Artículo 15. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-33",
+      "Artículo 33. Acceso a la categoría de subinspector."
     ]
   ],
   "significa": [
@@ -82135,6 +82291,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
     ]
   ],
   "sistematico": [
@@ -86125,6 +86287,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-15",
       "Artículo 15. Inicio del procedimiento de decisión previ"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadísticas e investigaciones con perspec"
     ]
   ],
   "sips": [
@@ -87937,6 +88105,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos del local."
     ]
   ],
   "sincrona": [
@@ -88459,6 +88633,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-11",
       "Artículo 11. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-8",
+      "Artículo 8. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "simulaciones": [
@@ -88945,6 +89131,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Plan Regional de Ciencia, Tecnología e Inn"
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title4",
+      "art-31",
+      "Artículo 31. Tiempo de duración y resolución de los pro"
     ]
   ],
   "sistematicas": [
@@ -89417,6 +89615,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-16",
       "Artículo 16. Elementos formales."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-16",
+      "Artículo 16. Salidas de documentos."
     ]
   ],
   "sincrono": [
@@ -90747,6 +90951,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
     ]
   ],
   "siguieran": [
@@ -91347,6 +91557,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Área de encinares cantábricos."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-7",
+      "Artículo 7. Medición y evaluación de ruidos y vibracion"
     ]
   ],
   "sicc": [
@@ -91833,6 +92049,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-41",
+      "Artículo 41. Identificación de los productos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "sinoptico": [
@@ -93185,6 +93413,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-11",
       "Artículo 11. Fomento del crecimiento compacto."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-129",
+      "Artículo 129. El proyecto de gestión."
     ]
   ],
   "sistematizar": [
@@ -94977,6 +95211,60 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho y deber de colaboración."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-27",
+      "Artículo 27. Los municipios."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-30",
+      "Artículo 30. Las juntas locales de protección civil."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-32",
+      "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-34",
+      "Artículo 34. Adaptación y revisión."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title6",
+      "art-45",
+      "Artículo 45. La relación jurídica de los miembros de lo"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones individuales."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-14",
+      "Artículo 14. Ejercicios y simulacros."
     ]
   ],
   "sidere": [
@@ -95401,6 +95689,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención psicológica."
     ]
   ],
   "siripq": [
@@ -95677,6 +95983,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title5",
+      "art-40",
+      "Artículo 40. Autoprotección en los centros educativos."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-24",
+      "Artículo 24. Infracciones leves."
     ]
   ],
   "sitas": [
@@ -97051,6 +97369,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-23",
+      "Artículo 23. Planes acústicos de acción municipal. Obje"
     ]
   ],
   "siniestrada": [
@@ -98095,6 +98419,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "situarlo": [
@@ -98115,6 +98445,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y clases de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-25",
+      "Artículo 25. Supuestos de elaboración."
     ]
   ],
   "significan": [
@@ -98275,6 +98611,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-31",
       "Artículo 31. Vigilancia y comunicación del estado fitos"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los particulares."
     ]
   ],
   "sistematizadas": [
@@ -98607,6 +98949,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de las bibliotecas de la red de"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-14",
+      "Artículo 14. Recursos económicos y patrimonio."
     ]
   ],
   "simbolicas": [
@@ -99161,6 +99509,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-38",
+      "Artículo 38. Estado sanitario de las poblaciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
     ]
   ],
   "sintomatico": [
@@ -99281,6 +99641,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-101",
+      "Artículo 101. Balance final."
     ]
   ],
   "silenciadores": [
@@ -100115,6 +100481,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Espacios controlados de pruebas para la int"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "silenciado": [
@@ -100453,6 +100825,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-50",
       "Artículo 50. Desconexión por falsas alarmas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-51",
+      "Artículo 51. Sistemas de alarma."
     ]
   ],
   "sismico": [

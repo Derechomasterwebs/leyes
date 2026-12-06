@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title2",
       "art-24",
       "Artículo 24. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades sujetas a la Ley."
     ]
   ],
   "shisha": [

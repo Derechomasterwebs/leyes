@@ -6183,6 +6183,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "ayude": [
@@ -6497,6 +6509,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-42",
       "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuidadoras y cuidadores de personas depend"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "ayudara": [
@@ -6645,6 +6669,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-15",
       "Artículo 15. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación periódica para mujeres que sufr"
     ]
   ],
   "ayudando": [
@@ -6761,6 +6791,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-17",
       "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-6",
+      "Artículo 6. Imparcialidad."
     ]
   ],
   "ayamonte": [

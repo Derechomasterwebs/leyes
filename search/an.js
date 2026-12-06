@@ -3873,6 +3873,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de servicio público."
     ]
   ],
   "anchura": [
@@ -18157,6 +18163,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Cambio de uso forestal."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title9",
+      "art-186",
+      "Artículo 186. Informe anual sobre el gasto público en e"
     ]
   ],
   "animo": [
@@ -23293,6 +23305,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-18",
+      "Artículo 18. Organización y competencias."
     ]
   ],
   "anomalias": [
@@ -26493,6 +26511,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-19",
       "Artículo 19. Eficacia."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de información."
     ]
   ],
   "anotadas": [
@@ -36591,6 +36615,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Causas de nulidad y anulabilidad."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-17",
+      "Artículo 17. Anulabilidad del acto dispositivo sobre la"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-18",
+      "Artículo 18. Los terceros adquirentes de la vivienda ha"
     ]
   ],
   "aneja": [
@@ -36995,6 +37031,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-36",
       "Artículo 36. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109",
+      "Artículo 109. Medidas accesorias."
     ]
   ],
   "analogica": [
@@ -37725,6 +37767,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-71",
       "Artículo 71. Extinción del permiso de actividad."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-51",
+      "Artículo 51. Sistemas de alarma."
     ]
   ],
   "anualidades": [
@@ -52757,6 +52805,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Licencia municipal para los espectáculos d"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-86",
+      "Artículo 86. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-110",
+      "Artículo 110. Cuestiones contenciosas."
     ]
   ],
   "anticipo": [
@@ -56331,6 +56391,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-23",
       "Artículo 23. Finalidad."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "analizadas": [
@@ -57777,6 +57843,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-27",
       "Artículo 27. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-47",
+      "Artículo 47. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-53",
+      "Artículo 53. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-60",
+      "Artículo 60. Conflicto de intereses con la sociedad coo"
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
     ]
   ],
   "anormalmente": [
@@ -58759,6 +58855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-41",
+      "Artículo 41. Forma de convocatoria de la Asamblea Gener"
     ]
   ],
   "anadido": [
@@ -62471,6 +62573,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Convocatoria de subvenciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "antecedente": [
@@ -63531,6 +63639,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-68",
       "Artículo 68. Mundo rural."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-51",
+      "Artículo 51. Servicio de Atención 24 horas."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-20",
+      "Artículo 20. Principios de actuación y régimen de obten"
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title4",
+      "art-18",
+      "Artículo 18. Desarrollo del procedimiento de mediación "
     ]
   ],
   "anualizado": [
@@ -67553,6 +67679,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "anadiran": [
@@ -72731,6 +72863,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-124",
       "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
     ]
   ],
   "andalucia": [
@@ -73839,6 +73977,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-23",
+      "Artículo 23. Consentimiento para la realización de anál"
     ]
   ],
   "anularse": [
@@ -73925,6 +74069,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Presunción de legalidad. Ejecutividad."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-18",
+      "Artículo 18. Los terceros adquirentes de la vivienda ha"
     ]
   ],
   "anunciandolo": [
@@ -76909,6 +77059,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-92",
       "Artículo 92. Registro de infractores en materia de turi"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "anular": [
@@ -77745,6 +77901,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-89",
+      "Artículo 89. Cancelación."
     ]
   ],
   "ancianidad": [
@@ -79053,6 +79215,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Servicios de empleo."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionamiento de los almacenes mayoristas "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y funciones."
     ]
   ],
   "anticipen": [
@@ -82279,6 +82465,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-68",
       "Artículo 68. Resolución de autorización o concesión dem"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ancianos": [
@@ -86373,6 +86571,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas de producción."
     ]
   ],
   "anhidrico": [
@@ -88187,6 +88397,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-42",
+      "Artículo 42. Delimitación de las actividades promociona"
     ]
   ],
   "anunciadores": [
@@ -88335,6 +88551,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Objetivos."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-30",
+      "Artículo 30. Transmisión de las autorizaciones."
     ]
   ],
   "anunciante": [
@@ -89427,6 +89649,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "analicen": [
@@ -89773,6 +90001,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-34",
       "Artículo 34. Calidad industrial."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y funciones."
     ]
   ],
   "anillas": [
@@ -91225,6 +91459,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
     ]
   ],
   "anticipatoria": [
@@ -94217,6 +94457,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas para fomentar el aprovechamiento c"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-20",
+      "Artículo 20. Relación con el Espacio Europeo del Conoci"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-34",
+      "Artículo 34. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-40",
+      "Artículo 40. Valoración y reconocimiento de la activida"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-44",
+      "Artículo 44. Participación del personal investigador de"
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas designables e incompatibilidades."
     ]
   ],
   "andaluza": [
@@ -96253,6 +96541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "anonimizada": [
@@ -96429,6 +96723,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "antimicrobianos": [
@@ -96587,6 +96887,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "antropogenicas": [
@@ -97765,6 +98071,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-74",
       "Artículo 74. Acción de cesación y rectificación de la p"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title5",
+      "art-66",
+      "Artículo 66. Acción de cesación y rectificación de la p"
     ]
   ],
   "anuncian": [
@@ -98437,6 +98749,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Iniciativa normativa y procedimiento de el"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
     ]
   ],
   "anulase": [
@@ -98645,6 +98963,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "anclaje": [
@@ -99833,6 +100163,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anfitrion": [
@@ -103627,6 +103963,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
     ]
   ],
   "antemortem": [
@@ -103884,6 +104226,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
   "antagonista": [
     [
       "BOE-A-2002-22649",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -104351,6 +104699,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Planes de inversión de distribución y autor"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-63",
+      "Artículo 63. Actuaciones anticipatorias."
     ]
   ],
   "anonimizadas": [
@@ -104425,6 +104779,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-22",
       "Artículo 22. Información de los contratos."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-27",
+      "Artículo 27. Cesión e intercambio de muestras biológica"
     ]
   ],
   "antisocial": [
@@ -105515,6 +105875,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "anticipan": [
@@ -107199,6 +107571,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-57",
       "Artículo 57. Mitigación en el sector residuos."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de promoción y aprovechamiento de "
     ]
   ],
   "anser": [
@@ -109433,6 +109811,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title5",
+      "art-69",
+      "Artículo 69. Funciones."
     ]
   ],
   "androcentrismo": [
@@ -109465,6 +109849,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
     ]
   ],
   "angula": [
@@ -109721,6 +110111,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
     ]
   ],
   "antecedida": [
@@ -111773,6 +112169,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Reserva de denominaciones."
+    ]
+  ],
+  "antepropuesta": [
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-7",
+      "Artículo 7. El pleno."
+    ]
+  ],
+  "antivibratorios": [
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-12",
+      "Artículo 12. Niveles de vibraciones."
     ]
   ]
 };

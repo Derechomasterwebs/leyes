@@ -11319,6 +11319,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-66",
       "Artículo 66. Escuelas oficiales de idiomas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-101",
+      "Artículo 101. Principios generales de las enseñanzas de"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-35",
+      "Artículo 35. Activación de los planes."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title6",
+      "art-46",
+      "Artículo 46. La formación y acreditación del personal d"
     ]
   ],
   "avanzar": [
@@ -15019,6 +15037,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
     ]
   ],
   "avisar": [
@@ -15907,6 +15931,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-63",
       "Artículo 63. Colaboración de terceras personas."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-49",
+      "Artículo 49. Del acto de la inspección."
     ]
   ],
   "averiguar": [
@@ -20319,6 +20349,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "avituallarse": [
@@ -20891,6 +20927,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-25",
       "Artículo 25. Cadena de valor del transporte y la movili"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79",
+      "Artículo 79. Definición y requisitos mínimos."
     ]
   ],
   "avisara": [
@@ -22439,6 +22481,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Mujeres en la ciencia, la tecnología, "
     ]
   ],
   "avisador": [

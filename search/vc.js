@@ -54,5 +54,31 @@ window.BOE_SEARCH_SHARDS["vc"] = {
       "art-138",
       "Artículo 138. Base imponible."
     ]
+  ],
+  "vcprd": [
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de reconocimiento de las den"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto de órgano de gestión."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
+    ]
   ]
 };

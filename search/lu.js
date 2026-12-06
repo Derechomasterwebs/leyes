@@ -6419,6 +6419,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-80",
       "Artículo 80. Instituto Catalán de las Mujeres."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "lugano": [
@@ -9307,6 +9313,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-59",
+      "Artículo 59. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "luminica": [
@@ -11043,6 +11055,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-56",
+      "Artículo 56. Participación en ámbitos sociales, polític"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-177",
+      "Artículo 177. El voluntariado en el ámbito educativo."
     ]
   ],
   "lujo": [
@@ -11617,6 +11641,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-37",
       "Artículo 37. Ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "lusitania": [
@@ -11677,6 +11707,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-146",
       "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-139",
+      "Artículo 139. Infracciones."
     ]
   ],
   "lucharan": [
@@ -12029,6 +12065,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "luna": [
@@ -12079,6 +12121,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "luminarias": [
@@ -13083,6 +13131,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-10",
       "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "luminosamente": [

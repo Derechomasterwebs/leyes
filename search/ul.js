@@ -6057,6 +6057,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-26",
       "Artículo 26. Protocolos de coordinación entre ámbitos s"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio profesional."
     ]
   ],
   "ultimacion": [
@@ -7257,6 +7263,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-50",
+      "Artículo 50. Plazo de los contratos."
     ]
   ],
   "ultrarrapida": [

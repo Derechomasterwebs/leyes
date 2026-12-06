@@ -5679,6 +5679,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Buques."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-7",
+      "Artículo 7. Buques."
     ]
   ],
   "abastecimiento": [
@@ -20831,6 +20837,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las partes en conflicto."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-53",
+      "Artículo 53. Extinción de los contratos."
     ]
   ],
   "abandonar": [
@@ -23147,6 +23159,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-18",
       "Artículo 18. Cooperación en la prestación del servicio "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-174",
+      "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
     ]
   ],
   "abarca": [
@@ -26661,6 +26679,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-18",
       "Artículo 18. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-86",
+      "Artículo 86. Proyecto de fusión."
     ]
   ],
   "abonada": [
@@ -28941,6 +28971,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de especialidad tradicional gar"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación social."
     ]
   ],
   "absorbido": [
@@ -29755,6 +29797,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-108",
       "Artículo 108. Fusión de cooperativas con otras sociedad"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-85",
+      "Artículo 85. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-86",
+      "Artículo 86. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-87",
+      "Artículo 87. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-89",
+      "Artículo 89. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-91",
+      "Artículo 91. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-92",
+      "Artículo 92. Fusión de las sociedades cooperativas con "
     ]
   ],
   "abiertas": [
@@ -31325,6 +31403,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificación de la Ley 1/1985, de 23 de en"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-83",
+      "Artículo 83. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-139",
+      "Artículo 139. Infracciones."
     ]
   ],
   "abiotica": [
@@ -32151,6 +32241,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación de los po"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones básicas frente a los consumid"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-45",
+      "Artículo 45. Requisitos específicos."
     ]
   ],
   "absolutos": [
@@ -33289,6 +33409,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-149",
       "Artículo 149. Proyectos de Actuación."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-12",
+      "Artículo 12. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-18",
+      "Artículo 18. Impulso a la explotación comercial del con"
     ]
   ],
   "abonado": [
@@ -36309,6 +36441,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-56",
       "Artículo 56. Creación, modificación, transformación, fu"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-85",
+      "Artículo 85. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-133",
+      "Artículo 133. Concepto y caracteres."
     ]
   ],
   "abonos": [
@@ -37405,6 +37549,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-67",
       "Artículo 67. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "abarcara": [
@@ -39367,6 +39517,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-78",
       "Artículo 78. El procedimiento de desahucio administrati"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-84",
+      "Artículo 84. Reducción de la sanción."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-71",
+      "Artículo 71. Liquidación y reembolso de las aportacione"
     ]
   ],
   "abstractas": [
@@ -40993,6 +41155,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
     ]
   ],
   "abstenciones": [
@@ -41217,6 +41391,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-51",
       "Artículo 51. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-45",
+      "Artículo 45. Adopción de acuerdo."
     ]
   ],
   "abandonados": [
@@ -42481,6 +42661,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-135",
       "Artículo 135. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-137",
+      "Artículo 137. Fomento del cooperativismo."
     ]
   ],
   "absorberan": [
@@ -42723,6 +42909,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "abandonarlo": [
@@ -45747,6 +45939,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Investigación en violencia machista dig"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "abstendra": [
@@ -47101,6 +47305,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-67",
+      "Artículo 67. Principios del procedimiento sancionador."
     ]
   ],
   "abstenga": [
@@ -47543,6 +47753,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16-ter",
       "Artículo 16 ter. Recusación."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title3",
+      "art-20",
+      "Artículo 20. Abstención y recusación del mediador famil"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-53",
+      "Artículo 53. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "absueltos": [
@@ -48915,6 +49137,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "abona": [
@@ -50451,6 +50679,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-29",
       "Artículo 29. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-48",
+      "Artículo 48. Red gallega de acogida."
     ]
   ],
   "abreviados": [
@@ -50995,6 +51229,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-109",
       "Artículo 109. Escisión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-93",
+      "Artículo 93. Escisión."
     ]
   ],
   "abreviaturas": [
@@ -51249,6 +51489,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-58",
       "Artículo 58. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title3",
+      "art-145",
+      "Artículo 145. Normas comunes a las Uniones y Federacion"
     ]
   ],
   "abrevadero": [
@@ -51855,6 +52101,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "abastezca": [
@@ -54291,6 +54543,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia letrada."
     ]
   ],
   "abandonadas": [
@@ -54623,6 +54881,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-70",
       "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas fitosanitarias."
     ]
   ],
   "abusividad": [
@@ -59061,6 +59325,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-5",
       "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-50",
+      "Artículo 50. Servicios complementarios de la enseñanza."
     ]
   ],
   "abastecer": [
@@ -59491,6 +59761,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación, modificación o supresión de vegue"
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos de la mediación familiar."
     ]
   ],
   "abarcan": [
@@ -59703,6 +59979,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "abe": [
@@ -61623,6 +61905,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de información."
     ]
   ],
   "abandonada": [
@@ -62097,6 +62385,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas complementarias de protección."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
     ]
   ],
   "abarloamiento": [
@@ -62829,6 +63123,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-30",
+      "Artículo 30. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "abortos": [
@@ -63159,6 +63459,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title4",
+      "art-19",
+      "Artículo 19. Finalización del procedimiento de mediació"
     ]
   ],
   "abandonarlos": [
@@ -64429,6 +64735,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Aplicación de las excepciones previstas en "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionamiento de los almacenes mayoristas "
     ]
   ],
   "abiotico": [
@@ -65563,6 +65875,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-109",
       "Artículo 109. Escisión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-93",
+      "Artículo 93. Escisión."
     ]
   ],
   "abonarseles": [
@@ -67881,6 +68199,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de situación de «suministro ins"
+    ]
+  ],
+  "abrio": [
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-41",
+      "Artículo 41. Cierre."
     ]
   ]
 };

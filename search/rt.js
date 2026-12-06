@@ -609,6 +609,210 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title7",
       "art-32",
       "Artículo 32. Promoción del voluntariado en los medios d"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-2",
+      "Artículo 2. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial de cobertura."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-7",
+      "Artículo 7. Carta del Servicio Público."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-8",
+      "Artículo 8. Contrato-Programa."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de los servicios por las sociedades"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-10",
+      "Artículo 10. Estatuto profesional de los medios de comu"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-11",
+      "Artículo 11. Código de Conducta Comercial."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-12",
+      "Artículo 12. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos de la RTVA."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-18",
+      "Artículo 18. Persona titular de la Dirección General de"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición y actuación."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-22",
+      "Artículo 22. Presupuesto consolidado."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-23",
+      "Artículo 23. Financiación."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-24",
+      "Artículo 24. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-25",
+      "Artículo 25. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-26",
+      "Artículo 26. Contratación."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-27",
+      "Artículo 27. Personal laboral de la RTVA y sus sociedad"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de programación y de producción"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas para la accesibilidad de personas "
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-30",
+      "Artículo 30. Órgano de comunicación en procesos elector"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-32",
+      "Artículo 32. Garantías de pluralismo."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho de rectificación y acción de cesac"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-35",
+      "Artículo 35. Comisión de control del Parlamento de Anda"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-36",
+      "Artículo 36. Supervisión por el Consejo Audiovisual de "
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-37",
+      "Artículo 37. Rendición de cuentas."
     ]
   ],
   "rtk": [

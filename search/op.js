@@ -16223,6 +16223,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-63",
       "Artículo 63. Materias."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-65",
+      "Artículo 65. Materias optativas."
     ]
   ],
   "oportuna": [
@@ -28549,6 +28555,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-14",
       "Artículo 14. Agentes colaboradores."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-30",
+      "Artículo 30. Los Archivos Centrales."
     ]
   ],
   "opere": [
@@ -38367,6 +38379,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-34",
+      "Artículo 34. Asociados."
     ]
   ],
   "optativo": [
@@ -38781,6 +38799,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-64",
       "Artículo 64. Acción social e individual de responsabili"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-61",
+      "Artículo 61. Responsabilidad."
     ]
   ],
   "optimizar": [
@@ -47835,6 +47859,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-40",
       "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-111",
+      "Artículo 111. Redes de aprendizaje permanente."
     ]
   ],
   "operada": [
@@ -48233,6 +48263,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-27",
+      "Artículo 27. Requisitos formales de la carta de nupcias"
     ]
   ],
   "oponente": [
@@ -48577,6 +48613,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
     ]
   ],
   "opuestos": [
@@ -50793,6 +50835,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
     ]
   ],
   "operatoria": [

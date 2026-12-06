@@ -137,6 +137,12 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aotds": [

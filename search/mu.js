@@ -11801,6 +11801,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-124",
       "Artículo 124. Obligación de restauración del monte daña"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-27",
+      "Artículo 27. Derechos de los socios."
     ]
   ],
   "multidisciplinar": [
@@ -13307,6 +13313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-38",
       "Artículo 38. Erradicación del uso sexista del lenguaje "
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "multidisciplinares": [
@@ -13861,6 +13873,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Equipos de Salud Pública."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de ordenación de la investigació"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-48",
+      "Artículo 48. Red gallega de acogida."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title3",
+      "art-13",
+      "Artículo 13. Centros comarcales de información y servic"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-19",
+      "Artículo 19. Casas de acogida."
     ]
   ],
   "mundial": [
@@ -15653,6 +15695,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-41",
       "Artículo 41. Actuaciones en la vía pública."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-52",
+      "Artículo 52. Comportamiento de la ciudadanía."
     ]
   ],
   "mutuo": [
@@ -34273,6 +34321,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Tipología de equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Superficie de exposición y venta al públic"
     ]
   ],
   "multiplicando": [
@@ -36047,6 +36107,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-75",
       "Artículo 75. Mutilaciones genitales femeninas."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "mutualismo": [
@@ -36807,6 +36879,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las Actividades Feriales."
     ]
   ],
   "murcia": [
@@ -38209,6 +38287,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-43",
+      "Artículo 43. Iniciación en determinados aprendizajes."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-79",
+      "Artículo 79. Principios generales de las enseñanzas ele"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-80",
+      "Artículo 80. Objetivos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-81",
+      "Artículo 81. Organización."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios pedagógicos."
     ]
   ],
   "municipalizacion": [
@@ -39267,6 +39375,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-64",
       "Artículo 64. Geoparques."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title3",
+      "art-17",
+      "Articulo 17. Reservas de la Biosfera."
     ]
   ],
   "multidisciplinariedad": [
@@ -39329,6 +39443,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos de las mujeres víctimas de violen"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title3",
+      "art-12",
+      "Artículo 12. Servicio Social Integral y Especializado e"
     ]
   ],
   "museisticas": [
@@ -50069,6 +50189,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "multilinguismo": [
@@ -50183,6 +50309,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-63",
       "Artículo 63. Uso común especial."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-66",
+      "Artículo 66. Declaración de emergencia."
     ]
   ],
   "multidimensional": [
@@ -52231,6 +52369,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
     ]
   ],
   "multidivisa": [
@@ -52343,6 +52487,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "multidonantes": [
@@ -58425,6 +58575,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-10",
       "Artículo 10. Bienes inmuebles."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades sujetas a la Ley."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-95",
+      "Artículo 95. Requisitos."
     ]
   ],
   "mutageno": [
@@ -61649,6 +61811,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title33",
       "art-522",
       "Artículo 522."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño, elaboración y difusión de campañas."
     ]
   ],
   "multitud": [
@@ -64043,6 +64211,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "muygraves": [

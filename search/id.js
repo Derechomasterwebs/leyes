@@ -15213,6 +15213,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión Gallega de Seguridad."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la prestación de los"
     ]
   ],
   "identificarse": [
@@ -20885,6 +20909,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-9",
       "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro de Estudios de Opinión"
     ]
   ],
   "idae": [
@@ -24001,6 +24031,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-61",
       "Artículo 61. De los centros del sistema de servicios so"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "idiomas": [
@@ -25259,6 +25295,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-65",
       "Artículo 65. Explotación comercial de los resultados."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-18",
+      "Artículo 18. Impulso a la explotación comercial del con"
     ]
   ],
   "identidades": [
@@ -26259,6 +26301,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-102",
       "Artículo 102. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-86",
+      "Artículo 86. Proyecto de fusión."
     ]
   ],
   "identificador": [
@@ -32371,6 +32419,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho a la libertad ideológica, religios"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-32",
+      "Artículo 32. Garantías de pluralismo."
     ]
   ],
   "ideologia": [
@@ -33195,6 +33249,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "identificarlas": [
@@ -33483,6 +33561,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "ideacion": [
@@ -34161,6 +34251,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la prestación de los"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantía del pluralismo y de la participac"
     ]
   ],
   "ideologicos": [
@@ -34435,6 +34537,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento del asociacionismo juvenil."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias básicas de las enseñanzas obl"
     ]
   ],
   "idiosincrasia": [
@@ -34515,6 +34623,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema educativo andaluz."
     ]
   ],
   "identificaron": [

@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title3",
       "art-48",
       "Artículo 48. Otorgamiento de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "fcfinvigencia": [

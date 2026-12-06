@@ -6681,6 +6681,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-29",
       "Artículo 29. Actividades sometidas a licencia o autoriz"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-42",
+      "Artículo 42. Transferencias al Archivo General de Extre"
     ]
   ],
   "esten": [
@@ -10795,6 +10801,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "especializadas": [
@@ -83247,6 +83259,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-81",
       "Artículo 81. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía del suministro."
     ]
   ],
   "escalamiento": [
@@ -83875,6 +83893,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-101",
       "Artículo 101. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-17",
+      "Artículo 17. Escalas y categorías."
     ]
   ],
   "estudiantado": [
@@ -89071,6 +89095,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-23",
       "Artículo 23. Trámites preceptivos del procedimiento de "
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación de violencia d"
     ]
   ],
   "estudiantil": [
@@ -107685,6 +107727,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18-bis",
       "Artículo 18 bis. Expedición del permiso de explotación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-24",
+      "Artículo 24. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-95",
+      "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-96",
+      "Artículo 96. Medidas restrictivas."
     ]
   ],
   "especificadas": [
@@ -128803,6 +128863,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del director o directora."
     ]
   ],
   "estancados": [
@@ -129155,6 +129227,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-33",
       "Artículo 33. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-42",
+      "Artículo 42. Repoblación piscícola."
     ]
   ],
   "estaba": [
@@ -131125,6 +131209,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-91",
       "Artículo 91. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-19",
+      "Artículo 19. Presupuestos de la inscripción."
     ]
   ],
   "estella": [
@@ -132261,6 +132351,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
     ]
   ],
   "estrellas": [
@@ -132473,6 +132569,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-62",
       "Artículo 62. Pensiones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-71",
+      "Artículo 71. Transportes turísticos, de ocio y recreo, "
     ]
   ],
   "escanos": [
@@ -133413,6 +133515,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. La red de carreteras de titularidad de la C"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperación con otras instituciones y entid"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-19",
+      "Artículo 19. Centro de Elaboración y Proceso de Datos p"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "escolares": [
@@ -137275,6 +137395,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-43",
       "Artículo 43. Valoración."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de dirección."
     ]
   ],
   "especificidad": [
@@ -141685,6 +141811,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-31",
       "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y composición del Consejo Pedag"
     ]
   ],
   "estandarizada": [
@@ -142725,6 +142863,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-76",
+      "Artículo 76. Fondo de Formación y Promoción."
     ]
   ],
   "estipulados": [
@@ -143333,6 +143483,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Adquisición y pérdida de la condición de mi"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "estipulado": [
@@ -147773,6 +147929,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Estructura."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de personal, económico, financiero "
     ]
   ],
   "estimarse": [
@@ -154565,6 +154727,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-109",
       "Artículo 109. Escisión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-93",
+      "Artículo 93. Escisión."
     ]
   ],
   "estuvieren": [
@@ -160345,6 +160513,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-14",
+      "Artículo 14. Energías renovables en edificios e instala"
     ]
   ],
   "estacionamientos": [
@@ -161491,6 +161665,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-20",
       "Artículo 20. Relaciones con la consejería competente en"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho a la información previa."
     ]
   ],
   "estimulando": [
@@ -161763,6 +161943,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la programación general de la "
     ]
   ],
   "escape": [
@@ -162149,6 +162341,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "espacial": [
@@ -166097,6 +166301,48 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-33",
       "Artículo 33. Control de las denominaciones de origen pr"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-5",
+      "Artículo 5. Figuras de calidad agroalimentarias."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-8",
+      "Artículo 8. Conceptos de denominación de origen y de in"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto de bebidas espirituosas con indic"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento de reconocimiento de las beb"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-24",
+      "Artículo 24. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto de órgano de gestión."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
     ]
   ],
   "espumosos": [
@@ -166177,6 +166423,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
     ]
   ],
   "esencias": [
@@ -166875,6 +167133,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas legitimadas para intervenir en un "
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la protección e información y obl"
     ]
   ],
   "escorias": [
@@ -167461,6 +167725,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-38",
       "Artículo 38. Directrices para la gestión de la biodiver"
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenidos de consulta."
     ]
   ],
   "esquejes": [
@@ -167707,6 +167977,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen de intervención administrativa."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa."
     ]
   ],
   "estatuas": [
@@ -167727,6 +168003,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title14",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
     ]
   ],
   "esmaltes": [
@@ -168185,6 +168467,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-19",
       "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas designables e incompatibilidades."
     ]
   ],
   "espiritual": [
@@ -178739,6 +179027,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-94",
       "Artículo 94. Principios generales."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-169",
+      "Artículo 169. Marco de la cooperación."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones de los Consejos Escolares de Loc"
     ]
   ],
   "esperas": [
@@ -179975,6 +180275,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title6",
+      "art-39",
+      "Artículo 39. Promoción de la educación y sensibilizació"
     ]
   ],
   "estampillado": [
@@ -184749,6 +185055,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-39",
+      "Artículo 39. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del sistema de protección ci"
     ]
   ],
   "esperarian": [
@@ -185011,6 +185329,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "esclarecimiento": [
@@ -187025,6 +187349,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
     ]
   ],
   "espontanea": [
@@ -187621,6 +187951,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-38",
+      "Artículo 38. Clases de Asamblea General."
     ]
   ],
   "estribo": [
@@ -188011,6 +188347,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "espontaneamente": [
@@ -188863,6 +189211,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-23",
       "Artículo 23. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenidos y publicidad en relación con la"
     ]
   ],
   "especifican": [
@@ -190541,6 +190895,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-143",
       "Artículo 143. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-19",
+      "Artículo 19. Concepto de vino espumoso de calidad con i"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de reconocimiento de la util"
     ]
   ],
   "estacionarios": [
@@ -190979,6 +191351,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios de fomento y colaboración."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-27",
+      "Artículo 27. Farmacéutico adjunto."
     ]
   ],
   "esferas": [
@@ -191649,6 +192027,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-38",
       "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "espontaneo": [
@@ -192261,6 +192645,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-56",
       "Artículo 56. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-5",
+      "Artículo 5. El director técnico farmacéutico."
     ]
   ],
   "escalonada": [
@@ -192719,6 +193109,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-19",
       "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-20",
+      "Artículo 20. Igualdad de oportunidades en la Educación "
     ]
   ],
   "estorba": [
@@ -193077,6 +193473,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-20",
       "Artículo 20. Horarios."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento informado por representación"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición del Consejo de Gobierno y elecc"
     ]
   ],
   "estimo": [
@@ -194353,6 +194761,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo Asesor de Contenidos y de Progr"
     ]
   ],
   "escojan": [
@@ -194849,6 +195263,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones materiales y técnicas de obliga"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-37",
+      "Artículo 37. Protección de frezaderos y zonas de alevin"
     ]
   ],
   "estilos": [
@@ -195597,6 +196017,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-125",
       "Artículo 125. Medios materiales y humanos en los centro"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
     ]
   ],
   "estandarizacion": [
@@ -196907,6 +197333,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "escapes": [
@@ -197547,6 +197997,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Tipología de equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Superficie de exposición y venta al públic"
     ]
   ],
   "esir": [
@@ -198237,6 +198693,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-44",
+      "Artículo 44. Financiación pública."
     ]
   ],
   "estipular": [
@@ -198753,6 +199215,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Áreas básicas de servicios sociales genera"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-53",
+      "Artículo 53. Organización de la asistencia."
     ]
   ],
   "escolarizadas": [
@@ -200027,6 +200495,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-91",
       "Artículo 91. Gratuidad o reducción del precio público d"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-123",
+      "Artículo 123. Gratuidad de los servicios complementario"
     ]
   ],
   "estetico": [
@@ -200331,6 +200805,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-124",
       "Artículo 124. Modalidades de respuesta específica."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
     ]
   ],
   "estimularan": [
@@ -200477,6 +200957,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. La colaboración del alumnado."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación permanente del profesorado."
     ]
   ],
   "escolarizar": [
@@ -200737,6 +201223,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Naturaleza, objetivos y composición."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-32",
+      "Artículo 32. Planificación autonómica estratégica."
     ]
   ],
   "escultura": [
@@ -202081,6 +202573,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-57",
+      "Artículo 57. Imagen de la mujer y del hombre."
     ]
   ],
   "estigmatizantes": [
@@ -204795,6 +205293,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-6",
+      "Artículo 6. Naturaleza del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-51",
+      "Artículo 51. Servicio de Atención 24 horas."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo Rector."
     ]
   ],
   "esencia": [
@@ -208061,6 +208577,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-90",
       "Artículo 90. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
     ]
   ],
   "especulativo": [
@@ -208891,6 +209413,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "escalada": [
@@ -209423,6 +209957,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-58",
       "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "esperan": [
@@ -211105,6 +211651,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
     ]
   ],
   "esqueletos": [
@@ -212627,6 +213179,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-24",
+      "Artículo 24. Pliego de condiciones."
     ]
   ],
   "especificarlo": [
@@ -214807,6 +215371,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "especuladores": [
@@ -217115,6 +217685,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-65",
       "Artículo 65. Imagen de las mujeres y de los hombres."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-57",
+      "Artículo 57. Imagen de la mujer y del hombre."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-6",
+      "Artículo 6. Información y buenas prácticas."
     ]
   ],
   "esoterismo": [
@@ -217619,6 +218201,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-59",
       "Artículo 59. Gestión de los residuos en instalaciones g"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "establecerlas": [
@@ -218067,6 +218655,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "escenicos": [
@@ -218631,6 +219225,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-31",
+      "Artículo 31. El compromiso educativo."
     ]
   ],
   "estimulan": [
@@ -218675,6 +219275,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28",
       "Artículo 28. Los parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "espirado": [
@@ -218967,6 +219573,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-73",
       "Artículo 73. Organización."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-19",
+      "Artículo 19. Redes del conocimiento."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-112",
+      "Artículo 112. Innovación e investigación."
     ]
   ],
   "estimulados": [
@@ -219337,6 +219955,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-43",
+      "Artículo 43. Fomento de la competitividad, la calidad y"
     ]
   ],
   "espesantes": [
@@ -224207,6 +224837,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-110",
       "Artículo 110. Advertencias acústicas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "estatura": [
@@ -224405,6 +225041,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-35",
       "Artículo 35. Requisitos para el bienestar de los animal"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "espolvoreador": [
@@ -224983,6 +225631,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-109",
       "Artículo 109. Escisión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-93",
+      "Artículo 93. Escisión."
     ]
   ],
   "estabilizarse": [
@@ -225401,6 +226055,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "estableciesen": [
@@ -225555,6 +226221,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-69",
       "Artículo 69. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-62",
+      "Artículo 62. Funciones y competencias."
     ]
   ],
   "escribe": [
@@ -225783,6 +226455,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-565-16",
       "Artículo 565-16. Las excepciones al devengo del laudemi"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición de la germanía y efectos del c"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
     ]
   ],
   "estipulo": [
@@ -226691,6 +227381,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-56",
+      "Artículo 56. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "esparrago": [
@@ -229517,6 +230213,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
     ]
   ],
   "esima": [
@@ -230765,6 +231467,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-34",
+      "Artículo 34. Centros tecnológicos."
     ]
   ],
   "escarchado": [
@@ -233489,6 +234197,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-10",
+      "Artículo 10. Relaciones con la comunidad."
     ]
   ],
   "estropear": [
@@ -237423,6 +238137,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ]
+  ],
+  "estigmatizada": [
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
     ]
   ]
 };

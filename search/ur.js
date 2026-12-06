@@ -17257,6 +17257,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación del artículo 29 de la Ley 9/2"
     ]
   ],
   "urbanisticamente": [
@@ -18201,6 +18207,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-112",
+      "Artículo 112. Concepto y caracteres."
     ]
   ],
   "urbanizador": [

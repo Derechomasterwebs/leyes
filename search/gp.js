@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["gp"] = {
       "title4",
       "art-32",
       "Artículo 32. Oficina de Atención a la Víctima del Delit"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-quater",
+      "Artículo 79 quater. Requisitos técnicos de calidad y co"
     ]
   ],
   "gpotn": [

@@ -16299,6 +16299,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusulas generales."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-19",
+      "Artículo 19. Predetracción del ajuar doméstico al falle"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-20",
+      "Artículo 20. Predetracción del ajuar doméstico en los c"
     ]
   ],
   "ajustaren": [

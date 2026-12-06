@@ -21071,6 +21071,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "obtendra": [
@@ -44023,6 +44029,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-8",
+      "Artículo 8. Inmediación."
     ]
   ],
   "objetiva": [
@@ -48895,6 +48907,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-75",
       "Artículo 75. Derechos de los profesionales de los centr"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de local."
     ]
   ],
   "obligarse": [
@@ -49347,6 +49365,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-60",
+      "Artículo 60. Conflicto de intereses con la sociedad coo"
     ]
   ],
   "objeciones": [
@@ -52547,6 +52571,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-57",
       "Artículo 57. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-12",
+      "Artículo 12. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-53",
+      "Artículo 53. Descripción de sanciones."
     ]
   ],
   "obtuviese": [
@@ -55757,6 +55793,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-29",
+      "Artículo 29. Exhibición de precios."
     ]
   ],
   "observen": [
@@ -56611,6 +56653,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-96",
       "Artículo 96. Otros órganos de inspección."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-18",
+      "Artículo 18. Junta de Seguridad de Galicia."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-64",
+      "Artículo 64. Disposiciones específicas sobre el transpo"
     ]
   ],
   "obre": [
@@ -59711,6 +59765,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-13",
+      "Artículo 13. Criterios de valoración del trabajo para l"
     ]
   ],
   "obstaculice": [
@@ -61233,6 +61293,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de situación de «suministro ins"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-126",
+      "Artículo 126. El Plan de Centro."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-47",
+      "Artículo 47. Del doble precio."
     ]
   ],
   "obstaculizada": [
@@ -62173,6 +62245,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-118",
       "Artículo 118. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-55",
+      "Artículo 55. Criterios de graduación."
     ]
   ],
   "observaren": [
@@ -62553,6 +62631,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-41",
       "Artículo 41. Prohibiciones y limitaciones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-42",
+      "Artículo 42. Delimitación de las actividades promociona"
     ]
   ],
   "obligandose": [
@@ -63325,6 +63409,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-43",
+      "Artículo 43. Criterios especiales."
     ]
   ],
   "obliterados": [
@@ -65365,6 +65455,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-39",
       "Artículo 39. Circunstancias agravantes y atenuantes"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title2",
+      "art-5",
+      "Artículo 5. Experimentación en materia de sanidad veget"
     ]
   ],
   "obedecieren": [
@@ -65837,6 +65939,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "obtuviere": [
@@ -66117,6 +66237,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-134",
+      "Artículo 134. Reconocimiento de la función directiva."
     ]
   ],
   "obtuvieran": [
@@ -68153,6 +68279,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-30",
       "Artículo 30. Presupuesto."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-107",
+      "Artículo 107. Baja obligatoria por causas económicas, t"
     ]
   ],
   "obtenciones": [
@@ -68811,6 +68943,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-62",
       "Artículo 62. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-59",
+      "Artículo 59. Jornada y horario."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title2",
+      "art-17",
+      "Artículo 17. Acuerdos."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las Administraciones Públi"
     ]
   ],
   "obtienen": [
@@ -71463,6 +71613,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-63",
       "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-49",
+      "Artículo 49. Excepciones."
     ]
   ],
   "obtendria": [
@@ -72291,6 +72453,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-29",
       "Artículo 29. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja voluntaria."
     ]
   ],
   "obteniendolos": [
@@ -73107,6 +73275,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "observadora": [
@@ -74173,6 +74347,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadísticas e investigaciones con perspec"
     ]
   ],
   "obteniendose": [
@@ -76663,6 +76843,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Coordinación de competencias y cooperación"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa."
     ]
   ],
   "observador": [
@@ -77105,6 +77291,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-118",
       "Artículo 118. Enajenación de bienes muebles."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-43",
+      "Artículo 43. Fomento de la competitividad, la calidad y"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title3",
+      "art-23",
+      "Artículo 23. Aumento del rendimiento energético."
     ]
   ],
   "obvio": [
@@ -77471,6 +77669,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Instrumentos técnicos comunes."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
     ]
   ],
   "obstruyan": [
@@ -77997,6 +78201,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-31",
       "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title5",
+      "art-23",
+      "Artículo 23. Fomento de las acciones de I+D+i en el ámb"
     ]
   ],
   "obstaculizasen": [
@@ -79181,6 +79391,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-101",
+      "Artículo 101. Planificación de la actividad inspectora."
     ]
   ],
   "objetivando": [

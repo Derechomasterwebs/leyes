@@ -14023,6 +14023,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title3",
+      "art-20",
+      "Artículo 20. Abstención y recusación del mediador famil"
     ]
   ],
   "ampliables": [
@@ -15413,6 +15419,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "ampliaciones": [
@@ -18415,6 +18439,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
     ]
   ],
   "ampliarse": [
@@ -28785,6 +28815,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
     ]
   ],
   "ampararan": [
@@ -34915,6 +34951,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-130",
       "Artículo 130. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "amparadas": [
@@ -37707,6 +37749,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones previas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-30",
+      "Artículo 30. Excepciones."
     ]
   ],
   "amenace": [
@@ -41139,6 +41193,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-31",
       "Artículo 31. Servicio de mediación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicio de mediación familiar."
     ]
   ],
   "amcesfi": [
@@ -42679,6 +42739,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "amonestaciones": [
@@ -46701,6 +46767,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "amaraje": [
@@ -47267,6 +47339,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "amputaciones": [
@@ -49393,6 +49471,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "ampararle": [

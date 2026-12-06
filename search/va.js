@@ -29793,6 +29793,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-78",
       "Artículo 78. Servicio de adopción."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-61",
+      "Artículo 61. Distinciones y recompensas."
     ]
   ],
   "vasco": [
@@ -31105,6 +31111,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Fomento y programas de investigación sobre"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "valorado": [
@@ -33379,6 +33391,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Ordenación de sociedades participadas por "
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
     ]
   ],
   "valorativas": [
@@ -33839,6 +33857,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "valer": [
@@ -36871,6 +36895,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-75",
+      "Artículo 75. Medidas de protección a la población."
     ]
   ],
   "variaran": [
@@ -36993,6 +37029,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio."
     ]
   ],
   "valorarse": [
@@ -40303,6 +40345,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-64",
       "Artículo 64. Plan de explotación de los contratos zonal"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-21",
+      "Artículo 21. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-22",
+      "Artículo 22. Prescripción excepcional por vacío terapéu"
     ]
   ],
   "valencia": [
@@ -45475,6 +45529,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-18",
       "Artículo 18. Cooperación en la prestación del servicio "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-174",
+      "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
     ]
   ],
   "valorarlo": [
@@ -46033,6 +46093,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-13",
+      "Artículo 13. Funcionamiento."
     ]
   ],
   "valora": [
@@ -48781,6 +48847,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de productos fitosanitarios."
     ]
   ],
   "variado": [
@@ -50749,6 +50821,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-81",
       "Artículo 81. Cambio del puerto base."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variante": [
@@ -51057,6 +51135,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-38",
       "Artículo 38. Cesión a los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo de Dirección."
     ]
   ],
   "vaselina": [
@@ -60313,6 +60397,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Dotación, mantenimiento y uso del equipamie"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "varia": [
@@ -62357,6 +62447,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de apoyo a la mujer embarazad"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
     ]
   ],
   "vab": [
@@ -63343,6 +63439,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios que orientan el currículo."
     ]
   ],
   "vascos": [
@@ -66097,6 +66199,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-32",
+      "Artículo 32. Agotamiento o variación notable de los cau"
     ]
   ],
   "vaciarse": [
@@ -67607,6 +67715,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title17",
       "art-141",
       "Artículo 141. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-10",
+      "Artículo 10. Estatuto profesional de los medios de comu"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-11",
+      "Artículo 11. Código de Conducta Comercial."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho de rectificación y acción de cesac"
     ]
   ],
   "vaguadas": [
@@ -68391,6 +68517,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "vaiven": [

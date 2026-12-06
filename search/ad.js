@@ -29619,6 +29619,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-25",
+      "Artículo 25. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title4",
+      "art-13",
+      "Artículo 13. Patrimonio."
     ]
   ],
   "adscritos": [
@@ -49781,6 +49793,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-40",
       "Artículo 40. Presentación y admisión de la propuesta de"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las Actividades Feriales."
     ]
   ],
   "admitido": [
@@ -60587,6 +60605,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. lnformes definitivos."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title6",
+      "art-27",
+      "Artículo 27. Inspección."
     ]
   ],
   "adquirira": [
@@ -65045,6 +65069,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "adoptantes": [
@@ -66477,6 +66507,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos de la mediación familiar."
     ]
   ],
   "adquirido": [
@@ -73101,6 +73137,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-32",
       "Artículo 32. Nuevas disposiciones adicionales del texto"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-6",
+      "Artículo 6. Título habilitante y forma de otorgamiento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-102",
+      "Artículo 102. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-21",
+      "Artículo 21. Derecho de preferente adjudicación del uso"
     ]
   ],
   "adjudicacion": [
@@ -75423,6 +75477,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-116",
       "Artículo 116. Principios básicos del modelo de formació"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "adaptarlos": [
@@ -80211,6 +80271,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-23",
       "Artículo 23. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema Educativo Público de Andalucía."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de personal, económico, financiero "
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen patrimonial y recursos económicos d"
     ]
   ],
   "adjudicador": [
@@ -81751,6 +81835,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-1",
+      "Artículo 1. El Centro de Estudios de Opinión."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-19",
+      "Artículo 19. Los estudios de opinión de evaluación de p"
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y funciones."
     ]
   ],
   "adjudicados": [
@@ -83483,6 +83591,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-95",
       "Artículo 95. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title5",
+      "art-36",
+      "Artículo 36. Gastos con alcance plurianual."
     ]
   ],
   "adscribe": [
@@ -88881,6 +88995,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-140",
       "Artículo 140. Explotación por particulares."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-19",
+      "Artículo 19. Predetracción del ajuar doméstico al falle"
     ]
   ],
   "aduanero": [
@@ -94747,6 +94867,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación de los servicios."
     ]
   ],
   "adjudicatario": [
@@ -96877,6 +97003,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-137",
       "Artículo 137. Disposiciones específicas sobre los socio"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-42",
+      "Artículo 42. Delimitación de las actividades promociona"
     ]
   ],
   "advirtiendole": [
@@ -97173,6 +97305,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-45",
       "Artículo 45. Definición de denunciante."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información previa."
     ]
   ],
   "adjudicatarios": [
@@ -100855,6 +100993,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-28",
+      "Artículo 28. Horario y jornada laboral."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-82",
+      "Artículo 82. Títulos habilitantes."
     ]
   ],
   "administran": [
@@ -103505,6 +103661,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Enseñanzas y organización."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-13",
+      "Artículo 13. Ordenación de la función pública docente."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-17",
+      "Artículo 17. Adscripción de personal docente a la Admin"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-143",
+      "Artículo 143. Las zonas educativas."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-9",
+      "Artículo 9. Desarrollo de la estructura orgánica del In"
     ]
   ],
   "admitirse": [
@@ -110351,6 +110531,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title14",
       "art-156",
       "Artículo 156. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-22",
+      "Artículo 22. Gabinete de Iniciativas Ciudadanas para la"
     ]
   ],
   "adaptan": [
@@ -110605,6 +110791,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-63",
       "Artículo 63. Instrumentos de la política de comercializ"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-30",
+      "Artículo 30. Agentes del Sistema Andaluz del Conocimien"
     ]
   ],
   "adoptare": [
@@ -111937,6 +112129,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-10",
       "Artículo 10. Contratación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-38",
+      "Artículo 38. Estaciones."
     ]
   ],
   "adjudiquen": [
@@ -115391,6 +115589,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-37",
       "Artículo 37. Actualización y revisión de la renta."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación del artículo 29 de la Ley 9/2"
     ]
   ],
   "adjudique": [
@@ -115969,6 +116173,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Extinción."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación de los servicios."
     ]
   ],
   "administre": [
@@ -116319,6 +116529,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
     ]
   ],
   "admitira": [
@@ -119525,6 +119741,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-112",
       "Artículo 112. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title6",
+      "art-27",
+      "Artículo 27. Inspección."
     ]
   ],
   "adjuntara": [
@@ -123315,6 +123537,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-68",
       "Artículo 68. Construcción, modernización y reconversión"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-5",
+      "Artículo 5. Transversalidad de género."
     ]
   ],
   "advertido": [
@@ -123761,6 +123989,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-135",
       "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-69",
+      "Artículo 69. Apercibimiento."
     ]
   ],
   "admitieran": [
@@ -124567,6 +124801,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-10",
+      "Artículo 10. Adjudicación."
     ]
   ],
   "advertirse": [
@@ -128307,6 +128547,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "adviertan": [
@@ -128919,6 +129165,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura pública de constitución."
     ]
   ],
   "adecuara": [
@@ -131771,6 +132023,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito material de la mediación familiar."
     ]
   ],
   "adecuen": [
@@ -132643,6 +132901,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-36",
       "Artículo 36. Requisitos de los titulares de las estacio"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del Consejo Asesor de Contenidos"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-18",
+      "Artículo 18. Centros de emergencia."
     ]
   ],
   "adultas": [
@@ -135307,6 +135577,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-53",
       "Artículo 53. Constitución y reconocimiento de Consejos "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-83",
+      "Artículo 83. Contabilidad y cuentas anuales."
     ]
   ],
   "adjuntado": [
@@ -141133,6 +141409,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-66",
       "Artículo 66. Comparecencias ante el Parlamento."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-27",
+      "Artículo 27. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-30",
+      "Artículo 30. Nombramientos."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-59",
+      "Artículo 59. Dirección técnica."
     ]
   ],
   "aducidos": [
@@ -142453,6 +142747,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. La Secretaría General."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-54",
+      "Artículo 54. Asistencia básica."
     ]
   ],
   "adoptarla": [
@@ -143019,6 +143319,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Causas de inelegibilidad."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-131",
+      "Artículo 131. El equipo directivo de los centros públic"
     ]
   ],
   "administrara": [
@@ -149959,6 +150265,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-154",
       "Artículo 154. Organización de la formación permanente."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos."
     ]
   ],
   "aditivos": [
@@ -151985,6 +152297,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción por parentesco."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-70",
+      "Artículo 70. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-18",
+      "Artículo 18. Los terceros adquirentes de la vivienda ha"
     ]
   ],
   "adeude": [
@@ -156997,6 +157321,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Actividades económicas."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico de las empresas filiales "
     ]
   ],
   "adjudicada": [
@@ -160301,6 +160631,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-78",
       "Artículo 78. Redes de aprendizaje permanente."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-102",
+      "Artículo 102. Oferta de enseñanzas de idiomas."
     ]
   ],
   "adverbios": [
@@ -160499,6 +160835,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-115",
+      "Artículo 115. Transmisión de derechos."
     ]
   ],
   "adiprem": [
@@ -161281,6 +161623,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-8",
       "Artículo 8. Líneas estratégicas de las prestaciones de "
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención psicológica."
     ]
   ],
   "administrando": [
@@ -161835,6 +162183,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-36",
+      "Artículo 36. Deberes generales de los operadores agroal"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-53",
+      "Artículo 53. Adopción de medidas cautelares y preventiv"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "adelantado": [
@@ -166203,6 +166581,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales de comercialización "
     ]
   ],
   "advirtiesen": [
@@ -169929,6 +170313,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información previa."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho a la información previa."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen jurídico de los bancos de ADN huma"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-30",
+      "Artículo 30. Revocación de la autorización de los banco"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-31",
+      "Artículo 31. El Banco de ADN humano de Andalucía."
     ]
   ],
   "adimensionales": [
@@ -170265,6 +170691,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-43",
+      "Artículo 43. Fomento de la competitividad, la calidad y"
     ]
   ],
   "adecuandolas": [
@@ -172521,6 +172953,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-56",
+      "Artículo 56. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "adelantamiento": [
@@ -173111,6 +173549,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-69",
       "Artículo 69. Oficina de Buen Gobierno y Lucha contra la"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title5",
+      "art-36",
+      "Artículo 36. La Escuela de Seguridad Pública del Princi"
     ]
   ],
   "adherentes": [
@@ -173205,6 +173649,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-25",
       "Artículo 25. Dictámenes."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-55",
+      "Artículo 55. Clases de infracciones."
     ]
   ],
   "adscribirsele": [
@@ -176259,6 +176709,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-127",
       "Artículo 127. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-28",
+      "Artículo 28. Potestad de reemplazo."
     ]
   ],
   "adquiriesen": [
@@ -176337,6 +176793,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios rectores de la gestión de los m"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-20",
+      "Artículo 20. Plantillas."
     ]
   ],
   "ade": [

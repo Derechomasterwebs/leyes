@@ -16509,6 +16509,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
     ]
   ],
   "emanadas": [
@@ -29575,6 +29587,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Escolar de Castilla-"
     ]
   ],
   "empleen": [
@@ -35735,6 +35753,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "empleara": [
@@ -43465,6 +43489,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Atención a colectivos especialmente vulnera"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-29",
+      "Artículo 29. Seguridad y salud laboral."
     ]
   ],
   "embriaguez": [
@@ -56645,6 +56675,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-19",
       "Artículo 19. Comisiones de estudio, de informe y de con"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "embargables": [
@@ -63343,6 +63379,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-31",
       "Artículo 31. Tramitación de los dictámenes relativos a "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-141",
+      "Artículo 141. Descalificación de la sociedad cooperativ"
     ]
   ],
   "emano": [
@@ -64067,6 +64109,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-115-bis",
       "Artículo 115 bis. Coordinación de las actuaciones de in"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "eminentemente": [
@@ -64339,6 +64393,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos consultivos y de participación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-51",
+      "Artículo 51. Promoción del deporte en edad escolar."
     ]
   ],
   "emprestitos": [
@@ -71749,6 +71809,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-44",
+      "Artículo 44. Mujeres mayores."
     ]
   ],
   "emblemas": [
@@ -72225,6 +72291,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "emblema": [
@@ -75265,6 +75343,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Categorías de personal docente e investiga"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-13",
+      "Artículo 13. Ordenación de la función pública docente."
     ]
   ],
   "embarazada": [
@@ -76225,6 +76309,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embotelladas": [
@@ -78709,6 +78799,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-129",
       "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento informado por representación"
     ]
   ],
   "emplazando": [
@@ -81149,6 +81245,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas para la adaptación del sistema de "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-32",
+      "Artículo 32. Normas de disciplina social."
     ]
   ],
   "embarazos": [
@@ -81373,6 +81475,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-19",
       "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
     ]
   ],
   "emigracion": [
@@ -82917,6 +83031,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de los pacientes menores de edad."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento informado por representación"
     ]
   ],
   "empatica": [
@@ -83319,6 +83439,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligación de confidencialidad."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligación de confidencialidad en el ámbit"
     ]
   ],
   "emancipado": [
@@ -83693,6 +83831,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title4",
+      "art-15",
+      "Artículo 15. Licencia de pesca."
     ]
   ],
   "empeorado": [
@@ -84363,6 +84507,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Artículo 47. Centros industriales de producción de faun"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación del artículo 29 de la Ley 9/2"
     ]
   ],
   "emolumentos": [
@@ -85647,6 +85797,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
     ]
   ],
   "empiricas": [
@@ -86429,6 +86585,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-153",
       "Artículo 153. Principios y objetivos de la formación pe"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
     ]
   ],
   "embaladas": [
@@ -87871,6 +88033,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-408",
       "Artículo 408. Inicio del cómputo de prescripción de inf"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
     ]
   ],
   "embellecido": [
@@ -88263,6 +88431,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Seguimiento, control y evaluación de la co"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "emporda": [
@@ -88341,6 +88533,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-75",
       "Artículo 75. Innovación educativa."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "empapados": [
@@ -88691,6 +88889,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-33",
       "Artículo 33. Lugar y plazo de entrega de la mercancía a"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "embotellen": [
@@ -90129,6 +90333,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los proyectos."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado."
     ]
   ],
   "emih": [
@@ -90487,6 +90697,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-65",
       "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "emission": [
@@ -91075,6 +91297,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "embolado": [
@@ -91371,6 +91599,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-52",
+      "Artículo 52. Mujeres del medio rural y pesquero."
     ]
   ],
   "emplearlas": [
@@ -91723,6 +91957,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "emulsibilidad": [

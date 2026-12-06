@@ -4777,6 +4777,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-62",
       "Artículo 62. Uso común general."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-9",
+      "Artículo 9. Lenguaje no sexista e imagen pública."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-44",
+      "Artículo 44. Derecho de voto."
     ]
   ],
   "iglesia": [
@@ -5541,6 +5565,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-115",
       "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento de Integración en el Sistema"
     ]
   ],
   "ignorancia": [
@@ -5723,6 +5753,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-19",
       "Artículo 19. Eficacia."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-18",
+      "Artículo 18. Organización y competencias."
     ]
   ],
   "igualitaria": [
@@ -6457,6 +6493,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Líneas prioritarias de actuación."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Mujeres jóvenes."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-57",
+      "Artículo 57. Imagen de la mujer y del hombre."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño, elaboración y difusión de campañas."
     ]
   ],
   "igc": [
@@ -7989,6 +8061,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
     ]
   ],
   "igps": [
@@ -8589,6 +8667,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-46",
       "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-8",
+      "Artículo 8. Conceptos de denominación de origen y de in"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento de las deno"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "igualase": [

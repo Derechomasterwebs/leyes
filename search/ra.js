@@ -20365,6 +20365,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-63",
+      "Artículo 63. El Letrado Asesor."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-108",
+      "Artículo 108. Régimen disciplinario."
     ]
   ],
   "ratificar": [
@@ -21147,6 +21165,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Competencias."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-51",
+      "Artículo 51. Procedimiento sancionador y medidas cautel"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-28",
+      "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
     ]
   ],
   "rastrojeras": [
@@ -26483,6 +26525,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-29",
       "Artículo 29. Tramitación de los dictámenes relativos a "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title6",
+      "art-27",
+      "Artículo 27. Inspección."
     ]
   ],
   "ratifican": [
@@ -28221,6 +28269,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de los servicios de radio y tele"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación y asignación de frecuencias d"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-7",
+      "Artículo 7. Convocatoria."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento para el otorgamiento de la a"
     ]
   ],
   "radiofonica": [
@@ -29197,6 +29269,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-24",
+      "Artículo 24. Inscripciones y su variación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-126",
+      "Artículo 126. Concepto y caracteres."
     ]
   ],
   "razonadamente": [
@@ -31441,6 +31525,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-53",
       "Artículo 53. Modelos de intervención y políticas públic"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title3",
+      "art-15",
+      "Artículo 15. Fomento del ahorro y aumento del rendimien"
     ]
   ],
   "rangos": [
@@ -33313,6 +33403,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-68",
       "Artículo 68. Construcción, modernización y reconversión"
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-12",
+      "Artículo 12. La Comisión de Convenios Colectivos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-96",
+      "Artículo 96. Medidas restrictivas."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title5",
+      "art-27",
+      "Artículo 27. Simplificación de procedimientos."
     ]
   ],
   "ramos": [
@@ -34101,6 +34209,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-145",
       "Artículo 145. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-124",
+      "Artículo 124. Concepto y caracteres."
     ]
   ],
   "radiologicas": [
@@ -34965,6 +35079,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias básicas de las enseñanzas obl"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-48",
+      "Artículo 48. Estrategias y medidas de apoyo y refuerzo."
     ]
   ],
   "ratifique": [
@@ -35309,6 +35435,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-121",
       "Artículo 121. Régimen de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "radiactivas": [
@@ -44543,6 +44675,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-143",
       "Artículo 143. Gestión conjunta de los edificios."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-10",
+      "Artículo 10. Relaciones con la comunidad."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-29",
+      "Artículo 29. Racionalización del uso de los medios de d"
     ]
   ],
   "ratificando": [
@@ -49147,6 +49291,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rastreo": [
@@ -50173,6 +50329,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Estatuto personal."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-8",
+      "Artículo 8. Estatuto personal de los miembros del Conse"
     ]
   ],
   "rampa": [
@@ -51411,6 +51573,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Buques que transporten sustancias radioact"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-20",
+      "Artículo 20. Radiofármacos de aplicación veterinaria."
     ]
   ],
   "razonando": [
@@ -51783,6 +51951,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad."
     ]
   ],
   "rasco": [
@@ -51931,6 +52105,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "radican": [
@@ -52993,6 +53173,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Construcción de nuevas instalaciones de te"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial de cobertura."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-8",
+      "Artículo 8. Bases del concurso público."
     ]
   ],
   "rasantes": [
@@ -53855,6 +54047,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-293",
       "Artículo 293. Convenios de gestión."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-28",
+      "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-29",
+      "Artículo 29. Los derechos concedidos por terceros en la"
     ]
   ],
   "radiograma": [
@@ -61373,6 +61577,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-20",
+      "Artículo 20. Radiofármacos de aplicación veterinaria."
     ]
   ],
   "radiofarmaco": [
@@ -62691,6 +62901,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos del mediador familiar."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-41",
+      "Artículo 41. Transferencias a los Archivos Centrales."
     ]
   ],
   "raro": [
@@ -63912,6 +64128,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-10665",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -66565,6 +66787,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-30",
       "Artículo 30. Reconocimiento y participación de las asoc"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-23",
+      "Artículo 23. Políticas de empleo."
     ]
   ],
   "rastreable": [
@@ -67335,6 +67563,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "radionucleos": [
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-20",
+      "Artículo 20. Radiofármacos de aplicación veterinaria."
     ]
   ]
 };

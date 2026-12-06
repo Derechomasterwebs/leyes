@@ -23,6 +23,18 @@ window.BOE_SEARCH_SHARDS["nb"] = {
       "title3",
       "art-13",
       "Artículo 13. Normas para las nuevas construcciones en l"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones acústicas de la edificación."
     ]
   ]
 };

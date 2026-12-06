@@ -17499,6 +17499,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación pública."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-28",
+      "Artículo 28. Asociación de usuarios."
     ]
   ],
   "planteadas": [
@@ -20759,6 +20765,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Demanialidad prevalente."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-6",
+      "Artículo 6. Interés Regional y Declaración de Interés P"
     ]
   ],
   "planteara": [
@@ -21783,6 +21795,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. La formación especializada, la investigaci"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-18",
+      "Artículo 18. Junta de Seguridad de Galicia."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-19",
+      "Artículo 19. La planificación."
     ]
   ],
   "plantearse": [
@@ -28979,6 +29003,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-20",
       "Artículo 20. Facultades de organización."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesión de datos genéticos."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title4",
+      "art-29",
+      "Artículo 29. Organizaciones No Gubernamentales de Desar"
     ]
   ],
   "pluralismo": [
@@ -32713,6 +32755,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-35",
       "Artículo 35. Sistema unificado de información."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-44",
+      "Artículo 44. Derecho de voto."
     ]
   ],
   "planteado": [
@@ -47477,6 +47525,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Artículo 13. Participación en los órganos de la Oficina"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "plural": [
@@ -50315,6 +50369,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-18",
       "Artículo 18. Proceso participativo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-130",
+      "Artículo 130. Autoevaluación de los centros sostenidos "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-152",
+      "Artículo 152. Calidad de los servicios educativos."
     ]
   ],
   "planificadas": [
@@ -51905,6 +51971,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Comisión de Coordinación de la Política de "
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-11",
+      "Artículo 11. Las fuentes de energía renovables y la pla"
     ]
   ],
   "planificador": [
@@ -52931,6 +53003,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-70",
       "Artículo 70. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-69",
+      "Artículo 69. Actualización de las aportaciones."
     ]
   ],
   "playa": [
@@ -54507,6 +54585,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-36",
       "Artículo 36. Mujer y deporte."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title4",
+      "art-18",
+      "Artículo 18. Desarrollo del procedimiento de mediación "
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-28",
+      "Artículo 28. Relación con los instrumentos de planeamie"
     ]
   ],
   "plurinacionales": [
@@ -54697,6 +54793,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente ley."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la participación y de la confian"
     ]
   ],
   "plurilingues": [
@@ -55151,6 +55253,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "planificarse": [
@@ -57467,6 +57575,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-66",
       "Artículo 66. Competencia."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-12",
+      "Artículo 12. Detección de plagas."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-13",
+      "Artículo 13. Declaración oficial de la existencia de un"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas fitosanitarias."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejecución de las medidas fitosanitarias."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-17",
+      "Artículo 17. Restricciones en la lucha obligatoria cont"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-18",
+      "Artículo 18. Ayudas en la lucha contra plagas."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-19",
+      "Artículo 19. Indemnizaciones en la lucha obligatoria."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-42",
+      "Artículo 42. Medidas sin carácter de sanción."
     ]
   ],
   "plasmen": [
@@ -58627,6 +58795,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-20",
+      "Artículo 20. Planificación y reserva de frecuencias."
     ]
   ],
   "plasencia": [
@@ -59285,6 +59459,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-19",
       "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "pluridisciplinares": [
@@ -59485,6 +59665,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del director o directora."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "placards": [
@@ -61025,6 +61217,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-150",
       "Artículo 150. Los intercambios educativos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-102",
+      "Artículo 102. Oferta de enseñanzas de idiomas."
     ]
   ],
   "plateada": [
@@ -61429,6 +61627,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-37",
       "Artículo 37. Relación con el planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50",
+      "Artículo 50. Planeamiento urbanístico, vivienda y trans"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-38",
+      "Artículo 38. Estaciones."
     ]
   ],
   "plantearen": [
@@ -62787,6 +62997,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-34",
       "Artículo 34. Competencias del Área Metropolitana de Bar"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestación del servicio público de radio y"
     ]
   ],
   "plantan": [
@@ -63681,6 +63897,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ]
+  ],
+  "pluridisciplinariedad": [
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-33",
+      "Artículo 33. Centros e institutos de investigación."
+    ]
+  ],
+  "pluridisciplinaridad": [
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-36",
+      "Artículo 36. Clasificación."
     ]
   ]
 };

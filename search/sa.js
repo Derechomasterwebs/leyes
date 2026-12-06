@@ -13331,6 +13331,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "salido": [
@@ -21815,6 +21821,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-124",
       "Artículo 124. Cuotas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de información."
     ]
   ],
   "salado": [
@@ -27459,6 +27471,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-24",
       "Artículo 24. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios que orientan el currículo."
     ]
   ],
   "salariales": [
@@ -32745,6 +32769,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-68",
       "Artículo 68. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-71",
+      "Artículo 71. Régimen sancionador aplicable a las entida"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-51",
+      "Artículo 51. Reincidencia."
     ]
   ],
   "satisfaga": [
@@ -36535,6 +36571,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificaciones relativas a los plazos de pr"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
     ]
   ],
   "sancionadores": [
@@ -39993,6 +40035,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-38",
       "Artículo 38. Reconocimiento."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "sancionaran": [
@@ -43467,6 +43515,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-89",
       "Artículo 89. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title4",
+      "art-26",
+      "Artículo 26. Gratuidad de la mediación familiar."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-81",
+      "Artículo 81. Imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -44135,6 +44195,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Deberes de la persona mediadora."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-153",
+      "Artículo 153. Finalidades y ámbitos de la evaluación."
     ]
   ],
   "salvaguardando": [
@@ -47513,6 +47579,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-15",
       "Artículo 15. Idoneidad de la contratación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-43",
+      "Artículo 43. Fondo Gallego de Garantía de Indemnizacion"
     ]
   ],
   "satisfactoriamente": [
@@ -48561,6 +48633,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24. Pertenencia previa al inventario."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia profesional."
     ]
   ],
   "satisfagan": [
@@ -51255,6 +51333,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "sake": [
@@ -54407,6 +54491,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes de cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del Patrimonio Documental de Extr"
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title3",
+      "art-9",
+      "Artículo 9. Financiación de la capitalidad."
     ]
   ],
   "salvoconductos": [
@@ -57607,6 +57745,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-62",
       "Artículo 62. Accesibilidad en el entorno y utilización "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionamiento de los almacenes mayoristas "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio profesional."
     ]
   ],
   "salvaguardia": [
@@ -64317,6 +64473,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28",
       "Artículo 28. Régimen de publicidad."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-29",
+      "Artículo 29. Zonas de protección acústica especial. Def"
     ]
   ],
   "saca": [
@@ -65381,6 +65543,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de dirección."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y composición del Consejo Pedag"
     ]
   ],
   "sacas": [
@@ -65723,6 +65915,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "sabor": [
@@ -65929,6 +66127,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-154",
       "Artículo 154. Marca de garantía «Tierra de Sabor»."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
     ]
   ],
   "sanciona": [
@@ -66355,6 +66559,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-147",
       "Artículo 147. Régimen económico."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109",
+      "Artículo 109. Medidas accesorias."
     ]
   ],
   "satisficiera": [
@@ -66887,6 +67097,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "salvaguardas": [
@@ -67117,6 +67333,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. La Ciencia, la Tecnología y la Innovación c"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title2",
+      "art-6",
+      "Artículo 6. El conocimiento como bien público."
     ]
   ],
   "sabores": [
@@ -67887,6 +68109,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-27",
       "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "sanos": [
@@ -74933,6 +75161,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja voluntaria."
     ]
   ],
   "salvavidas": [
@@ -76095,6 +76329,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
     ]
   ],
   "sangonera": [
@@ -76521,6 +76761,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de aprovechamiento de energías re"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-9",
+      "Artículo 9. Preferencia en el acceso a redes de transpo"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title3",
+      "art-17",
+      "Artículo 17. Políticas públicas de ahorro y eficiencia "
     ]
   ],
   "salmueras": [
@@ -77015,6 +77273,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
     ]
   ],
   "saqueo": [
@@ -79491,6 +79755,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "salda": [
@@ -79653,6 +79923,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
     ]
   ],
   "sanchez": [
@@ -79971,6 +80247,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de armas y uniforme."
     ]
   ],
   "sarraceno": [
@@ -82465,6 +82747,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-51",
       "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
     ]
   ],
   "salvacamas": [
@@ -82987,6 +83275,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-44",
+      "Artículo 44. Transporte de piezas de pesca."
     ]
   ],
   "salmoneros": [

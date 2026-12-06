@@ -5887,6 +5887,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de productos farmacéuticos de la C"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
     ]
   ],
   "movimientos": [
@@ -18705,6 +18711,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. El principio de solidaridad y la función so"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-5",
+      "Artículo 5. Libertad de prestación."
     ]
   ],
   "modifica": [
@@ -21857,6 +21869,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-60",
       "Artículo 60. Información."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "monitorizacion": [
@@ -33599,6 +33617,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-77",
       "Artículo 77. Participaciones obligatorias."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-66",
+      "Artículo 66. Mora del socio."
     ]
   ],
   "motivaran": [
@@ -34847,6 +34871,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
     ]
   ],
   "movil": [
@@ -37391,6 +37421,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. La presidenta o presidente."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-9",
+      "Artículo 9. La Presidencia y la Vicepresidencia."
     ]
   ],
   "motivar": [
@@ -40025,6 +40061,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-32",
       "Artículo 32. Exigencia de instrumentos de gestión fores"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "montante": [
@@ -50775,6 +50823,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-31",
       "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y composición del Consejo Pedag"
     ]
   ],
   "modificarlos": [
@@ -51575,6 +51635,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-61",
       "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-37",
+      "Artículo 37. Gestión de riesgos ordinarios."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "modifiquen": [
@@ -53717,6 +53789,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17. Contenido del Inventario del Patrimonio."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-74",
+      "Artículo 74. Otros medios de financiación."
     ]
   ],
   "motivados": [
@@ -55447,6 +55525,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Colaboración en la atención de situaciones"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-23",
+      "Artículo 23. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-58",
+      "Artículo 58. Centro de asistencia ciudadana."
     ]
   ],
   "movilizado": [
@@ -69569,6 +69659,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-50",
       "Artículo 50. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "motivaciones": [
@@ -75429,6 +75525,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-60",
       "Artículo 60. Información."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "monoparental": [
@@ -77899,6 +78001,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-21",
+      "Artículo 21. Alquiler de embarcaciones."
     ]
   ],
   "moto": [
@@ -78167,6 +78281,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-61",
       "Artículo 61. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-66",
+      "Artículo 66. Mora del socio."
     ]
   ],
   "moderacion": [
@@ -78873,6 +78993,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Contratos/Programa."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-22",
+      "Artículo 22. Calendario de aplicación y revisión de los"
     ]
   ],
   "mostrasen": [
@@ -79735,6 +79861,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-60",
       "Artículo 60. Medidas Provisionales."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-56",
+      "Artículo 56. Sanciones."
     ]
   ],
   "molestias": [
@@ -85665,6 +85803,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-90",
       "Artículo 90. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes del alumnado."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro de Estudios de Opinión"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos."
     ]
   ],
   "modifico": [
@@ -91631,6 +91793,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "morboso": [
@@ -91651,6 +91819,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23",
       "Artículo 23. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
     ]
   ],
   "mortem": [
@@ -92447,6 +92621,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "monitorizada": [
@@ -92711,6 +92891,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto de superficie útil para la exposi"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Superficie de exposición y venta al públic"
     ]
   ],
   "motorizado": [
@@ -93225,6 +93411,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-38",
       "Artículo 38. Municipios."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-27",
+      "Artículo 27. Los municipios."
     ]
   ],
   "monarquia": [
@@ -93387,6 +93579,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-21",
+      "Artículo 21. Alquiler de embarcaciones."
     ]
   ],
   "montado": [
@@ -94429,6 +94627,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades sujetas a la Ley."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-39",
+      "Artículo 39. Intercambiadores."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ],
   "modelizando": [
@@ -96087,6 +96315,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-42",
       "Artículo 42. Cooperación Internacional."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-37",
+      "Artículo 37. Gestión de riesgos ordinarios."
     ]
   ],
   "movibles": [
@@ -98387,6 +98621,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
     ]
   ],
   "moverlos": [
@@ -98417,6 +98669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-347",
       "Artículo 347."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
     ]
   ],
   "mordidos": [
@@ -99963,6 +100221,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-38",
+      "Artículo 38. Estado sanitario de las poblaciones."
     ]
   ],
   "mobile": [
@@ -100123,6 +100387,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las Actividades Feriales."
     ]
   ],
   "moderniza": [
@@ -100837,6 +101107,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-49",
+      "Artículo 49. Carga y descarga de mercancías."
     ]
   ],
   "morsas": [
@@ -101583,6 +101865,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-19",
       "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-36",
+      "Artículo 36. Clasificación."
     ]
   ],
   "motoras": [
@@ -101871,6 +102159,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "monumentalidad": [
@@ -102661,6 +102955,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
     ]
   ],
   "moderadores": [
@@ -103063,6 +103363,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-159",
       "Artículo 159. Definición."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-12",
+      "Artículo 12. El trabajo para la casa y conceptos asimi­"
     ]
   ],
   "modulado": [
@@ -103181,6 +103487,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "motobomba": [
@@ -103729,6 +104047,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "monios": [
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-8",
+      "Artículo 8. Afección especial de los bienes de los cóny"
     ]
   ]
 };

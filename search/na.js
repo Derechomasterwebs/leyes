@@ -7549,6 +7549,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-72",
       "Artículo 72. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-29",
+      "Artículo 29. Ejercicio de la función inspectora."
     ]
   ],
   "navales": [
@@ -9337,6 +9355,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Órganos de gestión de Corporación Pública E"
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-6",
+      "Artículo 6. La Presidencia."
     ]
   ],
   "naviero": [
@@ -9801,6 +9825,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-61",
       "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-19",
+      "Artículo 19. Contratos de obligación de servicio públic"
     ]
   ],
   "nacionalidad": [
@@ -12703,6 +12739,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-6",
       "Artículo 6. Comunicación previa."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro Canario de Navieros."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-19",
+      "Artículo 19. Contratos de obligación de servicio públic"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-27",
+      "Artículo 27. Deberes referidos a los documentos de cont"
     ]
   ],
   "nacida": [
@@ -13921,6 +13993,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
     ]
   ],
   "navegabilidad": [
@@ -14223,6 +14301,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-72",
       "Artículo 72. Autorización de las obras de construcción,"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
     ]
   ],
   "nacimiento": [
@@ -17521,6 +17605,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
     ]
   ],
   "natividad": [
@@ -30663,6 +30753,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de servicio público."
     ]
   ],
   "nazantini": [
@@ -32317,6 +32413,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-25",
+      "Artículo 25. El contenido de la carta de nupcias o capi"
     ]
   ],
   "naufragada": [
@@ -32447,6 +32549,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "najerilla": [

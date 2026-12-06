@@ -487,6 +487,30 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción de las energías renova"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eolicidad": [
@@ -1069,6 +1093,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-9",
       "Artículo 9. Declaraciones, plazos y lugar de presentaci"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones en emplazamientos aislados."
     ]
   ],
   "eolicas": [

@@ -13319,6 +13319,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-58",
       "Artículo 58. Obligación de comunicación y entrega de ha"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información previa."
     ]
   ],
   "halle": [
@@ -31311,6 +31317,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-34",
       "Artículo 34. Inscripción."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-66",
+      "Artículo 66. Mora del socio."
     ]
   ],
   "habilidades": [
@@ -36861,6 +36873,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-99",
       "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-66",
+      "Artículo 66. Mora del socio."
     ]
   ],
   "habituales": [
@@ -40621,6 +40639,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Cooperación técnica y científica."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-83",
+      "Artículo 83. Contabilidad y cuentas anuales."
     ]
   ],
   "haberle": [
@@ -51833,6 +51863,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del Consejo Asesor de Contenidos"
     ]
   ],
   "habersela": [
@@ -56449,6 +56485,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Censos por modalidades."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-108",
+      "Artículo 108. Sanciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-112",
+      "Artículo 112. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "habiendolos": [
@@ -59253,6 +59313,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios de programación y de producción"
     ]
   ],
   "hallaran": [
@@ -59687,6 +59753,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Personal funcionario."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-52",
+      "Artículo 52. Centros sociosanitarios."
     ]
   ],
   "habitan": [
@@ -65731,6 +65803,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de información y colaboración de "
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la protección e información y obl"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-12",
+      "Artículo 12. La sociedad cooperativa en constitución."
     ]
   ],
   "haberlas": [
@@ -68639,6 +68723,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios pedagógicos."
     ]
   ],
   "hacerle": [
@@ -69523,6 +69613,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-213",
       "Artículo 213. Reconocimiento y uso de la modalidad ling"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
     ]
   ],
   "habitados": [
@@ -69815,6 +69911,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-34",
+      "Artículo 34. Autorización provisional de las entidades "
     ]
   ],
   "haciendoles": [
@@ -70911,6 +71013,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-19",
+      "Artículo 19. Los estudios de opinión de evaluación de p"
     ]
   ],
   "habilitarla": [
@@ -72133,6 +72241,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-49",
       "Artículo 49. Régimen especial."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "habitaculo": [
@@ -72925,6 +73039,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de vivienda y anejos."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-13",
+      "Artículo 13. Fijación de objetivos de calidad acústica."
     ]
   ],
   "habitaculos": [
@@ -73011,6 +73131,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-72",
+      "Artículo 72. Transportes de ocio y recreo privados comp"
     ]
   ],
   "hacinamiento": [
@@ -73521,6 +73647,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-65",
       "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-70",
+      "Artículo 70. Transmisión de las aportaciones."
     ]
   ],
   "habilitase": [
@@ -74355,6 +74487,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-20",
       "Artículo 20. El juego y la apuesta en los Centros de Oc"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias básicas de las enseñanzas obl"
     ]
   ],
   "haciendolas": [
@@ -74507,6 +74645,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-53",
       "Artículo 53. Registro de Funcionarios Habilitados de Ar"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "habtantes": [
@@ -75903,6 +76047,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "harian": [
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de servicio público."
     ]
   ]
 };

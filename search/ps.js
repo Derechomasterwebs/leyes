@@ -1605,6 +1605,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-31",
       "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-48",
+      "Artículo 48. Red gallega de acogida."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-18",
+      "Artículo 18. Centros de emergencia."
     ]
   ],
   "psicologica": [
@@ -5559,6 +5577,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento informado por representación"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-116",
+      "Artículo 116. Profesorado y personal de atención educat"
     ]
   ],
   "psiquicamente": [
@@ -6127,6 +6163,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos de los profesionales de los servic"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-29",
+      "Artículo 29. Seguridad y salud laboral."
     ]
   ],
   "psiquicas": [
@@ -7817,6 +7859,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-9",
       "Artículo 9. Daños físicos o psíquicos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-59",
+      "Artículo 59. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-131",
+      "Artículo 131. Sociedades cooperativas de trabajo asocia"
     ]
   ],
   "psicotecnicas": [
@@ -8041,6 +8101,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-51",
       "Artículo 51. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-27",
+      "Artículo 27. Principios del sistema de selección."
     ]
   ],
   "ps40": [
@@ -8549,6 +8615,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title6",
+      "art-144",
+      "Artículo 144. Servicios de apoyo a la educación."
     ]
   ],
   "psicofisica": [
@@ -9301,6 +9373,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-46",
       "Artículo 46. Causa para pasar a segunda actividad por r"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-66",
+      "Artículo 66. Naturaleza."
     ]
   ],
   "psicofisicas": [
@@ -10541,6 +10619,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-89",
       "Artículo 89. Servicio de intervención en medio abierto."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos de la mediación familiar."
     ]
   ],
   "psicosocial": [
@@ -11915,6 +11999,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-52",
       "Artículo 52. Observatorio sobre Drogas y adicción a las"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones."
     ]
   ],
   "psicotropicos": [
@@ -12091,6 +12181,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-25",
       "Artículo 25. Control de otras sustancias adictivas o no"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psicologicas": [
@@ -12663,6 +12759,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-20",
       "Artículo 20. Ayudas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "psicopedagogia": [
@@ -13437,6 +13539,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-141",
       "Artículo 141. Departamentos de coordinación didáctica."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title3",
+      "art-18",
+      "Artículo 18. La condición del mediador familiar."
     ]
   ],
   "psicofarmacos": [
@@ -14219,6 +14327,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-9",
+      "Artículo 9. Desarrollo de la estructura orgánica del In"
     ]
   ],
   "psicotropos": [
@@ -14473,6 +14587,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-5",
+      "Artículo 5. El director técnico farmacéutico."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-15",
+      "Artículo 15. Farmacéutico responsable de establecimient"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-19",
+      "Artículo 19. Estupefacientes y psicotropos."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-53",
+      "Artículo 53. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones."
     ]
   ],
   "psitacidas": [
@@ -14885,6 +15035,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-59",
       "Artículo 59. Consumo de drogas, estupefacientes y susta"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-56",
+      "Artículo 56. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "psicotecnia": [
@@ -15369,6 +15525,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "psilas": [
@@ -15775,6 +15937,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-43",
       "Artículo 43. Contenidos educativos y organizativos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-43",
+      "Artículo 43. Iniciación en determinados aprendizajes."
     ]
   ],
   "pss": [

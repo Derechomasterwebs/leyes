@@ -17583,6 +17583,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-29",
       "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-10",
+      "Artículo 10. Autoprotección."
     ]
   ],
   "alimenticias": [
@@ -30703,6 +30709,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Eficacia."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-18",
+      "Artículo 18. Organización y competencias."
     ]
   ],
   "alegacion": [
@@ -47445,6 +47457,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-30",
+      "Artículo 30. Revocación de la autorización de los banco"
     ]
   ],
   "alcaldesa": [
@@ -50663,6 +50681,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-11",
+      "Artículo 11. Información pública."
     ]
   ],
   "alterado": [
@@ -51929,6 +51953,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-10",
       "Artículo 10. Fomento y programas de investigación sobre"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-156",
+      "Artículo 156. Evaluaciones de diagnóstico."
     ]
   ],
   "alineados": [
@@ -61487,6 +61523,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienes o derechos de dominio público o dema"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-10",
+      "Artículo 10. Autoprotección."
     ]
   ],
   "alojados": [
@@ -71309,6 +71351,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alhajas": [
@@ -75703,6 +75751,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Causas de pérdida o de suspensión de la gar"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "alcanzando": [
@@ -79931,6 +79985,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Miembros designados."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title8",
+      "art-57",
+      "Artículo 57. Competencia sancionadora."
     ]
   ],
   "aldeas": [
@@ -85605,6 +85665,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-16",
       "Artículo 16. Base imponible."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen jurídico de los bancos de ADN huma"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-31",
+      "Artículo 31. El Banco de ADN humano de Andalucía."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidades o agrupaciones ganaderas."
     ]
   ],
   "alivio": [
@@ -86467,6 +86551,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información previa."
     ]
   ],
   "alianzas": [
@@ -87285,6 +87375,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-27",
       "Artículo 27. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas para fomentar el aprovechamiento c"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-21",
+      "Artículo 21. Coordinación con los planes estatales y eu"
     ]
   ],
   "alveo": [
@@ -89397,6 +89499,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-39",
+      "Artículo 39. Licencias de edificación."
     ]
   ],
   "alzadas": [
@@ -89753,6 +89861,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-53",
+      "Artículo 53. Adopción de medidas cautelares y preventiv"
     ]
   ],
   "alzo": [
@@ -90973,6 +91087,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-50",
+      "Artículo 50. Servicios de la Administración no clasific"
     ]
   ],
   "aljibes": [
@@ -91341,6 +91461,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-23",
       "Artículo 23. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "almacenarse": [
@@ -92205,6 +92331,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Vinos de mesa con derecho a la mención «vi"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de producción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas de producción."
     ]
   ],
   "alquitranes": [
@@ -94201,6 +94345,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseño de subestaciones."
     ]
   ],
   "almacenando": [
@@ -94953,6 +95103,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-9",
+      "Artículo 9. Las cargas del matrimonio. Concepto."
     ]
   ],
   "albergar": [
@@ -95717,6 +95873,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-ter",
+      "Artículo 79 ter. Disposición y capacidad de los garajes"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "alimentarias": [
@@ -97025,6 +97199,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-40",
+      "Artículo 40. Aparcamientos disuasorios."
     ]
   ],
   "alargamiento": [
@@ -99585,6 +99765,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-160",
       "Artículo 160. Características básicas."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-32",
+      "Artículo 32. El compromiso de convivencia."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-124",
+      "Artículo 124. Reducción del precio público de determina"
     ]
   ],
   "alumnas": [
@@ -101255,6 +101459,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "articulo-vigesimo",
       "Artículo vigésimo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "alternando": [
@@ -104735,6 +104945,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alimentada": [
@@ -107335,6 +107551,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto legal de sociedad cooperativa y pr"
     ]
   ],
   "alzadamente": [
@@ -107767,6 +107995,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-57",
       "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-57",
+      "Artículo 57. Proceso electoral del Consejo Rector y la "
     ]
   ],
   "alzamientos": [
@@ -109443,6 +109677,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del artículo 39 de la Ley 9/2"
     ]
   ],
   "albergue": [
@@ -112265,6 +112505,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios por los que se rige la atención "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-93",
+      "Artículo 93. Definición y regulación."
     ]
   ],
   "almidon": [
@@ -112485,6 +112731,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-43",
       "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "aluminios": [
@@ -113611,6 +113863,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-42",
       "Artículo 42. Sistemas de alarma y vigilancia."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-51",
+      "Artículo 51. Sistemas de alarma."
     ]
   ],
   "algoritmicos": [
@@ -113767,6 +114025,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-134",
       "Artículo 134. Cooperación con las universidades."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-9",
+      "Artículo 9. Los Consejeros y Consejeras."
     ]
   ],
   "alzira": [
@@ -114273,6 +114537,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
     ]
   ],
   "aloctono": [
@@ -114847,6 +115117,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-13",
+      "Artículo 13. Ayudas y Subvenciones."
     ]
   ],
   "alternan": [
@@ -116379,6 +116655,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de información y colaboración de "
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-66",
+      "Artículo 66. Declaración de emergencia."
     ]
   ],
   "algebraica": [
@@ -117365,6 +117647,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-68",
+      "Artículo 68. Medidas excepcionales."
     ]
   ],
   "albinos": [
@@ -117747,6 +118035,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-24",
+      "Artículo 24. Planes Técnicos de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-31",
+      "Artículo 31. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-37",
+      "Artículo 37. Protección de frezaderos y zonas de alevin"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "alcanzarian": [
@@ -118613,6 +118925,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alineara": [
@@ -119283,6 +119601,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-47",
       "Artículo 47. Los voluntarios."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title6",
+      "art-45",
+      "Artículo 45. La relación jurídica de los miembros de lo"
     ]
   ],
   "altruistas": [
@@ -123115,6 +123439,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de perturbación. Normas generales."
     ]
   ],
   "aluviales": [
@@ -125701,6 +126031,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21. Legitimados para solicitar el dictamen."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas designables e incompatibilidades."
     ]
   ],
   "altipuertos": [
@@ -127089,6 +127425,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Tamaños de captura de peces y de crustáceo"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
     ]
   ],
   "alineandose": [
@@ -127103,6 +127445,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la mediación familiar."
     ]
   ],
   "alejando": [
@@ -127499,6 +127847,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ]
+  ],
+  "aligerar": [
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ]
 };

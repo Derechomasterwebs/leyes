@@ -11765,6 +11765,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-28",
+      "Artículo 28. Otros medios de defensa fitosanitaria."
     ]
   ],
   "dada": [
@@ -16281,6 +16287,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-10",
       "Artículo 10. La secretaria o secretario."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-37",
+      "Artículo 37. Gestión de riesgos ordinarios."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción de pescar."
     ]
   ],
   "dacion": [
@@ -17965,6 +17983,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "danando": [

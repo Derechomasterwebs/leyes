@@ -4799,6 +4799,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-48",
+      "Artículo 48. Trabajos en la vía pública, obras públicas"
     ]
   ],
   "hundido": [
@@ -10299,6 +10305,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "huida": [
@@ -11487,6 +11499,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-63",
+      "Artículo 63. Limitación del derecho de huelga."
     ]
   ],
   "huespedes": [
@@ -13339,6 +13357,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
     ]
   ],
   "humanitarias": [
@@ -13917,6 +13941,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-34",
       "Artículo 34. Fondo regional para ayuda de emergencia y "
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios."
     ]
   ],
   "huevos": [
@@ -15689,6 +15719,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Educación y sensibilización para el desarr"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-4",
+      "Artículo 4. Celebración de convenios con carácter excep"
     ]
   ],
   "humanidad": [
@@ -16225,6 +16261,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-39",
+      "Artículo 39. Educación en valores."
     ]
   ],
   "humillen": [
@@ -22095,6 +22149,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "huertas": [
@@ -23441,6 +23507,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y competencias."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title3",
+      "art-17",
+      "Articulo 17. Reservas de la Biosfera."
     ]
   ],
   "humedal": [
@@ -24361,6 +24439,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "humedos": [
@@ -24951,6 +25035,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "hunter": [

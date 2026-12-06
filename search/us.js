@@ -9303,6 +9303,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-7",
       "Artículo 7. Los agentes de la seguridad industrial."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los titulares."
     ]
   ],
   "usaran": [
@@ -9581,6 +9587,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-12",
       "Artículo 12. Principio de sostenibilidad ambiental."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "usuaria": [
@@ -10887,6 +10899,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad de los agentes."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-53",
+      "Artículo 53. Adopción de medidas cautelares y preventiv"
     ]
   ],
   "usufructuario": [
@@ -12575,6 +12593,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-68",
       "Artículo 68. Resolución de autorización o concesión dem"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usual": [
@@ -12973,6 +12997,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-110",
       "Artículo 110. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-120",
+      "Artículo 120. Régimen económico."
     ]
   ],
   "usura": [
@@ -13407,6 +13437,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usara": [
@@ -14069,6 +14105,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-9",
       "Artículo 9. Calidad de la información del sector públic"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usb": [

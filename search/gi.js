@@ -801,6 +801,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-8",
+      "Artículo 8. Secciones de crédito."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-54",
+      "Artículo 54. Dirección."
     ]
   ],
   "girar": [
@@ -1049,6 +1067,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "giros": [
@@ -1407,6 +1431,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-73",
       "Artículo 73. Etnia gitana."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-46",
+      "Artículo 46. Inclusión social."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
     ]
   ],
   "gire": [
@@ -3623,6 +3659,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-73",
       "Artículo 73. Etnia gitana."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
     ]
   ],
   "gipuzkoa": [
@@ -4763,6 +4805,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-61",
+      "Artículo 61. Reinicio de la actividad."
     ]
   ],
   "gica": [

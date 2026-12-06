@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-35",
+      "Artículo 35. Alteración de fondos, márgenes y riberas."
     ]
   ],
   "drogas": [
@@ -2611,6 +2617,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-64",
       "Artículo 64. Organización de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-78",
+      "Artículo 78. Definición."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-89",
+      "Artículo 89. Denominación de los centros."
     ]
   ],
   "drenajes": [
@@ -4197,6 +4215,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-56",
+      "Artículo 56. Consumo de drogas, estupefacientes y susta"
     ]
   ],
   "drv": [
@@ -4737,6 +4761,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "drogodependiente": [

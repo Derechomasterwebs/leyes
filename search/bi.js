@@ -8815,6 +8815,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-14",
       "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
     ]
   ],
   "billetes": [
@@ -10499,6 +10517,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-14",
+      "Artículo 14. Memorias e Informes."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-21",
+      "Artículo 21. Memoria e Informe."
     ]
   ],
   "biblioteca": [
@@ -12329,6 +12359,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-29",
       "Artículo 29. Flora y fauna."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilateralidad": [
@@ -15911,6 +15947,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-39",
+      "Artículo 39. Información e investigación piscícolas."
     ]
   ],
   "biometricas": [
@@ -16527,6 +16569,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-14",
       "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-21",
+      "Artículo 21. Promoción de cultivos energéticos en el ám"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas de promoción y uso de los biocarbu"
     ]
   ],
   "bingo": [
@@ -21489,6 +21555,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-66",
       "Artículo 66. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biocombustibles": [
@@ -22365,6 +22437,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-59",
       "Artículo 59. Gestión de los residuos en instalaciones g"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de promoción y aprovechamiento de "
     ]
   ],
   "biodegradable": [
@@ -22517,6 +22613,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biocarburante": [
@@ -23719,6 +23821,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biorresiduos": [
@@ -25631,6 +25739,96 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-46",
       "Artículo 46. Investigación biomédica."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios Informadores."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-4",
+      "Artículo 4. Utilización de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-18",
+      "Artículo 18. Fines de la investigación biomédica en gen"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-20",
+      "Artículo 20. Protección de las personas que se presten "
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-21",
+      "Artículo 21. Protección de las personas que no tengan c"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-22",
+      "Artículo 22. Consentimiento informado para la realizaci"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-23",
+      "Artículo 23. Consentimiento para la realización de anál"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-24",
+      "Artículo 24. Revocación del consentimiento."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-27",
+      "Artículo 27. Cesión e intercambio de muestras biológica"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-28",
+      "Artículo 28. Plazo de conservación de las muestras."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title4",
+      "art-33",
+      "Artículo 33. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-42",
+      "Artículo 42. Investigación biomédica."
     ]
   ],
   "bilingue": [
@@ -25927,6 +26125,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-120",
       "Artículo 120. Medidas para el profesorado de centros pú"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-175",
+      "Artículo 175. Cooperación con las universidades andaluz"
     ]
   ],
   "bilingues": [
@@ -26535,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-98",
       "Artículo 98. Objetivos."
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "biopsicosocial": [
@@ -28467,6 +28677,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-43",
       "Artículo 43. Estiércoles y purines."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen jurídico de los bancos de ADN huma"
     ]
   ],
   "bifobico": [
@@ -29821,6 +30037,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-19",
       "Artículo 19. Montes singulares."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y competencias."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title3",
+      "art-17",
+      "Articulo 17. Reservas de la Biosfera."
     ]
   ],
   "bilbao": [
@@ -30757,6 +30985,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-39",
+      "Artículo 39. Conciliación en el empleo público."
     ]
   ],
   "biblio": [
@@ -31139,6 +31373,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "biocida": [
@@ -32433,6 +32703,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Ahorro energético y sostenibilidad."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title3",
+      "art-16",
+      "Artículo 16. Ahorro y eficiencia energética en la edifi"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-24",
+      "Artículo 24. Formación."
     ]
   ],
   "bici": [
@@ -32863,6 +33145,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-91",
       "Artículo 91. Protección de los montes contra agentes no"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bioacumulacion": [
@@ -33235,6 +33523,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-168",
       "Artículo 168. Evaluación del sistema educativo."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title3",
+      "art-20",
+      "Artículo 20. Atribuciones del Gobierno de Cantabria."
     ]
   ],
   "bisabuelo": [
@@ -36293,6 +36587,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-16",
       "Artículo 16. Consejo Técnico de Coordinación y Seguimie"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-10",
+      "Artículo 10. Planificación de la cooperación internacio"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-12",
+      "Artículo 12. Los planes anuales o bianuales."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-17",
+      "Artículo 17. Seguimiento."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title3",
+      "art-21",
+      "Artículo 21. Atribuciones de la Consejería competente."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title3",
+      "art-22",
+      "Artículo 22. Atribuciones del órgano directivo competen"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title5",
+      "art-37",
+      "Artículo 37. Ayudas y subvenciones."
     ]
   ],
   "biofisico": [
@@ -37311,6 +37641,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-22",
       "Artículo 22. Planes Técnicos de Gestión."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-43",
+      "Artículo 43. De la pesca intensiva."
     ]
   ],
   "bizkargi": [
@@ -37375,6 +37711,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ]
+  ],
+  "bioalcohol": [
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "binacion": [
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -5125,6 +5125,72 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de cobertura."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial de cobertura."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de los servicios de radio y tele"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación y asignación de frecuencias d"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-6",
+      "Artículo 6. Título habilitante y forma de otorgamiento."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-7",
+      "Artículo 7. Convocatoria."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-8",
+      "Artículo 8. Bases del concurso público."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-20",
+      "Artículo 20. Planificación y reserva de frecuencias."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-21",
+      "Artículo 21. Título habilitante."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-22",
+      "Artículo 22. Modos de gestión del servicio público de r"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantía del pluralismo y de la participac"
     ]
   ],
   "ondeara": [

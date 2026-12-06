@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T22:05:12.186337+00:00",
-  "totalNormas": 5030,
+  "actualizado": "2026-12-06T23:05:28.525192+00:00",
+  "totalNormas": 5080,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -666412,6 +666412,8153 @@ window.BOE_CATALOGO = {
           "slug": "art-25",
           "titulo": "Artículo 25. Configuración de los Consejos Reguladores.",
           "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2007"
+      ]
+    },
+    "BOE-A-2008-2491": {
+      "idBoe": "BOE-A-2008-2491",
+      "titulo": "Ley 11/2007, de 26 de noviembre, Reguladora del Consejo Genético, de protección de los derechos de las personas que se sometan a análisis genéticos y de los bancos de ADN humano en Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071126",
+      "fechaPublicacion": "20080213",
+      "fechaActualizacionBoe": "20251219T114457Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/11/26/11",
+      "indiceScript": "leyes/BOE-A-2008-2491/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios Informadores.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Utilización de los análisis genéticos.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Consentimiento informado.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consentimiento informado por representación.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho a la información derivada del análisis genético.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Confidencialidad y protección de los datos genéticos.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Trazabilidad.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Centros autorizados.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo genético.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho a la información previa.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contenido del documento de consentimiento informado.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cesión de datos genéticos.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Conservación de las muestras.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cribado genético.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Análisis genéticos y consejo genético en el sistema sanitario público de Andalucía.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Fines de la investigación biomédica en genética humana.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Autorización e informe favorable de los proyectos de investigación de genética humana.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Protección de las personas que se presten a la realización de análisis genéticos con fines de investigación biomédica.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Protección de las personas que no tengan capacidad para expresar su consentimiento a la realización de análisis genéticos con fines de investigación biomédica.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Consentimiento informado para la realización de análisis genéticos con fines de investigación biomédica.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Consentimiento para la realización de análisis genéticos con fines de investigación biomédica sobre muestras obtenidas con otra finalidad.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Revocación del consentimiento.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derecho a la información previa.",
+          "nota": "Ref. BOE-A-2008-2491 (vigencia 2008-01-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2007"
+      ]
+    },
+    "BOE-A-2008-2492": {
+      "idBoe": "BOE-A-2008-2492",
+      "titulo": "Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071126",
+      "fechaPublicacion": "20080213",
+      "fechaActualizacionBoe": "20251219T114457Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071219",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/11/26/12",
+      "indiceScript": "leyes/BOE-A-2008-2492/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 98,
+      "totalBloques": 6,
+      "articulosConHistorial": 39,
+      "modificadosUltimaPasada": 98,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2492 (vigencia 2007-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-2492 (vigencia 2007-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifican los apartados 6 y 7 y se añaden el 8 y 9 por el art. único.1 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2008-2492 (vigencia 2007-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transversalidad de género.",
+          "nota": "Ref. BOE-A-2008-2492 (vigencia 2007-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Evaluación de impacto de género.",
+          "nota": "Se modifica el apartado 2 por el art. 8.1 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plan Estratégico para la Igualdad de Mujeres y Hombres.",
+          "nota": "Se modifica por el art. único.2 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Enfoque de género en el presupuesto.",
+          "nota": "Se modifica por el art. 8.2 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Lenguaje no sexista e imagen pública.",
+          "nota": "Se modifica por el art. único.4 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-9-bis",
+          "titulo": "Artículo 9 bis. Capacitación del personal al servicio de las Administraciones públicas.",
+          "nota": "Se añade por el art. único.5 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estadísticas e investigaciones con perspectiva de género.",
+          "nota": "Se modifica por el art. único.6 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Representación equilibrada en los órganos directivos y colegiados.",
+          "nota": "Se modifica por el art. único.7 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-11-bis",
+          "titulo": "Artículo 11 bis. Órganos directivos o colegiados y denominación de los colegios profesionales de Andalucía y corporaciones de derecho público.",
+          "nota": "Se añade por el art. único.8 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contratación pública.",
+          "nota": "Se modifica por el art. único.9 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ayudas y Subvenciones.",
+          "nota": "Se modifica el apartado 2 y se añade el 3 por el art. único.10 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Principio de igualdad en la educación.",
+          "nota": "Ref. BOE-A-2008-2492 (vigencia 2007-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Promoción de la igualdad de género en los centros docentes.",
+          "nota": "Se modifica por el art. único.11 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-15-bis",
+          "titulo": "Artículo 15 bis. Integración de contenidos curriculares.",
+          "nota": "Se añade por el art. único.12 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Materiales curriculares y libros de texto.",
+          "nota": "Se modifica el apartado 2 y se añade el 3 por el art. único.13 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formación del profesorado.",
+          "nota": "Se modifica por el art. único.14 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Consejos escolares.",
+          "nota": "Ref. BOE-A-2008-2492 (vigencia 2007-12-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Inspección educativa.",
+          "nota": "Se modifica por el art. único.15 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Igualdad de oportunidades en la Educación Superior.",
+          "nota": "Se modifican los apartados 2 y 3 y se añaden los apartados 4 a 6 por el art. único.16 y 17 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Proyectos de investigación.",
+          "nota": "Se añade el apartado 4 por el art. único.18 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        },
+        {
+          "slug": "art-21-bis",
+          "titulo": "Artículo 21 bis. Mujeres en la ciencia, la tecnología, la innovación y la investigación.",
+          "nota": "Se añade por el art. único.19 de la Ley 9/2018, de 8 de octubre. Ref. BOE-A-2018-15239",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2007"
+      ]
+    },
+    "BOE-A-2008-1185": {
+      "idBoe": "BOE-A-2008-1185",
+      "titulo": "Ley 18/2007, de 17 de diciembre, de la radio y televisión de titularidad autonómica gestionada por la Agencia Pública Empresarial de la Radio y Televisión de Andalucía (RTVA).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071217",
+      "fechaPublicacion": "20080123",
+      "fechaActualizacionBoe": "20251219T114447Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/12/17/18",
+      "indiceScript": "leyes/BOE-A-2008-1185/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 2,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Encomienda del servicio público de radio y televisión.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial de cobertura.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios inspiradores y función del servicio público de radio y televisión.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Naturaleza jurídica y adscripción.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Carta del Servicio Público.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contrato-Programa.",
+          "nota": "Se modifica el apartado 2.b) por el art. 2 de la Ley 2/2019, de 26 de junio. Ref. BOE-A-2019-11576",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Gestión de los servicios por las sociedades filiales y régimen jurídico aplicable.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estatuto profesional de los medios de comunicación de la RTVA.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Código de Conducta Comercial.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Convenios de colaboración.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos de la RTVA.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición y funcionamiento.",
+          "nota": "Se modifica el apartado 1 por el art. 3 de la Ley 2/2019, de 26 de junio. Ref. BOE-A-2019-11576",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Elección, mandato e incompatibilidades de los Consejeros y Consejeras.",
+          "nota": "Se modifica por los arts. 4 a 8 de la Ley 2/2019, de 26 de junio. Ref. BOE-A-2019-11576",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cese de los Consejeros y Consejeras.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Persona titular de la Dirección General de la RTVA.",
+          "nota": "Se modifican los apartados 2 a 4 por los arts. 9 a 11 de la Ley 2/2019, de 26 de junio. Ref. BOE-A-2019-11576",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias y funciones.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Composición y actuación.",
+          "nota": "Se modifica el apartado 1 por el art. 3 del Decreto-ley 5/2024, de 21 de mayo. Ref. BOJA-b-2024-90100",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen presupuestario, económico-financiero, contable y control financiero.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Presupuesto consolidado.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Financiación.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Operaciones de crédito.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Patrimonio.",
+          "nota": "Ref. BOE-A-2008-1185 (vigencia 2008-01-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2007",
+        "rtva"
+      ]
+    },
+    "BOE-A-2008-1183": {
+      "idBoe": "BOE-A-2008-1183",
+      "titulo": "Ley 16/2007, de 3 de diciembre, Andaluza de la Ciencia y el Conocimiento.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071203",
+      "fechaPublicacion": "20080123",
+      "fechaActualizacionBoe": "20251219T114446Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/12/03/16",
+      "indiceScript": "leyes/BOE-A-2008-1183/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 61,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 61,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios informadores.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El conocimiento como bien público.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sensibilización, divulgación y participación sobre las actividades del Sistema Andaluz del Conocimiento.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fomento de la participación y de la confianza de la ciudadanía en la ciencia y la investigación.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comité de Ética.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas de fomento para la generación de conocimiento.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de ordenación de la investigación.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Investigación cooperativa y en red.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Gestión de la investigación.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Investigación en el sector privado.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas para fomentar el aprovechamiento compartido del conocimiento.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Impulso de la cultura emprendedora e innovadora en los Agentes del Sistema Andaluz del Conocimiento.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inserción en el sistema productivo de los profesionales de la I+D+I.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Impulso a la explotación comercial del conocimiento.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Redes del conocimiento.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Relación con el Espacio Europeo del Conocimiento.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Coordinación con los planes estatales y europeos.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Convenios.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Aplicación a las Corporaciones Locales.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Organización básica.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Consejería competente en materia de I+D+I.",
+          "nota": "Ref. BOE-A-2008-1183 (vigencia 2008-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2007"
+      ]
+    },
+    "BOE-A-2008-1184": {
+      "idBoe": "BOE-A-2008-1184",
+      "titulo": "Ley 17/2007, de 10 de diciembre, de Educación de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071210",
+      "fechaPublicacion": "20080123",
+      "fechaActualizacionBoe": "20251219T114446Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/12/10/17",
+      "indiceScript": "leyes/BOE-A-2008-1184/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 186,
+      "totalBloques": 9,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 186,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Programación general de la enseñanza.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sistema Educativo Público de Andalucía.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios del sistema educativo andaluz.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos de la Ley.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Igualdad de derechos y deberes.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos del alumnado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deberes del alumnado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Participación del alumnado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Asociaciones del alumnado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Inscripción y registro.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de fomento del asociacionismo.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ordenación de la función pública docente.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Registro de personal docente.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Selección del profesorado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Provisión de puestos docentes.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adscripción de personal docente a la Administración educativa.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Formación inicial del profesorado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación permanente del profesorado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sistema Andaluz de Formación Permanente del Profesorado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Incentivos profesionales y licencias.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Promoción profesional.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Medidas para el profesorado.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prevención de riesgos y salud laboral.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Participación de las asociaciones profesionales del profesorado en el Sistema Andaluz de Formación Permanente.",
+          "nota": "Ref. BOE-A-2008-1184 (vigencia 2008-01-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2007"
+      ]
+    },
+    "BOE-A-2008-1186": {
+      "idBoe": "BOE-A-2008-1186",
+      "titulo": "Ley 19/2007, de 17 de diciembre, de designación de Senadores y Senadoras en representación de la Comunidad Autónoma de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071217",
+      "fechaPublicacion": "20080123",
+      "fechaActualizacionBoe": "20251219T114445Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/12/17/19",
+      "indiceScript": "leyes/BOE-A-2008-1186/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personas designables e incompatibilidades.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Designación proporcional.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Proposición de candidaturas y paridad.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Mandato.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ceses y vacantes.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comparecencia de los Senadores y Senadoras designados ante el Parlamento de Andalucía.",
+          "nota": "Ref. BOE-A-2008-1186 (vigencia 2007-12-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2007"
+      ]
+    },
+    "BOE-A-2008-756": {
+      "idBoe": "BOE-A-2008-756",
+      "titulo": "Ley 14/2007, de 5 de diciembre, del Instituto Catalán Internacional por la Paz.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071205",
+      "fechaPublicacion": "20080116",
+      "fechaActualizacionBoe": "20251219T114440Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071218",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2007/12/05/14",
+      "indiceScript": "leyes/BOE-A-2008-756/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y finalidades.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Se añade la letra k) al apartado 1 por el art. 187 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-98",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Facultades.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organización.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Junta de Gobierno.",
+          "nota": "Se modifica por el art. 95 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Elección y estatuto de los miembros de la Junta de Gobierno.",
+          "nota": "Se modifican los apartados 1 y 2 por el art. 96 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones de la Junta de Gobierno.",
+          "nota": "Se modifican los apartados 4 y 5 por el art. 97 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El presidente o presidenta.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El director o directora.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en el DOGC núm. 5103, de 3 de abril de 2008. Ref. DOGC-f-2008-90262",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Consejo Asesor Internacional.",
+          "nota": "Se modifica el apartado 1 por el art. 78 de la Ley 5/2012, de 20 de marzo. Ref. BOE-A-2012-4730#a78",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Personal.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Recursos económicos y patrimonio.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Informe anual.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Participación del personal.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Relaciones con el Gobierno.",
+          "nota": "Ref. BOE-A-2008-756 (vigencia 2007-12-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2007"
+      ]
+    },
+    "BOE-A-2008-39": {
+      "idBoe": "BOE-A-2008-39",
+      "titulo": "Ley 13/2007, de 22 de noviembre, de medicamentos veterinarios.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071122",
+      "fechaPublicacion": "20080102",
+      "fechaActualizacionBoe": "20251219T114433Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2007/11/22/13",
+      "indiceScript": "leyes/BOE-A-2008-39/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen autorizatorio.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autorización de almacenes mayoristas de distribución.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funcionamiento de los almacenes mayoristas de distribución.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El director técnico farmacéutico.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prescripción obligatoria.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Receta veterinaria para animales de producción, incluidos los de peletería.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medicamentos veterinarios para otros animales.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fórmulas magistrales y autovacunas.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Receta electrónica.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas de control.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Oficinas de farmacia.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Establecimientos comerciales detallistas.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Entidades o agrupaciones ganaderas.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Farmacéutico responsable de establecimientos comerciales detallistas o entidades y agrupaciones ganaderas.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Botiquín de urgencia.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ejercicio profesional.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Hospitales y clínicas veterinarias.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Estupefacientes y psicotropos.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Radiofármacos de aplicación veterinaria.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prescripción excepcional por vacío terapéutico en animales de producción, incluidos los de peletería.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prescripción excepcional por vacío terapéutico en otros animales.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Sustitución en la dispensación.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Deber de información.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Otras medidas para el uso racional de medicamentos veterinarios.",
+          "nota": "Ref. BOE-A-2008-39 (vigencia 2007-12-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2007"
+      ]
+    },
+    "BOE-A-2007-21015": {
+      "idBoe": "BOE-A-2007-21015",
+      "titulo": "Ley 14/2007, de 30 de octubre, por la que se crea y regula el Instituto Gallego de Seguridad y Salud Laboral.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071030",
+      "fechaPublicacion": "20071207",
+      "fechaActualizacionBoe": "20251219T112121Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2007/10/30/14",
+      "indiceScript": "leyes/BOE-A-2007-21015/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 2,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos del Instituto Gallego de Seguridad y Salud Laboral.",
+          "nota": "Se modifica por la disposición final 6.1 de la Ley 14/2013, de 26 de diciembre. Ref. BOE-A-2014-1586#dfsexta",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Presidencia.",
+          "nota": "Se modifica por la disposición final 6.2 de la Ley 14/2013, de 26 de diciembre. Ref. BOE-A-2014-1586#dfsexta",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Consejo Rector.",
+          "nota": "Se modifica por la disposición final 6.3 de la Ley 14/2013, de 26 de diciembre. Ref. BOE-A-2014-1586#dfsexta",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Gerencia.",
+          "nota": "Se modifica por la disposición final 6.4 de la Ley 14/2013, de 26 de diciembre. Ref. BOE-A-2014-1586#dfsexta",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Desarrollo de la estructura orgánica del Instituto.",
+          "nota": "Se modifica por la disposición final 6.5 de la Ley 14/2013, de 26 de diciembre. Ref. BOE-A-2014-1586#dfsexta",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen económico.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Del personal y de la contratación.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimientos.",
+          "nota": "Se modifica por la disposición final 6.6 de la Ley 14/2013, de 26 de diciembre. Ref. BOE-A-2014-1586#dfsexta",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control parlamentario.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Naturaleza y fines.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De los grupos de trabajo del Consejo Gallego de Seguridad y Salud Laboral.",
+          "nota": "Ref. BOE-A-2007-21015 (vigencia 2007-11-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2007"
+      ]
+    },
+    "BOE-A-2007-19188": {
+      "idBoe": "BOE-A-2007-19188",
+      "titulo": "Ley 11/2007, de 11 de octubre, de la Corporación Catalana de Medios Audiovisuales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071011",
+      "fechaPublicacion": "20071106",
+      "fechaActualizacionBoe": "20251219T112107Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071019",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2007/10/11/11",
+      "indiceScript": "leyes/BOE-A-2007-19188/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 10,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Función de servicio público.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos.",
+          "nota": "Se modifica por el art. 11 de la Ley 2/2012, de 22 de febrero. Ref. BOE-A-2012-3413.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Naturaleza del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición del Consejo de Gobierno y elección de los miembros que lo integran y del presidente o presidenta.",
+          "nota": "Se modifica por el art. 6 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estatuto personal de los miembros del Consejo de Gobierno.",
+          "nota": "Se modifica el apartado 2 por el art. 7 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Duración del mandato de los miembros del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Duración del mandato del presidente o presidenta del Consejo de Gobierno.",
+          "nota": "Se modifica el apartado 2 por el art. 8 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias del Consejo de Gobierno.",
+          "nota": "Se modifican los apartados f), k) y se añaden los apartados y) y z), por el art. 9 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funcionamiento del Consejo de Gobierno.",
+          "nota": "Se modifica el apartado 2 por el art. 15 de la Ley 2/2012, de 22 de febrero. Ref. BOE-A-2012-3413.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones del presidente o presidenta del Consejo de Gobierno.",
+          "nota": "Se añade la letra v) por el art. 10 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 bis. Funciones del vicepresidente o vicepresidenta del Consejo de Gobierno.",
+          "nota": "Se añade por el art. 17 de la Ley 2/2012, de 22 de febrero. Ref. BOE-A-2012-3413.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El director o directora general.",
+          "nota": "Se suprime por el art. 18 de la Ley 2/2012, de 22 de febrero. Ref. BOE-A-2012-3413.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones del director o directora general.",
+          "nota": "Se suprime por el art. 18 de la Ley 2/2012, de 22 de febrero. Ref. BOE-A-2012-3413.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El Consejo Asesor de Contenidos y de Programación.",
+          "nota": "Se modifican los apartados 2 y 3.b) por el art. 11 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones del Consejo Asesor de Contenidos y de Programación.",
+          "nota": "Se modifica el apartado 2 por el art. 12 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Gestión del servicio.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18-bis",
+          "titulo": "Artículo 18 bis. Elección de los Directores de los medios que gestionan el servicio.",
+          "nota": "Se añade por el art. 13 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Otras sociedades filiales y participación en sociedades mercantiles.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen jurídico de las empresas filiales de la Corporación Catalana de Medios Audiovisuales.",
+          "nota": "Se añade el apartado 7 por el art. 14 de la Ley 7/2019, de 14 de noviembre. Ref. BOE-A-2019-17098",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contenido del contrato-programa.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Principios generales de la programación de la Corporación Catalana de Medios Audiovisuales.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Obligación de difusión de obras europeas, catalanas e independientes.",
+          "nota": "Ref. BOE-A-2007-19188 (vigencia 2007-10-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2007"
+      ]
+    },
+    "BOE-A-2007-17584": {
+      "idBoe": "BOE-A-2007-17584",
+      "titulo": "Ley 3/2007, de 26 de julio, de medidas urgentes de modernización del Gobierno y Administración de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070726",
+      "fechaPublicacion": "20071008",
+      "fechaActualizacionBoe": "20251219T112056Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070731",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2007/07/26/3",
+      "indiceScript": "leyes/BOE-A-2007-17584/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 2,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Denominación de Consejeros.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Órganos superiores del Gobierno.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Viceconsejeros.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Celebración de convenios con carácter excepcional.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Creación y extinción de los órganos de gestión sin personalidad jurídica.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Retribuciones.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se declara la inconstitucionalidad y nulidad de este precepto por Sentencia 214/2015, de 22 de octubre. Ref. BOE-A-2015-12879",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación del artículo 56 de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, en relación con la tramitación de los Avances de planeamiento.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información pública.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Se introduce un nuevo artículo 63 bis en la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, para el caso de graves incumplimientos por los municipios en el ejercicio de las competencias urbanísticas.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación del artículo 39 de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, en relación con las alturas de los edificios.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación del artículo 29 de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, en relación con el régimen de actuaciones en suelos no urbanizables de protección, para adaptarla a la Ley estatal 8/2007, de 28 de mayo, de Suelo.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del artículo 61 de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, en cuanto a los órganos competentes para la aprobación definitiva.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del artículo 62 de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, en relación con la aprobación definitiva de los Planes Generales y los Planes de Sectorización.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, para la supresión de figura del agente urbanizador.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del artículo 245 de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid, en relación con los convenios urbanísticos de planeamiento.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Declaración de utilidad pública e interés social de la obras hidráulicas de interés general de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Prohibición de los graffitis y pintadas en la vía pública.",
+          "nota": "Se modifica el apartado 4 por el art. 15.1 de la Ley 9/2010, de 23 de diciembre. Ref. BOE-A-2011-8629#a1-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Declaración de utilidad pública e interés social de las obras de soterramiento de las líneas eléctricas.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21-bis",
+          "titulo": "Artículo 21 bis. Comportamientos en la vía pública y en las instalaciones domésticas.",
+          "nota": "Se añade por el art. 15.2 de la Ley 9/2010, de 23 de diciembre. Ref. BOE-A-2011-8629#a1-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Participación de la Comunidad de Madrid en la gestión de las infraestructuras del transporte.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones de MINTRA, Madrid Infraestructuras del Transporte.",
+          "nota": "Ref. BOE-A-2007-17584 (vigencia 2007-07-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2007"
+      ]
+    },
+    "BOE-A-2007-17498": {
+      "idBoe": "BOE-A-2007-17498",
+      "titulo": "Ley 4/2007, 17 de septiembre, de homologación de retribuciones de los miembros del Gobierno y Altos Cargos de la Comunidad Autónoma y del Parlamento de La Rioja con los de la Administración General del Estado.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070917",
+      "fechaPublicacion": "20071006",
+      "fechaActualizacionBoe": "20251219T112055Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070919",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2007/09/17/4",
+      "indiceScript": "leyes/BOE-A-2007-17498/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo Único.",
+          "nota": "Se modifica la letra c) del apartado 1 por el art. 6 de la Ley 6/2024, de 27 de diciembre. Ref. BOE-A-2025-1480",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2007-16611": {
+      "idBoe": "BOE-A-2007-16611",
+      "titulo": "Ley 11/2007, de 27 de julio, gallega para la prevención y el tratamiento integral de la violencia de género.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070727",
+      "fechaPublicacion": "20070920",
+      "fechaActualizacionBoe": "20251219T112051Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070808",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2007/07/27/11",
+      "indiceScript": "leyes/BOE-A-2007-16611/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 4,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se añade un párrafo al apartado 2 por el art. único.1 de la Ley 14/2021, de 20 de julio. Ref. BOE-A-2021-15248",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Formas de violencia de género.",
+          "nota": "Se añade la letra j) y se modifica la i) por el art. 40.1 y 2 de la Ley 7/2022, de 27 de diciembre. Ref. BOE-A-2023-6382",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acreditación de la situación de violencia de género.",
+          "nota": "Se modifica la letra b) por el art. único.4 de la Ley 14/2021, de 20 de julio. Ref. BOE-A-2021-15248",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Diseño, elaboración y difusión de campañas.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 de la Ley 15/2021, de 3 de diciembre de 2021. Ref. BOE-A-2022-3412",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Fomento del movimiento asociativo.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actividades culturales y artísticas.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tratamiento de la información.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Convenios de autorregulación.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contenidos y publicidad en relación con la violencia de género.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Potenciación de la investigación sobre la violencia de género.",
+          "nota": "Se añade el segundo párrafo del apartado 1 por el art. único.4 de la Ley 15/2021, de 3 de diciembre de 2021. Ref. BOE-A-2022-3412",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registros administrativos.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Formación en las universidades.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formación de la totalidad de las y los profesionales.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actitudes.",
+          "nota": "Se modifica por el art. único.5 de la Ley 15/2021, de 3 de diciembre de 2021. Ref. BOE-A-2022-3412",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Escolarización inmediata en caso de violencia de género.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Edición y adaptación de materiales.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Revisión y adaptación del currículo educativo.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Planes de acción tutorial.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Proyectos educativos y curriculares de centro.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Consejos escolares y Consejo Escolar de Galicia.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inspección educativa.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derecho a la atención sanitaria.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Atención psicológica.",
+          "nota": "Ref. BOE-A-2007-16611 (vigencia 2007-08-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2007"
+      ]
+    },
+    "BOE-A-2007-15546": {
+      "idBoe": "BOE-A-2007-15546",
+      "titulo": "Ley 10/2007, de 30 de julio, del Instituto de Seguridad Pública de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070730",
+      "fechaPublicacion": "20070817",
+      "fechaActualizacionBoe": "20251219T112038Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070904",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2007/07/30/10",
+      "indiceScript": "leyes/BOE-A-2007-15546/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 3,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación.",
+          "nota": "Se modifica el apartado 6 por el art. 106 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cooperación con otras instituciones y entidades.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presidencia y vicepresidencia.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo de dirección.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones del Consejo de Dirección.",
+          "nota": "Se deroga el apartado 1.i) por el art. 107 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funcionamiento del Consejo de Dirección.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Director o directora.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones del director o directora.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Naturaleza y composición del Consejo Pedagógico y Científico.",
+          "nota": "Se modifica por el art. 108 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones del Consejo Pedagógico y Científico.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comisión de relaciones con los sindicatos.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comisión de Relaciones con Entidades, Centros y Profesionales de Seguridad Privada.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Recursos económicos del Instituto de Seguridad Pública de Cataluña.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Contabilidad y fiscalización.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Contratación.",
+          "nota": "Se modifica por el art. 109 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Personal.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen de recursos y reclamaciones.",
+          "nota": "Ref. BOE-A-2007-15546 (vigencia 2007-09-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2007"
+      ]
+    },
+    "BOE-A-2007-15211": {
+      "idBoe": "BOE-A-2007-15211",
+      "titulo": "Ley 6/2007, de 17 de julio, del Centro de Estudios de Opinión.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070717",
+      "fechaPublicacion": "20070810",
+      "fechaActualizacionBoe": "20251219T112036Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070724",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2007/07/17/6",
+      "indiceScript": "leyes/BOE-A-2007-15211/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 7,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. El Centro de Estudios de Opinión.",
+          "nota": "Se añade el apartado 4 por el art. 71.1 de la Ley 5/2012, de 20 de marzo. Ref. BOE-A-2012-4730#a71",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Los estudios de opinión.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del Centro de Estudios de Opinión.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico de los actos dictados por los órganos del Centro de Estudios de Opinión.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Consejo Rector.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El director o directora.",
+          "nota": "Se modifica el apartado 1 por el art. 82 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Suscripción de convenios.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formas de colaboración.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Recursos económicos.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Presupuesto.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Patrimonio.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen contable.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de control.",
+          "nota": "Se modifica el apartado 2 por el art. 83 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen de contratación.",
+          "nota": "Se añaden los apartados 3 y 4 por el art. 71.2 de la Ley 5/2012, de 20 de marzo. Ref. BOE-A-2012-4730#a71",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Elaboración de los estudios de opinión electorales, de valoración de líderes y poselectorales.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Plan de trabajo de los estudios de opinión electorales, de valoración de líderes y poselectorales.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comunicaciones al Parlamento.",
+          "nota": "Se modifica el apartado 1 por el art. 84 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Los estudios de opinión de evaluación de políticas y servicios.",
+          "nota": "Se modifica por el art. 85 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Principios de actuación y régimen de obtención de la información.",
+          "nota": "Se modifica el apartado 3 por el art. 86 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Relaciones con el Parlamento.",
+          "nota": "Ref. BOE-A-2007-15211 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. El registro de Estudios de Opinión.",
+          "nota": "Se modifican los apartados 2 y 4 por los arts. 87 y 88 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2007"
+      ]
+    },
+    "BOE-A-2007-14406": {
+      "idBoe": "BOE-A-2007-14406",
+      "titulo": "Ley 6/2007, de 26 de junio, de Promoción y Defensa de la Competencia de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070626",
+      "fechaPublicacion": "20070727",
+      "fechaActualizacionBoe": "20251219T112032Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070705",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/06/26/6",
+      "indiceScript": "leyes/BOE-A-2007-14406/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 2,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Denominación y naturaleza.",
+          "nota": "Se modifica el apartado 1 y la denominación de la \"Agencia de Defensa de la Competencia de Andalucía\" por el art. 10.1 y 2 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines generales.",
+          "nota": "Se modifica por el art. 15.1 de la Ley 3/2014, de 1 de octubre. Ref. BOE-A-2014-10663.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias y funciones.",
+          "nota": "Se modifican los apartados d), i), k) y se añaden los apartados l) a n) por el art. 15.2 y 3 de la Ley 3/2014, de 1 de octubre. Ref. BOE-A-2014-10663.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de personal, económico, financiero y de contratación.",
+          "nota": "Ref. BOE-A-2007-14406 (vigencia 2007-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimientos y recursos.",
+          "nota": "Se modifican las referencias al \"Consejo de Defensa de la Competencia de Andalucía\" y al \"Departamento de Estudios, Análisis de Mercados y Promoción de la Competencia\" por la disposición adicional única.c) y d) del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Publicidad.",
+          "nota": "Ref. BOE-A-2007-14406 (vigencia 2007-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Relaciones con otras Administraciones, colaboración y cooperación.",
+          "nota": "Ref. BOE-A-2007-14406 (vigencia 2007-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deber de secreto.",
+          "nota": "Ref. BOE-A-2007-14406 (vigencia 2007-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Composición.",
+          "nota": "Se modifica por el art. 10.3 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Naturaleza y funciones.",
+          "nota": "Se modifica la letra m) y se añaden las letras n), ñ) y o) al apartado 2 y se modifican las referencias al \"Consejo de Defensa de la Competencia de Andalucía\", al \"Departamento de Estudios, Análisis de Mercados y Promoción de la Competencia\" y a la \"Dirección-Gerencia\" por el art. 10.4 y la disposición adicional única.b), c) y d) del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Nombramiento.",
+          "nota": "Se modifica por el art. 10.5 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Naturaleza y funciones.",
+          "nota": "Se modifica la referencia al \"Consejo de Defensa de la Competencia de Andalucía\" por la disposición adicional única.c) del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funcionamiento.",
+          "nota": "Se modifica por el art. 10.6 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Nombramiento.",
+          "nota": "Se modifica por el art. 10.7 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Causas de cese y suspensión en el ejercicio del cargo.",
+          "nota": "Se modifican las referencias al \"Consejo de Defensa de la Competencia de Andalucía\" por la disposición adicional única.c) del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias.",
+          "nota": "Se modifica el apartado 1 y la referencia al \"Consejo de Defensa de la Competencia de Andalucía\" por el art. 10.8 y la disposición adicional única.c) del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones de la Presidencia.",
+          "nota": "Se modifica la referencia al \"Consejo de Defensa de la Competencia de Andalucía\" por la disposición adicional única.c) del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Naturaleza y funciones.",
+          "nota": "Se modifica por el art. 10.9 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Dirección del Departamento de Investigación de Defensa de la Competencia de Andalucía.",
+          "nota": "Ref. BOE-A-2007-14406 (vigencia 2007-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Naturaleza y funciones.",
+          "nota": "Se modifica por el art. 10.10 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Naturaleza y funciones.",
+          "nota": "Se modifica el apartado 2.c) y las referencias al \"Consejo de Defensa de la Competencia\" y a la \"Dirección-Gerencia\" por el art. 10.11 y la disposición adicional única.b) y c) del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2007"
+      ]
+    },
+    "BOE-A-2007-14405": {
+      "idBoe": "BOE-A-2007-14405",
+      "titulo": "Ley 5/2007, de 26 de junio, por la que se crea como entidad de derecho público el Instituto Andaluz del Patrimonio Histórico.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070626",
+      "fechaPublicacion": "20070727",
+      "fechaActualizacionBoe": "20251219T112031Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070724",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/06/26/5",
+      "indiceScript": "leyes/BOE-A-2007-14405/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, adscripción y naturaleza.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Constitución.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y funciones.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personalidad y régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen económico y presupuestario.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen patrimonial y recursos económicos de la entidad.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen jurídico del personal.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contratos para fines de investigación y convenios para la participación e intercambios de personal en programas científicos o formativos.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Control de eficacia.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos de gobierno y dirección.",
+          "nota": "Ref. BOE-A-2007-14405 (vigencia 2007-07-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2007"
+      ]
+    },
+    "BOE-A-2007-13827": {
+      "idBoe": "BOE-A-2007-13827",
+      "titulo": "Ley 8/2007, de 13 de junio, de Policía de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070613",
+      "fechaPublicacion": "20070718",
+      "fechaActualizacionBoe": "20251219T112028Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2007/06/13/8",
+      "indiceScript": "leyes/BOE-A-2007-13827/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 90,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 90,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Uso de armas y uniforme.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Misión de la Policía de Galicia.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acatamiento a la Constitución y al Estatuto de autonomía de Galicia.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Principios básicos de actuación.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Relaciones con la comunidad.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tratamiento de los detenidos.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Dedicación profesional.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deber de secreto.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Responsabilidad.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Convenios de colaboración con las entidades locales.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Órganos de dirección.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Junta de Seguridad de Galicia.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Centro de Elaboración y Proceso de Datos para el Servicio Policial.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Consejo de la Policía de Galicia.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisión Gallega de Seguridad.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Gabinete de Iniciativas Ciudadanas para la Optimización del Servicio Policial.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Regulación.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Escalas y categorías.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Funciones.",
+          "nota": "Ref. BOE-A-2007-13827 (vigencia 2007-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2007"
+      ]
+    },
+    "BOE-A-2007-13684": {
+      "idBoe": "BOE-A-2007-13684",
+      "titulo": "Ley 1/2007, de 5 de junio, del Consejo de Relaciones Laborales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070605",
+      "fechaPublicacion": "20070716",
+      "fechaActualizacionBoe": "20251219T112026Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070613",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2007/06/05/1",
+      "indiceScript": "leyes/BOE-A-2007-13684/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Consejo de Relaciones Laborales.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza Jurídica.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición del Consejo, y nombramiento y cese de sus miembros.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos y deberes de los miembros del Consejo e incompatibilidades.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El pleno.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Las comisiones y los grupos de trabajo.",
+          "nota": "Se añaden las letras e) y f) del apartado 2 y se modifica el apartado 5 por los arts. 118 y 119 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Presidencia y la Vicepresidencia.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La Secretaría General.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las comisiones territoriales.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Comisión de Convenios Colectivos.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Recursos económicos.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Recursos humanos.",
+          "nota": "Ref. BOE-A-2007-13684 (vigencia 2007-06-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2007"
+      ]
+    },
+    "BOE-A-2007-13686": {
+      "idBoe": "BOE-A-2007-13686",
+      "titulo": "Ley 2/2007, de 23 de marzo, de Coordinación de las Policías Locales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070323",
+      "fechaPublicacion": "20070716",
+      "fechaActualizacionBoe": "20251219T112026Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070430",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2007/03/23/2",
+      "indiceScript": "leyes/BOE-A-2007-13686/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y estructura de los Cuerpos de Policía Local.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Gestión directa.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Creación de Cuerpos.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios básicos de actuación.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Uniformidad e identificación.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Armamento y medios técnicos.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto de coordinación.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de coordinación.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las normas-marco.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Órganos competentes.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Comisión de Coordinación de las Policías Locales.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones de la Comisión de Coordinación de las Policías Locales.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Escalas y categorías.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Grupos de clasificación.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Plantillas.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. La jefatura del Cuerpo de Policía Local.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones de la jefatura del Cuerpo.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Vigilantes municipales.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Auxiliares de policía.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Disposiciones estatutarias comunes.",
+          "nota": "Ref. BOE-A-2007-13686 (vigencia 2007-04-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2007"
+      ]
+    },
+    "BOE-A-2007-13751": {
+      "idBoe": "BOE-A-2007-13751",
+      "titulo": "Ley 3/2007, de 23 de marzo, de Mediación Familiar.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070323",
+      "fechaPublicacion": "20070717",
+      "fechaActualizacionBoe": "20251219T112026Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071009",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2007/03/23/3",
+      "indiceScript": "leyes/BOE-A-2007-13751/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de mediación familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito material de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Voluntariedad.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Neutralidad.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Imparcialidad.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Confidencialidad.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inmediación.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Buena fe.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Formas y condiciones de inicio de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Propuesta y designación del mediador familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reunión inicial informativa.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Duración de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Finalización de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acta final de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Audiencia a terceros.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Acuerdos.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. La condición del mediador familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Entidades de mediación familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Abstención y recusación del mediador familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derechos del mediador familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Deberes del mediador familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Centro de Mediación Familiar del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Funciones del Centro de Mediación Familiar.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Registro de Mediadores Familiares.",
+          "nota": "Ref. BOE-A-2007-13751 (vigencia 2007-10-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2007"
+      ]
+    },
+    "BOE-A-2007-13487": {
+      "idBoe": "BOE-A-2007-13487",
+      "titulo": "Ley 1/2007, de 16 de marzo, de atención y ordenación farmacéutica.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070316",
+      "fechaPublicacion": "20070713",
+      "fechaActualizacionBoe": "20251219T112024Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070427",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2007/03/16/1",
+      "indiceScript": "leyes/BOE-A-2007-13487/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 74,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 74,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Conceptos generales.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos de las personas usuarias.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones de las personas usuarias.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos y obligaciones de los profesionales farmacéuticos.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Dispensación.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Definición.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Planificación.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concejos y otros núcleos de población.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Módulos de población.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cómputo de población.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Distancias mínimas.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos.",
+          "nota": "Se modifica el apartado 5 por el art. único de la Ley 1/2018, de 23 de febrero. Ref. BOE-A-2018-4041",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos y clases de traslados.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Traslados voluntarios.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Traslados forzosos.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Traslados provisionales.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación de local.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Clases de cierre.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cierres temporales.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cierres definitivos.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Titularidad y cotitularidad.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Farmacéutico regente.",
+          "nota": "Ref. BOE-A-2007-13487 (vigencia 2007-04-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2007"
+      ]
+    },
+    "BOE-A-2007-12564": {
+      "idBoe": "BOE-A-2007-12564",
+      "titulo": "Ley 2/2007, de 27 de marzo, por la que se regula la garantía del suministro eléctrico de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070327",
+      "fechaPublicacion": "20070627",
+      "fechaActualizacionBoe": "20251219T112016Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070417",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2007/03/27/2",
+      "indiceScript": "leyes/BOE-A-2007-12564/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 4,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por el art. único.1 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Se modifica por el art. único.2 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de las empresas distribuidoras y transportistas.",
+          "nota": "Se modifica por el art. único.3 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medios materiales y personales.",
+          "nota": "Se modifica por el art. único.3 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Garantía del suministro.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Diseño de subestaciones.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Potencia de transformación.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Protección contra incendios.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Equipos auxiliares de emergencia.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Calidad de suministro.",
+          "nota": "Se modifica por el art. único.3 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Mantenimiento.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inspección.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. único.4 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comunicación de incidencias en el suministro.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Incidencias en el suministro causadas por terceros.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Autorización de instalaciones de interés general.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Autorizaciones provisionales.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas provisionales.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Infracciones.",
+          "nota": "Se añaden las letras i) al apartado 2.1 y j) al apartado 2.2 por el art. único.5 y 6 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sanciones.",
+          "nota": "Se modifica el apartado 1 por el art. único.7 de la Ley 4/2007, de 13 de diciembre. Ref. BOE-A-2008-3873.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencia sancionadora.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Prescripciones.",
+          "nota": "Ref. BOE-A-2007-12564 (vigencia 2007-04-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2007"
+      ]
+    },
+    "BOE-A-2007-12563": {
+      "idBoe": "BOE-A-2007-12563",
+      "titulo": "Ley 1/2007, de 21 de febrero, de Mediación Familiar de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070221",
+      "fechaPublicacion": "20070627",
+      "fechaActualizacionBoe": "20251219T112015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070306",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2007/02/21/1",
+      "indiceScript": "leyes/BOE-A-2007-12563/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencia de la administración autonómica.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro de mediadores familiares.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisión Autonómica de Mediación Familiar.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sujetos de la mediación familiar.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de las partes.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes de las partes.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De los mediadores familiares.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cualificación de los mediadores familiares.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos del mediador.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Deberes del mediador.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Causas de abstención.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Iniciación del procedimiento.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Designación del mediador.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Desarrollo del procedimiento de mediación familiar.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Finalización del procedimiento de mediación familiar.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Responsabilidad de los mediadores familiares.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Tipos de infracciones.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Infracciones leves.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones graves.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reincidencia.",
+          "nota": "Ref. BOE-A-2007-12563 (vigencia 2007-03-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2007"
+      ]
+    },
+    "BOE-A-2007-11675": {
+      "idBoe": "BOE-A-2007-11675",
+      "titulo": "Ley 12/2007, de 24 de abril, de Ordenación del Transporte Marítimo de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070424",
+      "fechaPublicacion": "20070614",
+      "fechaActualizacionBoe": "20251219T112011Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070603",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2007/04/24/12",
+      "indiceScript": "leyes/BOE-A-2007-11675/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 3,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Libertad de prestación.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de servicios.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Buques.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicación previa.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos para ejercer la actividad.",
+          "nota": "Se suprime la letra e) del apartado 1 por el art. único.1 de la Ley 1/2009, de 10 de febrero. Ref. BOE-A-2009-4511",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Incumplimiento de los requisitos.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Registro Canario de Navieros.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de información.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de los servicios prestados.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cese de la actividad.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Consejos de usuarios.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Determinación de necesidades básicas.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 de la Ley 1/2009, de 10 de febrero. Ref. BOE-A-2009-4511",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones de servicio público.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de autorización previa.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Contratos de obligación de servicio público.",
+          "nota": "Se añade el apartado 8 por el art. único de la Ley 8/2009, de 9 de julio. Ref. BOE-A-2009-13487",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Exigencia de comunicación previa.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Alquiler de embarcaciones.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos particulares.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Definición.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derechos.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Deberes.",
+          "nota": "Ref. BOE-A-2007-11675 (vigencia 2007-06-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2007"
+      ]
+    },
+    "BOE-A-2007-11752": {
+      "idBoe": "BOE-A-2007-11752",
+      "titulo": "Ley 13/2007, de 17 de mayo, de Ordenación del Transporte por Carretera de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070517",
+      "fechaPublicacion": "20070615",
+      "fechaActualizacionBoe": "20251219T112011Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070624",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2007/05/17/13",
+      "indiceScript": "leyes/BOE-A-2007-11752/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 124,
+      "totalBloques": 6,
+      "articulosConHistorial": 63,
+      "modificadosUltimaPasada": 124,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de la Ley.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividades sujetas a la Ley.",
+          "nota": "Se modifica el apartado 2 y se añade el apartado 3 por el art. único.1 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación de los transportes.",
+          "nota": "Se modifica la letra b) del apartado 2 por el art. único.2 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios y objetivos generales.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Las Administraciones Públicas competentes en materia de transporte por carretera.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de la Administración Pública de la Comunidad Autónoma de Canarias.",
+          "nota": "Se modifican las letras j) y o) por el art. único.3 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de los Cabildos Insulares.",
+          "nota": "Se modifica la letra e) del apartado 1 por el art. único.4 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de los Ayuntamientos.",
+          "nota": "Se modifica la letra e) del apartado 1 por el art. único.5 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Colaboración y coordinación interadministrativa.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Definición.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos.",
+          "nota": "Se modifica la letra b) por el art. único.6 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deberes.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones previas.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. único.7 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencia profesional.",
+          "nota": "Se modifica por el art. único.8 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos de honorabilidad.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Capacidad financiera.",
+          "nota": "Se modifica por el art. único.9 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Evaluación periódica.",
+          "nota": "Se modifica por el art. único.10 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-17-bis",
+          "titulo": "Artículo 17 bis. Comunicaciones.",
+          "nota": "Se añade por el art. único.11 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-17-ter",
+          "titulo": "Artículo 17 ter. Notificaciones.",
+          "nota": "Se añade por el art. único.12 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Definición.",
+          "nota": "Se modifica por el art. único.2 de la Ley 6/2011, de 21 de marzo. Ref. BOE-A-2011-6243",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos previos.",
+          "nota": "Se modifica por el art. único.13 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Regulación.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Agrupación de operadores.",
+          "nota": "Ref. BOE-A-2007-11752 (vigencia 2007-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cooperación y colaboración entre empresas.",
+          "nota": "Se modifica el apartado 4 por el art. único.14 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Representación de las personas trabajadoras y de las empresas.",
+          "nota": "Se modifica por el art. único.15 de la Ley 4/2025, de 1 de agosto. Ref. BOE-A-2025-20902",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2007"
+      ]
+    },
+    "BOE-A-2007-11593": {
+      "idBoe": "BOE-A-2007-11593",
+      "titulo": "Ley 4/2007, de 22 de marzo, de Prevención y Protección Integral a las Mujeres Víctimas de Violencia en Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070322",
+      "fechaPublicacion": "20070613",
+      "fechaActualizacionBoe": "20251219T112010Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070410",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2007/03/22/4",
+      "indiceScript": "leyes/BOE-A-2007-11593/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Formas de violencia ejercida contra las mujeres.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Situaciones de violencia ejercida contra la mujer.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Investigaciones sobre la violencia ejercida contra las mujeres.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Información y buenas prácticas.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas en el ámbito laboral.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formación de profesionales.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Apoyo al movimiento asociativo.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Apoyo a las manifestaciones culturales y artísticas.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Servicio Social Integral y Especializado en Violencia contra la Mujer.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Centros comarcales de información y servicios a la mujer.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Servicios sociales comunitarios.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Coordinación de estos servicios.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asesoramiento y asistencia jurídica, social y psicológica.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Servicio de guardia.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Centros de emergencia.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Casas de acogida.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Pisos tutelados.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Alojamientos alternativos específicos.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Puntos de encuentro.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Regulación de los centros de protección y apoyo.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Dispositivo de alarma.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Servicio de mediación familiar.",
+          "nota": "Ref. BOE-A-2007-11593 (vigencia 2007-04-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2007-11531": {
+      "idBoe": "BOE-A-2007-11531",
+      "titulo": "Ley 1/2007, de 27 de febrero, de Actividades Feriales Oficiales de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070227",
+      "fechaPublicacion": "20070612",
+      "fechaActualizacionBoe": "20251219T112009Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070322",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2007/02/27/1",
+      "indiceScript": "leyes/BOE-A-2007-11531/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 7,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Clasificación de las Actividades Feriales.",
+          "nota": "Se modifica por el art. 6.1 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autorización de las actividades feriales oficiales.",
+          "nota": "Se deja sin contenido por el art. 6.2 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para autorización de las actividades feriales.",
+          "nota": "Se deja sin contenido por el art. 6.3 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Calificación de las Actividades Feriales Oficiales.",
+          "nota": "Se modifica por el art. 6.4 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reglamento de participación.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Calendario.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Calificación de las Actividades Feriales Oficiales de Interés Preferente.",
+          "nota": "Se modifica por el art. 6.5 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Instituciones feriales.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Capacidad y patrimonio de las instituciones feriales.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos de las instituciones feriales.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Otras entidades organizadoras de ferias y exposiciones oficiales.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de todas las entidades organizadoras de ferias y exposiciones oficiales.",
+          "nota": "Se modifica por el art. 6.6 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Control económico y memoria.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comités organizadores.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Promoción.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Supervisión y control.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Consejo de Actividades Feriales de Aragón.",
+          "nota": "Se modifica por el art. 6.7 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se dejan sin contenido por el art. 6.8 a 6.11 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se dejan sin contenido por el art. 6.8 a 6.11 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se dejan sin contenido por el art. 6.8 a 6.11 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se dejan sin contenido por el art. 6.8 a 6.11 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Carácter, finalidad y estructura:",
+          "nota": "Se modifica por el art. 6.12 del Decreto-ley 1/2010, de 27 de abril. Ref. BOA-d-2010-90041.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Inscripciones y su variación.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Baja en el Registro.",
+          "nota": "Ref. BOE-A-2007-11531 (vigencia 2007-03-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2007"
+      ]
+    },
+    "BOE-A-2007-11532": {
+      "idBoe": "BOE-A-2007-11532",
+      "titulo": "Ley 2/2007, de 27 de febrero, de creación, por segregación, del Colegio Profesional de Biólogos de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070227",
+      "fechaPublicacion": "20070612",
+      "fechaActualizacionBoe": "20251219T112009Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070322",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2007/02/27/2",
+      "indiceScript": "leyes/BOE-A-2007-11532/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2007-11532 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2007-11532 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2007-11532 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2007-11532 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2007-11532 (vigencia 2007-03-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2007-11532 (vigencia 2007-03-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2007"
+      ]
+    },
+    "BOE-A-2007-11324": {
+      "idBoe": "BOE-A-2007-11324",
+      "titulo": "Ley 5/2007, de 7 de mayo, de emergencias de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070507",
+      "fechaPublicacion": "20070608",
+      "fechaActualizacionBoe": "20251219T112007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070605",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2007/05/07/5",
+      "indiceScript": "leyes/BOE-A-2007-11324/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 59,
+      "totalBloques": 8,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 59,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho a la protección e información y obligaciones de las administraciones públicas.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho y deber de colaboración.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho de restablecimiento.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deber de comunicación y cumplimiento de órdenes.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prestaciones personales y reales.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medios de comunicación social.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Distribución de las responsabilidades públicas en materia de protección civil y gestión de emergencias.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Consello de la Xunta.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La persona titular de la presidencia de la Xunta.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La persona titular de la consellería competente en materia de protección civil y gestión de emergencias.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Las personas titulares de las delegaciones provinciales del departamento competente en materia de protección civil y gestión de emergencias.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Las demás consellerías de la Xunta de Galicia.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Naturaleza.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen jurídico y adscripción.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Órganos.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Composición del Consejo Rector.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones del consejo rector.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionamiento del Consejo Rector.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Órganos unipersonales.",
+          "nota": "Se modifica por el art. 34 de la Ley 4/2021, de 28 de enero. Ref. BOE-A-2021-4633",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Estructura orgánica.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Recursos económicos y patrimonio.",
+          "nota": "Ref. BOE-A-2007-11324 (vigencia 2007-06-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2007"
+      ]
+    },
+    "BOE-A-2007-10663": {
+      "idBoe": "BOE-A-2007-10663",
+      "titulo": "Ley 2/2007, de 12 de abril, de Archivos y Patrimonio Documental de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070412",
+      "fechaPublicacion": "20070528",
+      "fechaActualizacionBoe": "20251219T112002Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070516",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2007/04/12/2",
+      "indiceScript": "leyes/BOE-A-2007-10663/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 4,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Patrimonio Documental de Extremadura.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido del Patrimonio Documental de Extremadura.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concepto de archivo.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto de archivo público.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Concepto de archivo privado.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Conceptos de fondo y colección.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se modifica por la disposición final 10.1 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto de documento público.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Concepto de documento privado.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de los titulares.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de las Administraciones Públicas de Extremadura.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Conservación.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Destrucción de documentos.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Salidas de documentos.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reintegración de documentos.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Censo de Archivos.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Inalienabilidad.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derechos de tanteo y retracto.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Declaración de utilidad pública.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Acceso a los documentos públicos.",
+          "nota": "Se modifica el apartado 3 por la disposición final 10.2 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acceso a los archivos de la Junta de Extremadura.",
+          "nota": "Se modifica por la disposición final 10.3 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Acceso a documentos privados.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Difusión del Patrimonio Documental de Extremadura.",
+          "nota": "Ref. BOE-A-2007-10663 (vigencia 2007-05-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2007"
+      ]
+    },
+    "BOE-A-2007-10665": {
+      "idBoe": "BOE-A-2007-10665",
+      "titulo": "Ley 4/2007, de 19 de abril, por la que se crea el Colegio Profesional de Técnicos Superiores en Imagen para el Diagnóstico de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070419",
+      "fechaPublicacion": "20070528",
+      "fechaActualizacionBoe": "20251219T112002Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070429",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2007/04/19/4",
+      "indiceScript": "leyes/BOE-A-2007-10665/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2007-10665 (vigencia 2007-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-10665 (vigencia 2007-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2007-10665 (vigencia 2007-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2007-10665 (vigencia 2007-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2007-10665 (vigencia 2007-04-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2007-10410": {
+      "idBoe": "BOE-A-2007-10410",
+      "titulo": "Ley 8/2007, de 13 de abril, del Estatuto de la Capitalidad compartida de las ciudades de Las Palmas de Gran Canaria y Santa Cruz de Tenerife.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070413",
+      "fechaPublicacion": "20070524",
+      "fechaActualizacionBoe": "20251219T112000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070509",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2007/04/13/8",
+      "indiceScript": "leyes/BOE-A-2007-10410/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Símbolos.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Colaboración y cooperación.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Consejo de la Capitalidad.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Atribución competencial.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación de la capitalidad.",
+          "nota": "Ref. BOE-A-2007-10410 (vigencia 2007-05-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2007"
+      ]
+    },
+    "BOE-A-2007-10029": {
+      "idBoe": "BOE-A-2007-10029",
+      "titulo": "Ley 10/2007, de 29 de marzo, de Medios Audiovisuales de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070329",
+      "fechaPublicacion": "20070518",
+      "fechaActualizacionBoe": "20251219T111959Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070420",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2007/03/29/10",
+      "indiceScript": "leyes/BOE-A-2007-10029/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 4,
+      "articulosConHistorial": 27,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica por la disposición final 2.1 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza de los servicios de radio y televisión.",
+          "nota": "Se modifica por la disposición final 2.2 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales de actuación de los poderes públicos en materia audiovisual.",
+          "nota": "Ref. BOE-A-2007-10029 (vigencia 2007-04-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores de la prestación de los servicios de radio y televisión.",
+          "nota": "Se modifica la letra f) por la disposición final 2.3 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planificación y asignación de frecuencias de dominio público radioeléctrico y determinación de las licencias a licitar.",
+          "nota": "Se modifica el apartado 2 por el art. 14.1 de la Ley 1/2024, de 15 de marzo. Ref. BOE-A-2024-10149",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Título habilitante y forma de otorgamiento.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Convocatoria.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Bases del concurso público.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Criterios de valoración.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Adjudicación.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Licencias.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Negocios jurídicos sobre licencias de comunicación audiovisual.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Extinción de la licencia.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se dejan sin contenido por la disposición final 2.5 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se dejan sin contenido por la disposición final 2.5 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se dejan sin contenido por la disposición final 2.5 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se dejan sin contenido por la disposición final 2.5 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se dejan sin contenido por la disposición final 2.5 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se dejan sin contenido por la disposición final 2.5 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Planificación y reserva de frecuencias.",
+          "nota": "Se modifica el apartado 2 por el art. 3.2 de la Ley 1/2023, de 27 de enero. Ref. BOE-A-2023-5959",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Título habilitante.",
+          "nota": "Se modifica por la disposición final 2.7 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modos de gestión del servicio público de radio y televisión local.",
+          "nota": "Se modifica por la disposición final 2.7 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prestación del servicio público de radio y televisión en demarcaciones plurimunicipales.",
+          "nota": "Se modifica por la disposición final 2.7 de la Ley 4/2021, de 25 de junio. Ref. BOE-A-2021-18038#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Garantía del pluralismo y de la participación social.",
+          "nota": "Ref. BOE-A-2007-10029 (vigencia 2007-04-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Control de la gestión municipal del servicio público de radio y televisión.",
+          "nota": "Ref. BOE-A-2007-10029 (vigencia 2007-04-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2007"
+      ]
+    },
+    "BOE-A-2007-10030": {
+      "idBoe": "BOE-A-2007-10030",
+      "titulo": "Ley 11/2007, de 29 de marzo, de creación del Organismo Autónomo Espacios Naturales de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070329",
+      "fechaPublicacion": "20070518",
+      "fechaActualizacionBoe": "20251219T111959Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070509",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2007/03/29/11",
+      "indiceScript": "leyes/BOE-A-2007-10030/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad y competencias.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificaciones.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Extinción y liquidación.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos rectores y de participación.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personal.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen Jurídico del Personal.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Patrimonio.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de los ingresos.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen presupuestario, de contabilidad y de control.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órgano de Gestión de los Parques Nacionales.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Director-Conservador.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Patronatos.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencia.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Articulo 17. Reservas de la Biosfera.",
+          "nota": "Ref. BOE-A-2007-10030 (vigencia 2007-05-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2007"
+      ]
+    },
+    "BOE-A-2007-10026": {
+      "idBoe": "BOE-A-2007-10026",
+      "titulo": "Ley 7/2007, de 15 de marzo, de Calidad Agroalimentaria de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070315",
+      "fechaPublicacion": "20070518",
+      "fechaActualizacionBoe": "20251219T111958Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070505",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2007/03/15/7",
+      "indiceScript": "leyes/BOE-A-2007-10026/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 71,
+      "totalBloques": 6,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 71,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación material.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Figuras de calidad agroalimentarias.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Marca de Calidad Agroalimentaria de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Protección de la denominación de las figuras de calidad.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Conceptos de denominación de origen y de indicación geográfica protegidas.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento de reconocimiento de las denominaciones de origen protegidas y las indicaciones geográficas protegidas.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pliego de condiciones.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Concepto de especialidad tradicional garantizada.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Protección de especialidad tradicional garantizada.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Concepto de vino de calidad producido en regiones determinadas.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento de reconocimiento de las denominaciones de vinos de calidad producidos en regiones determinadas.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Normas de producción.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Concepto de vino de la tierra.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Procedimiento de reconocimiento de la utilización de la mención vino de la tierra.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Normas de producción.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Concepto de vino espumoso de calidad con indicación geográfica.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento de reconocimiento de la utilización de la indicación geográfica.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Normas de producción.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Concepto de bebidas espirituosas con indicación geográfica.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento de reconocimiento de las bebidas espirituosas con indicación geográfica.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Pliego de condiciones.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Concepto.",
+          "nota": "Ref. BOE-A-2007-10026 (vigencia 2007-05-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2007"
+      ]
+    },
+    "BOE-A-2007-9936": {
+      "idBoe": "BOE-A-2007-9936",
+      "titulo": "Ley 1/2007, de 15 de febrero, de fomento de las Energías Renovables e Incentivación del Ahorro y Eficiencia Energética en Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070215",
+      "fechaPublicacion": "20070517",
+      "fechaActualizacionBoe": "20251219T111957Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2007/02/15/1",
+      "indiceScript": "leyes/BOE-A-2007-9936/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ordenación y prelación de las energías renovables.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planificación de las energías renovables en Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas generales de promoción de las energías renovables.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Creación del Observatorio Regional para las Energías Renovables.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas de promoción de las energías renovables de uso propio.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ampliación de las capacidades.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Etiqueta verde de productor de energía eléctrica.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Planificación energética en Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones para el ahorro de energía y las prácticas más eficientes.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Impulso del ahorro y la eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Programas de ahorro y eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Fomento del ahorro y aumento del rendimiento energético.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ahorro y eficiencia energética en la edificación.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sostenibilidad energética del sector público regional.",
+          "nota": "Se modifica por la disposición final 5 de la Ley 2/2021, de 7 de mayo. Ref. BOE-A-2021-11513#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Certificación Energética.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Premio al ahorro y eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Créditos blandos para proyectos energéticos.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Promoción de cultivos energéticos en el ámbito rural.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reducción del uso de combustibles fósiles.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Becas de investigación.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Formación.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cooperación administrativa y colaboración social.",
+          "nota": "Ref. BOE-A-2007-9936 (vigencia 2007-03-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2007"
+      ]
+    },
+    "BOE-A-2007-9938": {
+      "idBoe": "BOE-A-2007-9938",
+      "titulo": "Ley 3/2007, de 8 de marzo, de Participación Social en la Educación en la Comunidad Autónoma de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070308",
+      "fechaPublicacion": "20070517",
+      "fechaActualizacionBoe": "20251219T111957Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070409",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2007/03/08/3",
+      "indiceScript": "leyes/BOE-A-2007-9938/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. La participación en la programación general de la enseñanza.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos de la programación general de la enseñanza.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenido de la programación general de la enseñanza.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos de gobierno, de participación y de consulta.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Consejo Escolar de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Presidencia.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Vicepresidencia.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Los Consejeros y Consejeras.",
+          "nota": "Se modifican las letras a), b), c) y d) del apartado 2 por el art. 3.1 de la Ley 2/2025, de 11 de abril. Ref. BOE-A-2025-11442",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Duración del mandato.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Secretaría General del Consejo Escolar de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones del Consejo Escolar de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contenidos de consulta.",
+          "nota": "Se modifica el apartado 3 por el art. 3.2 de la Ley 2/2025, de 11 de abril. Ref. BOE-A-2025-11442",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Memorias e Informes.",
+          "nota": "Se modifica el apartado 1 por el art. 3.3 de la Ley 2/2025, de 11 de abril. Ref. BOE-A-2025-11442",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funcionamiento.",
+          "nota": "Se modifica la letra a) del apartado 2 por el art. 3.4 de la Ley 2/2025, de 11 de abril. Ref. BOE-A-2025-11442",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Consejos Escolares de Localidad.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Constitución.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. La Presidencia.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Los Consejeros y Consejeras.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones de los Consejos Escolares de Localidad.",
+          "nota": "Se modifica la letra e) del apartado 1 por el art. 3.5 de la Ley 2/2025, de 11 de abril. Ref. BOE-A-2025-11442",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Memoria e Informe.",
+          "nota": "Se modifica el apartado 1 por el art. 3.6 de la Ley 2/2025, de 11 de abril. Ref. BOE-A-2025-11442",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Consejo Escolar de Centro.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Composición del Consejo Escolar de los centros públicos.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Composición del Consejo Escolar de los centros privados concertados.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Atribuciones.",
+          "nota": "Ref. BOE-A-2007-9938 (vigencia 2007-04-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2007"
+      ]
+    },
+    "BOE-A-2007-9417": {
+      "idBoe": "BOE-A-2007-9417",
+      "titulo": "Ley 8/2006, de 16 de noviembre, de Sociedades Cooperativas, de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061116",
+      "fechaPublicacion": "20070509",
+      "fechaActualizacionBoe": "20251219T111954Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2006/11/16/8",
+      "indiceScript": "leyes/BOE-A-2007-9417/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 146,
+      "totalBloques": 3,
+      "articulosConHistorial": 37,
+      "modificadosUltimaPasada": 146,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto legal de sociedad cooperativa y principios cooperativos.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Domicilio social.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsabilidad.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Denominación social.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Operaciones con terceros.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secciones.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Secciones de crédito.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Personalidad jurídica.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Número mínimo de socios.",
+          "nota": "Se modifica el apartado 1.a) por el art. 24.1 de la Ley 10/2018, de 9 de noviembre. Ref. BOE-A-2019-363#nu",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Constitución de la sociedad cooperativa.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La sociedad cooperativa en constitución.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contenido mínimo de los Estatutos sociales.",
+          "nota": "Se añade el apartado 1.p) por el art. único.1 de la Ley 4/2011, de 21 de octubre. Ref. BOE-A-2012-2267.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Escritura pública de constitución.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comienzo de las operaciones y duración de la sociedad.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Inscripción.",
+          "nota": "Se modifica el primer párrafo del apartado 1 por el art. único.2 de la Ley 4/2011, de 21 de octubre. Ref. BOE-A-2012-2267.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sociedad irregular.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Organización y competencias.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Presupuestos de la inscripción.",
+          "nota": "Se modifica por el art. 24.2 de la Ley 10/2018, de 9 de noviembre. Ref. BOE-A-2019-363#nu",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Eficacia.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inscripciones constitutivas.",
+          "nota": "Se modifica por el art. 24.3 de la Ley 10/2018, de 9 de noviembre. Ref. BOE-A-2019-363#nu",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Personas que pueden ser socios.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Admisión de nuevos socios.",
+          "nota": "Se modifica el apartado 5 y se añade el apartado 6 por el art. único.4 de la Ley 4/2011, de 21 de octubre. Ref. BOE-A-2012-2267.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Socios de trabajo.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Socios cooperadores.",
+          "nota": "Ref. BOE-A-2007-9417 (vigencia 2007-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2006"
+      ]
+    },
+    "BOE-A-2007-9418": {
+      "idBoe": "BOE-A-2007-9418",
+      "titulo": "Ley 9/2006, de 23 de noviembre, del Instituto de Fomento de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061123",
+      "fechaPublicacion": "20070509",
+      "fechaActualizacionBoe": "20251219T111954Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070108",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2006/11/23/9",
+      "indiceScript": "leyes/BOE-A-2007-9418/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fin y funciones.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Consejo de Dirección.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Presidencia.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Dirección.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Consejo Asesor.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuación del Instituto.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de las subvenciones y ayudas.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sociedades mercantiles.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Recursos económicos del Instituto.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Patrimonio.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contratación.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Personal del Instituto.",
+          "nota": "Se deroga el apartado 4 por la disposición derogatoria 1 de la Ley 14/2012, de 27 de diciembre. Ref. BOE-A-2013-1927",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Del control económico y financiero.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Del control de eficacia.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Del control parlamentario.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Otros procedimientos de control.",
+          "nota": "Ref. BOE-A-2007-9418 (vigencia 2007-01-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2006"
+      ]
+    },
+    "BOE-A-2007-9419": {
+      "idBoe": "BOE-A-2007-9419",
+      "titulo": "Ley 10/2006, de 21 de diciembre, de Energías Renovables y Ahorro y Eficiencia Energética de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061221",
+      "fechaPublicacion": "20070509",
+      "fechaActualizacionBoe": "20251219T111954Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2006/12/21/10",
+      "indiceScript": "leyes/BOE-A-2007-9419/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 7,
+      "articulosConHistorial": 17,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. único.1 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por el art. único.2 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Se añade la letra h) por el art. único.3 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Directrices y planes sectoriales de impulso de las energías renovables.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Programas de aprovechamiento de energías renovables.",
+          "nota": "Se añade la letra h) por el art. único.4 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Interés Regional y Declaración de Interés Público o Interés Social de instalaciones de recursos energéticos renovables.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información parlamentaria.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cesión de uso para implantación de energías renovables por las administraciones públicas.",
+          "nota": "Se modifica por el art. único.5 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Preferencia en el acceso a redes de transporte y distribución de la energía.",
+          "nota": "Se modifica el apartado 1 por el art. único.6 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conflicto en el acceso a redes.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Concepto y competencias.",
+          "nota": "Se modifica por el art. único.7 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Declaración de impacto ambiental de instalaciones energéticas renovables.",
+          "nota": "Se modifica el apartado 1 por el art. 4 del la Ley 13/2007, de 27 de diciembre. Ref. BOE-A-2008-12589",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligatoriedad de la planificación energética regional.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objeto de la planificación energética regional.",
+          "nota": "Se añade el apartado 4 por el art. único.8 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planificación eléctrica y gasística.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Programas y estrategia de ahorro y eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Políticas públicas de ahorro y eficiencia energética.",
+          "nota": "Se modifica el apartado 1 por el art. único. 9 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Auditorías energéticas para grandes consumidores de energía convencional.",
+          "nota": "Se modifica por el art. único. 10 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Calidad y garantía de equipos e instalaciones.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Certificación de equipos y productos.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20-bis",
+          "titulo": "Artículo 20 bis. Instalaciones para aprovechamiento y consumo directo de fuentes de energía renovables. Instalaciones de intercambio de energía.",
+          "nota": "Se declara su inconstitucionalidad y nulidad, en la redacción dada por el art. único.12 de la Ley 11/2015, de 30 de marzo, por Sentencia del TC 205/2016, de 1 de diciembre. Ref. BOE-A-2017-264",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Empresas instaladoras y mantenedoras.",
+          "nota": "Se modifica por el art. único. 14 de la Ley 11/2015, de 30 de marzo. Ref. BOE-A-2015-4788",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Auditores energéticos y empresas de servicios energéticos.",
+          "nota": "Se modifica por el art. 7.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Fomento de las acciones de I+D+i en el ámbito de las energías renovables.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Fomento de las acciones de I+D+i en el ámbito del ahorro y la eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9419 (vigencia 2007-02-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2006"
+      ]
+    },
+    "BOE-A-2007-9420": {
+      "idBoe": "BOE-A-2007-9420",
+      "titulo": "Ley 11/2006, de 22 de diciembre, sobre Régimen del Comercio Minorista y Plan de Equipamientos Comerciales de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061222",
+      "fechaPublicacion": "20070509",
+      "fechaActualizacionBoe": "20251219T111954Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070303",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2006/12/22/11",
+      "indiceScript": "leyes/BOE-A-2007-9420/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 59,
+      "totalBloques": 8,
+      "articulosConHistorial": 17,
+      "modificadosUltimaPasada": 59,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 1 por el art. 5.3 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Precisiones sobre el ámbito de aplicación.",
+          "nota": "Se modifican los apartados 2 y 3 por la disposición final 1 de la Ley 4/2019, de 3 de abril. Ref. BOE-A-2019-7281#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ejercicio simultáneo de actividad comercial minorista y de producción o distribución mayorista.",
+          "nota": "Ref. BOE-A-2007-9420 (vigencia 2007-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De las cooperativas de consumidores y usuarios.",
+          "nota": "Ref. BOE-A-2007-9420 (vigencia 2007-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico administrativo de la actividad comercial minorista.",
+          "nota": "Se modifica el apartado 4 por la disposición final 2.1 del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inspección y sanción.",
+          "nota": "Ref. BOE-A-2007-9420 (vigencia 2007-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Definiciones y modalidades.",
+          "nota": "Se modifica por el art. 5.6 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Establecimientos comerciales con impacto supramunicipal.",
+          "nota": "Se suprime por el art. 1.1. de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Establecimientos comerciales de descuento.",
+          "nota": "Se suprime por el art. 5.8 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Superficie de exposición y venta al público.",
+          "nota": "Ref. BOE-A-2007-9420 (vigencia 2007-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se suprimen por el art. 1.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se suprimen por el art. 1.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se suprimen por el art. 1.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se suprimen por el art. 1.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se suprimen por el art. 1.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se suprimen por el art. 1.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se suprimen por el art. 1.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#ap.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por el art. 5.16 de la Ley 12/2009, de 11 de diciembre. Ref. BOE-A-2011-3015.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2006"
+      ]
+    },
+    "BOE-A-2007-9264": {
+      "idBoe": "BOE-A-2007-9264",
+      "titulo": "Ley 2/2007, de 27 de marzo, de fomento de las energías renovables y del ahorro y eficiencia energética de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070327",
+      "fechaPublicacion": "20070507",
+      "fechaActualizacionBoe": "20251219T111952Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070710",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/03/27/2",
+      "indiceScript": "leyes/BOE-A-2007-9264/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 5,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto, finalidad y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Primacía de las energías renovables.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones para el ahorro y eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solidaridad colectiva.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Efectos de los planes y programas.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas de incentivación.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fomento de la investigación, desarrollo e innovación y de la formación.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prelación y primacía de las energías renovables.",
+          "nota": "Se deroga por la disposición derogatoria única.k) del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las fuentes de energía renovables y la planificación territorial.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La implantación de las actuaciones de generación de energía mediante fuentes energéticas renovables y el procedimiento urbanístico.",
+          "nota": "Se modifica el apartado 3 por el art. 261 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Equipos e instalaciones para la obtención de energía útil a partir de energías renovables.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Energías renovables en edificios e instalaciones de uso y servicio público.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Deber de promoción de las energías renovables.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas de promoción de la energía solar.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medidas de promoción y aprovechamiento de la biomasa.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Medidas de promoción y uso de los biocarburantes.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones en emplazamientos aislados.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Fomento del ahorro y la eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Programas de ahorro y eficiencia energética.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Racionalización del consumo de energía.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Aumento del rendimiento energético.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Fomento del ahorro y la eficiencia energética en las Administraciones Públicas de Andalucía.",
+          "nota": "Ref. BOE-A-2007-9264 (vigencia 2007-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. La eficiencia energética en la edificación y en el ámbito empresarial.",
+          "nota": "Se modifica por el art. 2 del Decreto-ley 2/2018, de 26 de junio. Ref. BOJA-b-2018-90370",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2007"
+      ]
+    },
+    "BOE-A-2007-9330": {
+      "idBoe": "BOE-A-2007-9330",
+      "titulo": "Ley 3/2007, de 4 de abril, de Pesca en Aguas Continentales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070404",
+      "fechaPublicacion": "20070508",
+      "fechaActualizacionBoe": "20251219T111952Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070418",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2007/04/04/3",
+      "indiceScript": "leyes/BOE-A-2007-9330/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 63,
+      "totalBloques": 8,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 63,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acción de pescar.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aptitud para pescar.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Consejería Competente.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo Regional de Pesca Continental.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Especies objeto de pesca.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Artes y medios de pesca permitidos.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cebos.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Captura y suelta.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competiciones deportivas.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Del pescador.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Condiciones para el ejercicio de la pesca.",
+          "nota": "Se añade el apartado 3 por el art. 33.1 de la Ley 10/2013, de 27 de diciembre. Ref. BOE-A-2014-510.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Licencia de pesca.",
+          "nota": "Se modifica el apartado 1 por el art. 33.2 de la Ley 10/2013, de 27 de diciembre. Ref. BOE-A-2014-510.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Permiso de pesca.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Accesibilidad.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clasificación.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Aguas vedadas.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aguas acotadas.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Aguas libres.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Delimitación y señalización.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Plan Regional de Ordenación Piscícola.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Planes Técnicos de Pesca.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Orden Anual de Pesca.",
+          "nota": "Ref. BOE-A-2007-9330 (vigencia 2007-04-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2007"
+      ]
+    },
+    "BOE-A-2007-9331": {
+      "idBoe": "BOE-A-2007-9331",
+      "titulo": "Ley 4/2007, de 4 de abril, de Cooperación Internacional al Desarrollo de la Comunidad Autónoma de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070404",
+      "fechaPublicacion": "20070508",
+      "fechaActualizacionBoe": "20251219T111952Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070418",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2007/04/04/4",
+      "indiceScript": "leyes/BOE-A-2007-9331/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 6,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prioridades.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prioridades geográficas.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prioridades sectoriales.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prioridades transversales.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Planificación de la cooperación internacional al desarrollo.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Plan Director.",
+          "nota": "Se modifican los apartados 4 y 5 por el art. 22.1 de la Ley 10/2012, de 26 de diciembre. Ref. BOE-A-2013-627",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Los planes anuales o bianuales.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actuaciones de cooperación internacional al desarrollo de la Administración de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Instrumentos de la cooperación internacional al desarrollo.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medios para hacer efectivos los instrumentos de cooperación internacional al desarrollo.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Evaluación de las acciones, de los proyectos y de los programas de cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Seguimiento.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Coordinación.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Atribuciones del Parlamento.",
+          "nota": "Se modifica el apartado 1 por el art. 22.2 de la Ley 10/2012, de 26 de diciembre. Ref. BOE-A-2013-627",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Atribuciones del Gobierno de Cantabria.",
+          "nota": "Se modifica el apartado b) por el art. 22.3 de la Ley 10/2012, de 26 de diciembre. Ref. BOE-A-2013-627",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Atribuciones de la Consejería competente.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Atribuciones del órgano directivo competente en materia de cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Consejo Cántabro de Cooperación Internacional al Desarrollo.",
+          "nota": "Se modifica el apartado 2 por el art. 22.4 de la Ley 10/2012, de 26 de diciembre. Ref. BOE-A-2013-627",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Fondo Cantabria Coopera.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Comisión de Coordinación de la política de cooperación internacional al desarrollo.",
+          "nota": "Ref. BOE-A-2007-9331 (vigencia 2007-04-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2007-9097": {
+      "idBoe": "BOE-A-2007-9097",
+      "titulo": "Ley 4/2007, de 28 de marzo, de Protección Ciudadana de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070328",
+      "fechaPublicacion": "20070504",
+      "fechaActualizacionBoe": "20251219T111951Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070501",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2007/03/28/4",
+      "indiceScript": "leyes/BOE-A-2007-9097/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 84,
+      "totalBloques": 4,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 84,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad de la Ley.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funcionamiento del sistema de protección ciudadana.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organización territorial del sistema de protección ciudadana.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actuaciones de las Administraciones Públicas en relación con el sistema de protección ciudadana.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normas generales.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones individuales.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actividades susceptibles de causar riesgos y obligaciones que generan.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autoprotección.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Control administrativo.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Ordenación del territorio y el urbanismo como prevención de los riesgos.",
+          "nota": "Se modifica el apartado 1 por la disposición final 9 de la Ley 19/2010, de 22 de diciembre. Ref. BOE-A-2011-556",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Dispositivos de prevención.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejercicios y simulacros.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Campañas de sensibilización.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asesoramiento.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inspección.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Los planes de autoprotección.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La planificación.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sujetos responsables.",
+          "nota": "Se modifica el apartado 1 por el art. 10.1 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Clasificación.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Infracciones muy graves.",
+          "nota": "Se deroga la letra f) por la disposición derogatoria de la Ley 4/2024, de 9 de mayo. Ref. BOE-A-2024-14546",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones graves.",
+          "nota": "Se modifica la letra h) por el art. 20.1 de la Ley 4/2024, de 9 de mayo. Ref. BOE-A-2024-14546",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones leves.",
+          "nota": "Se modifica la letra c) por el art. 20.2 de la Ley 4/2024, de 9 de mayo. Ref. BOE-A-2024-14546",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Clasificación.",
+          "nota": "Ref. BOE-A-2007-9097 (vigencia 2007-05-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2007-8525": {
+      "idBoe": "BOE-A-2007-8525",
+      "titulo": "Ley Foral 4/2007, de 23 de marzo, de Sanidad Vegetal.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070323",
+      "fechaPublicacion": "20070424",
+      "fechaActualizacionBoe": "20251219T111949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070405",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2007/03/23/4",
+      "indiceScript": "leyes/BOE-A-2007-8525/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Distribución de competencias.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Experimentación en materia de sanidad vegetal.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asesoramiento y divulgación en materia de sanidad vegetal.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de los particulares.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro de productores y comerciantes de vegetales.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Limitaciones a la circulación de vegetales.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Zonas libres de plagas.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estación de avisos.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Detección de plagas.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración oficial de la existencia de una plaga.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Calificación de utilidad pública de la lucha contra una plaga.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas fitosanitarias.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ejecución de las medidas fitosanitarias.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Restricciones en la lucha obligatoria contra una plaga.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ayudas en la lucha contra plagas.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Indemnizaciones en la lucha obligatoria.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Principios a considerar en la defensa fitosanitaria.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condiciones generales de comercialización y utilización.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Producción y comercialización de productos fitosanitarios.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Utilización de productos fitosanitarios.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Registro Oficial de Establecimientos y Servicios Fitosanitarios.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Libro Oficial de Movimientos.",
+          "nota": "Ref. BOE-A-2007-8525 (vigencia 2007-04-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2007-8714": {
+      "idBoe": "BOE-A-2007-8714",
+      "titulo": "Ley 4/2007, de 28 de marzo, de creación del Colegio Oficial de Dietistas-Nutricionistas de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070328",
+      "fechaPublicacion": "20070427",
+      "fechaActualizacionBoe": "20251219T111948Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070411",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2007/03/28/4",
+      "indiceScript": "leyes/BOE-A-2007-8714/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-8714 (vigencia 2007-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Profesionales colegiados.",
+          "nota": "Ref. BOE-A-2007-8714 (vigencia 2007-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación del Colegio Oficial.",
+          "nota": "Ref. BOE-A-2007-8714 (vigencia 2007-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para el ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2007-8714 (vigencia 2007-04-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2007-8447": {
+      "idBoe": "BOE-A-2007-8447",
+      "titulo": "Ley 1/2007, de 16 de marzo, contra la contaminación acústica de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070316",
+      "fechaPublicacion": "20070423",
+      "fechaActualizacionBoe": "20251219T111947Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070325",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2007/03/16/1",
+      "indiceScript": "leyes/BOE-A-2007-8447/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 62,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 62,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y exclusiones.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligatoriedad.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios de la actuación pública y de información.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medición y evaluación de ruidos y vibraciones.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Aparatos de medición.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Niveles de perturbación. Normas generales.",
+          "nota": "Se modifica por el art. 26 de la Ley 6/2009, de 17 de noviembre. Ref. BOE-A-2009-20658.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Interpretación de los valores límite en las ordenanzas municipales.",
+          "nota": "Se modifica por la disposición final 3.1 de la Ley 13/2012, de 20 de noviembre. Ref. BOE-A-2013-355.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Niveles sonoros en el ambiente exterior y en el interior.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Niveles de vibraciones.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fijación de objetivos de calidad acústica.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Suspensión temporal de los objetivos de calidad acústica.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planificación acústica. Objeto. Obligatoriedad.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Instrumentos de planificación y gestión acústicas.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Tipos.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Revisión de la delimitación de las áreas acústicas.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Áreas de reserva de sonidos de origen natural.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Zonas de servidumbre acústica.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Mapas de ruido. Objeto y contenido.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Calendario de aplicación y revisión de los mapas de ruido.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Planes acústicos de acción municipal. Objeto.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Contenido de los planes acústicos de acción municipal.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Supuestos de elaboración.",
+          "nota": "Ref. BOE-A-2007-8447 (vigencia 2007-03-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2007"
+      ]
+    },
+    "BOE-A-2007-8279": {
+      "idBoe": "BOE-A-2007-8279",
+      "titulo": "Ley 10/2007, de 20 de marzo, de Régimen Económico Matrimonial Valenciano.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070320",
+      "fechaPublicacion": "20070420",
+      "fechaActualizacionBoe": "20251219T111946Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080425",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2007/03/20/10",
+      "indiceScript": "leyes/BOE-A-2007-8279/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 48,
+      "totalBloques": 3,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 48,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. El principio de igualdad como fundamento del régimen económico matrimonial valenciano.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Génesis del régimen económico matrimonial valenciano.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del régimen económico matrimonial valenciano. Sus efectos frente a terceros.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen legal supletorio valenciano.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Libertad de contratación y representación.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Afección especial de los bienes de los cónyuges al levantamiento de las cargas del matrimonio.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Las cargas del matrimonio. Concepto.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deber de información económica entre los cónyuges.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gastos de un cónyuge para satisfacer las necesidades ordinarias de la familia.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. El trabajo para la casa y conceptos asimi­lados.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Criterios de valoración del trabajo para la casa.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Excepciones a la compensación del trabajo para la casa.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reglas para la compensación del trabajo doméstico y asimilados.",
+          "nota": "Se modifica el apartado 2 por el art.2 y el anexo.2 de la Ley autonómica 8/2009, de 4 de noviembre. Ref. BOE-A-2009-20071.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actos dispositivos sobre la vivienda habitual de la familia. Requisitos.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Anulabilidad del acto dispositivo sobre la vivienda habitual de la familia.",
+          "nota": "Se modifica el apartado 2 por el art.2 y el anexo.3 de la Ley autonómica 8/2009, de 4 de noviembre. Ref. BOE-A-2009-20071.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Los terceros adquirentes de la vivienda habitual de la familia y efectos de la inoponibilidad a ellos de la anulabilidad del acto dispositivo.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Predetracción del ajuar doméstico al falle­cimiento de uno de los cónyuges.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Predetracción del ajuar doméstico en los casos de separación, nulidad o divorcio.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derecho de preferente adjudicación del uso de la vivienda habitual de la familia.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Capacidad para otorgar carta de nupcias o capitulaciones matrimoniales.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Capacidad para otorgar carta de nupcias o capitulaciones matrimoniales onerosas.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La carta de nupcias del incapacitado.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. El contenido de la carta de nupcias o capitulaciones matrimoniales.",
+          "nota": "Ref. BOE-A-2007-8279 (vigencia 2008-04-25)",
           "derogado": false
         }
       ],

@@ -2645,6 +2645,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-22",
+      "Artículo 22. Modos de gestión del servicio público de r"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-114",
+      "Artículo 114. Auditoría de cuentas en las sociedades co"
     ]
   ],
   "bloqueada": [
@@ -3845,6 +3857,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención sanitaria de menores trans."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "bloque": [
@@ -5083,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-20",
+      "Artículo 20. Créditos blandos para proyectos energético"
     ]
   ],
   "blancas": [

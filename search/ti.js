@@ -17103,6 +17103,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-44",
       "Artículo 44. Especialidades."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-86",
+      "Artículo 86. Procedimiento sancionador."
     ]
   ],
   "tipificar": [
@@ -17489,6 +17495,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-34",
       "Artículo 34. Graduación."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title4",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "tir": [
@@ -18887,6 +18905,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-40",
       "Artículo 40. Definición."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "tiendan": [
@@ -19693,6 +19717,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-24",
       "Artículo 24. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title3",
+      "art-23",
+      "Artículo 23. Aplicación a las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title2",
+      "art-6",
+      "Artículo 6. Asesoramiento y divulgación en materia de s"
     ]
   ],
   "ticu": [
@@ -22739,6 +22775,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-24",
       "Artículo 24. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "tipifique": [
@@ -27563,6 +27605,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title12",
       "art-12-5",
       "Artículo 12.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-45",
+      "Artículo 45. Requisitos específicos."
     ]
   ],
   "titulado": [
@@ -29083,6 +29131,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-52",
       "Artículo 52. Concepto, modalidades y régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de la Comisión de Coordinación d"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "tipologicas": [
@@ -29975,6 +30035,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-8",
       "Artículo 8. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title4",
+      "art-33",
+      "Artículo 33. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-80",
+      "Artículo 80. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title4",
+      "art-21",
+      "Artículo 21. Infracciones."
     ]
   ],
   "titularidades": [
@@ -31793,6 +31871,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "tipicamente": [
@@ -32607,6 +32691,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "tipografica": [
@@ -33015,6 +33105,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-28",
       "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas de producción."
     ]
   ],
   "tienta": [
@@ -33211,6 +33307,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "tiflotecnico": [
@@ -34605,6 +34707,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-50",
       "Artículo 50. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-21-bis",
+      "Artículo 21 bis. Comportamientos en la vía pública y en"
     ]
   ],
   "tire": [
@@ -35129,6 +35237,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-32",
       "Artículo 32. Mandatos de enajenación y desinversión."
+    ]
+  ],
+  "tiroestatico": [
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
+    ]
+  ],
+  "ticularmente": [
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
+    ]
+  ],
+  "timiento": [
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-16",
+      "Artículo 16. Actos dispositivos sobre la vivienda habit"
     ]
   ]
 };

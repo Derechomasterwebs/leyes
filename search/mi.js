@@ -26497,6 +26497,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-87",
       "Artículo 87. Fomento de la iniciativa social sin ánimo "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-59",
+      "Artículo 59. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "mineros": [
@@ -35201,6 +35207,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-46",
+      "Artículo 46. Inclusión social."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la prestación de los"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
     ]
   ],
   "microfilmes": [
@@ -40095,6 +40125,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-tercero-determinacion-de-la-base-imponible-y-del-im",
       "Artículo tercero. Determinación de la base imponible y "
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "migracion": [
@@ -40787,6 +40823,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-28",
       "Artículo 28. Vallados y cercados de terrenos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-31",
+      "Artículo 31. Régimen de caudales ecológicos."
     ]
   ],
   "minoria": [
@@ -41683,6 +41725,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-40",
       "Artículo 40. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-83",
+      "Artículo 83. Contabilidad y cuentas anuales."
     ]
   ],
   "miras": [
@@ -53053,6 +53101,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-21",
       "Artículo 21. El informe de sostenibilidad ambiental de "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37",
+      "Artículo 37. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-37",
+      "Artículo 37. Protección de frezaderos y zonas de alevin"
     ]
   ],
   "minimizados": [
@@ -53403,6 +53463,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-7",
+      "Artículo 7. Medición y evaluación de ruidos y vibracion"
     ]
   ],
   "microfragmentos": [
@@ -55051,6 +55117,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición del Consejo y designación de lo"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-11",
+      "Artículo 11. El Consejo Asesor Internacional."
     ]
   ],
   "milimetro": [
@@ -55697,6 +55769,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-55",
       "Artículo 55. Mujeres e interculturalidad."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-23",
+      "Artículo 23. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-49",
+      "Artículo 49. Mujeres migrantes."
     ]
   ],
   "mitos": [
@@ -57409,6 +57493,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "microeconomicos": [
@@ -59133,6 +59223,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-37",
       "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-43",
+      "Artículo 43. Igualdad en las políticas sociales."
     ]
   ],
   "minos": [
@@ -59295,6 +59391,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-35",
+      "Artículo 35. Finalidades y ámbito de aplicación."
     ]
   ],
   "microorganismos": [
@@ -59657,6 +59759,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "migas": [
@@ -61095,6 +61215,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
     ]
   ],
   "minimizara": [
@@ -61829,6 +61955,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-32",
       "Artículo 32. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-10",
+      "Artículo 10. Pliego de condiciones."
     ]
   ],
   "miera": [
@@ -64811,6 +64943,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-17",
+      "Artículo 17. Reintegración de documentos."
     ]
   ],
   "milloraments": [
@@ -65245,6 +65383,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-76-ter",
       "Artículo 76 ter. Responsabilidad de las administracione"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenidos y publicidad en relación con la"
     ]
   ],
   "microscopica": [
@@ -66635,6 +66779,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción de las energías renova"
     ]
   ],
   "minorizada": [
@@ -67345,6 +67495,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "mintra": [
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones de MINTRA, Madrid Infraestructur"
+    ]
+  ],
+  "micoplasmas": [
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

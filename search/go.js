@@ -3115,6 +3115,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-93",
       "Artículo 93. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-21",
+      "Artículo 21. Promoción de cultivos energéticos en el ám"
     ]
   ],
   "gozar": [
@@ -14161,6 +14167,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-16",
       "Artículo 16. Tipología de equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Superficie de exposición y venta al públic"
     ]
   ],
   "goverment": [

@@ -3021,6 +3021,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación de los servicios."
     ]
   ],
   "zonificacion": [
@@ -5385,6 +5391,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-57",
       "Artículo 57. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
     ]
   ],
   "zootecnicos": [
@@ -6461,6 +6473,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-15",
+      "Artículo 15. Farmacéutico responsable de establecimient"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zoosanitario": [
@@ -6655,6 +6691,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-23",
       "Artículo 23. Requisitos para la autorización de instala"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidades o agrupaciones ganaderas."
     ]
   ],
   "zoologico": [
@@ -7861,6 +7903,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title11",
       "art-77",
       "Artículo 77. Riesgos de inundación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "zoosafaris": [

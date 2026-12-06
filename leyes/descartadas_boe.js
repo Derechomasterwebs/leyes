@@ -3847,5 +3847,29 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2008-4061": {
     "fechaAct": "20251219T114509Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-15212": {
+    "fechaAct": "20251219T112036Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-11325": {
+    "fechaAct": "20251219T112007Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-10409": {
+    "fechaAct": "20251219T112000Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-9939": {
+    "fechaAct": "20251219T111957Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-8664": {
+    "fechaAct": "20251219T111950Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-8185": {
+    "fechaAct": "20251219T111946Z",
+    "motivo": "sin fecha informada"
   }
 };

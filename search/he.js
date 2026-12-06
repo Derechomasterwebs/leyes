@@ -7959,6 +7959,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-37",
       "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestación del servicio público de radio y"
     ]
   ],
   "hechas": [
@@ -11263,6 +11269,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
     ]
   ],
   "hermanos": [
@@ -15439,6 +15451,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen administrativo de la sucesión inte"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-19",
+      "Artículo 19. Predetracción del ajuar doméstico al falle"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-21",
+      "Artículo 21. Derecho de preferente adjudicación del uso"
     ]
   ],
   "heredera": [
@@ -16623,6 +16647,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-37",
       "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones de violencia ejercida contra la"
     ]
   ],
   "heterogenea": [
@@ -18051,6 +18081,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-10",
       "Artículo 10. Autorización y excepciones."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "hemoterapia": [
@@ -19501,6 +19537,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de cobertura."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de los servicios de radio y tele"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación y asignación de frecuencias d"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-7",
+      "Artículo 7. Convocatoria."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-8",
+      "Artículo 8. Bases del concurso público."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-20",
+      "Artículo 20. Planificación y reserva de frecuencias."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-21",
+      "Artículo 21. Título habilitante."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-22",
+      "Artículo 22. Modos de gestión del servicio público de r"
     ]
   ],
   "hermeticos": [
@@ -24809,6 +24893,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "hegemonica": [
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
     ]
   ]
 };

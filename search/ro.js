@@ -589,6 +589,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-9",
       "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho y deber de colaboración."
     ]
   ],
   "rol": [
@@ -3141,6 +3147,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-31",
       "Artículo 31. Dimensión educativa."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Capacitación del personal al servicio d"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "rodeado": [
@@ -5945,6 +5981,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-41",
+      "Artículo 41. Identificación de los productos."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "roca": [
@@ -7855,6 +7909,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-89",
+      "Artículo 89. Documentos de control."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-44",
+      "Artículo 44. Prohibición de productos no conformes."
     ]
   ],
   "rodadura": [
@@ -9217,6 +9289,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-24",
+      "Artículo 24. Contenido de los planes acústicos de acció"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-28",
+      "Artículo 28. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-47",
+      "Artículo 47. Control de ruidos."
     ]
   ],
   "rotulo": [
@@ -9639,6 +9735,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-38",
       "Artículo 38. Información."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos del local."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "rotaciones": [
@@ -10009,6 +10117,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-47",
       "Artículo 47. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación periódica para mujeres que sufr"
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito material de la mediación familiar."
     ]
   ],
   "rodea": [
@@ -10125,6 +10245,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-49",
       "Artículo 49. Áreas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la Ley."
     ]
   ],
   "romanos": [
@@ -12249,6 +12375,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
     ]
   ],
   "rodenticida": [
@@ -13337,6 +13469,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-234",
       "Artículo 234. Descripción y ejercicio de funciones públ"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo Asesor."
     ]
   ],
   "romanas": [

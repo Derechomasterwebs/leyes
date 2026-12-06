@@ -38951,6 +38951,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-116",
       "Artículo 116. Principios básicos del modelo de formació"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-50",
+      "Artículo 50. Servicios complementarios de la enseñanza."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-53",
+      "Artículo 53. Las lenguas extranjeras."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-124",
+      "Artículo 124. Reducción del precio público de determina"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
     ]
   ],
   "automaticas": [
@@ -39517,6 +39553,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-42",
       "Artículo 42. Modalidades."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico administrativo de la activ"
     ]
   ],
   "auxiliar": [
@@ -41063,6 +41105,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-132",
+      "Artículo 132. El director o directora de los centros pú"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "ausentarse": [
@@ -42279,6 +42333,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Aportaciones documentales."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-10",
+      "Artículo 10. Receta electrónica."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-19",
+      "Artículo 19. Centro de Elaboración y Proceso de Datos p"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "automaticamente": [
@@ -49559,6 +49631,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "autenticara": [
@@ -52715,6 +52793,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-63",
       "Artículo 63. Obligación de declarar y autoliquidar."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-38",
+      "Artículo 38. Estaciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
     ]
   ],
   "auditados": [
@@ -55525,6 +55615,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-96",
       "Artículo 96. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-8",
+      "Artículo 8. Secciones de crédito."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-84",
+      "Artículo 84. Auditoría de cuentas."
     ]
   ],
   "automoviles": [
@@ -57137,6 +57239,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias del Consejo de Gobierno."
     ]
   ],
   "auditores": [
@@ -58527,6 +58635,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-56",
+      "Artículo 56. Sanciones."
     ]
   ],
   "autores": [
@@ -64221,6 +64335,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-124",
       "Artículo 124. Obligación de restauración del monte daña"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-16",
+      "Artículo 16. Salidas de documentos."
     ]
   ],
   "autoabastecimiento": [
@@ -69167,6 +69287,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja voluntaria."
     ]
   ],
   "autorizare": [
@@ -71335,6 +71461,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas provisionales."
     ]
   ],
   "auditada": [
@@ -72329,6 +72461,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-45",
       "Artículo 45. Objetivo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la Ley."
     ]
   ],
   "autoliquidaran": [
@@ -73001,6 +73139,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Fines."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-130",
+      "Artículo 130. Autoevaluación de los centros sostenidos "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-162",
+      "Artículo 162. Fines y objetivos de la Agencia."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la programación general de la "
     ]
   ],
   "autosuficiencia": [
@@ -73803,6 +73965,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-38",
       "Artículo 38. Proceso de racionalización administrativa."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-25",
+      "Artículo 25. Difusión del Patrimonio Documental de Extr"
     ]
   ],
   "autofinanciacion": [
@@ -74065,6 +74233,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para el establecimiento de las co"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-79",
+      "Artículo 79. Principios generales de las enseñanzas ele"
     ]
   ],
   "auditora": [
@@ -75915,6 +76089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del Observatorio."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-96",
+      "Artículo 96. Causas de disolución."
     ]
   ],
   "auna": [
@@ -76051,6 +76231,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-55",
       "Artículo 55. Expedición de las órdenes de pago."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-27",
+      "Artículo 27. Cesión e intercambio de muestras biológica"
     ]
   ],
   "autonomamente": [
@@ -77517,6 +77703,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-66",
       "Artículo 66. Otras modalidades de acampada."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-9",
+      "Artículo 9. La Presidencia y la Vicepresidencia."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-48",
+      "Artículo 48. Trabajos en la vía pública, obras públicas"
     ]
   ],
   "auditado": [
@@ -78071,6 +78269,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-82",
       "Artículo 82. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-87",
+      "Artículo 87. Información a los socios sobre la fusión."
     ]
   ],
   "autoconsumidos": [
@@ -78425,6 +78629,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades sujetas a la Ley."
     ]
   ],
   "autoliquidadas": [
@@ -78993,6 +79203,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-ter",
+      "Artículo 50 ter. Cultura."
     ]
   ],
   "autoliquidada": [
@@ -79291,6 +79507,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-109",
       "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title6",
+      "art-30",
+      "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title5",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "ausentes": [
@@ -80001,6 +80229,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Asamblea de aprobación provisional de los "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-47",
+      "Artículo 47. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-53",
+      "Artículo 53. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "autoproductores": [
@@ -80209,6 +80455,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-42",
       "Artículo 42. Registro único de personas usuarias."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-19",
+      "Artículo 19. Traslados provisionales."
     ]
   ],
   "auditable": [
@@ -83407,6 +83659,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "autoaprendizaje": [
@@ -84209,6 +84473,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title2",
+      "art-19",
+      "Artículo 19. Centro de Elaboración y Proceso de Datos p"
     ]
   ],
   "autocontratacion": [
@@ -85031,6 +85301,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-21",
       "Artículo 21. Protocolos de los medios de comunicación."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-10",
+      "Artículo 10. Convenios de autorregulación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-6",
+      "Artículo 6. Información y buenas prácticas."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-50",
+      "Artículo 50. Elección."
     ]
   ],
   "autoctonos": [
@@ -86099,6 +86399,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. Detección de situaciones que comportan dis"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-80",
+      "Artículo 80. Objetivos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-138",
+      "Artículo 138. Equipos de ciclo y de orientación."
     ]
   ],
   "autosuficiente": [
@@ -88123,6 +88441,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-341",
       "Artículo 341. Tarifa."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación de violencia d"
     ]
   ],
   "autocamiones": [
@@ -90143,6 +90467,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Medios de comunicación social, telecomunic"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas para la accesibilidad de personas "
     ]
   ],
   "audiodescritos": [
@@ -93835,6 +94165,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-183",
       "Artículo 183. Cuota."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-21",
+      "Artículo 21. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-22",
+      "Artículo 22. Prescripción excepcional por vacío terapéu"
     ]
   ],
   "autologas": [
@@ -94425,6 +94779,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "audioprotesis": [
@@ -94639,6 +94999,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-60",
       "Artículo 60. Toma de muestras y control analítico."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-44",
+      "Artículo 44. Financiación pública."
     ]
   ],
   "automovilisticos": [
@@ -94765,6 +95131,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-262-3",
       "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
     ]
   ],
   "autosalvamento": [
@@ -95295,6 +95667,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Servicios de taxi."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
     ]
   ],
   "aurata": [
@@ -96225,6 +96603,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-152",
       "Artículo 152. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-128",
+      "Artículo 128. Concepto y caracteres."
     ]
   ],
   "autorreactivas": [
@@ -96705,6 +97089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones y modalidades."
     ]
   ],
   "autodesplegables": [
@@ -97351,6 +97741,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-25",
+      "Artículo 25. Otras medidas para el uso racional de medi"
     ]
   ],
   "autodefine": [
@@ -98293,6 +98695,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales del sistema de calidad"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionamiento de los almacenes mayoristas "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio profesional."
     ]
   ],
   "autoinspecciones": [
@@ -98883,6 +99303,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrumentos de intervención administrativa"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen autorizatorio."
     ]
   ],
   "autoadhesivas": [
@@ -99065,6 +99491,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "autorizarapara": [
@@ -100057,6 +100489,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-23",
       "Artículo 23. Objetivos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación permanente del profesorado."
     ]
   ],
   "autorenovacion": [

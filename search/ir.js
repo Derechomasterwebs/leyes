@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-175",
       "Artículo 175. Reparación e indemnización de daños y per"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-28",
+      "Artículo 28. Imposición de sanciones accesorias y reinc"
     ]
   ],
   "iran": [
@@ -3671,6 +3677,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-41",
       "Artículo 41. Igualdad de oportunidades en el acceso al "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-40",
+      "Artículo 40. Permiso de paternidad."
     ]
   ],
   "irretroactividad": [
@@ -3895,6 +3907,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-86",
+      "Artículo 86. Procedimiento sancionador."
     ]
   ],
   "irregulares": [
@@ -7273,6 +7291,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-48",
       "Artículo 48. Causas de cese."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
     ]
   ],
   "irse": [
@@ -7777,6 +7801,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-10",
+      "Artículo 10. Relaciones con la comunidad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "irrelevante": [
@@ -8067,6 +8103,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-68",
       "Artículo 68. Resolución de autorización o concesión dem"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-2",
+      "Artículo 2. Precisiones sobre el ámbito de aplicación."
     ]
   ],
   "irroguen": [
@@ -9783,6 +9825,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-88",
       "Artículo 88. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-55",
+      "Artículo 55. Criterios de graduación."
     ]
   ],
   "irrenunciables": [
@@ -10281,6 +10329,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos de la demanda de transporte."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-18",
+      "Artículo 18. Los terceros adquirentes de la vivienda ha"
     ]
   ],
   "irresponsables": [
@@ -12351,6 +12405,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-91",
       "Artículo 91. Fondo de Promoción y Formación Cooperativa"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-75",
+      "Artículo 75. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-76",
+      "Artículo 76. Fondo de Formación y Promoción."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-79",
+      "Artículo 79. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-80",
+      "Artículo 80. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-92",
+      "Artículo 92. Fusión de las sociedades cooperativas con "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-102",
+      "Artículo 102. Adjudicación del haber social."
     ]
   ],
   "iris": [

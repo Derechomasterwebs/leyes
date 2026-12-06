@@ -3271,6 +3271,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Destino."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "velar": [
@@ -22855,6 +22861,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-21",
       "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-55",
+      "Artículo 55. Destino de los productos sometidos a inmov"
     ]
   ],
   "velaran": [
@@ -25263,6 +25275,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejecución del proyecto."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
     ]
   ],
   "veinticinco": [
@@ -50259,6 +50283,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "vencimientos": [
@@ -53117,6 +53153,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. La Administración pública contratante."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-12",
+      "Artículo 12. Potenciación de la investigación sobre la "
     ]
   ],
   "vendedores": [
@@ -53683,6 +53725,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-102",
       "Artículo 102. Responsables."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-22",
+      "Artículo 22. Producción y comercialización de productos"
     ]
   ],
   "ventajosa": [
@@ -57827,6 +57875,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-156",
       "Artículo 156. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-27",
+      "Artículo 27. Derechos de los socios."
     ]
   ],
   "vencida": [
@@ -59411,6 +59465,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Normativa específica para cada nivel."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "verifiquen": [
@@ -65203,6 +65263,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vegetales": [
@@ -66653,6 +66719,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
     ]
   ],
   "venda": [
@@ -67009,6 +67081,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-48",
       "Artículo 48. Requisitos."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-2",
+      "Artículo 2. Precisiones sobre el ámbito de aplicación."
     ]
   ],
   "vendidos": [
@@ -70927,6 +71005,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-38",
       "Artículo 38. Derechos individuales."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos."
     ]
   ],
   "verificarlos": [
@@ -71479,6 +71563,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas fitosanitarias."
     ]
   ],
   "vertederos": [
@@ -74359,6 +74449,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-29",
+      "Artículo 29. Vedas."
     ]
   ],
   "verdad": [
@@ -75069,6 +75165,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "versaran": [
@@ -76233,6 +76335,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Régimen administrativo."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-42",
+      "Artículo 42. Delimitación de las actividades promociona"
     ]
   ],
   "veintiun": [
@@ -80345,6 +80453,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
     ]
   ],
   "velando": [
@@ -81543,6 +81657,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "verificando": [
@@ -81917,6 +82043,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Finalidad."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección y sanción."
     ]
   ],
   "veraces": [
@@ -84339,6 +84471,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "vestirse": [
@@ -85641,6 +85785,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-29",
+      "Artículo 29. Vedas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-44",
+      "Artículo 44. Transporte de piezas de pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -87285,6 +87447,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-100",
+      "Artículo 100. Régimen jurídico de los liquidadores."
     ]
   ],
   "vendiendo": [
@@ -87575,6 +87743,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "vertida": [
@@ -90361,6 +90535,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "veterinaria": [
@@ -91981,6 +92167,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-80",
       "Artículo 80. Instituto Catalán de las Mujeres."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-37",
+      "Artículo 37. Paradas preferentes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-38",
+      "Artículo 38. Estaciones."
     ]
   ],
   "verificadas": [
@@ -92325,6 +92523,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-40",
+      "Artículo 40. Aseguramiento de la trazabilidad de los pr"
     ]
   ],
   "verla": [
@@ -92697,6 +92901,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
     ]
   ],
   "venideras": [
@@ -93657,6 +93867,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-64-bis",
       "Artículo 64 bis. Procedimientos de selección de adquire"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-66",
+      "Artículo 66. Condiciones."
     ]
   ],
   "venteada": [
@@ -95729,6 +95945,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-31",
       "Artículo 31. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-29",
+      "Artículo 29. Vedas."
     ]
   ],
   "vestigios": [
@@ -97637,6 +97859,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Promoción de infraestructuras de telecomuni"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-53",
+      "Artículo 53. Inspección, vigilancia y control."
     ]
   ],
   "vease": [
@@ -98603,6 +98831,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-28",
+      "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
     ]
   ],
   "velamen": [
@@ -99243,6 +99477,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "velez": [
@@ -99903,6 +100149,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-23",
       "Artículo 23. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "vector": [
@@ -100561,6 +100813,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-12",
       "Artículo 12. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-15",
+      "Artículo 15. Farmacéutico responsable de establecimient"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-18",
+      "Artículo 18. Hospitales y clínicas veterinarias."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-25",
+      "Artículo 25. Otras medidas para el uso racional de medi"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-35",
+      "Artículo 35. Finalidades y ámbito de aplicación."
     ]
   ],
   "vertebrado": [
@@ -100879,6 +101155,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-6",
+      "Artículo 6. Información y buenas prácticas."
     ]
   ],
   "vendedoras": [
@@ -101289,6 +101577,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "velan": [
@@ -101665,6 +101959,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenidos y publicidad con relación a la "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-57",
+      "Artículo 57. Imagen de la mujer y del hombre."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title5",
+      "art-66",
+      "Artículo 66. Acción de cesación y rectificación de la p"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenidos y publicidad en relación con la"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-6",
+      "Artículo 6. Información y buenas prácticas."
     ]
   ],
   "vertebrar": [
@@ -103789,6 +104107,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-38",
       "Artículo 38. Segunda actividad. Naturaleza y régimen ju"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de armas y uniforme."
     ]
   ],
   "verificabilidad": [
@@ -104201,6 +104525,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-129",
       "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-22",
+      "Artículo 22. Delimitación y señalización."
     ]
   ],
   "venganza": [
@@ -104325,6 +104655,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "vejada": [
@@ -104533,6 +104869,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "venturimetricos": [
@@ -105691,6 +106033,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Determinación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de perturbación. Normas generales."
     ]
   ],
   "vegetativamente": [
@@ -106425,6 +106773,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-19",
+      "Artículo 19. Aguas vedadas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "vecindarios": [

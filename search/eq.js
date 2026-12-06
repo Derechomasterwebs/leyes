@@ -6031,6 +6031,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-56-bis",
       "Artículo 56 bis. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-14",
+      "Artículo 14. Excepciones a la compensación del trabajo "
     ]
   ],
   "equidad": [
@@ -9081,6 +9087,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-10",
       "Artículo 10. La propuesta de actuación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
     ]
   ],
   "equivalentes": [
@@ -10393,6 +10405,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-81",
       "Artículo 81. Informe autonómico."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-112",
+      "Artículo 112. Procedimiento."
     ]
   ],
   "equipajes": [
@@ -11253,6 +11271,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-9",
       "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-6",
+      "Artículo 6. Clases de servicios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los transportes."
     ]
   ],
   "equipamiento": [
@@ -16059,6 +16089,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title6",
+      "art-44",
+      "Artículo 44. La organización del personal. Los grupos o"
     ]
   ],
   "equivalent": [
@@ -17579,6 +17615,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-57",
       "Artículo 57. Tarifa."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equiparado": [
@@ -18857,6 +18899,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. De la mediación familiar y su finalidad."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title3",
+      "art-9",
+      "Artículo 9. Financiación de la capitalidad."
     ]
   ],
   "equiparara": [
@@ -20327,6 +20375,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title12",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
     ]
   ],
   "equipan": [
@@ -20727,6 +20787,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "equipar": [
@@ -22267,6 +22333,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-34",
       "Artículo 34. Protección de las especies cinegéticas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-42",
+      "Artículo 42. Repoblación piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "equivalga": [
@@ -23517,6 +23601,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-49-quater",
       "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title4",
+      "art-62",
+      "Artículo 62. Información, promoción y publicidad."
     ]
   ],
   "equidos": [
@@ -26303,6 +26393,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-80",
+      "Artículo 80. Objetivos."
     ]
   ],
   "equipamien": [

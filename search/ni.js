@@ -4745,6 +4745,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos de los enfermos mentales."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title4",
+      "art-46",
+      "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-41",
+      "Artículo 41. El consentimiento judicial supletorio."
     ]
   ],
   "niegue": [
@@ -12725,6 +12737,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo General."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title5",
+      "art-65",
+      "Artículo 65. Igualdad de trato en el acceso al uso de b"
     ]
   ],
   "nivelar": [
@@ -14951,6 +14969,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones generales de comercialización "
     ]
   ],
   "nio": [
@@ -15207,6 +15231,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
     ]
   ],
   "nitida": [

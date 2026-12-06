@@ -32525,6 +32525,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-33",
       "Artículo 33. Declaración."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-137",
+      "Artículo 137. Fomento del cooperativismo."
     ]
   ],
   "civica": [
@@ -48205,6 +48211,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
     ]
   ],
   "circuito": [
@@ -49011,6 +49023,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-39",
+      "Artículo 39. Sistema de reclamaciones y retirada de pro"
     ]
   ],
   "circunstanciada": [
@@ -49713,6 +49731,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-31",
+      "Artículo 31. Personación de la Xunta de Galicia en los "
     ]
   ],
   "cia": [
@@ -53283,6 +53307,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-23",
       "Artículo 23. Regulación específica de los casinos en Ce"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-62",
+      "Artículo 62. Tipos de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "circenses": [
@@ -54413,6 +54461,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "cisterna": [
@@ -58989,6 +59049,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-95-bis",
       "Artículo 95 bis. Comité Científico Gallego de la Pesca."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas fitosanitarias."
     ]
   ],
   "cin": [
@@ -60765,6 +60831,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-21",
+      "Artículo 21. Clases de cierre."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-22",
+      "Artículo 22. Cierres temporales."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-23",
+      "Artículo 23. Cierres definitivos."
     ]
   ],
   "ciemat": [
@@ -61611,6 +61701,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-81",
       "Artículo 81. Atribuciones de la Junta Vecinal."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Ayuntamientos."
     ]
   ],
   "ciomc": [
@@ -61813,6 +61909,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-24",
       "Artículo 24. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas para la accesibilidad de personas "
     ]
   ],
   "cibelina": [
@@ -62081,6 +62183,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-11",
       "Artículo 11. Consejo Social de la Lengua de Signos Cata"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo Asesor de Contenidos y de Progr"
     ]
   ],
   "ciclistas": [
@@ -64127,6 +64235,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Rodaje de obras cinematográficas y audiovi"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title6",
+      "art-24",
+      "Artículo 24. Obligación de financiación de películas y "
     ]
   ],
   "circunscritos": [
@@ -65429,6 +65543,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas sensibles."
     ]
   ],
   "cinturones": [
@@ -69211,6 +69331,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-28",
       "Artículo 28. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-19",
+      "Artículo 19. Predetracción del ajuar doméstico al falle"
     ]
   ],
   "ciberdefensa": [
@@ -70983,6 +71109,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-71",
+      "Artículo 71. Régimen sancionador aplicable a las entida"
     ]
   ],
   "circunde": [
@@ -71371,6 +71503,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-5",
+      "Artículo 5. Misión de la Policía de Galicia."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ciberamenaza": [
@@ -71629,6 +71773,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ciberespacial": [
@@ -72701,6 +72851,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-24",
       "Artículo 24. Cuantía."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title3",
+      "art-18",
+      "Artículo 18. Auditorías energéticas para grandes consum"
     ]
   ],
   "circunscribiendose": [
@@ -73275,6 +73431,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-33",
       "Artículo 33. Sección de entidades de acción voluntaria."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las Actividades Feriales."
     ]
   ],
   "cifp": [

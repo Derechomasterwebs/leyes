@@ -14715,6 +14715,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencia para resolver los procedimiento"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title4",
+      "art-15",
+      "Artículo 15. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-16",
+      "Artículo 16. Actos dispositivos sobre la vivienda habit"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-22",
+      "Artículo 22. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-23",
+      "Artículo 23. Capacidad para otorgar carta de nupcias o "
     ]
   ],
   "negociados": [
@@ -22549,6 +22573,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-33",
       "Artículo 33. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-30",
+      "Artículo 30. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "negociables": [
@@ -25727,6 +25757,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109",
+      "Artículo 109. Medidas accesorias."
     ]
   ],
   "necesitados": [
@@ -26071,6 +26107,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-40",
       "Artículo 40. Los agentes de la cooperación en la Región"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-47",
+      "Artículo 47. Áreas o materias instrumentales."
     ]
   ],
   "negociara": [
@@ -26635,6 +26677,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-61",
       "Artículo 61. Servicios técnicos de punto de encuentro."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title4",
+      "art-53",
+      "Artículo 53. Puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-5",
+      "Artículo 5. Neutralidad."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title3",
+      "art-11",
+      "Artículo 11. De los mediadores familiares."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicio de mediación familiar."
     ]
   ],
   "negocian": [
@@ -31875,6 +31947,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-23",
+      "Artículo 23. Consentimiento para la realización de anál"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "negativas": [
@@ -33995,6 +34085,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-47",
       "Artículo 47. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-78",
+      "Artículo 78. Definición y requisitos mínimos."
     ]
   ],
   "negar": [
@@ -34621,6 +34717,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-36",
       "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-27",
+      "Artículo 27. Derechos de los socios."
     ]
   ],
   "negociable": [
@@ -36139,6 +36247,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-25",
       "Artículo 25. Acuerdo del órgano ambiental sobre la memo"
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title4",
+      "art-13",
+      "Artículo 13. Recursos económicos."
     ]
   ],
   "negros": [
@@ -37907,6 +38021,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neonatal": [
@@ -38933,6 +39053,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-35",
       "Artículo 35. Efectos."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas de promoción y uso de los biocarbu"
     ]
   ],
   "necesitase": [
@@ -39441,6 +39567,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Informe de evaluación de impacto de género."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de impacto de género."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Mujeres gitanas."
     ]
   ],
   "negandoles": [
@@ -40139,6 +40277,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-12",
       "Artículo 12. Atribución del uso de la vivienda y del aj"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-48",
+      "Artículo 48. Estrategias y medidas de apoyo y refuerzo."
     ]
   ],
   "necesitare": [
@@ -42663,6 +42807,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-12",
       "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
     ]
   ],
   "nerales": [
@@ -42697,6 +42847,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-20",
       "Artículo 20. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "necesitaria": [

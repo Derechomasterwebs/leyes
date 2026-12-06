@@ -7035,6 +7035,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-14",
       "Artículo 14. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
     ]
   ],
   "jefa": [
@@ -7331,6 +7355,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-57",
       "Artículo 57. Investigación de la conducta de personal d"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-131",
+      "Artículo 131. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-139",
+      "Artículo 139. Departamentos."
     ]
   ],
   "jergas": [
@@ -7515,6 +7551,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-17",
       "Artículo 17. Inicio del procedimiento de evaluación amb"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y estructura de los Cuerpos de P"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-17",
+      "Artículo 17. Escalas y categorías."
     ]
   ],
   "jeep": [

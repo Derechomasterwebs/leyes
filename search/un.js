@@ -3151,6 +3151,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-26",
+      "Artículo 26. Protocolo de actuación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-28",
+      "Artículo 28. Atención sanitaria."
     ]
   ],
   "unicamente": [
@@ -16543,6 +16567,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Publicidad de las sesiones y trabajos del "
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo Asesor."
     ]
   ],
   "uniendose": [
@@ -27387,6 +27417,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-142",
       "Artículo 142. Gestión de edificios administrativos."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación de violencia d"
     ]
   ],
   "unido": [
@@ -36047,6 +36095,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-30",
       "Artículo 30. Cooperantes."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-23",
+      "Artículo 23. Políticas de empleo."
     ]
   ],
   "unicas": [
@@ -37527,6 +37581,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Prórroga de las concesiones autonómicas."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-13",
+      "Artículo 13. Registros administrativos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-101",
+      "Artículo 101. Planificación de la actividad inspectora."
     ]
   ],
   "unira": [
@@ -39051,6 +39117,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title13",
       "art-180",
       "Artículo 180. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "uniprovincial": [
@@ -40803,6 +40875,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-49",
       "Artículo 49. Selección."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-52",
+      "Artículo 52. Unificación de los contratos."
     ]
   ],
   "unitarias": [
@@ -41669,6 +41747,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-48",
       "Artículo 48. Los cooperantes."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title4",
+      "art-32",
+      "Artículo 32. Cooperantes."
     ]
   ],
   "unicliente": [
@@ -41697,6 +41781,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-33",
+      "Artículo 33. Diseño e implantación de dispositivos de a"
     ]
   ],
   "unifamiliar": [
@@ -43985,6 +44075,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la Universitat Internacio"
+    ]
+  ],
+  "universalidades": [
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-33",
+      "Artículo 33. Objeto de la donación «propter nuptias». L"
     ]
   ]
 };

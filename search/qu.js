@@ -10285,6 +10285,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-41",
+      "Artículo 41. Forma de convocatoria de la Asamblea Gener"
     ]
   ],
   "quorum": [
@@ -15591,6 +15597,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-45",
+      "Artículo 45. Adopción de acuerdo."
     ]
   ],
   "queja": [
@@ -18265,6 +18277,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-16",
+      "Artículo 16. Cese de los Consejeros y Consejeras."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-18",
+      "Artículo 18. Persona titular de la Dirección General de"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias y funciones."
     ]
   ],
   "quieran": [
@@ -19827,6 +19863,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-109",
       "Artículo 109. Inscripción y anotación registral de los "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-51",
+      "Artículo 51. Duración, cese y vacantes."
     ]
   ],
   "quedado": [
@@ -24863,6 +24905,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-115",
+      "Artículo 115. Transmisión de derechos."
     ]
   ],
   "querella": [
@@ -26367,6 +26415,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "quebrantado": [
@@ -29787,6 +29847,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-33",
       "Artículo 33. Sanciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-70",
+      "Artículo 70. Sanciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "quincena": [
@@ -31065,6 +31137,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-13",
       "Artículo 13. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
     ]
   ],
   "queriendo": [
@@ -34791,6 +34869,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-89",
       "Artículo 89. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-81",
+      "Artículo 81. Imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -35137,6 +35221,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-65",
       "Artículo 65. Reparación del daño."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-41",
+      "Artículo 41. Forma de convocatoria de la Asamblea Gener"
     ]
   ],
   "quedarian": [
@@ -36647,6 +36737,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-49",
       "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-44",
+      "Artículo 44. Derecho de voto."
     ]
   ],
   "quijote": [
@@ -37157,6 +37253,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-165",
       "Artículo 165. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-88",
+      "Artículo 88. Prescripción de las sanciones."
     ]
   ],
   "quinques": [

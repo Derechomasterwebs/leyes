@@ -2923,6 +2923,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pierda": [
@@ -4247,6 +4253,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-69",
       "Artículo 69. Pérdida de la condición demanial."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-18",
+      "Artículo 18. Traslados forzosos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-31",
+      "Artículo 31. Baja obligatoria."
     ]
   ],
   "piden": [
@@ -4351,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-13",
       "Artículo 13. Fijación de la cuantía de la financiación "
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-20",
+      "Artículo 20. Principios de actuación y régimen de obten"
     ]
   ],
   "piscicolas": [
@@ -5109,6 +5133,144 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-14",
       "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción de pescar."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejería Competente."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-23",
+      "Artículo 23. Plan Regional de Ordenación Piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-24",
+      "Artículo 24. Planes Técnicos de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-25",
+      "Artículo 25. Orden Anual de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-30",
+      "Artículo 30. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-31",
+      "Artículo 31. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-32",
+      "Artículo 32. Agotamiento o variación notable de los cau"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-33",
+      "Artículo 33. Franqueo de obstáculos. Rejillas y otros d"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-38",
+      "Artículo 38. Estado sanitario de las poblaciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-39",
+      "Artículo 39. Información e investigación piscícolas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-40",
+      "Artículo 40. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-42",
+      "Artículo 42. Repoblación piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-44",
+      "Artículo 44. Transporte de piezas de pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-45",
+      "Artículo 45. Comercialización de la pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-62",
+      "Artículo 62. Obligaciones de restauración y de indemniz"
     ]
   ],
   "pisos": [
@@ -5783,6 +5945,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-48",
       "Artículo 48. Dispositivos de atención urgente, de acogi"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-20",
+      "Artículo 20. Pisos tutelados."
     ]
   ],
   "pignoraticios": [
@@ -5931,6 +6099,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title4",
+      "art-13",
+      "Artículo 13. Patrimonio."
     ]
   ],
   "pidiese": [
@@ -6929,6 +7103,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-55",
       "Artículo 55. Asociaciones infantiles y juveniles."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-29",
+      "Artículo 29. Pérdida de la condición de socio."
     ]
   ],
   "pignoracion": [
@@ -10639,6 +10819,72 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-23",
+      "Artículo 23. Plan Regional de Ordenación Piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-24",
+      "Artículo 24. Planes Técnicos de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-25",
+      "Artículo 25. Orden Anual de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-30",
+      "Artículo 30. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-42",
+      "Artículo 42. Repoblación piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-43",
+      "Artículo 43. De la pesca intensiva."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "piedra": [
@@ -15739,6 +15985,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-91",
       "Artículo 91. Fondo de Promoción y Formación Cooperativa"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-76",
+      "Artículo 76. Fondo de Formación y Promoción."
     ]
   ],
   "pidiere": [
@@ -18119,6 +18371,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de los servicios por las sociedades"
     ]
   ],
   "pignorarse": [
@@ -20157,6 +20415,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-72",
+      "Artículo 72. Transportes de ocio y recreo privados comp"
     ]
   ],
   "piara": [
@@ -22905,6 +23169,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación parcial de la Ley 3/2007, de "
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
     ]
   ],
   "pistolas": [
@@ -24205,6 +24475,48 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-69",
       "Artículo 69. Consejo Extremeño de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-38",
+      "Artículo 38. Estado sanitario de las poblaciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-42",
+      "Artículo 42. Repoblación piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-43",
+      "Artículo 43. De la pesca intensiva."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-44",
+      "Artículo 44. Transporte de piezas de pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title7",
+      "art-45",
+      "Artículo 45. Comercialización de la pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "pizarra": [

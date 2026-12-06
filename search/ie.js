@@ -493,6 +493,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title2",
       "art-28",
       "Artículo 28. Control de las denominaciones de origen y "
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
     ]
   ],
   "iet": [
@@ -1055,6 +1067,30 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de informe de evaluación de los ed"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title6",
+      "art-29",
+      "Artículo 29. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "ieca": [

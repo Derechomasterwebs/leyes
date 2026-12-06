@@ -10961,6 +10961,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Ubicación del nuevo juzgado de Manacor."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las Actividades Feriales Of"
     ]
   ],
   "edificar": [
@@ -14523,6 +14529,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-26",
       "Artículo 26. Prestaciones a las comunidades extremeñas."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-26",
+      "Artículo 26. Título habilitante."
     ]
   ],
   "editor": [
@@ -16289,6 +16307,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
       "Artículo primero. Modificación parcial de la Ley 15/199"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las Actividades Feriales Of"
     ]
   ],
   "edictal": [
@@ -17809,6 +17833,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-16",
+      "Artículo 16. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
     ]
   ],
   "editara": [
@@ -19729,6 +19765,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de los artículos 76 y 77 del "
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 9/2001, de 17 de ju"
     ]
   ],
   "editado": [
@@ -20131,6 +20173,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "educador": [
@@ -20903,6 +20951,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title3",
+      "art-27",
+      "Artículo 27. Fines de las asociaciones de madres y padr"
     ]
   ],
   "ede": [
@@ -22311,6 +22365,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-189",
       "Artículo 189. Deber de edificar y plazos máximos."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del artículo 39 de la Ley 9/2"
     ]
   ],
   "edificarlos": [
@@ -23597,6 +23657,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "edu": [
@@ -25541,6 +25613,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones de los Consejos Escolares de Loc"
     ]
   ],
   "edic": [
@@ -26071,6 +26149,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12. Coeducación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-174",
+      "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
     ]
   ],
   "edulcorado": [

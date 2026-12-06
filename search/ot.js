@@ -10949,6 +10949,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-70",
       "Artículo 70. Extinción."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "otorgaron": [
@@ -11925,6 +11937,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-12",
       "Artículo 12. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
     ]
   ],
   "otorgandole": [
@@ -12203,6 +12227,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-28",
       "Artículo 28. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-24",
+      "Artículo 24. Dispositivo de alarma."
     ]
   ],
   "otorgantes": [
@@ -13009,6 +13039,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-57",
       "Artículo 57. Tarifa."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-91",
+      "Artículo 91. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-97",
+      "Artículo 97. Acuerdo de disolución o de solicitud de de"
     ]
   ],
   "otorgaran": [

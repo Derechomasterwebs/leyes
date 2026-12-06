@@ -715,6 +715,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-35",
+      "Artículo 35. Finalidades y ámbito de aplicación."
     ]
   ],
   "lecho": [
@@ -1119,6 +1131,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-35",
+      "Artículo 35. Alteración de fondos, márgenes y riberas."
     ]
   ],
   "les": [
@@ -14577,6 +14595,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. Duración."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title4",
+      "art-26",
+      "Artículo 26. Gratuidad de la mediación familiar."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title5",
+      "art-33",
+      "Artículo 33. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-46",
+      "Artículo 46. Acta de la Asamblea."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-53",
+      "Artículo 53. Inspección, vigilancia y control."
     ]
   ],
   "lenguaje": [
@@ -16425,6 +16467,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-120",
       "Artículo 120. Medidas para el profesorado de centros pú"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas para el profesorado."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-50",
+      "Artículo 50. Servicios complementarios de la enseñanza."
     ]
   ],
   "legitimada": [
@@ -21005,6 +21059,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen de protección."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-5",
+      "Artículo 5. El director técnico farmacéutico."
     ]
   ],
   "legitimacion": [
@@ -26381,6 +26441,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y funciones del Consejo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de impacto de género."
     ]
   ],
   "legislador": [
@@ -28205,6 +28271,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-50",
       "Artículo 50. Exigencia del reintegro."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
     ]
   ],
   "legados": [
@@ -31887,6 +31971,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-18",
+      "Artículo 18. Persona titular de la Dirección General de"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición y actuación."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-6",
+      "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-7",
+      "Artículo 7. Ceses y vacantes."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo Rector."
     ]
   ],
   "legitimos": [
@@ -33603,6 +33717,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-22",
+      "Artículo 22. Producción y comercialización de productos"
     ]
   ],
   "leve": [
@@ -35775,6 +35895,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-94",
       "Artículo 94. Documentación social."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "articulo-82-documentacion-social",
+      "Artículo. 82. Documentación social."
     ]
   ],
   "lege": [
@@ -36627,6 +36753,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109-ter",
+      "Artículo 109 ter. Inmovilización."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-55",
+      "Artículo 55. Funciones del órgano de intervención."
     ]
   ],
   "levantandose": [
@@ -40199,6 +40337,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-49",
+      "Artículo 49. Del acto de la inspección."
     ]
   ],
   "letrada": [
@@ -41481,6 +41625,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-48",
       "Artículo 48. Igualdad en las políticas de bienestar soc"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-16",
+      "Artículo 16. Botiquín de urgencia."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición y disposiciones generales."
     ]
   ],
   "lesa": [
@@ -45341,6 +45497,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-47",
+      "Artículo 47. Impugnación de los acuerdos de la Asamblea"
     ]
   ],
   "legitime": [
@@ -45565,6 +45733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas provisionales."
     ]
   ],
   "legado": [
@@ -47099,6 +47273,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-26",
       "Artículo 26. Deporte."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Servicios públicos para la conciliació"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-2",
+      "Artículo 2. Programación general de la enseñanza."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-50",
+      "Artículo 50. Servicios complementarios de la enseñanza."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-51",
+      "Artículo 51. Promoción del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la programación general de la "
     ]
   ],
   "lesionan": [
@@ -49123,6 +49327,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-82",
       "Artículo 82. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-61",
+      "Artículo 61. Reinicio de la actividad."
     ]
   ],
   "legatarios": [
@@ -49853,6 +50063,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. Centralización y coordinación del endeudam"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-66",
+      "Artículo 66. Condiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-74",
+      "Artículo 74. Definición y requisitos mínimos."
     ]
   ],
   "lectivas": [
@@ -50697,6 +50919,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-57",
       "Artículo 57. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-35",
+      "Artículo 35. Alteración de fondos, márgenes y riberas."
     ]
   ],
   "levantarla": [
@@ -53803,6 +54031,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-39",
       "Artículo 39. Circunstancias agravantes y atenuantes"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa."
     ]
   ],
   "lesbianas": [
@@ -55757,6 +55991,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-40",
       "Artículo 40. Espacios destinados a reuniones, espectácu"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidades o agrupaciones ganaderas."
     ]
   ],
   "ler": [
@@ -56793,6 +57039,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-102",
       "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-89",
+      "Artículo 89. Documentos de control."
     ]
   ],
   "lenguajes": [
@@ -57197,6 +57455,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-80",
+      "Artículo 80. Objetivos."
     ]
   ],
   "lecto": [
@@ -57849,6 +58113,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-48",
       "Artículo 48. Comercio de bienes muebles de interés cult"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "lex": [
@@ -60205,6 +60475,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de los botiquines."
     ]
   ],
   "lea": [
@@ -60473,6 +60749,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento previo de adecuación a la le"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-18",
+      "Artículo 18. Organización y competencias."
     ]
   ],
   "lejona": [
@@ -60731,6 +61013,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-40",
       "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "letristas": [
@@ -61289,6 +61577,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "lema": [
@@ -62543,6 +62843,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
     ]
   ],
   "leonardo": [
@@ -63533,6 +63839,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "levedad": [

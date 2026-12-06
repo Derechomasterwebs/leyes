@@ -5995,6 +5995,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-128",
+      "Artículo 128. El reglamento de organización y funcionam"
     ]
   ],
   "ritmo": [
@@ -6567,6 +6573,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-26",
       "Artículo 26. Evaluación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "rigen": [
@@ -12191,6 +12209,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "riqueza": [
@@ -13489,6 +13513,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibiciones de juego."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "riberas": [
@@ -13899,6 +13929,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-35",
+      "Artículo 35. Alteración de fondos, márgenes y riberas."
     ]
   ],
   "rio": [
@@ -16335,6 +16371,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-36",
       "Artículo 36. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios pedagógicos."
     ]
   ],
   "rindan": [
@@ -17897,6 +17939,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Actividad comercial minorista."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-4",
+      "Artículo 4. De las cooperativas de consumidores y usuar"
     ]
   ],
   "rina": [
@@ -24019,6 +24067,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-80",
       "Artículo 80. Seguimiento."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento abreviado para la percepción"
     ]
   ],
   "ris3": [
@@ -24211,6 +24265,38 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "ritmicas": [
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-79",
+      "Artículo 79. Principios generales de las enseñanzas ele"
+    ]
+  ],
+  "ritmica": [
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios pedagógicos."
+    ]
+  ],
+  "rigieren": [
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
+    ]
+  ],
+  "ridas": [
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ]
 };

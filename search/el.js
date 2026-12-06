@@ -7361,6 +7361,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-145",
       "Artículo 145. Consejo Gestor de Edificios Administrativ"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title5",
+      "art-40",
+      "Artículo 40. Autoprotección en los centros educativos."
     ]
   ],
   "elaboracion": [
@@ -11127,6 +11133,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20",
       "Artículo 20. Ratificación judicial de los acuerdos."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title3",
+      "art-22",
+      "Artículo 22. Atribuciones del órgano directivo competen"
     ]
   ],
   "elaboraran": [
@@ -17899,6 +17911,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-79",
       "Artículo 79. Agencias de Viajes."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-19",
+      "Artículo 19. Los estudios de opinión de evaluación de p"
     ]
   ],
   "eliminar": [
@@ -28675,6 +28693,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-31",
+      "Artículo 31. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-70",
+      "Artículo 70. Transmisión de las aportaciones."
     ]
   ],
   "elegiran": [
@@ -36025,6 +36055,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-10",
+      "Artículo 10. Estatuto profesional de los medios de comu"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición del Consejo de Gobierno y elecc"
     ]
   ],
   "electos": [
@@ -38497,6 +38539,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-33",
       "Artículo 33. Desarrollo del catálogo de servicios socia"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title3",
+      "art-17",
+      "Artículo 17. Autorización de instalaciones de interés g"
     ]
   ],
   "eluda": [
@@ -38651,6 +38699,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-46",
+      "Artículo 46. Organización y conservación de la document"
     ]
   ],
   "elevadores": [
@@ -44811,6 +44865,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-160",
       "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-27",
+      "Artículo 27. Derechos de los socios."
     ]
   ],
   "elevaran": [
@@ -47351,6 +47411,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-18",
+      "Artículo 18. Persona titular de la Dirección General de"
     ]
   ],
   "electivos": [
@@ -48733,6 +48799,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-62",
       "Artículo 62. Régimen jurídico de las enseñanzas artísti"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-78",
+      "Artículo 78. Definición."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-79",
+      "Artículo 79. Principios generales de las enseñanzas ele"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-80",
+      "Artículo 80. Objetivos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-81",
+      "Artículo 81. Organización."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-82",
+      "Artículo 82. Centros."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-173",
+      "Artículo 173. Conservatorios elementales y escuelas de "
     ]
   ],
   "electrica": [
@@ -51401,6 +51509,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-60",
       "Artículo 60. Estatutos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-134",
+      "Artículo 134. Concepto y caracteres."
     ]
   ],
   "elegidas": [
@@ -57323,6 +57437,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-16",
+      "Artículo 16. Materiales curriculares y libros de texto."
     ]
   ],
   "eliminando": [
@@ -57937,6 +58057,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes generales de los titulares de muse"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Mujeres jóvenes."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-6",
+      "Artículo 6. Información y buenas prácticas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title4",
+      "art-17",
+      "Artículo 17. Accesibilidad."
     ]
   ],
   "elegibilidad": [
@@ -58809,6 +58947,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-4",
+      "Artículo 4. Proposición de candidaturas y paridad."
     ]
   ],
   "elusion": [
@@ -60475,6 +60619,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-9",
+      "Artículo 9. Potencia de transformación."
     ]
   ],
   "electrotecnico": [
@@ -61087,6 +61243,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Consejería competente en materia de cooper"
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-8",
+      "Artículo 8. La Gerencia."
     ]
   ],
   "elevarla": [
@@ -61835,6 +61997,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-59",
       "Artículo 59. Intervención de los ejemplares capturados "
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title4",
+      "art-77",
+      "Artículo 77. Finalización."
     ]
   ],
   "eliminado": [
@@ -62409,6 +62577,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-81",
+      "Artículo 81. Organización."
     ]
   ],
   "electromecanicos": [
@@ -62653,6 +62827,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elevarle": [
@@ -62703,6 +62883,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-26",
       "Artículo 26. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-21",
+      "Artículo 21. Naturaleza y funciones."
     ]
   ],
   "eliminatorio": [
@@ -63891,6 +64077,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-55",
       "Artículo 55. La vigilancia en salud pública."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elaboradores": [
@@ -64097,6 +64289,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-25",
       "Artículo 25. Configuración de los Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-62",
+      "Artículo 62. Responsabilidad."
     ]
   ],
   "elprimer": [
@@ -64445,6 +64649,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-60",
       "Artículo 60. Contenido."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-16",
+      "Artículo 16. Elaboración de los estudios de opinión ele"
     ]
   ],
   "eligiendo": [
@@ -65245,6 +65455,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title3",
+      "art-17",
+      "Artículo 17. Sostenibilidad energética del sector públi"
     ]
   ],
   "eliminaciones": [
@@ -66633,6 +66849,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79",
+      "Artículo 79. Definición y requisitos mínimos."
     ]
   ],
   "electoras": [
@@ -67637,6 +67859,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "articulo-sexto-puesta-en-servicio-de-maquinaria-minera-movil",
       "Artículo sexto. Puesta en servicio de maquinaria minera"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-11",
+      "Artículo 11. Equipos auxiliares de emergencia."
     ]
   ],
   "eliminarlos": [
@@ -70325,6 +70553,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "elec": [

@@ -44149,6 +44149,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-28",
+      "Artículo 28. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2007-17498",
+      "title1",
+      "articulo-unico",
+      "Artículo Único."
     ]
   ],
   "pasara": [
@@ -45215,6 +45233,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-125",
       "Artículo 125. Excepcionalidad de la repetición de curso"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-27",
+      "Artículo 27. Prohibiciones por razón del sitio o lugar."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "participan": [
@@ -49533,6 +49563,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title5",
+      "art-24",
+      "Artículo 24. Infracciones muy graves."
     ]
   ],
   "parientes": [
@@ -72577,6 +72613,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento."
     ]
   ],
   "participando": [
@@ -81467,6 +81509,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pasajero": [
@@ -82051,6 +82099,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-53",
       "Artículo 53. T2: Tasa al pasaje."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos."
     ]
   ],
   "paredes": [
@@ -85541,6 +85595,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades con música, entretenimiento u "
     ]
   ],
   "pasillos": [
@@ -85771,6 +85831,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-11",
+      "Artículo 11. Las fuentes de energía renovables y la pla"
     ]
   ],
   "paralelo": [
@@ -91977,6 +92043,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title6",
+      "art-21",
+      "Artículo 21. Relaciones con el Parlamento."
     ]
   ],
   "paliativo": [
@@ -100827,6 +100899,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Denominación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-12",
+      "Artículo 12. La sociedad cooperativa en constitución."
     ]
   ],
   "pasado": [
@@ -105665,6 +105743,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "participada": [
@@ -108387,6 +108471,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-42",
       "Artículo 42. Deber de denuncia e intervención."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-36",
+      "Artículo 36. La restitución subsiguiente a la revocació"
     ]
   ],
   "participativos": [
@@ -110209,6 +110299,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-128",
       "Artículo 128. Cesión gratuita de derechos incorporales."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-9",
+      "Artículo 9. Los Consejeros y Consejeras."
     ]
   ],
   "paralimpico": [
@@ -113155,6 +113251,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-52",
       "Artículo 52. Derecho de repetición."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ],
   "participaba": [
@@ -113565,6 +113667,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "partituras": [
@@ -114945,6 +115053,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109-bis",
+      "Artículo 109 bis. Infractores no residentes."
     ]
   ],
   "particiones": [
@@ -116513,6 +116627,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-10",
+      "Artículo 10. Concejos y otros núcleos de población."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-13",
+      "Artículo 13. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición y disposiciones generales."
     ]
   ],
   "parroquia": [
@@ -116623,6 +116755,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-63",
       "Artículo 63. Contratos zonales."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos y clases de traslados."
     ]
   ],
   "pasos": [
@@ -118321,6 +118459,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-44",
       "Artículo 44. Planes para la Inclusión Social."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "parada": [
@@ -120385,6 +120529,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pair": [
@@ -121497,6 +121647,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-11",
       "Artículo 11. Guarda y régimen de visitas de los hijos."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones de violencia ejercida contra la"
     ]
   ],
   "pasiva": [
@@ -123371,6 +123527,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-43",
       "Artículo 43. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "pareceres": [
@@ -125121,6 +125283,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "palma": [
@@ -129251,6 +129419,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Servicios de taxi."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-21",
+      "Artículo 21. Protección de las personas que no tengan c"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención psicológica."
     ]
   ],
   "padecido": [
@@ -129939,6 +130119,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos generales para el ingreso."
     ]
   ],
   "particularidad": [
@@ -136279,6 +136471,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-11",
+      "Artículo 11. Estación de avisos."
     ]
   ],
   "patologias": [
@@ -140663,6 +140867,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-91",
+      "Artículo 91. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-97",
+      "Artículo 97. Acuerdo de disolución o de solicitud de de"
     ]
   ],
   "pagando": [
@@ -142697,6 +142913,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-35",
       "Artículo 35. Actividades de carga, descarga y reparto."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-49",
+      "Artículo 49. Carga y descarga de mercancías."
     ]
   ],
   "palomillas": [
@@ -143785,6 +144007,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "pala": [
@@ -155565,6 +155793,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el sistema educativo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de la Ley."
     ]
   ],
   "paraje": [
@@ -156139,6 +156373,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-6",
+      "Artículo 6. Clases de servicios."
     ]
   ],
   "parcelaciones": [
@@ -157811,6 +158051,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-69",
       "Artículo 69. Red de Oficinas de Turismo de Castilla y L"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-34",
+      "Artículo 34. Los Archivos de la Administración Local."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y competencias."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title2",
+      "art-15",
+      "Artículo 15. Patronatos."
     ]
   ],
   "patologica": [
@@ -159803,6 +160061,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Protocolos de los medios de comunicación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-10",
+      "Artículo 10. Convenios de autorregulación."
     ]
   ],
   "pac": [
@@ -162571,6 +162841,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-32",
       "Artículo 32. Infraestructuras."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación administrativa."
     ]
   ],
   "parece": [
@@ -164451,6 +164727,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Reducción de retribuciones."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title3",
+      "art-9",
+      "Artículo 9. Financiación de la capitalidad."
     ]
   ],
   "palinurus": [
@@ -165869,6 +166193,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-54",
       "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-8",
+      "Artículo 8. Medicamentos veterinarios para otros animal"
     ]
   ],
   "patata": [
@@ -167405,6 +167735,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. El Alcalde."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-57",
+      "Artículo 57. Proceso electoral del Consejo Rector y la "
     ]
   ],
   "paperia": [
@@ -168071,6 +168407,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Exoneración del Avance de planeamiento en "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "paulatino": [
@@ -171587,6 +171929,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-52",
       "Artículo 52. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-102",
+      "Artículo 102. Responsabilidad."
     ]
   ],
   "paqueteria": [
@@ -171963,6 +172311,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-45",
+      "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-54",
+      "Artículo 54. Inspección de los vehículos a motor."
     ]
   ],
   "papelera": [
@@ -172361,6 +172721,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "pallasar": [
@@ -173333,6 +173699,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-20",
+      "Artículo 20. Igualdad de oportunidades en la Educación "
     ]
   ],
   "palancia": [
@@ -174575,6 +174947,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "paisajismo": [
@@ -175695,6 +176073,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "panaderia": [
@@ -177555,6 +177939,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-135",
       "Artículo 135. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-112",
+      "Artículo 112. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-116",
+      "Artículo 116. Concepto y caracteres."
     ]
   ],
   "pandeo": [
@@ -180917,6 +181313,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-72",
+      "Artículo 72. Transportes de ocio y recreo privados comp"
     ]
   ],
   "paracaidismo": [
@@ -181887,6 +182289,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-36",
+      "Artículo 36. La restitución subsiguiente a la revocació"
     ]
   ],
   "patronimicos": [
@@ -182129,6 +182537,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-26",
       "Artículo 26. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-37",
+      "Artículo 37. Prescripción de las sanciones."
     ]
   ],
   "particularizadas": [
@@ -183241,6 +183655,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "parafarmacia": [
@@ -183381,6 +183801,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-15",
       "Artículo 15. Principio de igualdad en la educación."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
     ]
   ],
   "participativamente": [
@@ -184509,6 +184935,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-159",
       "Artículo 159. Definición."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-8",
+      "Artículo 8. Afección especial de los bienes de los cóny"
     ]
   ],
   "parcelatorio": [
@@ -184973,6 +185405,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-227",
       "Artículo 227. Tasa T-2. Pasaje."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
     ]
   ],
   "paisesmiembros": [
@@ -185115,6 +185553,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-114",
+      "Artículo 114. Detección y atención temprana."
     ]
   ],
   "padecerlas": [

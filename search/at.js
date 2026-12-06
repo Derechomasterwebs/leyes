@@ -2815,6 +2815,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-56",
       "Artículo 56. Lugares de desembarque y descarga."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atribuido": [
@@ -7999,6 +8005,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-25",
       "Artículo 25. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
     ]
   ],
   "ateniendose": [
@@ -8439,6 +8451,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-116",
       "Artículo 116. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-100",
+      "Artículo 100. Régimen jurídico de los liquidadores."
     ]
   ],
   "atribuciones": [
@@ -9877,6 +9895,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-172",
       "Artículo 172. Sanciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-36",
+      "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-26",
+      "Artículo 26. Criterio para la graduación de las sancion"
     ]
   ],
   "atender": [
@@ -13455,6 +13485,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-32",
+      "Artículo 32. El compromiso de convivencia."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-16",
+      "Artículo 16. Determinación de necesidades básicas."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-9",
+      "Artículo 9. Formación de profesionales."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title3",
+      "art-55",
+      "Artículo 55. Asistencia especializada."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-36",
+      "Artículo 36. Acta de inspección."
     ]
   ],
   "atiendan": [
@@ -16811,6 +16871,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes."
     ]
   ],
   "atribuir": [
@@ -18365,6 +18431,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-40",
       "Artículo 40. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title5",
+      "art-18",
+      "Artículo 18. Consejo de Actividades Feriales de Aragón."
+    ],
+    [
+      "BOE-A-2007-10030",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen Jurídico del Personal."
     ]
   ],
   "atribuira": [
@@ -23935,6 +24013,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Calificación de «Empresa socialmente respon"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title3",
+      "art-21",
+      "Artículo 21. Atribuciones de la Consejería competente."
     ]
   ],
   "atendidas": [
@@ -25337,6 +25421,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-57",
+      "Artículo 57. Imagen de la mujer y del hombre."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-6",
+      "Artículo 6. Información y buenas prácticas."
     ]
   ],
   "atmosferico": [
@@ -28339,6 +28435,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. La red de carreteras de titularidad de la C"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-41",
+      "Artículo 41. Principios generales de la educación infan"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-125",
+      "Artículo 125. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "atribuibles": [
@@ -39311,6 +39425,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico y potestades."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen económico."
     ]
   ],
   "atmosferas": [
@@ -45601,6 +45721,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción de pescar."
     ]
   ],
   "atenuacion": [
@@ -45999,6 +46125,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-118",
       "Artículo 118. Conciliación y Subsanación."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "atenderlas": [
@@ -46193,6 +46325,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Profesionales de las políticas de juventud"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title3",
+      "art-22",
+      "Artículo 22. Cooperación y colaboración entre empresas."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ],
   "atraiga": [
@@ -47091,6 +47235,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-55",
       "Artículo 55. Modos de organizar la administración."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-33",
+      "Artículo 33. Objeto de la donación «propter nuptias». L"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ],
   "ataque": [
@@ -49287,6 +49443,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidades o agrupaciones ganaderas."
     ]
   ],
   "aterrizajes": [
@@ -52525,6 +52687,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-31",
       "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "atenderle": [
@@ -52673,6 +52841,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title5",
+      "art-20",
+      "Artículo 20. Responsabilidad de los mediadores familiar"
     ]
   ],
   "atenido": [
@@ -52935,6 +53109,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-41",
       "Artículo 41. Reducción y prórroga de plazos."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title3",
+      "art-30",
+      "Artículo 30. Excepciones al deber de indicación directa"
     ]
   ],
   "atendimiento": [
@@ -53701,6 +53881,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-28",
       "Artículo 28. Calificación de protección pública."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-34",
+      "Artículo 34. Autorización provisional de las entidades "
     ]
   ],
   "atc5": [
@@ -53887,6 +54073,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-67",
       "Artículo 67. Planificación y prevención."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los particulares."
     ]
   ],
   "atestaciones": [
@@ -54289,6 +54481,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-53",
       "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del artículo 39 de la Ley 9/2"
     ]
   ],
   "atenuarla": [
@@ -55747,6 +55945,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección y sanción."
     ]
   ],
   "atravesarlos": [
@@ -56385,6 +56589,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-69",
       "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "atuviesen": [

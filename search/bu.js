@@ -12131,6 +12131,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "buscaran": [
@@ -12827,6 +12833,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. Investigación biosanitaria y biotecnológic"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
     ]
   ],
   "burgos": [
@@ -13869,6 +13881,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto y competencias."
     ]
   ],
   "bujias": [

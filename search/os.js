@@ -4811,6 +4811,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-101",
       "Artículo 101. Puestos singularizados y no singularizado"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-20",
+      "Artículo 20. Composición del Consejo Rector."
     ]
   ],
   "ostenta": [
@@ -7457,6 +7463,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-24",
       "Artículo 24. Contratación."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-24",
+      "Artículo 24. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-51",
+      "Artículo 51. Duración, cese y vacantes."
     ]
   ],
   "ostentaria": [
@@ -8857,6 +8881,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ospar": [
@@ -9037,6 +9067,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-50",
       "Artículo 50. Composición de los Consejos Locales de la "
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title4",
+      "art-34",
+      "Artículo 34. Sanciones."
     ]
   ],
   "osos": [
@@ -9405,6 +9441,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-83",
       "Artículo 83. Modalidades de financiación no integrantes"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento para el otorgamiento de la a"
     ]
   ],
   "ostentaron": [
@@ -9725,6 +9767,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-118",
       "Artículo 118. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-84",
+      "Artículo 84. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-55",
+      "Artículo 55. Criterios de graduación."
     ]
   ],
   "osce": [

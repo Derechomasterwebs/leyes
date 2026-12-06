@@ -8551,6 +8551,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistema de información."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-155",
+      "Artículo 155. Evaluación general del sistema educativo."
     ]
   ],
   "homogeneidad": [
@@ -22183,6 +22189,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-47",
       "Artículo 47. Distribución material de las competencias "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-101",
+      "Artículo 101. Planificación de la actividad inspectora."
     ]
   ],
   "hoteles": [
@@ -22923,6 +22935,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-71",
+      "Artículo 71. Transportes turísticos, de ocio y recreo, "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
     ]
   ],
   "hostales": [
@@ -31143,6 +31167,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Acreditación de la formación para el ej"
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito material de la mediación familiar."
     ]
   ],
   "homologada": [
@@ -33673,6 +33703,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-72",
+      "Artículo 72. Transportes de ocio y recreo privados comp"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
     ]
   ],
   "homologables": [
@@ -34227,6 +34269,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-126",
       "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la situación de violencia d"
     ]
   ],
   "honores": [
@@ -36237,6 +36297,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Símbolos."
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
     ]
   ],
   "honradez": [
@@ -37051,6 +37117,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-104",
       "Artículo 104. Planes y estrategias horizontales o de gr"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
     ]
   ],
   "honorario": [
@@ -39845,6 +39923,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title5",
+      "art-19",
+      "Artículo 19. Los estudios de opinión de evaluación de p"
     ]
   ],
   "homologar": [
@@ -40273,6 +40357,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title7",
+      "art-162",
+      "Artículo 162. Fines y objetivos de la Agencia."
+    ],
+    [
+      "BOE-A-2007-17498",
+      "title1",
+      "articulo-unico",
+      "Artículo Único."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Centro de Mediación Familiar"
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-29",
+      "Artículo 29. La Comisión Gallega de Protección Civil."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title4",
+      "art-15",
+      "Artículo 15. Licencia de pesca."
     ]
   ],
   "homologarse": [
@@ -41219,6 +41345,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de incentivación."
     ]
   ],
   "honorifico": [
@@ -41643,6 +41775,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-57",
       "Artículo 57. Sanciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-108",
+      "Artículo 108. Sanciones."
     ]
   ],
   "honorarias": [
@@ -42299,6 +42437,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "hostiles": [
@@ -42645,6 +42795,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "horticola": [
@@ -43855,6 +44011,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las Directrices de Ordenac"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-72",
+      "Artículo 72. Transportes de ocio y recreo privados comp"
     ]
   ],
   "homogeneizados": [
@@ -44221,6 +44383,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-59",
       "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones."
     ]
   ],
   "homonimas": [
@@ -44389,6 +44557,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación del artículo 29 de la Ley 9/2"
     ]
   ],
   "homogeneizaciones": [
@@ -44887,6 +45061,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-22",
       "Artículo 22. Personal."
+    ],
+    [
+      "BOE-A-2007-17498",
+      "title1",
+      "articulo-unico",
+      "Artículo Único."
     ]
   ],
   "hoy": [
@@ -45857,6 +46037,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos de los usuarios de los servicios "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title5",
+      "art-21",
+      "Artículo 21. Prescripción excepcional por vacío terapéu"
     ]
   ],
   "homeopatico": [
@@ -46215,6 +46401,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Daños en las viviendas de las personas fís"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos."
     ]
   ],
   "hormigonado": [
@@ -48349,6 +48541,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-35",
       "Artículo 35. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-71",
+      "Artículo 71. Transportes turísticos, de ocio y recreo, "
     ]
   ],
   "horticultor": [
@@ -48533,6 +48731,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2007-11532",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "honro": [
@@ -49715,6 +49919,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-3",
+      "Artículo 3. Designación proporcional."
     ]
   ],
   "honorem": [

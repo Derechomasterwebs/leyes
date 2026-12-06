@@ -18127,6 +18127,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-25",
       "Artículo 25. Ámbito objetivo de la acción concertada."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa."
     ]
   ],
   "impuesta": [
@@ -35597,6 +35603,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro de casos."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-33",
+      "Artículo 33. Diseño e implantación de dispositivos de a"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-19",
+      "Artículo 19. La planificación."
     ]
   ],
   "impidan": [
@@ -38255,6 +38279,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Valenciano de Títulos y Acredita"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "impartirse": [
@@ -39327,6 +39357,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-27",
       "Artículo 27. Investigación, desarrollo, innovación y fo"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "implicadas": [
@@ -42785,6 +42821,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-168",
       "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-34",
+      "Artículo 34. Acceso a la categoría de inspector."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-35",
+      "Artículo 35. Acceso a la categoría de inspector jefe."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-36",
+      "Artículo 36. Acceso a la categoría de comisario."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-20",
+      "Artículo 20. Sujetos responsables."
     ]
   ],
   "implican": [
@@ -44193,6 +44253,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-18",
+      "Artículo 18. Consejos escolares."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-19",
+      "Artículo 19. Los Consejeros y Consejeras."
     ]
   ],
   "implementarse": [
@@ -47487,6 +47565,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-77",
       "Artículo 77. Centros y modalidades de enseñanza."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperación con otras instituciones y entid"
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title3",
+      "art-18",
+      "Artículo 18. La condición del mediador familiar."
     ]
   ],
   "implementen": [
@@ -47717,6 +47807,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones dirigidas a la incorporación de"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "impugnado": [
@@ -51619,6 +51715,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-68",
       "Artículo 68. Tutela."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "imposibilite": [
@@ -52413,6 +52515,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-14",
       "Artículo 14. Denominación de la asociación."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-15",
+      "Artículo 15. Causas de cese y suspensión en el ejercici"
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-10",
+      "Artículo 10. Duración del mandato."
     ]
   ],
   "impugnarla": [
@@ -60909,6 +61023,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-53",
       "Artículo 53. Asambleas generales de Delegados y Delegad"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-39",
+      "Artículo 39. Asambleas Generales mediante Delegados."
     ]
   ],
   "imparcialidad": [
@@ -62433,6 +62553,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-32",
       "Artículo 32. Impugnaciones y reclamaciones previas a la"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-103",
+      "Artículo 103. Extinción."
     ]
   ],
   "imponerse": [
@@ -66785,6 +66911,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-37",
       "Artículo 37. Supuestos de exclusión de responsabilidad."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-34",
+      "Artículo 34. Responsabilidad por infracciones."
     ]
   ],
   "imparta": [
@@ -70179,6 +70311,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-83",
       "Artículo 83. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title6",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "impuestos": [
@@ -71781,6 +71919,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-72",
       "Artículo 72. Prescripción."
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title2",
+      "art-30",
+      "Artículo 30. Prescripción."
     ]
   ],
   "impulsa": [
@@ -72793,6 +72937,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-61",
       "Artículo 61. Régimen jurídico aplicable a los actos del"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-63",
+      "Artículo 63. El Letrado Asesor."
     ]
   ],
   "imperativo": [
@@ -73551,6 +73707,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-26",
       "Artículo 26. Contenido de los acuerdos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-44",
+      "Artículo 44. Derecho de voto."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-125",
+      "Artículo 125. Concepto y caracteres."
     ]
   ],
   "implicito": [
@@ -73931,6 +74099,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripciones y desadscripciones de bienes"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-5",
+      "Artículo 5. El director técnico farmacéutico."
     ]
   ],
   "imparcial": [
@@ -74665,6 +74839,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Imparcialidad y neutralidad."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title1",
+      "art-6",
+      "Artículo 6. Imparcialidad."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title3",
+      "art-11",
+      "Artículo 11. De los mediadores familiares."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicio de mediación familiar."
     ]
   ],
   "implicacion": [
@@ -79025,6 +79229,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-96",
       "Artículo 96. Registro Regional de Infractores."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-79",
+      "Artículo 79. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-102",
+      "Artículo 102. Adjudicación del haber social."
     ]
   ],
   "imposible": [
@@ -83463,6 +83679,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-62",
+      "Artículo 62. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-39",
+      "Artículo 39. Responsabilidad por infracciones."
     ]
   ],
   "imputadas": [
@@ -84347,6 +84575,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-128",
       "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-64",
+      "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-71",
+      "Artículo 71. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-81",
+      "Artículo 81. Imputación de pérdidas."
     ]
   ],
   "imprescindibles": [
@@ -86293,6 +86539,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-93",
       "Artículo 93. Fondo de Reembolso."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-77",
+      "Artículo 77. Fondo de Reembolso."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-81",
+      "Artículo 81. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title5",
+      "art-33",
+      "Artículo 33. Recursos Humanos de la Administración de l"
     ]
   ],
   "imputados": [
@@ -88219,6 +88483,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title4",
+      "art-26",
+      "Artículo 26. Gratuidad de la mediación familiar."
     ]
   ],
   "impugnadas": [
@@ -90265,6 +90535,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-32",
       "Artículo 32. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2007-13751",
+      "title5",
+      "art-33",
+      "Artículo 33. Prescripción de las infracciones y de las "
     ]
   ],
   "imposibilitada": [
@@ -93839,6 +94115,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-30",
       "Artículo 30. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-41",
+      "Artículo 41. Proceso de selección."
     ]
   ],
   "imponen": [
@@ -94639,6 +94921,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-8",
+      "Artículo 8. Las comisiones y los grupos de trabajo."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "impresa": [
@@ -106401,6 +106695,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenidos y publicidad con relación a la "
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenidos y publicidad en relación con la"
     ]
   ],
   "implantadas": [
@@ -107105,6 +107405,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-19",
       "Artículo 19. Planes de formación."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyección internacional del Sistema Andal"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-24",
+      "Artículo 24. Contenido de los planes acústicos de acció"
     ]
   ],
   "implicitas": [
@@ -107643,6 +107955,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Los objetivos ambientales en los casos de "
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
     ]
   ],
   "imposibilitan": [
@@ -108621,6 +108945,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-106",
       "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-56",
+      "Artículo 56. Reconocimiento de responsabilidad o pago v"
     ]
   ],
   "imposibilitare": [
@@ -108811,6 +109153,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-71",
       "Artículo 71. Discapacidad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-59",
+      "Artículo 59. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "impar": [
@@ -109215,6 +109563,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-114",
       "Artículo 114. Liquidación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-55",
+      "Artículo 55. Funciones del órgano de intervención."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-99",
+      "Artículo 99. Liquidación."
     ]
   ],
   "imputa": [
@@ -109759,6 +110119,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-54",
       "Artículo 54. Procesos de deliberación participativa par"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-5",
+      "Artículo 5. El director técnico farmacéutico."
     ]
   ],
   "impusieron": [
@@ -110453,6 +110819,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Enseñanzas y organización."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-32",
+      "Artículo 32. Acceso a la categoría de oficial."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title3",
+      "art-33",
+      "Artículo 33. Acceso a la categoría de subinspector."
     ]
   ],
   "implicado": [
@@ -112519,6 +112897,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-82",
       "Artículo 82. Liquidación y reembolso de las participaci"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-71",
+      "Artículo 71. Liquidación y reembolso de las aportacione"
     ]
   ],
   "impulsan": [
@@ -113997,6 +114381,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-24",
+      "Artículo 24. Socios de trabajo."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-123",
+      "Artículo 123. Concepto y caracteres."
     ]
   ],
   "imperiosas": [
@@ -114689,6 +115085,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Registros y autorizaciones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico administrativo de la activ"
     ]
   ],
   "impidiendo": [
@@ -115507,6 +115909,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
     ]
   ],
   "impulsados": [
@@ -116369,6 +116777,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-28",
       "Artículo 28. Promoción de la investigación, el desarrol"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-35",
+      "Artículo 35. Marca de excelencia en igualdad."
     ]
   ],
   "implicitos": [
@@ -116721,6 +117135,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Simplificación, legalidad y transparencia."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-33",
+      "Artículo 33. Entidades de control."
     ]
   ],
   "impulsadas": [
@@ -117191,6 +117611,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "imdg": [
@@ -118243,6 +118669,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-67",
       "Artículo 67. Impartición del Nivel Básico de las enseña"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-73",
+      "Artículo 73. Centros integrados y centros de referencia"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-82",
+      "Artículo 82. Centros."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-85",
+      "Artículo 85. Centros."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-110",
+      "Artículo 110. Modalidades en la oferta de enseñanzas."
     ]
   ],
   "implementado": [
@@ -118329,6 +118779,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-64",
       "Artículo 64. Plan estratégico y planes de actuación en "
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "impulsor": [
@@ -118819,6 +119275,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-148",
       "Artículo 148. Descalificación de sociedades cooperativa"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-139",
+      "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title3",
+      "art-44",
+      "Artículo 44. El régimen legal supletorio del matrimonio"
     ]
   ],
   "imputara": [
@@ -120177,6 +120645,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-91",
       "Artículo 91. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-19",
+      "Artículo 19. Inalienabilidad."
     ]
   ],
   "implantarse": [
@@ -120939,6 +121413,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-68",
       "Artículo 68. Impugnación de acuerdos del Consejo rector"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen de recursos y reclamaciones."
     ]
   ],
   "imposibiliten": [
@@ -121415,6 +121895,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Ayudas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-67",
+      "Artículo 67. Principios del procedimiento sancionador."
     ]
   ],
   "imprevistos": [
@@ -122601,6 +123093,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-53",
+      "Artículo 53. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "improrrogabilidad": [
@@ -123507,6 +124005,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-43",
       "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-6",
+      "Artículo 6. Reglamento de participación."
     ]
   ],
   "impusieren": [
@@ -123581,6 +124085,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones para el ahorro de energía y l"
     ]
   ],
   "imponerselas": [
@@ -125705,6 +126215,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-3",
       "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho a la atención sanitaria."
     ]
   ],
   "imparte": [
@@ -126139,6 +126655,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-141",
       "Artículo 141. Departamentos de coordinación didáctica."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-131",
+      "Artículo 131. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-137",
+      "Artículo 137. Regulación y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-139",
+      "Artículo 139. Departamentos."
     ]
   ],
   "imprimiran": [
@@ -127073,6 +127607,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-5",
+      "Artículo 5. El director técnico farmacéutico."
     ]
   ],
   "impartirlos": [
@@ -127651,6 +128191,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18",
       "Artículo 18. Ámbito de la salud física."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-12",
+      "Artículo 12. La implantación de las actuaciones de gene"
     ]
   ],
   "implementando": [
@@ -127975,6 +128521,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-32",
       "Artículo 32. Intervención del servicio."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-53",
+      "Artículo 53. Extinción de los contratos."
     ]
   ],
   "improductivos": [
@@ -129041,6 +129593,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-53",
+      "Artículo 53. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "imprecisiones": [
@@ -129183,6 +129741,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-47",
       "Artículo 47. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "importo": [
@@ -129463,6 +130027,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "impositiva": [
@@ -130109,6 +130691,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "impedirlas": [
@@ -130441,6 +131029,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-49",
       "Artículo 49. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-23",
+      "Artículo 23. Capacidad para otorgar carta de nupcias o "
     ]
   ],
   "imposibilitante": [
@@ -130801,6 +131395,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-45",
+      "Artículo 45. Requisitos específicos."
     ]
   ],
   "impulsarlo": [
@@ -133071,6 +133671,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-149",
       "Artículo 149. Infracciones en el transporte marítimo."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "imprimirse": [
@@ -133847,6 +134453,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de la Junta de Gobierno."
     ]
   ],
   "impermeabilizados": [
@@ -134077,6 +134689,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "impericia": [
@@ -135551,6 +136169,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-87",
       "Artículo 87. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-79",
+      "Artículo 79. Ejercicio económico y determinación de res"
     ]
   ],
   "imputarlas": [
@@ -135607,6 +136231,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-89",
       "Artículo 89. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-81",
+      "Artículo 81. Imputación de pérdidas."
     ]
   ],
   "impugnadores": [
@@ -138077,6 +138707,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Interés público de la arquitectura."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title3",
+      "art-10",
+      "Artículo 10. La Secretaría General."
     ]
   ],
   "impondria": [
@@ -138481,6 +139123,38 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "implicandolas": [
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
+    ]
+  ],
+  "impriman": [
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
+    ]
+  ],
+  "implantaron": [
+    [
+      "BOE-A-2007-9419",
+      "title4",
+      "art-19",
+      "Artículo 19. Calidad y garantía de equipos e instalacio"
+    ]
+  ],
+  "imperceptible": [
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-19",
+      "Artículo 19. Áreas de reserva de sonidos de origen natu"
     ]
   ]
 };

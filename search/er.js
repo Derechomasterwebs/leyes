@@ -5309,6 +5309,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-32",
       "Artículo 32. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-53",
+      "Artículo 53. Adopción de medidas cautelares y preventiv"
     ]
   ],
   "erronea": [
@@ -5701,6 +5707,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-39",
+      "Artículo 39. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-16",
+      "Artículo 16. Actos dispositivos sobre la vivienda habit"
     ]
   ],
   "eruptivos": [
@@ -6413,6 +6431,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-18",
       "Artículo 18. Requisitos."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-70",
+      "Artículo 70. Transmisión de las aportaciones."
     ]
   ],
   "erasmus": [
@@ -7729,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-8",
       "Artículo 8. Notificaciones de detección temprana."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de utilidad pública de la luc"
     ]
   ],
   "erradicado": [
@@ -8017,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-88",
       "Artículo 88. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-9",
+      "Artículo 9. Desarrollo de la estructura orgánica del In"
     ]
   ],
   "erratica": [
@@ -8081,6 +8117,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-79",
       "Artículo 79. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-13",
+      "Artículo 13. Declaración oficial de la existencia de un"
     ]
   ],
   "erosionabilidad": [

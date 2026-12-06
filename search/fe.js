@@ -451,6 +451,132 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
       "Artículo primero. Modificación parcial de la Ley 15/199"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas sensibles."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las Actividades Feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-9",
+      "Artículo 9. Instituciones feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-10",
+      "Artículo 10. Capacidad y patrimonio de las institucione"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de las instituciones feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras entidades organizadoras de ferias y "
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de todas las entidades organi"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-14",
+      "Artículo 14. Control económico y memoria."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-15",
+      "Artículo 15. Comités organizadores."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title4",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title4",
+      "art-17",
+      "Artículo 17. Supervisión y control."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title5",
+      "art-18",
+      "Artículo 18. Consejo de Actividades Feriales de Aragón."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-23",
+      "Artículo 23. Carácter, finalidad y estructura:"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-24",
+      "Artículo 24. Inscripciones y su variación."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-25",
+      "Artículo 25. Baja en el Registro."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-26",
+      "Artículo 26. Publicidad registral."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-28",
+      "Artículo 28. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-30",
+      "Artículo 30. Sanciones accesorias."
     ]
   ],
   "ferroviarias": [
@@ -4775,6 +4901,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -5161,6 +5293,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "febrero": [
@@ -15359,6 +15497,72 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
       "Artículo primero. Modificación parcial de la Ley 15/199"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las Actividades Feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de las instituciones feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de todas las entidades organi"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-15",
+      "Artículo 15. Comités organizadores."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title5",
+      "art-18",
+      "Artículo 18. Consejo de Actividades Feriales de Aragón."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-23",
+      "Artículo 23. Carácter, finalidad y estructura:"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title6",
+      "art-24",
+      "Artículo 24. Inscripciones y su variación."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-28",
+      "Artículo 28. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-30",
+      "Artículo 30. Sanciones accesorias."
     ]
   ],
   "feria": [
@@ -15715,6 +15919,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las Actividades Feriales."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-6",
+      "Artículo 6. Reglamento de participación."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-28",
+      "Artículo 28. Clasificación de las infracciones."
     ]
   ],
   "ferroviarios": [
@@ -18189,6 +18429,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-59",
       "Artículo 59. Servicios de acogida sustitutoria del hoga"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-41",
+      "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-ter",
+      "Artículo 50 ter. Cultura."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "fedatario": [
@@ -18749,6 +19007,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. La secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-115",
+      "Artículo 115. Transmisión de derechos."
     ]
   ],
   "federal": [
@@ -19813,6 +20077,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-85",
       "Artículo 85. Órgano ambiental y órgano sustantivo."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fermentada": [
@@ -22585,6 +22855,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "federativa": [
@@ -26819,6 +27095,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-25",
       "Artículo 25. Salud."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50-bis",
+      "Artículo 50 bis. Deporte y actividad deportiva."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes de acción tutorial."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
     ]
   ],
   "fehacientes": [
@@ -27591,6 +27885,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificaciones relativas a los plazos de pr"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de apertura en domingos y días fes"
     ]
   ],
   "ferreas": [
@@ -28543,6 +28843,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-14",
       "Artículo 14. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "feminizadas": [
@@ -29539,6 +29845,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Capacitación del personal al servicio d"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación del profesorado."
     ]
   ],
   "fetales": [
@@ -29571,6 +29889,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado."
     ]
   ],
   "fertiles": [
@@ -34081,6 +34405,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-27",
       "Artículo 27. Cumplimentación de la historia clínica."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title4",
+      "art-64",
+      "Artículo 64. Publicidad destinada a las personas facult"
     ]
   ],
   "fermentados": [
@@ -35599,6 +35929,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-43",
+      "Artículo 43. Igualdad en las políticas sociales."
     ]
   ],
   "fenecido": [
@@ -36031,6 +36373,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de inscripción de las federa"
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-12",
+      "Artículo 12. Convenios de colaboración."
     ]
   ],
   "fesabid": [
@@ -37039,6 +37387,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Integración de contenidos curriculares"
     ]
   ],
   "felib": [
@@ -37157,6 +37511,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-46",
       "Artículo 46. Presencia equilibrada en los órganos direc"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Política de igualdad salarial entre mu"
     ]
   ],
   "feminicidios": [

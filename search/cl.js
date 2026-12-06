@@ -21915,6 +21915,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de publicidad activa."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la protección e información y obl"
     ]
   ],
   "clasificaciones": [
@@ -36295,6 +36301,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-67",
       "Artículo 67. Planificación y prevención."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title8",
+      "art-171",
+      "Artículo 171. Edificios destinados a centros docentes p"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cloro": [
@@ -38323,6 +38341,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-50",
       "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-102",
+      "Artículo 102. Responsabilidad."
     ]
   ],
   "clausurar": [
@@ -38901,6 +38925,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-72",
       "Artículo 72. Funciones de la inspección de turismo."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "clasificandolas": [
@@ -39087,6 +39117,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-61",
+      "Artículo 61. Reinicio de la actividad."
     ]
   ],
   "climatologico": [
@@ -40023,6 +40059,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-16",
+      "Artículo 16. Cribado genético."
     ]
   ],
   "cloracion": [

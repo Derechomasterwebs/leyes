@@ -10789,6 +10789,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-4",
+      "Artículo 4. De las cooperativas de consumidores y usuar"
     ]
   ],
   "ecologicamente": [
@@ -11135,6 +11141,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-11",
       "Artículo 11. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del Patrimonio Documental de Extr"
     ]
   ],
   "eclesiastica": [
@@ -12313,6 +12325,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-82",
       "Artículo 82. Documentos de entidades privadas."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento de Integración en el Sistema"
     ]
   ],
   "economato": [
@@ -13245,6 +13263,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. El director general o directora general."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-11",
+      "Artículo 11. Nombramiento."
+    ],
+    [
+      "BOE-A-2007-14406",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento."
     ]
   ],
   "ecosistemicos": [

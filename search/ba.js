@@ -8535,6 +8535,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-32",
       "Artículo 32. El Registro de Zonas Protegidas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
     ]
   ],
   "balizadas": [
@@ -15965,6 +15971,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-99",
+      "Artículo 99. Obligaciones para con los servicios de ins"
     ]
   ],
   "basica": [
@@ -27225,6 +27237,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-29",
+      "Artículo 29. Ejercicio de la función inspectora."
     ]
   ],
   "basa": [
@@ -29891,6 +29909,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-69",
+      "Artículo 69. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-78",
+      "Artículo 78. Clases de resultados contables."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-91",
+      "Artículo 91. Escritura e inscripción de la fusión."
     ]
   ],
   "bancarias": [
@@ -38095,6 +38131,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-75",
       "Artículo 75. Enseñanzas postobligatorias."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-62",
+      "Artículo 62. Principios generales del bachillerato."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-106",
+      "Artículo 106. Pruebas para la obtención de titulaciones"
     ]
   ],
   "bachillerato": [
@@ -42249,6 +42297,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-23",
+      "Artículo 23. Vigilantes municipales."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-27",
+      "Artículo 27. Deberes."
     ]
   ],
   "bastar": [
@@ -42697,6 +42757,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "barcas": [
@@ -43465,6 +43531,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-35",
       "Artículo 35. Iniciativas de desarrollo local e innovaci"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "baile": [
@@ -46177,6 +46255,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "bajados": [
@@ -46591,6 +46675,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "basura": [
@@ -50161,6 +50251,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "bastare": [
@@ -50887,6 +50989,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del Patrimonio Documental de Extr"
     ]
   ],
   "ballesteros": [
@@ -51457,6 +51565,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-89",
       "Artículo 89. La señalización como medida de difusión de"
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
     ]
   ],
   "balancin": [
@@ -58417,6 +58531,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenidos y publicidad con relación a la "
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenidos y publicidad en relación con la"
     ]
   ],
   "baserca": [
@@ -59255,6 +59375,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "batzarres": [

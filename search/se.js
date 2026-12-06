@@ -34993,6 +34993,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3-septies",
       "Artículo 3 septies. Caducidad."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "sexual": [
@@ -39313,6 +39331,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Vinos de calidad con indicación geográfica"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
     ]
   ],
   "separar": [
@@ -40209,6 +40233,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-36",
       "Artículo 36. Competencias."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias del Consejo de Gobierno."
     ]
   ],
   "semana": [
@@ -48457,6 +48487,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Mujeres en la ciencia, la tecnología, "
     ]
   ],
   "series": [
@@ -50659,6 +50695,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los instrumentos de ordenació"
+    ],
+    [
+      "BOE-A-2007-12564",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseño de subestaciones."
     ]
   ],
   "servidores": [
@@ -53713,6 +53755,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-49",
       "Artículo 49. Deberes de los profesionales de los centro"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "semipresencial": [
@@ -54069,6 +54117,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-77",
       "Artículo 77. Centros y modalidades de enseñanza."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-102",
+      "Artículo 102. Oferta de enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-104",
+      "Artículo 104. Principios generales de las enseñanzas de"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-110",
+      "Artículo 110. Modalidades en la oferta de enseñanzas."
     ]
   ],
   "sexta": [
@@ -61941,6 +62007,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-85",
       "Artículo 85. Tramitación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-33",
+      "Artículo 33. Eje Transinsular de Infraestructuras de Tr"
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestación del servicio público de radio y"
     ]
   ],
   "sesgos": [
@@ -62345,6 +62423,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-41",
       "Artículo 41. Igualdad en el trabajo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Mujeres en la ciencia, la tecnología, "
     ]
   ],
   "separadamente": [
@@ -86575,6 +86659,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-22",
       "Artículo 22. Órgano instructor."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-62",
+      "Artículo 62. Derecho de sindicación."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-89",
+      "Artículo 89. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-133",
+      "Artículo 133. Concepto y caracteres."
     ]
   ],
   "separase": [
@@ -86825,6 +86927,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-17",
       "Artículo 17. Gobierno."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title2",
+      "art-7",
+      "Artículo 7. El director o directora."
     ]
   ],
   "servido": [
@@ -98079,6 +98187,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-47",
       "Artículo 47. Prestación económica única por daños y sec"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho a la atención sanitaria."
     ]
   ],
   "sensorial": [
@@ -99823,6 +99937,54 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la actuación pública y de inf"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-13",
+      "Artículo 13. Fijación de objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-21",
+      "Artículo 21. Mapas de ruido. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-28",
+      "Artículo 28. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-48",
+      "Artículo 48. Trabajos en la vía pública, obras públicas"
     ]
   ],
   "senalaran": [
@@ -100611,6 +100773,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Contratación pública."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación pública."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-119",
+      "Artículo 119. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "serian": [
@@ -107041,6 +107215,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-51",
       "Artículo 51. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title10",
+      "art-34",
+      "Artículo 34. Control parlamentario."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-42",
+      "Artículo 42. Constitución de la Asamblea General."
     ]
   ],
   "senalamiento": [
@@ -110241,6 +110427,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-14",
       "Artículo 14. Procedimientos de selección."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-15",
+      "Artículo 15. Selección del profesorado."
     ]
   ],
   "seguidos": [
@@ -114659,6 +114851,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-47",
+      "Artículo 47. Establecimiento de los servicios."
     ]
   ],
   "sexto": [
@@ -122381,6 +122579,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-17",
       "Artículo 17. Asistencia en la Cámara."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas designables e incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-3",
+      "Artículo 3. Designación proporcional."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-4",
+      "Artículo 4. Proposición de candidaturas y paridad."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-6",
+      "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-8",
+      "Artículo 8. Comparecencia de los Senadores y Senadoras "
     ]
   ],
   "ses": [
@@ -122919,6 +123153,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-20",
       "Artículo 20. Gestión de servicios públicos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-quater",
+      "Artículo 79 quater. Requisitos técnicos de calidad y co"
     ]
   ],
   "seminaristas": [
@@ -125777,6 +126017,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-107",
       "Artículo 107. Delegaciones y oficinas exteriores autonó"
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-19",
+      "Artículo 19. Contratos de obligación de servicio públic"
     ]
   ],
   "servida": [
@@ -126567,6 +126813,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-35",
       "Artículo 35. Señalización de los límites de la autoriza"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-89",
+      "Artículo 89. Documentos de control."
     ]
   ],
   "sendos": [
@@ -126857,6 +127109,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-20",
       "Artículo 20. Registros de montes protectores y de monte"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title9",
+      "art-33",
+      "Artículo 33. Comités profesionales."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-30",
+      "Artículo 30. Declaración."
     ]
   ],
   "seleccionaran": [
@@ -127195,6 +127465,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-88",
       "Artículo 88. Principios rectores del acceso al empleo p"
+    ],
+    [
+      "BOE-A-2007-12563",
+      "title4",
+      "art-17",
+      "Artículo 17. Designación del mediador."
     ]
   ],
   "senador": [
@@ -127857,6 +128133,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Artículo 17. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-4",
+      "Artículo 4. Proposición de candidaturas y paridad."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-7",
+      "Artículo 7. Ceses y vacantes."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
     ]
   ],
   "severidad": [
@@ -128993,6 +129287,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-109",
       "Artículo 109. Escisión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-93",
+      "Artículo 93. Escisión."
     ]
   ],
   "senorios": [
@@ -129725,6 +130025,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-27",
       "Artículo 27. Empleados públicos."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones de violencia ejercida contra la"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación social."
     ]
   ],
   "sectorialmente": [
@@ -133531,6 +133843,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
     ]
   ],
   "sedentarismo": [
@@ -134773,6 +135091,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
     ]
   ],
   "sepa": [
@@ -135003,6 +135333,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-15",
+      "Artículo 15. Promoción de la igualdad de género en los "
     ]
   ],
   "sesf": [
@@ -136903,6 +137239,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-225",
       "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del artículo 39 de la Ley 9/2"
     ]
   ],
   "semirremolques": [
@@ -137193,6 +137535,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-43",
       "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-95",
+      "Artículo 95. Requisitos."
     ]
   ],
   "seca": [
@@ -139173,6 +139521,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos de las personas asociadas."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
     ]
   ],
   "sentenciar": [
@@ -147025,6 +147379,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y sede."
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno y dirección."
     ]
   ],
   "senas": [
@@ -147339,6 +147699,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-127",
+      "Artículo 127. El proyecto educativo."
     ]
   ],
   "semipresenciales": [
@@ -149249,6 +149621,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-34",
       "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
     ]
   ],
   "semielaborado": [
@@ -149419,6 +149797,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2007-9418",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo Asesor."
     ]
   ],
   "sebc": [
@@ -152747,6 +153131,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
     ]
   ],
   "semiconserva": [
@@ -152851,6 +153241,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title5",
+      "art-47",
+      "Artículo 47. Competencias."
     ]
   ],
   "sepides": [
@@ -153989,6 +154385,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto de la planificación energética regi"
     ]
   ],
   "sentara": [
@@ -161157,6 +161559,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Cese y designación de sustitutos."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-4",
+      "Artículo 4. Proposición de candidaturas y paridad."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-7",
+      "Artículo 7. Ceses y vacantes."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
     ]
   ],
   "segmentaran": [
@@ -161389,6 +161809,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-32",
       "Artículo 32. Calidad acústica en la edificación."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ],
   "senalarlo": [
@@ -163537,6 +163963,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificación de la Ley 1/1985, de 23 de en"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del artículo 56 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación del artículo 61 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del artículo 62 de la Ley 9/2"
     ]
   ],
   "seleccionarla": [
@@ -164855,6 +165299,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "sexenal": [
@@ -167733,6 +168195,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-7",
+      "Artículo 7. Receta veterinaria para animales de producc"
     ]
   ],
   "semipeatonalizacion": [
@@ -168833,6 +169301,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-39",
       "Artículo 39. Administraciones municipales."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-46",
+      "Artículo 46. Organización y conservación de la document"
     ]
   ],
   "senalarla": [
@@ -169221,6 +169695,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-29",
       "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-19",
+      "Artículo 19. Indemnizaciones en la lucha obligatoria."
     ]
   ],
   "secucion": [
@@ -171391,6 +171871,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Otras normas específicas del régimen jurídi"
+    ]
+  ],
+  "seguirlo": [
+    [
+      "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

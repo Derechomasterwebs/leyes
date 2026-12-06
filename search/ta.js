@@ -14811,6 +14811,60 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-14",
       "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles guagua-taxi y de vehículos de alt"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-62",
+      "Artículo 62. Tipos de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-82",
+      "Artículo 82. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-83",
+      "Artículo 83. Titularidad de las licencias y autorizacio"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas sensibles."
     ]
   ],
   "tabaquica": [
@@ -16089,6 +16143,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios generales."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-59",
+      "Artículo 59. Coordinación del transporte insular integr"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "tardar": [
@@ -19861,6 +19933,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "tasador": [
@@ -20363,6 +20447,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-7",
+      "Artículo 7. Receta veterinaria para animales de producc"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "tanques": [
@@ -30705,6 +30801,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -31903,6 +32017,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-86",
       "Artículo 86. Planes y programas específicos para el alu"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-116",
+      "Artículo 116. Profesorado y personal de atención educat"
     ]
   ],
   "tacha": [
@@ -33413,6 +33539,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrumentos de intervención administrativa"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
     ]
   ],
   "tarifarios": [
@@ -37301,6 +37433,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-119",
       "Artículo 119. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title7",
+      "art-48",
+      "Artículo 48. Constitución, funciones y composición del "
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-11",
+      "Artículo 11. Captura y suelta."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "tallas": [
@@ -37441,6 +37597,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-31",
       "Artículo 31. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-25",
+      "Artículo 25. Orden Anual de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-28",
+      "Artículo 28. Tallas y Cupos de captura."
     ]
   ],
   "tacos": [
@@ -39667,6 +39835,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Tasa 05 por servicios en"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
     ]
   ],
   "taludes": [
@@ -43779,6 +43953,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-144",
       "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-27",
+      "Artículo 27. Prohibiciones por razón del sitio o lugar."
     ]
   ],
   "ta1": [
@@ -43837,6 +44017,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen competencial."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-85",
+      "Artículo 85. Zonas de prestación conjunta."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas sensibles."
     ]
   ],
   "tados": [

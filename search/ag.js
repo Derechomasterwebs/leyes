@@ -3933,6 +3933,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-9",
+      "Artículo 9. Planificación."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-30",
+      "Artículo 30. Los Archivos Centrales."
     ]
   ],
   "agente": [
@@ -7019,6 +7031,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-49",
       "Artículo 49. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "agencias": [
@@ -10971,6 +10989,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-139",
+      "Artículo 139. Departamentos."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-15",
+      "Artículo 15. Consejos de usuarios."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title6",
+      "art-48",
+      "Artículo 48. Voluntariado de protección civil y emergen"
     ]
   ],
   "agroalimentaria": [
@@ -20247,6 +20289,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-28",
       "Artículo 28. Revisión en vía administrativa."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title1",
+      "art-3",
+      "Artículo 3. Viceconsejeros."
     ]
   ],
   "agrupaciones": [
@@ -21571,6 +21619,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-108",
+      "Artículo 108. Régimen disciplinario."
     ]
   ],
   "agrupacion": [
@@ -26939,6 +26999,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-80",
       "Artículo 80. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas específicas en el ámbito de la for"
     ]
   ],
   "agrupados": [
@@ -29287,6 +29353,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-100",
       "Artículo 100. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-28",
+      "Artículo 28. Organización en red del Sistema Andaluz de"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title4",
+      "art-30",
+      "Artículo 30. Tramitación administrativa."
     ]
   ],
   "agrupa": [
@@ -29706,6 +29784,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2008-5723",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2007-10665",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-8714",
       "title1",
       "art-2",
       "Artículo 2. Profesionales colegiados."
@@ -31995,6 +32085,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title1",
+      "art-2",
+      "Artículo 2. Precisiones sobre el ámbito de aplicación."
     ]
   ],
   "agraria": [
@@ -33641,6 +33737,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-30",
+      "Artículo 30. Agentes del Sistema Andaluz del Conocimien"
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-5",
+      "Artículo 5. Figuras de calidad agroalimentarias."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-126",
+      "Artículo 126. Concepto y caracteres."
     ]
   ],
   "agricultores": [
@@ -34817,6 +34931,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-117",
       "Artículo 117. Balance final."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-101",
+      "Artículo 101. Balance final."
     ]
   ],
   "agresor": [
@@ -35119,6 +35239,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-47",
       "Artículo 47. Prestación económica única por daños y sec"
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-58",
+      "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-38",
+      "Artículo 38. Valoración de rentas."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-39",
+      "Artículo 39. Prestación periódica para mujeres que sufr"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones de violencia ejercida contra la"
     ]
   ],
   "agresiones": [
@@ -36493,6 +36655,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title7",
+      "art-35",
+      "Artículo 35. Prescripción y caducidad en el procedimien"
     ]
   ],
   "agresion": [
@@ -38653,6 +38827,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de ahorro y eficiencia energétic"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas de promoción y uso de los biocarbu"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title3",
+      "art-22",
+      "Artículo 22. Racionalización del consumo de energía."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agregar": [
@@ -39185,6 +39383,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-57",
       "Artículo 57. Criterios para la determinación y graduaci"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title3",
+      "art-31",
+      "Artículo 31. Efectos."
     ]
   ],
   "agilizar": [
@@ -43781,6 +43985,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Órganos de la Agencia."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen de recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de los actos dictados por "
     ]
   ],
   "agruparan": [
@@ -44299,6 +44515,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "agravacion": [
@@ -44613,6 +44835,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-7",
       "Artículo 7. Sanciones."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-28",
+      "Artículo 28. Potestad de reemplazo."
     ]
   ],
   "agotar": [
@@ -48739,6 +48967,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-80",
       "Artículo 80. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-48",
+      "Artículo 48. Estrategias y medidas de apoyo y refuerzo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-125",
+      "Artículo 125. Disposiciones generales."
     ]
   ],
   "agilice": [
@@ -52567,6 +52807,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-36",
       "Artículo 36. Comisión Regional de Acreditación, Evaluac"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "agricultoras": [
@@ -53069,6 +53315,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-59",
       "Artículo 59. Valor de las donaciones computables y cola"
+    ],
+    [
+      "BOE-A-2007-10410",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
     ]
   ],
   "agropecuarias": [
@@ -55695,6 +55947,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-94",
       "Artículo 94. Programas de cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrumentos de la cooperación internacion"
     ]
   ],
   "aguda": [
@@ -57577,6 +57841,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-34",
+      "Artículo 34. Programas de intervención con hombres en r"
     ]
   ],
   "agroclimaticas": [
@@ -57917,6 +58187,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "agregadoras": [
@@ -61175,6 +61451,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-56",
       "Artículo 56. Medidas provisionales en supuestos de urge"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
     ]
   ],
   "agraciada": [
@@ -62205,6 +62487,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aglutinada": [
@@ -62487,6 +62775,68 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Normativa específica para cada nivel."
+    ]
+  ],
+  "agecam": [
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación del Observatorio Regional para las"
+    ]
+  ],
+  "agotables": [
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "agermanados": [
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-8",
+      "Artículo 8. Afección especial de los bienes de los cóny"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-11",
+      "Artículo 11. Gastos de un cónyuge para satisfacer las n"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-40",
+      "Artículo 40. Administración y disposición de los bienes"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-42",
+      "Artículo 42. Extinción y disolución de la germanía."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
+    ]
+  ],
+  "agermanado": [
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ]
 };

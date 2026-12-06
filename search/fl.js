@@ -1355,6 +1355,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-15",
+      "Artículo 15. Consejos de usuarios."
     ]
   ],
   "flotantes": [
@@ -9057,6 +9063,90 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-18",
       "Artículo 18. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Regional de Pesca Continental."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-12",
+      "Artículo 12. Competiciones deportivas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-19",
+      "Artículo 19. Aguas vedadas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-20",
+      "Artículo 20. Aguas acotadas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-21",
+      "Artículo 21. Aguas libres."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-22",
+      "Artículo 22. Delimitación y señalización."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-23",
+      "Artículo 23. Plan Regional de Ordenación Piscícola."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-24",
+      "Artículo 24. Planes Técnicos de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-34",
+      "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-35",
+      "Artículo 35. Alteración de fondos, márgenes y riberas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "fletamento": [
@@ -9305,6 +9395,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-9",
       "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa."
     ]
   ],
   "fluidos": [
@@ -11901,6 +12003,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. El aprendizaje a lo largo de la vida."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la participación y de la confian"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-48",
+      "Artículo 48. Estrategias y medidas de apoyo y refuerzo."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
     ]
   ],
   "fluye": [
@@ -12271,6 +12391,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-74",
       "Artículo 74. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-24",
+      "Artículo 24. Planes Técnicos de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "fluido": [
@@ -12759,6 +12897,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones de colaboración."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flexibilizarse": [
@@ -14387,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-29",
       "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-40",
+      "Artículo 40. Cultura andaluza."
     ]
   ],
   "flegt": [
@@ -14999,6 +15155,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-98",
       "Artículo 98. Objetivos."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas de promoción y uso de los biocarbu"
     ]
   ],
   "flojamente": [
@@ -15629,6 +15791,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title22",
       "art-37-3",
       "Artículo 37. Medidas relativas al régimen concesional."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-31",
+      "Artículo 31. Régimen de caudales ecológicos."
     ]
   ],
   "fluyen": [
@@ -16781,6 +16949,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "flamencas": [
@@ -16807,6 +16981,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-16",
       "Artículo 16. Peñas flamencas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-80",
+      "Artículo 80. Objetivos."
     ]
   ],
   "flamencos": [
@@ -17369,6 +17549,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "fletante": [
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa."
     ]
   ]
 };

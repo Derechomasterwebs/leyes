@@ -1533,6 +1533,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "ilegal": [
@@ -6291,6 +6297,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-109",
       "Artículo 109. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-55",
+      "Artículo 55. Criterios de graduación."
     ]
   ],
   "ilustrisima": [
@@ -8363,6 +8381,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-97",
       "Artículo 97. Requisitos y modalidades de la modificació"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-47",
+      "Artículo 47. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-53",
+      "Artículo 53. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "ilicitud": [
@@ -9287,6 +9317,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-33",
       "Artículo 33. Sanciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title5",
+      "art-68",
+      "Artículo 68. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-108",
+      "Artículo 108. Sanciones."
     ]
   ],
   "ilustrada": [

@@ -4527,6 +4527,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "jove": [

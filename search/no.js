@@ -13465,6 +13465,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-56",
       "Artículo 56. Autorización de actuaciones arqueológicas "
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-32",
+      "Artículo 32. Agotamiento o variación notable de los cau"
     ]
   ],
   "notorio": [
@@ -14127,6 +14133,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-119",
       "Artículo 119. Procedimientos de control e inspección."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-53",
+      "Artículo 53. Extinción de los contratos."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-28",
+      "Artículo 28. Clasificación de las infracciones."
     ]
   ],
   "normalidad": [
@@ -14999,6 +15017,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-25",
       "Artículo 25. Personal e instalaciones de vigilancia."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de restablecimiento."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-38",
+      "Artículo 38. Restablecimiento."
     ]
   ],
   "notificado": [
@@ -25969,6 +26017,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-30",
       "Artículo 30. Otras normas de la investigación."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación de los po"
     ]
   ],
   "notaria": [
@@ -28617,6 +28671,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-104",
+      "Artículo 104. Concepto y caracteres."
     ]
   ],
   "noventa": [
@@ -30397,6 +30457,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-27",
       "Artículo 27. Ocio, tiempo libre y turismo."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de perturbación. Normas generales."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-49",
+      "Artículo 49. Carga y descarga de mercancías."
     ]
   ],
   "noche": [
@@ -38945,6 +39023,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición y designación."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title2",
+      "art-16",
+      "Artículo 16. Composición."
     ]
   ],
   "nominativas": [
@@ -42961,6 +43045,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentos públicos y privados."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del Patrimonio Documental de Extr"
     ]
   ],
   "nombren": [
@@ -46513,6 +46603,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-32",
+      "Artículo 32. Agotamiento o variación notable de los cau"
     ]
   ],
   "notificarlo": [
@@ -47175,6 +47271,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-91",
       "Artículo 91. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa."
     ]
   ],
   "normalizados": [
@@ -49059,6 +49161,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicación y efectos."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-13",
+      "Artículo 13. Declaración oficial de la existencia de un"
     ]
   ],
   "notoriamente": [
@@ -49817,6 +49925,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-35",
       "Artículo 35. Condecoraciones, premios, honores y distin"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title4",
+      "art-28",
+      "Artículo 28. Condecoraciones, honores y distinciones."
     ]
   ],
   "notifican": [
@@ -53885,6 +53999,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title4",
+      "art-15",
+      "Artículo 15. Licencia de pesca."
     ]
   ],
   "noniesdecies": [
@@ -55407,6 +55527,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-113",
       "Artículo 113. Investigación, desarrollo e innovación en"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "notorias": [
@@ -57095,6 +57221,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. El presidente o presidenta."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-9",
+      "Artículo 9. Duración del mandato de los miembros del Co"
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo, y nombramiento y c"
     ]
   ],
   "nombradas": [
@@ -58629,6 +58767,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-23",
       "Artículo 23. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "nombro": [
@@ -60619,6 +60763,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Plenario."
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title2",
+      "art-11",
+      "Artículo 11. Director o directora."
+    ],
+    [
+      "BOE-A-2007-15211",
+      "title2",
+      "art-7",
+      "Artículo 7. El director o directora."
     ]
   ],
   "nominas": [
@@ -62601,6 +62757,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-108",
       "Artículo 108. Análisis técnico del expediente y Declara"
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-16",
+      "Artículo 16. Inscripción."
     ]
   ],
   "notificarla": [
@@ -64323,6 +64491,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-25",
       "Artículo 25. Acuerdo del órgano ambiental sobre la memo"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-32",
+      "Artículo 32. Normas de disciplina social."
     ]
   ],
   "notificante": [
@@ -68051,6 +68225,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-43",
+      "Artículo 43. Actividades con música, entretenimiento u "
     ]
   ],
   "novedosos": [
@@ -68483,6 +68663,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-67",
       "Artículo 67. Planificación y prevención."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nociva": [
@@ -69159,6 +69345,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "novedad": [
@@ -71895,6 +72087,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-45",
       "Artículo 45. Depósito de medicamentos."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones de los depósitos de medicamentos"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-53",
+      "Artículo 53. Funciones."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones."
     ]
   ],
   "notificadora": [
@@ -72051,6 +72261,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-48",
       "Artículo 48. Otorgamiento de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "nombrarlo": [
@@ -73057,6 +73273,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-44",
       "Artículo 44. Incorporación de la juventud a la activida"
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-46",
+      "Artículo 46. Incorporación de la juventud a la activida"
     ]
   ],
   "novarse": [
@@ -73983,6 +74205,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-37",
       "Artículo 37. Composición del Consejo Gallego de Acción "
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-37",
+      "Artículo 37. Gestión de riesgos ordinarios."
     ]
   ],
   "notificandolas": [
@@ -74155,6 +74383,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-88",
       "Artículo 88. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-55",
+      "Artículo 55. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-56",
+      "Artículo 56. Sanciones."
     ]
   ],
   "novillos": [
@@ -75495,6 +75735,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a otorgar instrucciones previas."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
     ]
   ],
   "noventina": [
@@ -75607,6 +75853,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-24",
       "Artículo 24. Colaboración con otros territorios de leng"
+    ]
+  ],
+  "novando": [
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ]
 };

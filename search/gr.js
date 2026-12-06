@@ -13383,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-41",
       "Artículo 41. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias del Consejo de Gobierno."
     ]
   ],
   "grabacion": [
@@ -22229,6 +22235,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-30",
       "Artículo 30. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title3",
+      "art-36",
+      "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-108",
+      "Artículo 108. Sanciones."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-139",
+      "Artículo 139. Infracciones."
     ]
   ],
   "grandes": [
@@ -27309,6 +27333,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-35",
+      "Artículo 35. Alteración de fondos, márgenes y riberas."
     ]
   ],
   "gratuitas": [
@@ -31401,6 +31431,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-36",
       "Artículo 36. Bienes sujetos a depósito bibliográfico de"
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas muy graves."
     ]
   ],
   "gravados": [
@@ -34447,6 +34483,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-9",
+      "Artículo 9. Gestión de los servicios por las sociedades"
     ]
   ],
   "graven": [
@@ -37517,6 +37559,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-118",
       "Artículo 118. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-55",
+      "Artículo 55. Criterios de graduación."
     ]
   ],
   "grabado": [
@@ -37789,6 +37843,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. Publicidad de los plenos de las entidades "
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title4",
+      "art-18",
+      "Artículo 18. Gestión del servicio."
     ]
   ],
   "graduandose": [
@@ -40109,6 +40169,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-58",
       "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "gravan": [
@@ -40971,6 +41037,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-57",
       "Artículo 57. Vivienda, urbanismo y planeamiento."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-50",
+      "Artículo 50. Planeamiento urbanístico, vivienda y trans"
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del artículo 245 de la Ley 9/"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "graficas": [
@@ -41555,6 +41639,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-42",
+      "Artículo 42. Delimitación de las actividades promociona"
     ]
   ],
   "grande": [
@@ -42395,6 +42485,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title14",
       "art-155",
       "Artículo 155. Actas de inspección."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "granada": [
@@ -43527,6 +43623,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79",
+      "Artículo 79. Definición y requisitos mínimos."
     ]
   ],
   "grua": [
@@ -44353,6 +44455,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-16",
+      "Artículo 16. Determinación de necesidades básicas."
     ]
   ],
   "graduando": [
@@ -46351,6 +46459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-58",
       "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title8",
+      "art-54",
+      "Artículo 54. Graduación y actualización de la cuantía d"
     ]
   ],
   "grabo": [
@@ -48243,6 +48357,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title6",
+      "art-42",
+      "Artículo 42. Delimitación de las actividades promociona"
     ]
   ],
   "grata": [
@@ -55447,6 +55567,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación del artículo 77 del texto ref"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title7",
+      "art-29",
+      "Artículo 29. Sanciones."
     ]
   ],
   "graba": [
@@ -55699,6 +55825,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación parcial de la Ley 3/2007, de "
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
     ]
   ],
   "granito": [
@@ -58267,6 +58399,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Catálogo de Montes de Utilidad Pública."
+    ]
+  ],
+  "graffitis": [
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ]
+  ],
+  "gravitatoria": [
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

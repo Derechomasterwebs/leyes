@@ -16991,6 +16991,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-52",
       "Artículo 52. Concepto, modalidades y régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-6",
+      "Artículo 6. Clases de servicios."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title5",
+      "art-32",
+      "Artículo 32. Controles."
     ]
   ],
   "ochenta": [
@@ -19073,6 +19091,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-31",
       "Artículo 31. Prevención."
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "octavo": [
@@ -24877,6 +24901,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-13",
       "Artículo 13. Personal de la Agadic."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-57",
+      "Artículo 57. Proceso electoral del Consejo Rector y la "
     ]
   ],
   "oculten": [
@@ -29229,6 +29259,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "ocurrencia": [
@@ -30449,6 +30491,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-29",
       "Artículo 29. Actividades sometidas a licencia o autoriz"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Superficie de exposición y venta al públic"
     ]
   ],
   "octiesdecies": [
@@ -32191,6 +32239,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-19",
       "Artículo 19. Plantillas y provisión de puestos docentes"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-16",
+      "Artículo 16. Provisión de puestos docentes."
     ]
   ],
   "ocuparen": [
@@ -35597,6 +35651,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-14",
       "Artículo 14. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title4",
+      "art-36",
+      "Artículo 36. Declaración de emergencias de interés gall"
     ]
   ],
   "ocean": [
@@ -35889,6 +35949,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title5",
+      "art-39",
+      "Artículo 39. Consecuencias de la resolución."
     ]
   ],
   "ocupaba": [
@@ -36125,6 +36191,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-47",
       "Artículo 47. Prestación del servicio en segunda activid"
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos del local."
     ]
   ],
   "ocurrido": [
@@ -37613,6 +37685,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "ocasionara": [
@@ -37669,6 +37747,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-129",
       "Artículo 129. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2007-11324",
+      "title8",
+      "art-56",
+      "Artículo 56. Responsabilidad por daños o perjuicios."
     ]
   ],
   "ocurriere": [
@@ -38951,6 +39035,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ocaso": [
@@ -41431,6 +41521,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-51",
       "Artículo 51. Notificación de sospechas de reacción adve"
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ocuparlas": [
@@ -41587,6 +41683,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title2",
+      "art-139",
+      "Artículo 139. Infracciones."
     ]
   ],
   "ocasionase": [
@@ -41627,6 +41729,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas graves."
     ]
   ],
   "oca": [

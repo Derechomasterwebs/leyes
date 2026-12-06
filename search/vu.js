@@ -2267,6 +2267,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-57",
+      "Artículo 57. Participación en las infracciones."
     ]
   ],
   "vuelva": [
@@ -2749,6 +2755,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-97",
       "Artículo 97. Transferencias de funciones y servicios."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-54",
+      "Artículo 54. Inspección de los vehículos a motor."
     ]
   ],
   "vulnera": [
@@ -9785,6 +9797,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-52",
       "Artículo 52. Definición."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-57",
+      "Artículo 57. Imagen de la mujer y del hombre."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title2",
+      "art-6",
+      "Artículo 6. Información y buenas prácticas."
     ]
   ],
   "vuelvan": [

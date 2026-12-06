@@ -323,6 +323,12 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title5",
       "art-23",
       "Artículo 23. Investigación y transferencia."
+    ],
+    [
+      "BOE-A-2008-1183",
+      "title4",
+      "art-32",
+      "Artículo 32. Organismos públicos de investigación."
     ]
   ],
   "ifcg": [

@@ -4679,6 +4679,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-50",
       "Artículo 50. Impulso de la I+D+i empresarial."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de los graffitis y pintadas en"
     ]
   ],
   "numeracion": [
@@ -7417,6 +7423,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-66",
       "Artículo 66. Escuelas oficiales de idiomas."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenidos educativos y requisitos de los "
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-103",
+      "Artículo 103. Requisitos de las escuelas oficiales de i"
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title4",
+      "art-113",
+      "Artículo 113. Principios de equidad."
     ]
   ],
   "nulo": [
@@ -16143,6 +16167,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-7",
+      "Artículo 7. Receta veterinaria para animales de producc"
     ]
   ],
   "numismatico": [
@@ -18045,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-43",
+      "Artículo 43. Iniciación en determinados aprendizajes."
     ]
   ],
   "nupcias": [
@@ -18197,6 +18233,84 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-4",
+      "Artículo 4. Génesis del régimen económico matrimonial v"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen legal supletorio valenciano."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-22",
+      "Artículo 22. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-23",
+      "Artículo 23. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-24",
+      "Artículo 24. La carta de nupcias del incapacitado."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-25",
+      "Artículo 25. El contenido de la carta de nupcias o capi"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-26",
+      "Artículo 26. Momento del otorgamiento de la carta de nu"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-27",
+      "Artículo 27. Requisitos formales de la carta de nupcias"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-28",
+      "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-29",
+      "Artículo 29. Los derechos concedidos por terceros en la"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-34",
+      "Artículo 34. La forma de las donaciones «propter nuptia"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title3",
+      "art-44",
+      "Artículo 44. El régimen legal supletorio del matrimonio"
     ]
   ],
   "nuestro": [
@@ -20863,6 +20977,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-12",
       "Artículo 12. Ejecución de las obras de construcción de "
+    ],
+    [
+      "BOE-A-2007-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno y dirección."
     ]
   ],
   "nutren": [
@@ -21775,6 +21895,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-73",
       "Artículo 73. Aplazamiento y fraccionamiento por los órg"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-33",
+      "Artículo 33. Objeto de la donación «propter nuptias». L"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title2",
+      "art-43",
+      "Artículo 43. La liquidación de la germanía. Posibilidad"
     ]
   ],
   "nudo": [
@@ -24883,6 +25015,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-115",
       "Artículo 115. Modificación del artículo 97 de la Ley 12"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "numera": [
@@ -27781,6 +27919,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación del Colegio Oficial."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "nutrir": [
@@ -28367,6 +28529,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-31",
+      "Artículo 31. Concepto."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-33",
+      "Artículo 33. Objeto de la donación «propter nuptias». L"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-34",
+      "Artículo 34. La forma de las donaciones «propter nuptia"
     ]
   ],
   "nucleotidasa": [
@@ -28517,6 +28697,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito Personal."
+    ],
+    [
+      "BOE-A-2007-8714",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "nutriendose": [

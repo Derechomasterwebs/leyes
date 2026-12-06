@@ -571,6 +571,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de todas las entidades organi"
     ]
   ],
   "ceuta": [
@@ -15953,6 +15965,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-111",
       "Artículo 111. Aprovechamiento de fincas no recolectadas"
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cebo": [
@@ -16495,6 +16513,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-9",
+      "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "censo": [
@@ -19711,6 +19753,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-122",
       "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "certificara": [
@@ -22057,6 +22105,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Sesiones electrónicas."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-3",
+      "Artículo 3. Designación proporcional."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-39",
+      "Artículo 39. Asambleas Generales mediante Delegados."
     ]
   ],
   "cedidas": [
@@ -28005,6 +28065,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-124",
       "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio profesional."
     ]
   ],
   "celeridad": [
@@ -30755,6 +30821,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-133",
       "Artículo 133. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-119",
+      "Artículo 119. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesionario": [
@@ -32469,6 +32541,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Funcionamiento de la Asamblea."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de todas las entidades organi"
     ]
   ],
   "cesar": [
@@ -34093,6 +34171,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-44",
       "Artículo 44. Elección, duración y separación del cargo."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-7",
+      "Artículo 7. Ceses y vacantes."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Rector."
     ]
   ],
   "cerradas": [
@@ -37491,6 +37581,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-29",
       "Artículo 29. Auditores."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title5",
+      "art-131",
+      "Artículo 131. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "cesado": [
@@ -38887,6 +38989,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-134",
       "Artículo 134. Régimen económico."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-44",
+      "Artículo 44. Derecho de voto."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-118",
+      "Artículo 118. Socios."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-119",
+      "Artículo 119. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-120",
+      "Artículo 120. Régimen económico."
     ]
   ],
   "cesionarias": [
@@ -40429,6 +40555,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-40",
       "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-35",
+      "Artículo 35. La revocación de las donaciones por razón "
     ]
   ],
   "celebrarlo": [
@@ -43055,6 +43193,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-7",
+      "Artículo 7. Ceses y vacantes."
     ]
   ],
   "cesa": [
@@ -48395,6 +48545,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-59",
       "Artículo 59. Intervención de los ejemplares capturados "
+    ],
+    [
+      "BOE-A-2007-13827",
+      "title4",
+      "art-89",
+      "Artículo 89. Cancelación."
     ]
   ],
   "centralizados": [
@@ -56857,6 +57013,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-3",
+      "Artículo 3. Domicilio social."
     ]
   ],
   "cenizas": [
@@ -57881,6 +58043,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Tasa 05 por servicios en"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-109",
+      "Artículo 109. Medidas accesorias."
     ]
   ],
   "cesionarios": [
@@ -60199,6 +60367,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-14",
       "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title3",
+      "art-78",
+      "Artículo 78. Definición."
     ]
   ],
   "certifiquen": [
@@ -61169,6 +61343,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Registros y autorizaciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title4",
+      "art-34",
+      "Artículo 34. Autorización provisional de las entidades "
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-10",
+      "Artículo 10. Etiqueta verde de productor de energía elé"
     ]
   ],
   "centesima": [
@@ -67631,6 +67817,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-9",
+      "Artículo 9. Duración del mandato de los miembros del Co"
+    ],
+    [
+      "BOE-A-2007-13684",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo, y nombramiento y c"
     ]
   ],
   "centralizara": [
@@ -68621,6 +68825,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-46",
       "Artículo 46. Ubicación."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-22",
+      "Artículo 22. Participación de la Comunidad de Madrid en"
     ]
   ],
   "cef": [
@@ -68877,6 +69087,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2008-1185",
+      "title2",
+      "art-18",
+      "Artículo 18. Persona titular de la Dirección General de"
     ]
   ],
   "centraran": [
@@ -69713,6 +69929,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de la transferencia."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2007-9097",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones de las Administraciones Pública"
     ]
   ],
   "cederse": [
@@ -70399,6 +70627,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-78",
       "Artículo 78. Cesión de datos."
+    ],
+    [
+      "BOE-A-2008-2491",
+      "title2",
+      "art-27",
+      "Artículo 27. Cesión e intercambio de muestras biológica"
     ]
   ],
   "cercanas": [
@@ -70773,6 +71007,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "centenario": [
@@ -75781,6 +76021,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones acústicas de las actividades c"
     ]
   ],
   "certificadoras": [
@@ -76079,6 +76331,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title2",
+      "art-28",
+      "Artículo 28. Marcas de calidad diferenciada."
     ]
   ],
   "certificat": [
@@ -76893,6 +77151,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas a las deducciones "
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-18",
+      "Artículo 18. Traslados forzosos."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title3",
+      "art-17",
+      "Artículo 17. Sostenibilidad energética del sector públi"
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones de los Consejos Escolares de Loc"
     ]
   ],
   "certificable": [
@@ -78527,6 +78803,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-36",
       "Artículo 36. Autorizaciones."
+    ],
+    [
+      "BOE-A-2008-1186",
+      "title1",
+      "art-4",
+      "Artículo 4. Proposición de candidaturas y paridad."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-16",
+      "Artículo 16. Botiquín de urgencia."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-36",
+      "Artículo 36. Definición y disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la programación general de la "
     ]
   ],
   "cederlas": [
@@ -79895,6 +80195,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-10",
+      "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title3",
+      "art-11",
+      "Artículo 11. Captura y suelta."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-25",
+      "Artículo 25. Orden Anual de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "centralizadamente": [
@@ -80605,6 +80929,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-sexies",
+      "Artículo 79 sexies. Régimen de las autorizaciones."
     ]
   ],
   "centradas": [
@@ -80825,6 +81155,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-126",
       "Artículo 126. Baja obligatoria por causas económicas, t"
+    ],
+    [
+      "BOE-A-2008-756",
+      "title1",
+      "art-7",
+      "Artículo 7. Elección y estatuto de los miembros de la J"
     ]
   ],
   "censados": [
@@ -81163,6 +81499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-90",
       "Artículo 90. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2007-11675",
+      "title2",
+      "art-20",
+      "Artículo 20. Exigencia de comunicación previa."
     ]
   ],
   "cerbere": [
@@ -83607,6 +83949,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-103",
       "Artículo 103. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-87",
+      "Artículo 87. Información a los socios sobre la fusión."
     ]
   ],
   "cenelec": [
@@ -84213,6 +84561,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de todas las entidades organi"
+    ],
+    [
+      "BOE-A-2007-11531",
+      "title3",
+      "art-15",
+      "Artículo 15. Comités organizadores."
     ]
   ],
   "cebados": [
@@ -86719,6 +87085,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-117",
       "Artículo 117. Balance final."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-101",
+      "Artículo 101. Balance final."
     ]
   ],
   "cesase": [
@@ -88553,6 +88925,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title3",
+      "art-9",
+      "Artículo 9. Fórmulas magistrales y autovacunas."
     ]
   ],
   "cercioraran": [
@@ -90901,6 +91279,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-56",
       "Artículo 56. Cuentas anuales e informe de gestión."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-56",
+      "Artículo 56. Informe de las cuentas anuales."
     ]
   ],
   "cetareas": [
@@ -91721,6 +92105,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-115",
       "Artículo 115. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-53",
+      "Artículo 53. Descripción de sanciones."
     ]
   ],
   "centralizan": [

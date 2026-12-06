@@ -15865,6 +15865,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llegado": [
@@ -18729,6 +18735,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-6",
       "Artículo 6. Comunicación previa."
+    ],
+    [
+      "BOE-A-2007-17584",
+      "title2",
+      "art-12",
+      "Artículo 12. Se introduce un nuevo artículo 63 bis en l"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title5",
+      "art-93",
+      "Artículo 93. Definición y regulación."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "llamada": [
@@ -22577,6 +22601,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-30",
       "Artículo 30. Prohibición de ventas en pirámide."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "llamaran": [
@@ -23213,6 +23243,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-72",
+      "Artículo 72. Transportes de ocio y recreo privados comp"
     ]
   ],
   "llevare": [
@@ -23837,6 +23873,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas en materia de endeudamiento y finan"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -25069,6 +25111,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-24",
+      "Artículo 24. Socios de trabajo."
     ]
   ],
   "llano": [
@@ -26441,6 +26489,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-56",
       "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-79-septies",
+      "Artículo 79 septies. Contratación."
     ]
   ],
   "llegan": [
@@ -29443,6 +29497,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "llegaron": [

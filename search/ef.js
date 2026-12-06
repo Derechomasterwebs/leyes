@@ -12597,6 +12597,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-75",
       "Artículo 75. Mutilaciones genitales femeninas."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los transportes."
     ]
   ],
   "efectuara": [
@@ -23353,6 +23359,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-102",
       "Artículo 102. Adquisición de bienes por reducción de ca"
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-99",
+      "Artículo 99. Liquidación."
     ]
   ],
   "efectuarla": [
@@ -27471,6 +27483,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-23",
       "Artículo 23. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2007-8279",
+      "title1",
+      "art-18",
+      "Artículo 18. Los terceros adquirentes de la vivienda ha"
     ]
   ],
   "efluente": [

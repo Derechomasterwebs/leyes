@@ -8003,6 +8003,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-52",
       "Artículo 52. Resolución, forma de pago y justificación."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-12",
+      "Artículo 12. Oficinas de farmacia."
     ]
   ],
   "fraccionaria": [
@@ -9525,6 +9531,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title5",
+      "art-40",
+      "Artículo 40. Establecimientos con régimen especial de h"
     ]
   ],
   "fraudulentas": [
@@ -9803,6 +9815,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales y relaciones con la Ad"
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-56",
+      "Artículo 56. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-9420",
+      "title8",
+      "art-57",
+      "Artículo 57. Procedimiento administrativo sancionador."
     ]
   ],
   "fraudes": [
@@ -11405,6 +11429,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-87",
       "Artículo 87. Nivel básico."
+    ],
+    [
+      "BOE-A-2007-10663",
+      "title3",
+      "art-41",
+      "Artículo 41. Transferencias a los Archivos Centrales."
     ]
   ],
   "fraccionadas": [
@@ -12503,6 +12533,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-18",
       "Artículo 18. Transportes regulares de uso especial y di"
+    ],
+    [
+      "BOE-A-2007-13686",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "francesa": [
@@ -14163,6 +14199,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionamiento de los almacenes mayoristas "
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-57",
+      "Artículo 57. Concepto."
     ]
   ],
   "fronteriza": [
@@ -16091,6 +16151,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-33",
       "Artículo 33. Gestión de los montes catalogados, montes "
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-31",
+      "Artículo 31. Planificación territorial."
     ]
   ],
   "frutas": [
@@ -22283,6 +22355,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2008-2492",
+      "title3",
+      "art-40",
+      "Artículo 40. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-44",
+      "Artículo 44. Derecho de voto."
     ]
   ],
   "franjas": [
@@ -23041,6 +23125,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de perturbación. Normas generales."
     ]
   ],
   "frustrar": [
@@ -25657,6 +25747,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-61",
       "Artículo 61. Registros y controles."
+    ],
+    [
+      "BOE-A-2008-39",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de almacenes mayoristas de dis"
     ]
   ],
   "frigorificas": [
@@ -29063,6 +29159,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frustracion": [
@@ -30079,6 +30181,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-41",
       "Artículo 41. Gastos electorales."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-27",
+      "Artículo 27. Prohibiciones por razón del sitio o lugar."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-33",
+      "Artículo 33. Franqueo de obstáculos. Rejillas y otros d"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-36",
+      "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "fregeneda": [
@@ -34567,6 +34693,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparatos de medición."
     ]
   ],
   "frontex": [
@@ -34733,6 +34865,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-56",
       "Artículo 56. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de prestación."
     ]
   ],
   "fruticolas": [
@@ -35641,6 +35779,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-40",
       "Artículo 40. Gestión del hábitat."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-37",
+      "Artículo 37. Protección de frezaderos y zonas de alevin"
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title8",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "freza": [
@@ -35703,6 +35853,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title5",
+      "art-24",
+      "Artículo 24. Planes Técnicos de Pesca."
+    ],
+    [
+      "BOE-A-2007-9330",
+      "title6",
+      "art-31",
+      "Artículo 31. Régimen de caudales ecológicos."
     ]
   ],
   "frondosidades": [

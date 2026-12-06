@@ -51727,6 +51727,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2007-19188",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos generales."
+    ],
+    [
+      "BOE-A-2007-9938",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la programación general de la "
     ]
   ],
   "formalizados": [
@@ -55805,6 +55823,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Igualdad de derechos y deberes."
+    ],
+    [
+      "BOE-A-2008-1184",
+      "title2",
+      "art-6",
+      "Artículo 6. Igualdad de derechos y deberes."
     ]
   ],
   "forense": [
@@ -69213,6 +69237,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-11593",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de violencia ejercida contra las muj"
     ]
   ],
   "fotografia": [
@@ -70679,6 +70709,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "forenses": [
@@ -72263,6 +72299,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-49",
       "Artículo 49. Plan Anual de Aprovechamientos."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos y clases de traslados."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-18",
+      "Artículo 18. Traslados forzosos."
+    ],
+    [
+      "BOE-A-2007-13487",
+      "title3",
+      "art-22",
+      "Artículo 22. Cierres temporales."
     ]
   ],
   "formalizando": [
@@ -77833,6 +77887,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-90",
       "Artículo 90. Transición ecológica y sostenibilidad."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fotovoltaica": [
@@ -78225,6 +78285,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción de las energías renova"
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fortuita": [
@@ -79319,6 +79397,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de las condiciones de prestac"
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-107",
+      "Artículo 107. Condiciones esenciales de la concesión, a"
     ]
   ],
   "forjado": [
@@ -81053,6 +81137,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fosiles": [
@@ -81709,6 +81805,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9936",
+      "title4",
+      "art-22",
+      "Artículo 22. Reducción del uso de combustibles fósiles."
     ]
   ],
   "formador": [
@@ -82313,6 +82421,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligación de confidencialidad."
+    ],
+    [
+      "BOE-A-2007-16611",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligación de confidencialidad en el ámbit"
+    ],
+    [
+      "BOE-A-2007-15546",
+      "title3",
+      "art-19",
+      "Artículo 19. Contratación."
     ]
   ],
   "focos": [
@@ -82903,6 +83023,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8447",
+      "title5",
+      "art-53",
+      "Artículo 53. Inspección, vigilancia y control."
     ]
   ],
   "foco": [
@@ -83433,6 +83559,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-13",
       "Artículo 13. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2007-8525",
+      "title3",
+      "art-13",
+      "Artículo 13. Declaración oficial de la existencia de un"
     ]
   ],
   "fortaleciendo": [
@@ -83783,6 +83915,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-10026",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -84477,6 +84621,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-60",
       "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de promoción de la energía solar."
     ]
   ],
   "focal": [
@@ -84837,6 +84987,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2007-21015",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "forestadas": [
@@ -88063,6 +88219,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-11752",
+      "title6",
+      "art-106",
+      "Artículo 106. Infracciones leves."
     ]
   ],
   "forrajeros": [
@@ -88871,6 +89033,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-28",
       "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2007-9417",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja voluntaria."
     ]
   ],
   "fotogramas": [
@@ -89139,6 +89307,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
+    ],
+    [
+      "BOE-A-2007-9419",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto de la planificación energética regi"
     ]
   ],
   "fonacion": [
@@ -91743,6 +91917,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Recogida selectiva."
+    ],
+    [
+      "BOE-A-2007-10029",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la prestación de los"
     ]
   ],
   "foundation": [
@@ -92833,6 +93013,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Directrices para la corrección del déficit"
+    ],
+    [
+      "BOE-A-2007-9331",
+      "title1",
+      "art-9",
+      "Artículo 9. Prioridades transversales."
     ]
   ],
   "foder": [
@@ -92881,6 +93067,28 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-54",
       "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ]
+  ],
+  "fototermico": [
+    [
+      "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9264",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "formuladoras": [
+    [
+      "BOE-A-2007-8525",
+      "title4",
+      "art-25",
+      "Artículo 25. Libro Oficial de Movimientos."
     ]
   ]
 };
