@@ -5815,6 +5815,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-167",
       "Artículo 167. Régimen jurídico de las entidades privada"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-23",
+      "Artículo 632-23. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-27",
+      "Artículo 27. Convenios."
     ]
   ],
   "equidad": [
@@ -6975,6 +6987,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las medidas alternativas q"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-9",
+      "Artículo 9. Falta de emisión de las declaraciones e inf"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-683-6",
+      "Artículo 683-6. No obligación de presentación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-4",
+      "Artículo 331-4. Infracciones en materia de normalizació"
     ]
   ],
   "eqar": [
@@ -8319,6 +8349,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-57",
       "Artículo 57. Real Patronato sobre Discapacidad."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad en las políticas de desarrollo y "
     ]
   ],
   "equivalentes": [
@@ -10137,6 +10173,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 48/1960, de 21 de ju"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servicios."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-14",
+      "Artículo 14. Daños materiales."
     ]
   ],
   "equipamiento": [
@@ -11449,6 +11503,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores en materia de vivienda."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-67",
+      "Artículo 67. Jóvenes y medio rural."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-109",
+      "Artículo 109. Formación inicial."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-93",
+      "Artículo 93. Organización de espacios y horarios y crea"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-10",
+      "Artículo 10. Empleo."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la política de desarrollo ru"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-34",
+      "Artículo 34. Familia y protección del menor o la menor "
     ]
   ],
   "equilibrio": [
@@ -12395,6 +12491,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-45",
       "Artículo 45. Grupos de conductores."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibición de coincidencia."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-68",
+      "Artículo 68. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-9",
+      "Artículo 312-9. Conflicto de intereses."
     ]
   ],
   "equipararan": [
@@ -12865,6 +12979,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones."
     ]
   ],
   "equitativo": [
@@ -13407,6 +13527,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-63",
+      "Artículo 63. Jóvenes, ocio educativo y tiempo libre."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
     ]
   ],
   "equiparada": [
@@ -13463,6 +13595,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-9",
+      "Artículo 332-9. Conflicto de intereses y autocontrataci"
     ]
   ],
   "equipararse": [
@@ -13513,6 +13651,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-35",
       "Artículo 35. La rehabilitación de viviendas y edificios"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-127",
+      "Artículo 127. Provisión de puestos de trabajo no docent"
     ]
   ],
   "equipado": [
@@ -13695,6 +13839,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title2",
+      "art-12",
+      "Artículo 12. Cohesión social."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equivalent": [
@@ -14753,6 +14909,90 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-23",
       "Artículo 23. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-2",
+      "Artículo 632-2. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-4",
+      "Artículo 632-4. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-5",
+      "Artículo 632-5. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-7",
+      "Artículo 632-7. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-8",
+      "Artículo 632-8. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-10",
+      "Artículo 632-10. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-13",
+      "Artículo 632-13. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-14",
+      "Artículo 632-14. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-15",
+      "Artículo 632-15. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-16",
+      "Artículo 632-16. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-17",
+      "Artículo 632-17. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-2",
+      "Artículo 633-2. Tarifa reducida."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-22",
+      "Artículo 22. Información estadística."
     ]
   ],
   "equiparado": [
@@ -15615,6 +15855,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title9",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-38-bis",
+      "Artículo 38 bis. Concurrencia y acceso a la ocupación d"
     ]
   ],
   "equitativos": [
@@ -16275,6 +16527,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-1",
       "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de acciones, derechos y deberes."
     ]
   ],
   "equiparadas": [
@@ -16307,6 +16565,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-9",
       "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-3",
+      "Artículo 3. Situaciones equiparadas."
     ]
   ],
   "equiparen": [
@@ -16793,6 +17063,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Infraestructuras de gestión centralizada."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "equipan": [
@@ -17131,6 +17407,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios básicos y específicos para la re"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-20",
+      "Artículo 20. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-32",
+      "Artículo 32. Consultas a las Administraciones públicas "
     ]
   ],
   "equiparar": [
@@ -17205,6 +17493,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento general. Requisitos del títul"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la política de desarrollo ru"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-21",
+      "Artículo 21. Prestaciones económicas complementarias a "
     ]
   ],
   "eqf": [
@@ -17733,6 +18033,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-33",
       "Artículo 33. Valores límite de emisión a la atmósfera."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-64",
+      "Artículo 64. Requisitos para transmitir viviendas termi"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-9",
+      "Artículo 332-9. Conflicto de intereses y autocontrataci"
     ]
   ],
   "equino": [
@@ -17909,6 +18221,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-297",
       "Artículo 297. Conceptos objeto de deducción."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-48",
+      "Artículo 48. Modificación del anexo 6 del texto refundi"
     ]
   ],
   "equilibrios": [
@@ -18593,6 +18911,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-48",
+      "Artículo 48. Definición."
     ]
   ],
   "equiparse": [
@@ -19443,6 +19767,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-26",
       "Artículo 26. Constitución y funciones del Consejo Gener"
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-11",
+      "Artículo 11. Guarda y régimen de visita de los hijos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-8",
+      "Artículo 8. Contribución al levantamiento de las cargas"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-45",
+      "Artículo 45. Contribución al levantamiento de las carga"
     ]
   ],
   "equitacion": [
@@ -20053,6 +20395,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Documento de movimiento."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "equidae": [
@@ -20333,6 +20687,22 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-86",
       "Artículo 86. Determinaciones generales."
+    ]
+  ],
+  "equilibrando": [
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-79",
+      "Artículo 79. Criterios de organización pedagógica en la"
+    ]
+  ],
+  "equilibran": [
+    [
+      "BOE-A-2002-1373",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos en el ámbito del desarrollo rural"
     ]
   ]
 };

@@ -667,6 +667,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-138",
+      "Artículo 138. Incumplimientos de deberes gravemente per"
     ]
   ],
   "psicologicos": [
@@ -885,6 +897,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos de los reconocimientos médicos y de"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-15",
+      "Artículo 15. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-87",
+      "Artículo 87. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-157",
+      "Artículo 157. Infracciones leves."
     ]
   ],
   "psicologica": [
@@ -1439,6 +1475,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Adiestramiento."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-139-bis",
+      "Artículo 139 bis."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-8",
+      "Artículo 236-8. Ejercicio conjunto de la potestad paren"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y reconocimiento."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-82",
+      "Artículo 82. Atención a niños y adolescentes maltratado"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-97",
+      "Artículo 97. Atención prioritaria de los niños y los ad"
     ]
   ],
   "psiquiatricos": [
@@ -1501,6 +1579,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "psiquica": [
@@ -2127,6 +2211,144 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-27",
+      "Artículo 27. Cese del Presidente."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-16",
+      "Artículo 16. Jóvenes y deporte."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-5",
+      "Artículo 212-5. Internamiento urgente."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-36",
+      "Artículo 222-36. Relaciones entre tutores y tutelados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227",
+      "Artículo 227-1. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-17",
+      "Artículo 236-17. Relaciones entre padres e hijos."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas correctoras."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-99",
+      "Artículo 99. Prevalencia del derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-3",
+      "Artículo 631-3. Reducción por discapacidad."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-4",
+      "Artículo 641-4. Tipo de gravamen en la adquisición de l"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-2",
+      "Artículo 251-2. Clasificación de servicios."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-56",
+      "Artículo 56. Zonas y equipamientos recreativos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-68",
+      "Artículo 68. Otros productos o servicios que pueden per"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-81",
+      "Artículo 81. Protección efectiva ante los maltratos a n"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-96",
+      "Artículo 96. Determinación de las situaciones de maltra"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-159",
+      "Artículo 159. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title4",
+      "art-26",
+      "Artículo 26. Reducción de jornada de un tercio o de la "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-4",
+      "Artículo 4. Persona en situación de dependencia."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-18",
+      "Artículo 18. Criterios para la aplicación de las medida"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de conciliación de la vida familia"
     ]
   ],
   "psicologos": [
@@ -2695,6 +2917,84 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-138",
+      "Artículo 138. Asistencia jurídica al personal funcionar"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-15",
+      "Artículo 15. Acoso escolar."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-21",
+      "Artículo 21. Deporte."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-6",
+      "Artículo 6. Desarrollo de las potencialidades personale"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección contra los maltratos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-74",
+      "Artículo 74. Prevención general."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-87",
+      "Artículo 87. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-94",
+      "Artículo 94. Fomento de programas para la detección y l"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-104",
+      "Artículo 104. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-133",
+      "Artículo 133. Centros o unidades de educación intensiva"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-43",
+      "Artículo 43. Drogadicción y demás conductas que generan"
     ]
   ],
   "psiquico": [
@@ -2943,6 +3243,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
       "Artículo segundo. Reducción de la jornada por motivos f"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones en materia de juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212",
+      "Artículo 212-1. Derecho a la información sobre la salud"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-2",
+      "Artículo 212-2. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-6",
+      "Artículo 212-6. Cambio de circunstancias en el internam"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-2",
+      "Artículo 222-2. Poder en previsión de pérdida sobreveni"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-91",
+      "Artículo 91. Acción popular."
     ]
   ],
   "psiquicamente": [
@@ -3193,6 +3541,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-10",
       "Artículo 10. Idoneidad de los adoptantes."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-61",
+      "Artículo 61. Concepto integral de la salud laboral."
     ]
   ],
   "psiquicas": [
@@ -3417,6 +3771,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19",
       "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-81",
+      "Artículo 81. Criterios de organización pedagógica de lo"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-4",
+      "Artículo 4. Interpretación de las normas relativas a lo"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-9",
+      "Artículo 9. No discriminación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
     ]
   ],
   "psiquicos": [
@@ -3707,6 +4085,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Causas de incapacidad e inhabilitación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-4",
+      "Artículo 212-4. Internamiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-62",
+      "Artículo 221-62. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228",
+      "Artículo 228-1. Menores desamparados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-6",
+      "Artículo 236-6. Privación de la potestad parental."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-54",
+      "Artículo 54. La prestación personal."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-150",
+      "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-87",
+      "Artículo 87. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
     ]
   ],
   "psicotecnicas": [
@@ -3869,6 +4301,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-9",
       "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "psicofisica": [
@@ -5713,6 +6157,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-10",
       "Artículo 10. Idoneidad de los adoptantes."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-34",
+      "Artículo 235-34. La medida de acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-62",
+      "Artículo 62. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-102",
+      "Artículo 102. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-47",
+      "Artículo 47. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-147",
+      "Artículo 147. Medida de acogimiento preadoptivo."
     ]
   ],
   "psicofisico": [
@@ -5835,6 +6315,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-46",
+      "Artículo 46. Normas de seguridad."
     ]
   ],
   "psicoactivas": [
@@ -6297,6 +6783,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos de los reconocimientos médicos y de"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-8",
+      "Artículo 236-8. Ejercicio conjunto de la potestad paren"
     ]
   ],
   "psicopedagogia": [
@@ -6749,6 +7241,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-133",
+      "Artículo 133. Centros o unidades de educación intensiva"
     ]
   ],
   "psa": [
@@ -7015,6 +7513,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-34",
       "Artículo 34. Apoyo psicopedagógico."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-86",
+      "Artículo 86. Servicios educativos."
     ]
   ],
   "psicoterapia": [
@@ -7457,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
     ]
   ],
   "psicotecnia": [
@@ -7515,6 +8025,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-109",
+      "Artículo 109. Formación inicial."
     ]
   ],
   "psico": [
@@ -7747,6 +8263,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311-4",
+      "Artículo 311-4. Denominación."
     ]
   ],
   "psiquiatra": [
@@ -7779,6 +8301,44 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ]
+  ],
+  "psicomotor": [
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-104",
+      "Artículo 104. La función docente."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-58",
+      "Artículo 58. El juego y la práctica del deporte."
+    ]
+  ],
+  "psaac": [
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ]
+  ],
+  "psaru": [
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ]
+  ],
+  "psicoterapeutica": [
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-104",
+      "Artículo 104. Medidas de atención social y educativa an"
     ]
   ]
 };

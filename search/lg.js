@@ -529,6 +529,24 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-19",
       "Artículo 19. Personas voluntarias contra la violencia y"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-44",
+      "Artículo 44. Requisitos para proceder al pago."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-58",
+      "Artículo 58. Jóvenes y diversidad sexual y de género."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
     ]
   ],
   "lgtbifobia": [
@@ -733,6 +751,22 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ]
+  ],
+  "lgbtifobia": [
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "lgbtifobico": [
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
     ]
   ]
 };

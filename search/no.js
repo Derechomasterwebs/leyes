@@ -13515,6 +13515,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-53",
+      "Artículo 53. Suspensión de los efectos de las autorizac"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311-6",
+      "Artículo 311-6. Uso de denominaciones no permitidas."
     ]
   ],
   "normalidad": [
@@ -13949,6 +13973,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-225",
       "Artículo 225. Infracción de normas higiénico-sanitarias"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-28",
+      "Artículo 28. Medidas especiales en caso de perturbacion"
     ]
   ],
   "notificado": [
@@ -24619,6 +24649,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-22",
       "Artículo 22. Trámites especiales para la concesión de l"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-113",
+      "Artículo 113. Medidas de protección."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-85",
+      "Artículo 85. Tratamiento de la información sobre maltra"
     ]
   ],
   "notaria": [
@@ -24903,6 +24945,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-167",
       "Artículo 167. Beneficios."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-12",
+      "Artículo 221-12. Inscripción."
     ]
   ],
   "notificar": [
@@ -28117,6 +28165,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-7",
+      "Artículo 251-7. Recargos y suplementos en el precio del"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-35",
+      "Artículo 35. Ocio y cultura."
     ]
   ],
   "noche": [
@@ -28497,6 +28563,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-5",
       "Artículo 5. Reducción de tarifas eléctricas de consumid"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-44",
+      "Artículo 44. Circulación."
     ]
   ],
   "normalmente": [
@@ -34001,6 +34073,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Inclusión en el Registro de Contratos de Se"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-29",
+      "Artículo 29. Subvenciones nominativas."
     ]
   ],
   "notificaciones": [
@@ -35625,6 +35709,72 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones para el diseño y la habitabili"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-bis",
+      "Artículo 75 bis. Derechos de adquisición en favor de la"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-28",
+      "Artículo 28. Tramitación de proyectos promovidos por la"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-15",
+      "Artículo 15. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-84",
+      "Artículo 84. Prohibición de sobreprecio."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-87",
+      "Artículo 87. Los derechos de adquisición en favor de la"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-4",
+      "Artículo 331-4. Infracciones en materia de normalizació"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-176",
+      "Artículo 176. Modificación de la Ley de Carreteras."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-29",
+      "Artículo 29. Modalidades de financiación."
     ]
   ],
   "nombraran": [
@@ -35981,6 +36131,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-25",
       "Artículo 25. Responsable administrativo y financiero."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-95",
+      "Artículo 95. La Junta Interinsular del Patrimonio Histó"
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Interinsular de Protección de M"
     ]
   ],
   "nominativas": [
@@ -36703,6 +36865,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Información sobre la composición del accio"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-29",
+      "Artículo 29. Subvenciones nominativas."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-22",
+      "Artículo 22. De las subvenciones."
     ]
   ],
   "nomenclatura": [
@@ -39267,6 +39441,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-312",
       "Artículo 312. Tarifas."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-37",
+      "Artículo 37. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642",
+      "Artículo 642-1. Tipo de gravamen de los documentos nota"
     ]
   ],
   "nombrarle": [
@@ -42763,6 +42949,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Prohibición de podas drásticas e indiscrimi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-5",
+      "Artículo 232-5. Compensación económica por razón de tra"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-4",
+      "Artículo 4. Declaración de urgencia residencial."
     ]
   ],
   "notificarlo": [
@@ -43215,6 +43413,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-43",
+      "Artículo 43. Deber de información."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-6",
+      "Artículo 240-6. Efectos de la extinción de las relacion"
     ]
   ],
   "normalizados": [
@@ -44539,6 +44755,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-35",
       "Artículo 35. La rehabilitación de viviendas y edificios"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones leves."
     ]
   ],
   "nominados": [
@@ -45353,6 +45575,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-105",
+      "Artículo 105. Modificación del capítulo XIX del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-106",
+      "Artículo 106. Modificación del capítulo XX del título X"
     ]
   ],
   "notifican": [
@@ -48713,6 +48947,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-29",
+      "Artículo 29. Subvenciones nominativas."
     ]
   ],
   "noniesdecies": [
@@ -49473,6 +49713,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-22",
       "Artículo 22. Procedimiento de información al público."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-158",
+      "Artículo 158. Competencias de la Administración de la G"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-159",
+      "Artículo 159. Competencias de los entes locales."
     ]
   ],
   "nonies": [
@@ -49987,6 +50263,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-61",
       "Artículo 61. Requisito de la convocatoria."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-29",
+      "Artículo 29. Subvenciones nominativas."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-22",
+      "Artículo 22. De las subvenciones."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-38",
+      "Artículo 38. Financiación de las cámaras."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-24",
+      "Artículo 632-24. Requisitos."
     ]
   ],
   "notoria": [
@@ -50475,6 +50775,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-69",
       "Artículo 69. Afectación presunta."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-77",
+      "Artículo 77. Administración de los bienes."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "nombrarse": [
@@ -50651,6 +50969,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
       "Artículo primero. Unificación de las oposiciones a las "
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-20",
+      "Artículo 236-20. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title7",
+      "art-62",
+      "Artículo 62. Composición."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-144",
+      "Artículo 144. Aplicación de la medida."
     ]
   ],
   "nombradas": [
@@ -51349,6 +51691,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title6",
+      "art-30",
+      "Artículo 30. Comisión Técnica de Memoria y Reconocimien"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-30",
+      "Artículo 221-30. Tutela conjunta."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-152",
+      "Artículo 152. Creación del Instituto Cartográfico y Geo"
     ]
   ],
   "noticias": [
@@ -51825,6 +52185,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-54",
       "Artículo 54. Deber general de colaboración en la defens"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-85",
+      "Artículo 85. Tratamiento de la información sobre maltra"
     ]
   ],
   "nombro": [
@@ -51941,6 +52307,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title6",
+      "art-68",
+      "Artículo 68. Código de conducta en relación con delitos"
     ]
   ],
   "nombrada": [
@@ -52961,6 +53333,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-68",
       "Artículo 68. Imposición de sanciones y competencias de "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-5",
+      "Artículo 127-5. Derechos de las organizaciones de perso"
     ]
   ],
   "notorios": [
@@ -52999,6 +53377,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-51",
       "Artículo 51. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311-4",
+      "Artículo 311-4. Denominación."
     ]
   ],
   "normalizadoras": [
@@ -53119,6 +53503,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Decanos y Colegiados de Honor."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-2",
+      "Artículo 224-2. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-226-3",
+      "Artículo 226-3. Designación notarial por la propia pers"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-143",
+      "Artículo 143. Selección y nombramiento del director o d"
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title3",
+      "art-7",
+      "Artículo 7. El director o directora."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-73-bis",
+      "Artículo 73 bis. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-216",
+      "Artículo 216. Modificación de la Ley 7/2011."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-13",
+      "Artículo 13. Regulación del Centro de Alto Rendimiento "
     ]
   ],
   "nominas": [
@@ -54453,6 +54879,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-25",
+      "Artículo 25. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-31",
+      "Artículo 31. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-45",
+      "Artículo 45. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-52",
+      "Artículo 52. Solicitud de inicio de la evaluación de im"
     ]
   ],
   "notificarla": [
@@ -55357,6 +55813,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-278",
       "Artículo 278. Protección de los montes contra agentes n"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-7",
+      "Artículo 7. Objetivos en el ámbito de la producción agr"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-44",
+      "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-56",
+      "Artículo 56. Zonas y equipamientos recreativos."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-34",
+      "Artículo 34. Familia y protección del menor o la menor "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-35",
+      "Artículo 35. Ocio y cultura."
     ]
   ],
   "notifica": [
@@ -55581,6 +56073,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-24",
       "Artículo 24. Responsables del pago."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-87",
+      "Artículo 87. Modificación del capítulo XII del título X"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento."
     ]
   ],
   "notificante": [
@@ -56571,6 +57081,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-63",
       "Artículo 63. Novación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-2",
+      "Artículo 642-2. Bonificación de la cuota tributaria en "
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
     ]
   ],
   "notoriedad": [
@@ -56789,6 +57311,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Distinción."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-34",
+      "Artículo 631-34. Relaciones de convivencia de ayuda mut"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-17",
+      "Artículo 641-16. Bonificación por expedientes de domini"
     ]
   ],
   "nobiliarios": [
@@ -57927,6 +58461,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-25",
+      "Artículo 221-25. Inventario."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-21",
+      "Artículo 222-21. Inventario."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-60",
+      "Artículo 222-60. Personas ante las que se realiza la re"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-5",
+      "Artículo 332-5. Aceptación y duración del cargo."
     ]
   ],
   "notificase": [
@@ -58035,6 +58593,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones de los ope"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-6",
+      "Artículo 262-6. Oferta vinculante."
     ]
   ],
   "notare": [
@@ -58869,6 +59433,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-5",
       "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-16",
+      "Artículo 16. Jóvenes y deporte."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-66",
+      "Artículo 66. Productos comercializados para el uso o el"
     ]
   ],
   "novedad": [
@@ -59167,6 +59743,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-25",
       "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-55",
+      "Artículo 55. Jóvenes y vivienda."
     ]
   ],
   "nociones": [
@@ -59285,6 +59873,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "notificarselo": [
@@ -60107,6 +60701,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
     ]
   ],
   "notificarselos": [
@@ -60217,6 +60817,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-41",
       "Artículo 41. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-4",
+      "Artículo 332-4. Designación y ejercicio del cargo de pa"
     ]
   ],
   "novedosa": [
@@ -60689,6 +61295,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-77",
+      "Artículo 77. Administración de los bienes."
     ]
   ],
   "notificables": [
@@ -61809,6 +62421,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-42",
       "Artículo 42. Placa de la Real Academia."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "nominado": [
@@ -62029,6 +62647,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-80",
+      "Artículo 80. Promoción de viviendas de protección ofici"
     ]
   ],
   "noa": [
@@ -62759,6 +63383,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-24",
       "Artículo 24. Novación de la donación universal."
+    ]
+  ],
+  "normalizara": [
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "normados": [
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-128",
+      "Artículo 128-1. Derechos lingüísticos de las personas c"
+    ]
+  ],
+  "novies": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del capítulo III de la Ley 8/2"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-8",
+      "Artículo 8. Adición de una disposición adicional tercer"
     ]
   ]
 };

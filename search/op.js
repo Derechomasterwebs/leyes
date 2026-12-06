@@ -3091,6 +3091,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-12",
       "Artículo 12. Certificados."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuerpos policiales."
     ]
   ],
   "optimas": [
@@ -3273,6 +3279,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-60",
       "Artículo 60. Contrato de servicios de gestión de autoví"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "optimizacion": [
@@ -4133,6 +4145,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de optimización de edificios admini"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de calidad e innovación en mater"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title6",
+      "art-20",
+      "Artículo 20. Administración agraria de servicios."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos exigibles a las viviendas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
     ]
   ],
   "operen": [
@@ -10375,6 +10429,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Vocales."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-71",
+      "Artículo 71. Adición de un capítulo X al título XIV del"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-153",
+      "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-30",
+      "Artículo 30. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-9",
+      "Artículo 9. Las Juntas Locales de Seguridad."
     ]
   ],
   "operador": [
@@ -11621,6 +11705,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-60",
+      "Artículo 60. Trámites conjuntos de la autorización ambi"
     ]
   ],
   "operadores": [
@@ -21575,6 +21665,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-119",
+      "Artículo 119. Sistema de ingreso a la función pública d"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Permiso por maternidad."
     ]
   ],
   "opte": [
@@ -31179,6 +31281,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-7",
+      "Artículo 322-7. Derecho de voto."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333",
+      "Artículo 333-1. Actos de disposición."
     ]
   ],
   "operarse": [
@@ -32611,6 +32725,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación del título IX del texto refund"
     ]
   ],
   "optase": [
@@ -34051,6 +34177,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-223-10",
+      "Artículo 223-10. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-226-6",
+      "Artículo 226-6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-105",
+      "Artículo 105. Modificación del capítulo XIX del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-152",
+      "Artículo 152. Creación del Instituto Cartográfico y Geo"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-216",
+      "Artículo 216. Modificación de la Ley 7/2011."
     ]
   ],
   "oponga": [
@@ -34899,6 +35055,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-64",
       "Artículo 64. Compatibilidad entre sucesiones."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-64",
+      "Artículo 221-64. Efectos de la declaración de desamparo"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-3",
+      "Artículo 228-3. Efectos de la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-10",
+      "Artículo 237-10. Cumplimiento de la obligación."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-146",
+      "Artículo 146. Modificación de la Ley 6/2008 (Consejo Na"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-152",
+      "Artículo 152. Creación del Instituto Cartográfico y Geo"
     ]
   ],
   "oponen": [
@@ -35003,6 +35201,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de determinación de la línea"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-106",
+      "Artículo 106. Modificación del capítulo XX del título X"
     ]
   ],
   "opusiere": [
@@ -36479,6 +36683,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-56",
       "Artículo 56. Nutrición del suelo."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-31",
+      "Artículo 31. Transporte."
     ]
   ],
   "operatividad": [
@@ -37057,6 +37273,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-43",
       "Artículo 43. Documentación."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-26",
+      "Artículo 26. Asistencia mutua."
     ]
   ],
   "optimicen": [
@@ -37295,6 +37517,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-56",
       "Artículo 56. Tarifas."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-17",
+      "Artículo 17. Información previa de seguridad a las pers"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-23",
+      "Artículo 23. Canon."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable."
     ]
   ],
   "operadora": [
@@ -37663,6 +37909,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-79",
       "Artículo 79. Puntos de recarga de vehículos eléctricos "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-5",
+      "Artículo 652-5. Cuotas fijas de las máquinas recreativa"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-36",
+      "Artículo 36. Servicios públicos de transporte ferroviar"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-127",
+      "Artículo 127. Modificación de la Ley 21/2001."
     ]
   ],
   "optima": [
@@ -37953,6 +38229,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Clubes de razas y asociaciones de criadore"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad Turística."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipología."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "oponible": [
@@ -38703,6 +39009,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-40",
       "Artículo 40. Comités de transfusión."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-165",
+      "Artículo 165. Uso social de los centros educativos públ"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-72",
+      "Artículo 72. Adición de un capítulo XI al título XIV de"
     ]
   ],
   "opusieron": [
@@ -38967,6 +39285,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-11",
       "Artículo 11. Firmeza de las órdenes de transferencia."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-22",
+      "Artículo 231-22. Forma e inscripción."
     ]
   ],
   "opusiera": [
@@ -39463,6 +39787,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-4",
+      "Artículo 315-4. Presentación de documentos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-5",
+      "Artículo 315-5. Requisitos de acceso a los registros."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-17",
+      "Artículo 322-17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-11",
+      "Artículo 332-11. Responsabilidad."
     ]
   ],
   "opuestas": [
@@ -40297,6 +40645,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-28",
       "Artículo 28. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-4",
+      "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-263",
+      "Artículo 263-1. Explicaciones adecuadas."
     ]
   ],
   "opstetri": [
@@ -40971,6 +41331,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-18",
       "Artículo 18. Desarrollo de las pruebas en caso de embar"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-15",
+      "Artículo 15. Acoso escolar."
     ]
   ],
   "oponibilidad": [
@@ -41263,6 +41629,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title10",
       "art-48",
       "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-6",
+      "Artículo 233-6. Mediación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-18",
+      "Artículo 18. Permiso prenatal."
     ]
   ],
   "opuestos": [
@@ -41337,6 +41721,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-33",
+      "Artículo 33. Protección contra el acoso escolar y contr"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-138",
+      "Artículo 138. Asistencia jurídica al personal funcionar"
     ]
   ],
   "opi": [
@@ -41497,6 +41893,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la política de transportes."
     ]
   ],
   "opiaceos": [

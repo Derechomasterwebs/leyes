@@ -3381,6 +3381,42 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132",
+      "Artículo 132-1. Definición."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132-2",
+      "Artículo 132-2. Principios."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-58",
+      "Artículo 58. El juego y la práctica del deporte."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-30",
+      "Artículo 30. Estadísticas y estudios."
     ]
   ],
   "ayuntamiento": [
@@ -4791,6 +4827,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-20",
       "Artículo 20. El Director de Gestión."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-2",
+      "Artículo 231-2. Matrimonio."
     ]
   ],
   "ayi": [
@@ -4813,6 +4855,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-18",
       "Artículo 18. Funcionamiento de la Junta Rectora."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-47",
+      "Artículo 47. Derecho a decidir sobre la maternidad."
     ]
   ],
   "ayuden": [
@@ -4995,6 +5043,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-28",
       "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de proyecto de especial interés es"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-77",
+      "Artículo 77. Informe de la Realidad Social de la Juvent"
     ]
   ],
   "ayude": [
@@ -5135,6 +5201,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212",
+      "Artículo 212-1. Derecho a la información sobre la salud"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-57",
+      "Artículo 57. Educación básica."
     ]
   ],
   "ayudara": [
@@ -5181,6 +5259,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-37",
+      "Artículo 37. Responsabilidad en la crianza y la formaci"
     ]
   ],
   "ayudando": [
@@ -5379,6 +5463,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-57",
+      "Artículo 57. Educación en el tiempo libre."
     ]
   ],
   "ayegui": [
@@ -5403,6 +5493,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "ayun": [
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ]
 };

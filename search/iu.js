@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title9",
       "art-93",
       "Artículo 93. Carácter, anotación y publicidad de las de"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad pública."
     ]
   ],
   "iupac": [

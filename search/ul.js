@@ -5865,6 +5865,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligaciones informativas y de publicidad."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-22",
+      "Artículo 22. De la protección en materia de vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-58",
+      "Artículo 58. La publicidad y su carácter vinculante."
     ]
   ],
   "ultimacion": [
@@ -7399,6 +7411,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "ultrarrapidas": [
@@ -8115,6 +8133,60 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "ultrapasen": [
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-31",
+      "Artículo 222-31. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ]
+  ],
+  "ultrapasar": [
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-58",
+      "Artículo 222-58. Rendición periódica y final de cuentas"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ]
+  ],
+  "ultrapasarse": [
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333",
+      "Artículo 333-1. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-190",
+      "Artículo 190. Sanciones en materia de producción agroal"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-201",
+      "Artículo 201. Sanciones en materia de producción integr"
     ]
   ]
 };

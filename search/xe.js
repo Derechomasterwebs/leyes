@@ -481,6 +481,42 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-24",
       "Artículo 24. Protección del consumidor y del usuario."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones en materia de juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-59",
+      "Artículo 59. Jóvenes, migración e interculturalidad."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-28",
+      "Artículo 28. Planificación estratégica para la igualdad"
     ]
   ],
   "xenofobos": [
@@ -567,6 +603,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "xenofobo": [
@@ -581,6 +623,18 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
     ]
   ],
   "xenofobas": [
@@ -693,6 +747,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-138",
+      "Artículo 138. Incumplimientos de deberes gravemente per"
     ]
   ],
   "xenon": [

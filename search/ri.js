@@ -463,6 +463,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-100",
       "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-25",
+      "Artículo 25. Espacios incluidos en el área de protecció"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "rias": [
@@ -3115,6 +3139,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-52",
       "Artículo 52. Inscripción registral."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-14",
+      "Artículo 14. Disposiciones comunes a la modificación te"
     ]
   ],
   "rinones": [
@@ -4405,6 +4435,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-139",
       "Artículo 139. Contratación con empresas de asistencia t"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores del sistema educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-184",
+      "Artículo 184. Principios."
     ]
   ],
   "ritmo": [
@@ -4737,6 +4779,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-99",
       "Artículo 99. Plan de obras y plan coordinado de obras."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-45",
+      "Artículo 45. Pagos anticipados y a cuenta."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos de los alumnos."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios que orientan la organización ped"
     ]
   ],
   "rigen": [
@@ -7233,6 +7293,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-43",
       "Artículo 43. Enajenación de bienes y derechos por los O"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-25",
+      "Artículo 25. Áreas urbanas."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-35",
+      "Artículo 35. El Consejo de la Juventud de Navarra."
     ]
   ],
   "riego": [
@@ -8167,6 +8239,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-147",
+      "Artículo 147. Equipo directivo."
     ]
   ],
   "rija": [
@@ -9307,6 +9385,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-115",
       "Artículo 115. Programa REDAREX Plus."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title2",
+      "art-6",
+      "Artículo 6. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "rigiendo": [
@@ -9411,6 +9507,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-24",
+      "Artículo 24. Censo de símbolos, leyendas y menciones fr"
     ]
   ],
   "rigurosa": [
@@ -10057,6 +10159,66 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-81",
       "Artículo 81. Creación del Registro General de Viviendas"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción y comercialización de la gastron"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-25",
+      "Artículo 25. Composición del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-87",
+      "Artículo 87. Interés público."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-135",
+      "Artículo 135. Bienes inmuebles."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-137",
+      "Artículo 137. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-138",
+      "Artículo 138. Base imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-141",
+      "Artículo 141. Devengo y período impositivo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-143",
+      "Artículo 143. Gestión del impuesto"
     ]
   ],
   "riadas": [
@@ -10419,6 +10581,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-36",
       "Artículo 36. Programación de inversiones."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "rio": [
@@ -11243,6 +11411,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la disposición adicional q"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la disposición adicional s"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "riberenos": [
@@ -11341,6 +11533,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-188",
       "Artículo 188. Bonificaciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
     ]
   ],
   "rigurosos": [
@@ -11477,6 +11675,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "rigidez": [
@@ -12097,6 +12301,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title5",
+      "art-40",
+      "Artículo 40. Personal inspector."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-81",
+      "Artículo 81. Personal inspector."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-19",
+      "Artículo 19. Conocimiento riguroso y divulgación de la "
     ]
   ],
   "ritmos": [
@@ -12195,6 +12417,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-61",
+      "Artículo 61. Bachillerato."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-62",
+      "Artículo 62. Formación profesional."
     ]
   ],
   "rindan": [
@@ -12699,6 +12933,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-56",
       "Artículo 56. Tarifas."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-3",
+      "Artículo 652-3. Base imponible y tipo de gravamen de la"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título XV del texto refun"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-13",
+      "Artículo 211-13. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 21/2005."
     ]
   ],
   "rinda": [
@@ -12749,6 +13025,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-61",
+      "Artículo 221-61. Extinción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225-5",
+      "Artículo 225-5. Extinción."
     ]
   ],
   "ribadeo": [
@@ -14445,6 +14733,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la asistencia religiosa."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "riola": [
@@ -14491,6 +14785,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
     ]
   ],
   "rigida": [
@@ -15213,6 +15513,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-46",
       "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-51",
+      "Artículo 51. La política de juventud como pieza clave d"
     ]
   ],
   "rigidizadas": [
@@ -15489,6 +15795,28 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-198",
       "Artículo 198. Instalaciones subterráneas y aéreas."
+    ]
+  ],
+  "riales": [
+    [
+      "BOE-A-2007-1896",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ]
+  ],
+  "rieras": [
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la disposición adicional q"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la disposición adicional s"
     ]
   ]
 };

@@ -481,6 +481,66 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-55",
+      "Artículo 55. Ejecución de intervenciones arqueológicas "
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title10",
+      "art-88",
+      "Artículo 88. Gestión del patrimonio histórico de las ad"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-60",
+      "Artículo 60. Autorizaciones de actuaciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-66",
+      "Artículo 66. Áreas de reserva arqueológica."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-67",
+      "Artículo 67. Restricciones a la publicidad de los datos"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de acción positiva a favor de las "
     ]
   ],
   "yacentes": [
@@ -603,6 +663,24 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligados principales al pago."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-151",
+      "Artículo 151. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-161",
+      "Artículo 161. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-185",
+      "Artículo 185. Sujetos pasivos."
     ]
   ],
   "yacente": [

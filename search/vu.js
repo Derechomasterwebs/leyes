@@ -403,6 +403,60 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-63",
       "Artículo 63. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-82",
+      "Artículo 82. Infracciones en materia de juventud."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-19",
+      "Artículo 19. Comunicación, imagen, publicidad instituci"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-130",
+      "Artículo 130. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-2",
+      "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 26/2010 en relació"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-61",
+      "Artículo 61. Imágenes, mensajes y objetos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-157",
+      "Artículo 157. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "vulnerar": [
@@ -651,6 +705,66 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-74",
       "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-22",
+      "Artículo 22. Reparación jurídica de las víctimas de la "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-79",
+      "Artículo 79. Fomento de la composición equilibrada de l"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-135",
+      "Artículo 135. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-311-6",
+      "Artículo 311-6. La denuncia en materia de consumo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "vulnerado": [
@@ -1251,6 +1365,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-4",
       "Artículo 4. Informes."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-31",
+      "Artículo 31. Traslado de niños y adolescentes a otros p"
     ]
   ],
   "vulneracion": [
@@ -2257,6 +2377,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y deberes de las personas jóvenes."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-4",
+      "Artículo 312-4. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-24",
+      "Artículo 24. Tutela administrativa y judicial y medidas"
     ]
   ],
   "vulnerables": [
@@ -3971,6 +4109,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-160",
       "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 4/1997."
     ]
   ],
   "vuelo": [
@@ -4947,6 +5097,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-311",
+      "Artículo 311-1. Tutela de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-112",
+      "Artículo 112. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-30",
+      "Artículo 30. Decisiones familiares que vulneran los der"
     ]
   ],
   "vuelta": [
@@ -5513,6 +5681,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-70",
       "Artículo 70. Procedimiento de votación, escrutinio y pr"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
     ]
   ],
   "vulnerabilidad": [
@@ -6525,6 +6699,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Procedimiento para el ejercicio "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-31",
+      "Artículo 231-31. Año de viudedad."
     ]
   ],
   "vulnerada": [
@@ -6767,6 +6959,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-16",
       "Artículo 16. Testamentos y codicilos."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-30",
+      "Artículo 30. Decisiones familiares que vulneran los der"
     ]
   ],
   "vuelvan": [
@@ -6987,6 +7197,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-13",
       "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "vulnerable": [
@@ -7565,6 +7781,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-70",
       "Artículo 70. Adaptación en materia de turismo."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-10",
+      "Artículo 10. Empleo."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-25",
+      "Artículo 25. Tipificación de las infracciones cometidas"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-28",
+      "Artículo 28. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-22",
+      "Artículo 22. Coordinación."
     ]
   ],
   "vui": [
@@ -7885,6 +8131,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-17",
       "Artículo 17. Perspectiva climática en los presupuestos."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y deberes de las personas jóvenes."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-77",
+      "Artículo 77. Informe de la Realidad Social de la Juvent"
     ]
   ],
   "vuelven": [
@@ -7911,6 +8169,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Limpieza y desinfección."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-11",
+      "Artículo 641-10. Bonificación por la transmisión de viv"
     ]
   ],
   "vulneraren": [
@@ -8073,6 +8337,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-84",
+      "Artículo 84. Prohibición de sobreprecio."
     ]
   ],
   "vuelto": [

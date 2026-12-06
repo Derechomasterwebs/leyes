@@ -5715,6 +5715,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-38",
       "Artículo 38. Faltas graves."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores del sistema educativo."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "etnologico": [
@@ -5753,6 +5765,138 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalización del procedimiento de declarac"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-36",
+      "Artículo 36. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-37",
+      "Artículo 37. Autorización de obras."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title5",
+      "art-65",
+      "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title5",
+      "art-66",
+      "Artículo 66. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title7",
+      "art-70",
+      "Artículo 70. Definición y funciones."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title7",
+      "art-71",
+      "Artículo 71. Fondos de los museos."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-92",
+      "Artículo 92. De los consejos insulares."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-35",
+      "Artículo 35. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-68",
+      "Artículo 68. Museos: Concepto y funciones."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los ayuntamientos costeros"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-17",
+      "Artículo 17. Los planes especiales de núcleos urbanos d"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-72",
+      "Artículo 72. Objeto y funciones."
     ]
   ],
   "eticos": [
@@ -6625,6 +6769,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title8",
       "art-78",
       "Artículo 78. Financiación."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title6",
+      "art-64",
+      "Artículo 64. Principios de actuación."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title6",
+      "art-68",
+      "Artículo 68. Código de conducta en relación con delitos"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-66",
+      "Artículo 66. Código de conducta."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-69",
+      "Artículo 69. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-54",
+      "Artículo 54. Los administradores de fincas."
     ]
   ],
   "etiquetas": [
@@ -8267,6 +8441,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-283",
       "Artículo 283. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la participación juvenil."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-64",
+      "Artículo 64. Jóvenes y sociedad de la información."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-39",
+      "Artículo 39. Formación del profesorado."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "etnicas": [
@@ -8383,6 +8581,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-7",
       "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-11",
+      "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-14",
+      "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "etilico": [
@@ -8597,6 +8825,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-304",
       "Artículo 304. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-33",
+      "Artículo 33. Modalidades."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-10",
+      "Artículo 10. Espacios de Memoria y Reconocimiento Democ"
     ]
   ],
   "etias": [
@@ -9773,6 +10013,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "etnica": [
@@ -9847,6 +10093,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-33",
       "Artículo 33.Consejo para la Eliminación de la Discrimin"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-4",
+      "Artículo 4. Interpretación de las normas relativas a lo"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-19",
+      "Artículo 19. Libertad religiosa."
     ]
   ],
   "etnicidad": [
@@ -10025,6 +10283,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-26",
       "Artículo 26. Recursos económicos del Consejo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "etanol": [
@@ -10345,6 +10609,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-105",
+      "Artículo 105. Atención a la diversidad en salud."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-15",
+      "Artículo 15. Igualdad."
     ]
   ],
   "etnicos": [
@@ -10445,6 +10733,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-10-quater",
       "Artículo 10 quater. Medidas en el ámbito de la educació"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-27",
+      "Artículo 27. Parlamento Joven de Navarra."
     ]
   ],
   "etiquetara": [
@@ -11551,6 +11845,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-33",
+      "Artículo 33. Objetivos de ordenación."
     ]
   ],
   "etbe": [
@@ -11709,6 +12015,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
     ]
   ],
   "eti": [
@@ -11847,6 +12159,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-47",
+      "Artículo 47. Formación de los Catálogos de Bienes y Esp"
     ]
   ],
   "eticamente": [
@@ -11875,6 +12193,120 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-103",
+      "Artículo 103."
+    ]
+  ],
+  "eta": [
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
+    ]
+  ],
+  "etnologicos": [
+    [
+      "BOE-A-1999-2945",
+      "title5",
+      "art-67",
+      "Artículo 67. Bienes etnológicos inmateriales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-29",
+      "Artículo 29. Inscripción y publicidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-34",
+      "Artículo 34. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-36",
+      "Artículo 36. Licencias municipales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-17",
+      "Artículo 17. Los planes especiales de núcleos urbanos d"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-39",
+      "Artículo 39. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-41",
+      "Artículo 41. Solicitud de desafectación."
+    ]
+  ],
+  "etaria": [
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-26",
+      "Artículo 26. Consultas a la juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-42",
+      "Artículo 42. Programa Carné Joven Europeo."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-52",
+      "Artículo 52. Informe de impacto intergeneracional."
     ]
   ]
 };

@@ -6925,6 +6925,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-5",
       "Artículo 5. Revisión de los CTC por tecnologías en el c"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "euromediterraneo": [
@@ -7839,6 +7845,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-19",
+      "Artículo 19. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-38",
+      "Artículo 38. Acceso a la información y asesoramiento ju"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-46",
+      "Artículo 46. Capacitación de las personas profesionales"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-65",
+      "Artículo 65. Jóvenes y euskera."
     ]
   ],
   "euskaltzaindia": [
@@ -8391,6 +8427,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "eu0": [
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ]
 };

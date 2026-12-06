@@ -859,6 +859,102 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-217",
       "Artículo 217. Obras de urbanización o edificación en co"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalización del procedimiento de declarac"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title10",
+      "art-86",
+      "Artículo 86. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-29",
+      "Artículo 29. Inscripción y publicidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-30",
+      "Artículo 30. Extinción de la declaración de Bien de Int"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-34",
+      "Artículo 34. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-36",
+      "Artículo 36. Licencias municipales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "jazz": [
@@ -1057,6 +1153,60 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-5",
       "Artículo 5. Depósito de especímenes CITES en caso de ap"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-36",
+      "Artículo 36. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-37",
+      "Artículo 37. Autorización de obras."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-35",
+      "Artículo 35. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-136",
+      "Artículo 136. Exenciones."
     ]
   ],
   "jardineria": [
@@ -1389,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-97",
       "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
     ]
   ],
   "jaen": [
@@ -2375,6 +2531,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title16",
       "art-10-6",
       "Artículo 10. Comportamiento ante un incendio en un loca"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-40",
+      "Artículo 40. Ruina."
     ]
   ],
   "jarcias": [
@@ -2541,6 +2703,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del título XII del texto refu"
     ]
   ],
   "jabugo": [
@@ -2719,6 +2887,30 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "jaime": [
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "jalas": [
+    [
+      "BOE-A-2007-1896",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ]
+  ],
+  "jactancia": [
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-18",
+      "Artículo 18. Proporcionalidad y graduación de las medid"
     ]
   ]
 };

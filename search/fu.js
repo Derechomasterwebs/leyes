@@ -6819,6 +6819,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Notificación de los proyectos de reglamento"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-47",
+      "Artículo 47. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-3",
+      "Artículo 211-3. Capacidad de obrar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-20",
+      "Artículo 235-20. Filiación matrimonial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-23",
+      "Artículo 235-23. Impugnación por el marido de la patern"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-24",
+      "Artículo 235-24. Impugnación por la madre de la paterni"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-25",
+      "Artículo 235-25. Impugnación por el hijo de la paternid"
     ]
   ],
   "futuro": [
@@ -23027,6 +23063,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-221",
       "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-11",
+      "Artículo 11. Resolución de discrepancias."
     ]
   ],
   "fundamentada": [
@@ -23311,6 +23353,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-97",
       "Artículo 97. Declaración de Zonas de Mercado Residencia"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-25",
+      "Artículo 25. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-26",
+      "Artículo 26. Resolución."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-36",
+      "Artículo 235-36. Cese del acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-263",
+      "Artículo 263-1. Explicaciones adecuadas."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-83",
+      "Artículo 83. Planes de colaboración y protocolos de pro"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-5",
+      "Artículo 5. Alcance del derecho a la igualdad de trato "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "fundamento": [
@@ -27539,6 +27623,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Licencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-205",
+      "Artículo 205. Financiación del sostenimiento de los cen"
     ]
   ],
   "fundacion": [
@@ -29703,6 +29793,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-24",
       "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314",
+      "Artículo 314-1. Fusión."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-2",
+      "Artículo 335-2. Fusión."
     ]
   ],
   "futuros": [
@@ -31575,6 +31677,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-16",
       "Artículo 16. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-2",
+      "Artículo 315-2. Constancia registral de las personas ju"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-5",
+      "Artículo 332-5. Aceptación y duración del cargo."
     ]
   ],
   "funcionalidades": [
@@ -33205,6 +33319,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y obligaciones de los viajeros."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-62",
+      "Artículo 62. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-67",
+      "Artículo 67. Bebidas alcohólicas y tabaco"
     ]
   ],
   "funiculares": [
@@ -33237,6 +33375,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fuero": [
@@ -33419,6 +33563,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-45",
       "Artículo 45. Cesiones gratuitas del uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-36",
+      "Artículo 36. Fuero procesal del Presidente."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-46",
+      "Artículo 46. Fuero procesal."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-177",
+      "Artículo 177. Devengo."
     ]
   ],
   "funcionara": [
@@ -34165,6 +34327,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-189",
       "Artículo 189. Observatorio de precios inmobiliarios."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-35",
+      "Artículo 35. Servicio de vivienda desocupada."
     ]
   ],
   "fuesen": [
@@ -35297,6 +35465,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-236",
       "Artículo 236. Permutas y exclusión parcial en montes de"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-47",
+      "Artículo 47. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-29",
+      "Artículo 235-29. Impugnación de la maternidad."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-681-3",
+      "Artículo 681-3. Acuerdos de valoración previa vinculant"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-20",
+      "Artículo 20. La memoria social."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-8",
+      "Artículo 262-8. Servicios de asesoramiento."
     ]
   ],
   "funciona": [
@@ -35467,6 +35665,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-171",
+      "Artículo 171. El Consejo Escolar de Cataluña."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-10",
+      "Artículo 10. Perspectiva de género y de diversidad func"
     ]
   ],
   "fundacional": [
@@ -36099,6 +36315,120 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-338",
       "Artículo 338. Exenciones."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-58",
+      "Artículo 58. Modificación del Decreto legislativo 2/200"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311",
+      "Artículo 311-1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-321-3",
+      "Artículo 321-3. Constitución."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-321-4",
+      "Artículo 321-4. Estatutos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331",
+      "Artículo 331-1. Conceptos y principios."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-3",
+      "Artículo 331-3. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-4",
+      "Artículo 331-4. Carta fundacional."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-6",
+      "Artículo 331-6. Aportación de la dotación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-8",
+      "Artículo 331-8. Fundaciones temporales."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-9",
+      "Artículo 331-9. Estatutos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-11",
+      "Artículo 331-11. Funciones de suplencia."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-12",
+      "Artículo 331-12. Destino de los bienes por imposibilida"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-4",
+      "Artículo 332-4. Designación y ejercicio del cargo de pa"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-5",
+      "Artículo 332-5. Aceptación y duración del cargo."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333-5",
+      "Artículo 333-5. Gestión directa de explotaciones económ"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-334-4",
+      "Artículo 334-4. Deberes de la fundación titular de fond"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-2",
+      "Artículo 336-2. Funciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-4",
+      "Artículo 336-4. Intervención judicial."
     ]
   ],
   "fundar": [
@@ -37315,6 +37645,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "articulo-vigesimo-segundo-situacion-de-riesgo-durante-el-emb",
       "Artículo vigésimo segundo. Situación de riesgo durante "
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-136",
+      "Artículo 136. Retribuciones complementarias de los func"
     ]
   ],
   "funerario": [
@@ -37931,6 +38273,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-222",
       "Artículo 222. Uso común prioritario."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-21",
+      "Artículo 21. Revocación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-23",
+      "Artículo 235-23. Impugnación por el marido de la patern"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-29",
+      "Artículo 235-29. Impugnación de la maternidad."
     ]
   ],
   "funde": [
@@ -38895,6 +39255,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejecución de actuaciones arqueológicas y p"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-62",
+      "Artículo 62. Actuaciones arqueológicas o paleontológica"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-76",
+      "Artículo 76. Bienes integrantes del patrimonio document"
     ]
   ],
   "fundamente": [
@@ -39365,6 +39743,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-122",
       "Artículo 122. Liberación de la expropiación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234-11",
+      "Artículo 234-11. Pago de la prestación alimentaria."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-41",
+      "Artículo 41. Detección de utilizaciones y situaciones a"
     ]
   ],
   "fundacionales": [
@@ -39679,6 +40069,102 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-42",
       "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-69",
+      "Artículo 69. Régimen general."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-5",
+      "Artículo 331-5. Dotación inicial e incrementos de dotac"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-7",
+      "Artículo 331-7. Financiación de las actividades."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-9",
+      "Artículo 331-9. Estatutos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-11",
+      "Artículo 331-11. Funciones de suplencia."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-8",
+      "Artículo 332-8. Ejercicio de las funciones de gobierno."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333",
+      "Artículo 333-1. Actos de disposición."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333-2",
+      "Artículo 333-2. Aplicación obligatoria."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333-4",
+      "Artículo 333-4. Participación en sociedades."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333-8",
+      "Artículo 333-8. Contenido de las cuentas."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-334-4",
+      "Artículo 334-4. Deberes de la fundación titular de fond"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335",
+      "Artículo 335-1. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-2",
+      "Artículo 335-2. Fusión."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-3",
+      "Artículo 335-3. Escisión."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-2",
+      "Artículo 336-2. Funciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-4",
+      "Artículo 336-4. Intervención judicial."
     ]
   ],
   "fusionadas": [
@@ -39795,6 +40281,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-294",
       "Artículo 294. Escisión, fusión y extinción de las organ"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-14",
+      "Artículo 14. Disposiciones comunes a la modificación te"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314",
+      "Artículo 314-1. Fusión."
     ]
   ],
   "fundados": [
@@ -41557,6 +42055,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-149",
       "Artículo 149. Objeto."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de la vivienda."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-23",
+      "Artículo 23. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-24",
+      "Artículo 24. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-39",
+      "Artículo 39. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-93",
+      "Artículo 93. Organización de espacios y horarios y crea"
     ]
   ],
   "fundamentara": [
@@ -42139,6 +42679,114 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-15",
+      "Artículo 312-15. Actuación y responsabilidad antes de l"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-2",
+      "Artículo 315-2. Constancia registral de las personas ju"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-321-3",
+      "Artículo 321-3. Constitución."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331",
+      "Artículo 331-1. Conceptos y principios."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-2",
+      "Artículo 331-2. Capacidad para la constitución."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-4",
+      "Artículo 331-4. Carta fundacional."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-5",
+      "Artículo 331-5. Dotación inicial e incrementos de dotac"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-8",
+      "Artículo 331-8. Fundaciones temporales."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-10",
+      "Artículo 331-10. Inscripción."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-11",
+      "Artículo 331-11. Funciones de suplencia."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-12",
+      "Artículo 331-12. Destino de los bienes por imposibilida"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-4",
+      "Artículo 332-4. Designación y ejercicio del cargo de pa"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-11",
+      "Artículo 332-11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333",
+      "Artículo 333-1. Actos de disposición."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335",
+      "Artículo 335-1. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-2",
+      "Artículo 335-2. Fusión."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-3",
+      "Artículo 335-3. Escisión."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-2",
+      "Artículo 336-2. Funciones."
     ]
   ],
   "fundicion": [
@@ -43791,6 +44439,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-209",
       "Artículo 209. Recuperación de oficio."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-18",
+      "Artículo 18. Jóvenes y relaciones interpersonales."
     ]
   ],
   "fundamentadas": [
@@ -43937,6 +44597,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-13",
+      "Artículo 233-13. supervisión de las relaciones personal"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-10",
+      "Artículo 10. Proyectos y construcción."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-86",
+      "Artículo 86. Estabilidad presupuestaria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del capítulo XIV del título X"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-12",
+      "Artículo 12. Cambio de titularidad de carreteras entre "
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación y efectos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-152",
+      "Artículo 152. Programas de apoyo a la emancipación y a "
     ]
   ],
   "fundamentarlo": [
@@ -44633,6 +45335,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-74",
+      "Artículo 74. Fomento de la composición equilibrada del "
     ]
   ],
   "funcionarial": [
@@ -45103,6 +45811,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-62",
       "Artículo 62. De los servicios, secciones y negociados."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-112",
+      "Artículo 112. Cuerpos docentes de la Generalidad de Cat"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-117",
+      "Artículo 117. Órganos competentes en materia de función"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-137",
+      "Artículo 137. Retribuciones del personal funcionario in"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-84",
+      "Artículo 84. Régimen de personal."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "fundarse": [
@@ -45745,6 +46489,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-16",
       "Artículo 16. Dictamen médico."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas de actuación."
     ]
   ],
   "fusionado": [
@@ -45881,6 +46631,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-40",
       "Artículo 40. Procedimiento de negociación de los derech"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-2",
+      "Artículo 335-2. Fusión."
     ]
   ],
   "funcionen": [
@@ -47397,6 +48153,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title7",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title11",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title8",
+      "art-52",
+      "Artículo 52. Inspección."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title6",
+      "art-143",
+      "Artículo 143. Inspección."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title6",
+      "art-144",
+      "Artículo 144. Régimen jurídico."
     ]
   ],
   "fundo": [
@@ -47509,6 +48307,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-43",
       "Artículo 43. De las clases de colegiados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-5",
+      "Artículo 236-5. Denegación, suspensión y modificación d"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de protección contra la discrimina"
     ]
   ],
   "funebres": [
@@ -47625,6 +48447,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-31",
       "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "fueloleos": [
@@ -48573,6 +49401,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-41",
       "Artículo 41. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-ter",
+      "Artículo 75 ter. El derecho de tanteo de la Administrac"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-5",
+      "Artículo 212-5. Internamiento urgente."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-6",
+      "Artículo 233-6. Mediación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-16",
+      "Artículo 16. Directrices para el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-88",
+      "Artículo 88. El derecho de opción de la Administración."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-112-2",
+      "Artículo 112-2. Buena fe y equilibrio de las posiciones"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-263-2",
+      "Artículo 263-2. Evaluación de la solvencia de la person"
     ]
   ],
   "funerarios": [
@@ -48701,6 +49571,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237",
+      "Artículo 237-1. Contenido."
     ]
   ],
   "fuertes": [
@@ -49881,6 +50757,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "fuerteventura": [
@@ -50401,6 +51283,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-338",
       "Artículo 338. Exenciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-5",
+      "Artículo 331-5. Dotación inicial e incrementos de dotac"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-11",
+      "Artículo 331-11. Funciones de suplencia."
     ]
   ],
   "fusione": [
@@ -50989,6 +51883,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-12",
+      "Artículo 12. El Plan territorial sectorial de vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaración de áreas sujetas a los derecho"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-17",
+      "Artículo 17. El destino del suelo a vivienda de protecc"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-40",
+      "Artículo 40. Expropiación por incumplimiento del deber "
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-73",
+      "Artículo 73. Objetivo de solidaridad urbana."
     ]
   ],
   "fundadora": [
@@ -51157,6 +52081,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-41",
       "Artículo 41. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314",
+      "Artículo 314-1. Fusión."
     ]
   ],
   "funcione": [
@@ -51441,6 +52371,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-135",
+      "Artículo 135. Tipo de gravamen."
     ]
   ],
   "fueleu": [
@@ -53177,6 +54113,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-72",
       "Artículo 72. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-144",
+      "Artículo 144. Modificación de la Ley 3/1995 (Universita"
     ]
   ],
   "fundamentarla": [
@@ -53435,6 +54377,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-19",
+      "Artículo 221-19. Aptitud para el ejercicio de cargos tu"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-15",
+      "Artículo 222-15. Aptitud para ejercer cargos tutelares."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title7",
+      "art-242-2",
+      "Artículo 242-2. Garantías."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-324-5",
+      "Artículo 324-5. Procedimiento de disolución."
     ]
   ],
   "fuet": [
@@ -53471,6 +54437,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-20",
       "Artículo 20. Fusión de la producción de isoglucosa."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314",
+      "Artículo 314-1. Fusión."
     ]
   ],
   "fundido": [
@@ -53827,6 +54817,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Contenido y documentación de los Plane"
+    ]
+  ],
+  "funicular": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del título XVI del texto refu"
+    ]
+  ],
+  "fusionando": [
+    [
+      "BOE-A-2026-19429",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "fundamentador": [
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-5",
+      "Artículo 5. El interés superior del niño o el adolescen"
     ]
   ]
 };

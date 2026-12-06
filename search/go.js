@@ -3339,6 +3339,90 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-72",
       "Artículo 72. Pactos con transmisión actual."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos de los alumnos."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos y deberes de los maestros y los p"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-6",
+      "Artículo 123-6. Conformidad de los bienes y servicios."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-10",
+      "Artículo 126-10. Servicios públicos de consumo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-3",
+      "Artículo 127-3. Registro de organizaciones de personas "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-5",
+      "Artículo 127-5. Derechos de las organizaciones de perso"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-7",
+      "Artículo 127-7. Representatividad de las organizaciones"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-11",
+      "Artículo 127-11. Las ayudas a las organizaciones de per"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Permiso por maternidad."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title4",
+      "art-24",
+      "Artículo 24. Reducción de jornada con reducción proporc"
     ]
   ],
   "gobiernos": [
@@ -4031,6 +4115,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-43",
       "Artículo 43. Competencia."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-136",
+      "Artículo 136. Exenciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación en el tiempo libre."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-162",
+      "Artículo 162. Modalidades de corresponsabilización entr"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "goce": [
@@ -4645,6 +4753,90 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-209",
       "Artículo 209. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-16",
+      "Artículo 16. Los planes especiales de las playas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232",
+      "Artículo 232-1. Contenido."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-13",
+      "Artículo 232-13. Contenido."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-174",
+      "Artículo 174. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-177",
+      "Artículo 177. Devengo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-185",
+      "Artículo 185. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title4",
+      "art-13",
+      "Artículo 13. Bienes."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-121-3",
+      "Artículo 121-3. Colectivos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-6",
+      "Artículo 127-6. Deberes de las organizaciones de person"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Permiso por maternidad."
     ]
   ],
   "gozara": [
@@ -5523,6 +5715,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de control previo aplicable a los e"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-81",
+      "Artículo 81. Personal inspector."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos del profesorado en el ejercicio de"
     ]
   ],
   "gozan": [
@@ -6137,6 +6341,96 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-192",
       "Artículo 192. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de bienes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-92",
+      "Artículo 92. Aplicación del proyecto educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-158",
+      "Artículo 158. Competencias de la Administración de la G"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-108",
+      "Artículo 108. Inspección."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-49",
+      "Artículo 49. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-73-quater",
+      "Artículo 73 quáter. Estructura y régimen de los equipam"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-121-3",
+      "Artículo 121-3. Colectivos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-7",
+      "Artículo 127-7. Representatividad de las organizaciones"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-10",
+      "Artículo 262-10. Protección adicional de determinados c"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del título XVI del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-216",
+      "Artículo 216. Modificación de la Ley 7/2011."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-56",
+      "Artículo 56. Zonas y equipamientos recreativos."
     ]
   ],
   "goza": [
@@ -6493,6 +6787,78 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-83",
       "Artículo 83. Servicios públicos de inspección."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231",
+      "Artículo 231-1. La heterogeneidad del hecho familiar."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-28",
+      "Artículo 28. Ejercicio de la función docente."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-91",
+      "Artículo 91. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "gocen": [
@@ -7245,6 +7611,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-68",
       "Artículo 68. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición, organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad y protección de datos de "
     ]
   ],
   "gob": [
@@ -9409,6 +9787,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-10",
+      "Artículo 10. Retribuciones de Delegados provinciales y "
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-11",
+      "Artículo 11. Retribuciones del personal funcionario."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-14",
+      "Artículo 14. Disposiciones especiales."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificaciones de las plantillas presupues"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-17",
+      "Artículo 17. Contratación de personal con cargo a los c"
     ]
   ],
   "gobernadores": [
@@ -9837,6 +10245,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "gomero": [
@@ -10253,6 +10667,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-188",
       "Artículo 188. Competencias en transporte fluvial y emba"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-68",
+      "Artículo 68. Usufructo universal capitular."
     ]
   ],
   "gotas": [
@@ -10805,6 +11225,60 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-13",
       "Artículo 13. Comisión mixta."
+    ]
+  ],
+  "gobernada": [
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
+    ]
+  ],
+  "golpista": [
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-26",
+      "Artículo 26. Anulación de distinciones, nombramientos, "
+    ]
+  ],
+  "gobernarse": [
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221",
+      "Artículo 221-1. Función de protección"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-2",
+      "Artículo 222-2. Poder en previsión de pérdida sobreveni"
+    ]
+  ],
+  "gozaba": [
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-14",
+      "Artículo 233-14. Prestación compensatoria."
+    ]
+  ],
+  "gozaban": [
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-61",
+      "Artículo 61."
+    ]
+  ],
+  "golpear": [
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ]
 };

@@ -2405,6 +2405,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-64",
       "Artículo 64. De los requisitos para la constitución de "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
     ]
   ],
   "jerarquicamente": [
@@ -2929,6 +2935,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-36",
       "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-20",
+      "Artículo 20. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-25",
+      "Artículo 25. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-32",
+      "Artículo 32. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-37",
+      "Artículo 37. Actuaciones previas: consultas a las Admin"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-45",
+      "Artículo 45. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de las condiciones de la decl"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-53",
+      "Artículo 53. Consultas a las Administraciones públicas "
     ]
   ],
   "jerarquico": [
@@ -3819,6 +3873,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones de los planes especiales."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de reintegro."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "jefatura": [
@@ -5955,6 +6021,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-7",
       "Artículo 7. Información, consulta y participación de lo"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones generales."
     ]
   ],
   "jefa": [
@@ -6035,6 +6107,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-139",
+      "Artículo 139. Órganos de gobierno unipersonales y coleg"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-147",
+      "Artículo 147. Equipo directivo."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-52",
+      "Artículo 52. Los constructores de viviendas."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-131",
+      "Artículo 131. Órganos competentes."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-145",
+      "Artículo 145. Modificación de la Ley 17/2003 (Cuerpo de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-162",
+      "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-9",
+      "Artículo 9. Las Juntas Locales de Seguridad."
     ]
   ],
   "jergas": [
@@ -6839,6 +6959,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5. Estructura del Registro de producción y ges"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-162",
+      "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
     ]
   ],
   "jei": [
@@ -7013,6 +7139,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-18",
       "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "jerarquizaran": [

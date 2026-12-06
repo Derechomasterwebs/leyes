@@ -1,8 +1,494 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-06T01:02:20.448158+00:00",
-  "total": 76,
+  "generado": "2026-12-06T01:32:53.329899+00:00",
+  "total": 83,
   "entradas": [
+    {
+      "fecha": "2026-12-03",
+      "idBoe": "BOE-A-2026-25364",
+      "titulo": "Ley 6/2026, de 13 de noviembre, del régimen patrimonial del matrimonio.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-17",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y aplicación.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La igualdad entre cónyuges.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La familia y su dirección.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Domicilio familiar.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De las cargas familiares y sus beneficiarios.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligación de levantamiento de las cargas familiares.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contribución al levantamiento de las cargas familiares.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Trabajo para la familia.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Aportación de la vivienda y el ajuar familiar por uno de los cónyuges.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Afección de bienes.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Responsabilidad ante terceros.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Responsabilidad subsidiaria del cónyuge no contratante.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Conceptos.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Legitimación para los actos de disposición o gravamen.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligación de manifestar el carácter de la vivienda.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ineficacia de los actos de disposición o gravamen.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derecho del cónyuge supérstite al mantenimiento de la posesión de la vivienda familiar.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Predetracción del ajuar familiar.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Concepto.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Objeto.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ineficacia y revocación.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acción de revocación.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Efectos de la revocación.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Concepto y régimen.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-25364/indice.js"
+    },
+    {
+      "fecha": "2026-11-28",
+      "idBoe": "BOE-A-2026-25031",
+      "titulo": "Ley Foral 16/2026, de 5 de noviembre, de Juventud y Justicia Intergeneracional.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "2026-12-09",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos y deberes de las personas jóvenes.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Administraciones públicas con competencias en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos de competencias en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias de la Administración de la Comunidad Foral de Navarra en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias del departamento competente en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Instituto Navarro de la Juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Órganos colegiados consultivos y de coordinación.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencias de las entidades locales en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Definición.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cauces de participación juvenil.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Promoción de la participación juvenil.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Voluntariado juvenil.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Participación juvenil transnacional.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Participación a través de las organizaciones juveniles.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Promoción del asociacionismo y las organizaciones juveniles.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Representatividad de las organizaciones juveniles.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Grupos informales de personas jóvenes.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Censo de organizaciones juveniles.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Participación democrática a través de cauces complementarios especializados.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Diálogo con la juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-25031/indice.js"
+    },
+    {
+      "fecha": "2026-11-28",
+      "idBoe": "BOE-A-2026-25030",
+      "titulo": "Ley 14/2026, de 21 de octubre, de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación y del Consejo General de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades de las cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de las cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Participación en otras entidades.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones entre cámaras y con otras entidades o instituciones.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planes camerales.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Delegaciones, oficinas y puntos de servicio.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificaciones del ámbito territorial.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Creación de nuevas cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Fusión de cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Integración voluntaria y forzosa.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Disposiciones comunes a la modificación territorial, a la creación de nuevas cámaras y a la fusión o integración de cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Adscripción a las cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Censo público de empresas.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen electoral.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derechos y obligaciones de las personas electoras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Censo electoral.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derechos electorales.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Apertura y convocatoria del proceso electoral.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionamiento de los órganos de gobierno durante el período electoral.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Órganos de gobierno de las cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. El pleno de la cámara.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Composición del pleno de la cámara.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-25030/indice.js"
+    },
     {
       "fecha": "2026-11-28",
       "idBoe": "BOE-A-2026-25029",
@@ -2000,6 +2486,138 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24702/indice.js"
+    },
+    {
+      "fecha": "2026-11-23",
+      "idBoe": "BOE-A-2026-24504",
+      "titulo": "Ley de Cantabria 11/2026, de 10 de noviembre, de Autoridad del Profesorado y de la Convivencia Escolar en los centros educativos de la Comunidad Autónoma de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos del profesorado en el ejercicio de la función docente.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoridad pública.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Apoyo y reconocimiento.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Normas de convivencia.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas educativas.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas correctoras.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas provisionales.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Conductas contrarias a las normas de convivencia.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Conductas perjudiciales para la convivencia.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Conductas gravemente perjudiciales para la convivencia.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acoso escolar.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas correctoras ante conductas perjudiciales para la convivencia.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medidas correctoras ante conductas gravemente perjudiciales para la convivencia.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Proporcionalidad y graduación de las medidas correctoras.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Plazos de prescripción.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Responsabilidad y reparación de daños.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24504/indice.js"
     },
     {
       "fecha": "2026-11-21",
@@ -5554,6 +6172,84 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-19846/indice.js"
     },
     {
+      "fecha": "2026-09-18",
+      "idBoe": "BOE-A-2026-19429",
+      "titulo": "Decreto-ley 4/2026, de 28 de julio, de actuaciones urgentes en materia de urbanismo para la agilización de la aprobación del planeamiento y su ejecución para el impulso a la promoción de vivienda.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 11/2018, de 21 de diciembre, de ordenación territorial y urbanística sostenible de Extremadura.",
+          "nota": "«4. La revisión y la modificación de los Planes Generales Municipales se sujetará a los mismos trámites prescritos para su aprobación. No obstante, cuando no sea necesario someter a evaluación ambiental estratégica ordinaria la modificación del Plan General Municipal, el período de información pública tras el acuerdo de aprobación inicial será de un mes.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 2/2018, de 14 de febrero, de coordinación intersectorial y de simplificación de los procedimientos urbanísticos y de ordenación del territorio de Extremadura.",
+          "nota": "Es objeto de la presente ley establecer el marco normativo que permita coordinar la emisión de informes sectoriales en los procedimientos para la aprobación de los instrumentos de ordenación urbanística general y territorial, de sus modificaciones, y de las modificaciones de los proyectos de delimitación del suelo urbano, cuando su aprobación definitiva corresponda a los órganos urbanísticos y de ordenación del territorio propios de la Junta de Extremadura.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Declaración de urgencia residencial.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formulación y gestión de los Proyectos Estratégicos para Vivienda Asequible.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Determinaciones de ordenación de los Proyectos Estratégicos para Vivienda Asequible.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación de los Proyectos Estratégicos para Vivienda Asequible.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento para la aprobación de los Proyectos Estratégicos para Vivienda Asequible.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Proyectos Estratégicos para Vivienda Asequible de iniciativa pública.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Fomento de la construcción de viviendas sujetas a algún régimen protección pública mediante primas de la edificabilidad.",
+          "nota": "Redactado conforme a la corrección de errores publicada en DOE núm. 215, de 9 de noviembre de 2026. Ref. BOE-A-2026-24010",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cómputo de la edificabilidad de las terrazas para la mejora en la calidad de las viviendas.",
+          "nota": "Ref. BOE-A-2026-19429 (vigencia 2026-08-05)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-19429/indice.js"
+    },
+    {
       "fecha": "2026-09-15",
       "idBoe": "BOE-A-2026-19200",
       "titulo": "Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
@@ -6844,6 +7540,168 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-16011/indice.js"
     },
     {
+      "fecha": "2026-07-17",
+      "idBoe": "BOE-A-2026-15579",
+      "titulo": "Ley 4/2026, de 11 de junio, de medidas urgentes para acelerar proyectos estratégicos que contribuyan a la transformación económica de las Illes Balears y de otras medidas de simplificación y racionalización administrativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de proyecto de especial interés estratégico para la Comunidad Autónoma de las Illes Balears.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Planificación estratégica.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Creación.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Finalidad.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funcionamiento.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto y funciones.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estructura.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Finalidades y naturaleza.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estructura y personal.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ámbito material, requisitos y limitaciones.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vías de acceso.",
+          "nota": "Se modifica la condición 3.ª de la letra b) por la disposición final 3.1 de la Ley 5/2026, de 13 de noviembre. Ref. BOE-A-2026-25363",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Solicitud.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actuaciones de la UAPE y la CAPE.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Declaración como PEIE.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Revocación.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Efectos de la declaración.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ámbito objetivo.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen jurídico general de las infraestructuras y los equipamientos públicos.",
+          "nota": "Ref. BOE-A-2026-15579 (vigencia 2026-07-14)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-15579/indice.js"
+    },
+    {
       "fecha": "2026-07-16",
       "idBoe": "BOE-A-2026-15460",
       "titulo": "Real Decreto 592/2026, de 15 de julio, por el que se regula el régimen jurídico de las entidades del Tercer Sector de Acción Social colaboradoras con la Administración General del Estado.",
@@ -7178,6 +8036,168 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-14879/indice.js"
+    },
+    {
+      "fecha": "2026-07-07",
+      "idBoe": "BOE-A-2026-14659",
+      "titulo": "Ley 8/2026, de 23 de junio, de Ordenación del Transporte Marítimo de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial de aplicación.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Libertad de prestación.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clases de servicios.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Creación del registro de empresas de transporte marítimo de Cantabria.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligatoriedad de presentación de declaración responsable e inscripción en el registro.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tasas.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de información.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cese de la actividad.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas de control.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deberes referidos a los documentos de control.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos de inspección.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejercicio de la función inspectora.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Definición de persona usuaria.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derechos.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Información previa de seguridad a las personas usuarias.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deberes.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Infracciones graves.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Infracciones leves.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Responsabilidad por infracciones.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prescripción de las infracciones.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sanciones.",
+          "nota": "Ref. BOE-A-2026-14659 (vigencia 2026-07-16)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-14659/indice.js"
     },
     {
       "fecha": "2026-06-30",

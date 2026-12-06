@@ -151,6 +151,60 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-66",
+      "Artículo 66. Adición de un capítulo XXI al título XII d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-85",
+      "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-86",
+      "Artículo 86. Modificación del Capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-87",
+      "Artículo 87. Modificación del capítulo XII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-89",
+      "Artículo 89. Adición de un capítulo XXV al título XXI d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-90",
+      "Artículo 90. Adición de un capítulo XXVI al título XXI "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "xxii": [
@@ -297,6 +351,30 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-25",
+      "Artículo 25. Modificación del título XXII del texto ref"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-91",
+      "Artículo 91. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
     ]
   ],
   "xxiii": [
@@ -365,6 +443,30 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-34",
+      "Artículo 34. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-94",
+      "Artículo 94. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-95",
+      "Artículo 95. Modificación del capítulo II del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-96",
+      "Artículo 96. Adición de un capítulo III al título XXIII"
     ]
   ],
   "xxiv": [
@@ -439,6 +541,48 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del título XXIV del texto ref"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-97",
+      "Artículo 97. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-98",
+      "Artículo 98. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-99",
+      "Artículo 99. Adición de un Capítulo V al Título XXIV de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-100",
+      "Artículo 100. Adición de un capítulo VI al título XXIV "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-101",
+      "Artículo 101. Adición de un Capítulo VII al Título XXIV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-108",
+      "Artículo 108. Adición de un capítulo XXIV al título XXV"
     ]
   ],
   "xxvi": [
@@ -453,6 +597,48 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-90",
+      "Artículo 90. Adición de un capítulo XXVI al título XXI "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-110",
+      "Artículo 110. Adición de un capítulo XXVI al título XXV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-111",
+      "Artículo 111. Modificación del capítulo IV del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-112",
+      "Artículo 112. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-113",
+      "Artículo 113. Adición de un capítulo VI al título XXVI "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-114",
+      "Artículo 114. Adición de un capítulo VII al título XXVI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-115",
+      "Artículo 115. Modificación del título XXVI bis del text"
     ]
   ],
   "xxv": [
@@ -503,6 +689,96 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-28",
+      "Artículo 28. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-29",
+      "Artículo 29. Modificación del título XXV del Texto refu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-34",
+      "Artículo 34. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-89",
+      "Artículo 89. Adición de un capítulo XXV al título XXI d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-102",
+      "Artículo 102. Modificación del capítulo II del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-103",
+      "Artículo 103. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-104",
+      "Artículo 104. Modificación del capítulo X del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-105",
+      "Artículo 105. Modificación del capítulo XIX del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-106",
+      "Artículo 106. Modificación del capítulo XX del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-108",
+      "Artículo 108. Adición de un capítulo XXIV al título XXV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-109",
+      "Artículo 109. Adición de un capítulo XXV al título XXV "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-110",
+      "Artículo 110. Adición de un capítulo XXVI al título XXV"
     ]
   ],
   "xxvii": [
@@ -517,6 +793,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-116",
+      "Artículo 116. Modificación del título XXVII del texto r"
     ]
   ],
   "xxviii": [
@@ -599,6 +881,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-204",
+      "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
     ]
   ],
   "xxxiv": [

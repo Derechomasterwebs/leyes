@@ -2427,6 +2427,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-14",
+      "Artículo 14. Daños materiales."
     ]
   ],
   "kioto": [
@@ -2629,6 +2641,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-42-ter",
       "Artículo 42 ter. Indicios de no habitación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 67 del texto ref"
     ]
   ],
   "kilometro": [
@@ -3105,6 +3123,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-514",
       "Artículo 514. Tarifas."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title9",
+      "art-57",
+      "Artículo 57. Régimen jurídico, devengo y gestión."
     ]
   ],
   "kilotoneladas": [
@@ -3395,6 +3419,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 4/1997."
     ]
   ],
   "kilometrica": [

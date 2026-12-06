@@ -370,5 +370,61 @@ window.BOE_SEARCH_SHARDS["ua"] = {
       "art-7",
       "Artículo 7. Centro Nacional de Referencia de bienestar "
     ]
+  ],
+  "uape": [
+    [
+      "BOE-A-2026-15579",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title3",
+      "art-11",
+      "Artículo 11. Estructura."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-18",
+      "Artículo 18. Actuaciones de la UAPE y la CAPE."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-19",
+      "Artículo 19. Declaración como PEIE."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-20",
+      "Artículo 20. Modificación."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ]
   ]
 };

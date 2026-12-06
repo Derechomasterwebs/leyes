@@ -230,5 +230,13 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "art-10",
       "Artículo 10. De las comisiones técnicas de cooperación."
     ]
+  ],
+  "ifercat": [
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-16",
+      "Artículo 16. Naturaleza jurídica."
+    ]
   ]
 };

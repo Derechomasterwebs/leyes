@@ -899,6 +899,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-123",
+      "Artículo 123. Medidas para promover el deporte femenino"
     ]
   ],
   "olimpicos": [
@@ -2389,6 +2395,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title6",
+      "art-48",
+      "Artículo 48. Estabilidad costera."
     ]
   ],
   "oligoelementos": [

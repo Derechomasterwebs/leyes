@@ -136,5 +136,13 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "art-21",
       "Artículo 21. Financiación y distribución territorial de"
     ]
+  ],
+  "mvp": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
+    ]
   ]
 };

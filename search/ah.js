@@ -1731,6 +1731,24 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-47",
       "Artículo 47. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-263-2",
+      "Artículo 263-2. Evaluación de la solvencia de la person"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "ahorradores": [

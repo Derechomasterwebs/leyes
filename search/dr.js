@@ -2599,6 +2599,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-30",
       "Artículo 30. Protección del menor."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-11",
+      "Artículo 11. Salud."
     ]
   ],
   "drogadiccion": [
@@ -2625,6 +2637,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-28",
       "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-43",
+      "Artículo 43. Drogadicción y demás conductas que generan"
     ]
   ],
   "dragonera": [

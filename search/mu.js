@@ -9087,6 +9087,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-10",
+      "Artículo 10. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "muladares": [
@@ -9313,6 +9325,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-2",
+      "Artículo 211-2. Conmoriencia y muerte consecutiva deriv"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-223",
+      "Artículo 223-1. Casos de curatela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-12",
+      "Artículo 235-12. Requisitos del reconocimiento de la pa"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-16",
+      "Artículo 235-16. Personas que intervienen en el proceso"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-32",
+      "Artículo 235-32. Adopción de menores de edad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-48",
+      "Artículo 235-48. Apellidos del adoptado."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-5",
+      "Artículo 631-5. Reducciones por seguros de vida."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-4",
+      "Artículo 633-4. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-39",
+      "Artículo 39. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "muestreo": [
@@ -11143,6 +11215,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-18",
       "Artículo 18. Subdirección General de Redes y Centros de"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-35",
+      "Artículo 35. Autorización de intervenciones."
     ]
   ],
   "multilingues": [
@@ -11453,6 +11531,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
     ]
   ],
   "multidisciplinares": [
@@ -13019,6 +13109,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Director titular."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-45",
+      "Artículo 45. Declaración y régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación no universitaria."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "mutuo": [
@@ -22529,6 +22661,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2-bis",
       "Artículo 2 bis. Excepciones a la prohibición de tala."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos técnicos."
     ]
   ],
   "multilaterales": [
@@ -24941,6 +25091,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-19",
       "Artículo 19. Inspección."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-39",
+      "Artículo 221-39. Relaciones personales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-36",
+      "Artículo 222-36. Relaciones entre tutores y tutelados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-17",
+      "Artículo 236-17. Relaciones entre padres e hijos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-24",
+      "Artículo 24. Informaciones policiales."
     ]
   ],
   "mutua": [
@@ -27583,6 +27763,78 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Perspectiva de género en el cambio climátic"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-20",
+      "Artículo 20. Jóvenes y empleo."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-60",
+      "Artículo 60. Jóvenes y discapacidad."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-67",
+      "Artículo 67. Jóvenes y medio rural."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso al sistema educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-171",
+      "Artículo 171. El Consejo Escolar de Cataluña."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-83",
+      "Artículo 83. Apoyo a la implantación de Planes de igual"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-125",
+      "Artículo 125. Igualdad en las políticas de vivienda, or"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-127",
+      "Artículo 127. Igualdad de género en el desarrollo rural"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la política de desarrollo ru"
     ]
   ],
   "multiplex": [
@@ -28061,6 +28313,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-34",
+      "Artículo 631-34. Relaciones de convivencia de ayuda mut"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-3",
+      "Artículo 633-3. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 19/2010."
     ]
   ],
   "mutual": [
@@ -29875,6 +30145,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-93",
       "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-105",
+      "Artículo 105. Modificación del capítulo XIX del título "
     ]
   ],
   "multiplo": [
@@ -30209,6 +30497,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-63",
+      "Artículo 63. Material audiovisual."
     ]
   ],
   "murales": [
@@ -31101,6 +31401,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-80",
       "Artículo 80. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-38",
+      "Artículo 38. Adición de un capítulo VI al título VI del"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-110",
+      "Artículo 110. Adición de un capítulo XXVI al título XXV"
     ]
   ],
   "mutilacion": [
@@ -31691,6 +32015,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
     ]
   ],
   "mutualismo": [
@@ -32293,6 +32629,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "articulo-vigesimo-segundo-situacion-de-riesgo-durante-el-emb",
       "Artículo vigésimo segundo. Situación de riesgo durante "
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title1",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
     ]
   ],
   "multisectoriales": [
@@ -33591,6 +33933,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "muestra": [
@@ -34687,6 +35035,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-9",
+      "Artículo 9. Secciones museísticas de la Memoria Democrá"
     ]
   ],
   "mueble": [
@@ -35037,6 +35391,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-304",
       "Artículo 304. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-72",
+      "Artículo 72. Objeto y funciones."
     ]
   ],
   "mutualista": [
@@ -36189,6 +36555,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
     ]
   ],
   "muface": [
@@ -39685,6 +40057,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-49",
       "Artículo 49. Utilización de la denominación."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-104",
+      "Artículo 104. Modificación del capítulo X del título XX"
     ]
   ],
   "multiplicados": [
@@ -39747,6 +40131,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "muestral": [
@@ -41037,6 +41427,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-53",
+      "Artículo 53. Depósito de materiales."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-9",
+      "Artículo 9. Secciones museísticas de la Memoria Democrá"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-71",
+      "Artículo 71. Creación y reconocimiento de museos y cole"
     ]
   ],
   "museisticos": [
@@ -41153,6 +41561,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-72",
+      "Artículo 72. Inclusión en el Inventario General del Pat"
     ]
   ],
   "museistico": [
@@ -41347,6 +41761,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Educación."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "multilateralismo": [
@@ -41399,6 +41819,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
     ]
   ],
   "multidimensional": [
@@ -44281,6 +44707,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-106",
+      "Artículo 106. Procedimiento de desamparo."
     ]
   ],
   "multicultural": [
@@ -44295,6 +44727,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-90",
       "Artículo 90. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-31",
+      "Artículo 31. Jóvenes y participación cívica."
     ]
   ],
   "multisectorial": [
@@ -44859,6 +45297,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "mutacion": [
@@ -45029,6 +45473,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-81",
       "Artículo 81. Discrepancias."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
     ]
   ],
   "mutilado": [
@@ -45743,6 +46193,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Fondo climático de Navarra."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-2",
+      "Artículo 211-2. Conmoriencia y muerte consecutiva deriv"
     ]
   ],
   "muere": [
@@ -45787,6 +46243,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-50-quinquies",
       "Artículo 50 quinquies. Efectos de la definición entre c"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-49",
+      "Artículo 222-49. Rendición final de cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-14",
+      "Artículo 233-14. Prestación compensatoria."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234-10",
+      "Artículo 234-10. Prestación alimentaria."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-20",
+      "Artículo 235-20. Filiación matrimonial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-23",
+      "Artículo 235-23. Impugnación por el marido de la patern"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-27",
+      "Artículo 235-27. Impugnación del reconocimiento de la p"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-29",
+      "Artículo 235-29. Impugnación de la maternidad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-15",
+      "Artículo 236-15. Atribución de la guarda del hijo en ca"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-10",
+      "Artículo 237-10. Cumplimiento de la obligación."
     ]
   ],
   "multiculturalidad": [
@@ -45795,6 +46305,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-34",
       "Artículo 34. Derecho a la memoria histórica."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "multibilateral": [
@@ -46205,6 +46721,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-6",
+      "Artículo 240-6. Efectos de la extinción de las relacion"
     ]
   ],
   "muda": [
@@ -46531,6 +47053,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
     ]
   ],
   "multiespecificas": [
@@ -46761,6 +47289,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-22",
       "Artículo 22. Venta multinivel."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title2",
+      "art-12",
+      "Artículo 12. Órganos colegiados consultivos y de coordi"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-15",
+      "Artículo 15. Cauces de participación juvenil."
     ]
   ],
   "multiprofesional": [
@@ -46833,6 +47373,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-30",
+      "Artículo 30. Extinción de la declaración de Bien de Int"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-69",
+      "Artículo 69. Colecciones museográficas permanentes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-70",
+      "Artículo 70. Sistema Valenciano de Museos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-71",
+      "Artículo 71. Creación y reconocimiento de museos y cole"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-72",
+      "Artículo 72. Inclusión en el Inventario General del Pat"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-73",
+      "Artículo 73. Depósito y salida de fondos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-74",
+      "Artículo 74. Acceso a los museos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones."
     ]
   ],
   "muera": [
@@ -46907,6 +47507,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-50-quater",
       "Artículo 50 quater. Causas de revocación, ejercicio de "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-64-bis",
+      "Artículo 64 bis. Régimen de acceso a vivienda de protec"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-15",
+      "Artículo 231-15. Régimen de los bienes adquiridos con p"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-24",
+      "Artículo 631-24. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-29",
+      "Artículo 632-29. Regla de mantenimiento."
     ]
   ],
   "multidisciplinaria": [
@@ -46921,6 +47545,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-33",
       "Artículo 33. Solicitud y autorización de proyectos."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas específicas de apoyo a las víctima"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-40",
+      "Artículo 40. Protocolo de atención a les víctimas."
     ]
   ],
   "musico": [
@@ -47217,6 +47853,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Formatos disponibles para la reutilización."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
     ]
   ],
   "museografica": [
@@ -47225,6 +47867,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-71",
+      "Artículo 71. Creación y reconocimiento de museos y cole"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-72",
+      "Artículo 72. Inclusión en el Inventario General del Pat"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-73",
+      "Artículo 73. Depósito y salida de fondos."
     ]
   ],
   "mutualizar": [
@@ -47363,6 +48023,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la política de desarrollo ru"
     ]
   ],
   "multirriesgo": [
@@ -48227,6 +48893,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-162",
+      "Artículo 162. Modalidades de corresponsabilización entr"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-153",
+      "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
     ]
   ],
   "multidosis": [
@@ -48441,6 +49119,46 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-39",
       "Artículo 39. Determinaciones sobre las edificabilidades"
+    ]
+  ],
+  "musivaria": [
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ]
+  ],
+  "museografico": [
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-71",
+      "Artículo 71. Creación y reconocimiento de museos y cole"
+    ]
+  ],
+  "multiplicandolo": [
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ]
+  ],
+  "multianual": [
+    [
+      "BOE-A-2002-1373",
+      "title6",
+      "art-21",
+      "Artículo 21. Administración agraria relacional."
+    ]
+  ],
+  "mutilada": [
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
     ]
   ]
 };

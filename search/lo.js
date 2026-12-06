@@ -6193,6 +6193,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-329",
       "Artículo 329. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-6",
+      "Artículo 252-6. Servicios de marca."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-185",
+      "Artículo 185. Protección de los términos referidos a la"
     ]
   ],
   "lotes": [
@@ -7591,6 +7603,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-59",
       "Artículo 59. Registro de la huella de carbono de produc"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-3",
+      "Artículo 211-3. Publicidad e información."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-2",
+      "Artículo 251-2. Clasificación de servicios."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-193",
+      "Artículo 193. Naturaleza y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-195",
+      "Artículo 195. Protección de los términos referidos a la"
     ]
   ],
   "localizara": [
@@ -9229,6 +9277,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-21",
       "Artículo 21. Planificación de la actividad."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-16",
+      "Artículo 16. Los planes especiales de las playas."
     ]
   ],
   "logro": [
@@ -10517,6 +10571,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Asamblea ciudadana navarra del cambio clim"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title3",
+      "art-20",
+      "Artículo 20. Regiones policiales."
     ]
   ],
   "localizarse": [
@@ -10797,6 +10857,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-111",
       "Artículo 111. Función inspectora en materia de ordenaci"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title5",
+      "art-16",
+      "Artículo 16. Líneas de actuación."
     ]
   ],
   "localizados": [
@@ -11433,6 +11511,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
     ]
   ],
   "lograrse": [
@@ -11913,6 +11997,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias del departamento competente e"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "loterias": [
@@ -12347,6 +12443,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-209",
+      "Artículo 209. Modificación de la Ley 15/1984 (juego)."
     ]
   ],
   "logopedas": [
@@ -14141,6 +14243,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title6",
+      "art-67",
+      "Artículo 67. Transparencia en la acción del Gobierno y "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-123",
+      "Artículo 123. Medidas para promover el deporte femenino"
     ]
   ],
   "locomocion": [
@@ -14547,6 +14661,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-48",
       "Artículo 48. Ejecución."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-135",
+      "Artículo 135. Bienes inmuebles."
     ]
   ],
   "longitud": [
@@ -15807,6 +15927,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-2",
+      "Artículo 251-2. Clasificación de servicios."
     ]
   ],
   "locomotoras": [
@@ -15887,6 +16019,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
     ]
   ],
   "lodos": [
@@ -16099,6 +16237,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Gastos complementarios."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "logran": [
@@ -16199,6 +16343,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
     ]
   ],
   "lo3": [
@@ -16701,6 +16851,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-127",
       "Artículo 127. Contenido y efectos de la resolución por "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis. Uso de detectores de metales y otros i"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la política de desarrollo ru"
     ]
   ],
   "logo": [
@@ -17841,6 +18003,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "locucion": [
@@ -18325,6 +18493,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-23",
       "Artículo 23. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
     ]
   ],
   "locuciones": [
@@ -18461,6 +18635,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "localizaran": [
@@ -18495,6 +18675,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
     ]
   ],
   "localizase": [
@@ -19981,6 +20167,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ]
+  ],
+  "loteries": [
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-684-2",
+      "Artículo 684-2. Obligación de suministro de datos por p"
     ]
   ]
 };

@@ -21903,6 +21903,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-233",
       "Artículo 233. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-4",
+      "Artículo 652-4. Base imponible y tipos de gravamen de l"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-5",
+      "Artículo 127-5. Derechos de las organizaciones de perso"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-11",
+      "Artículo 127-11. Las ayudas a las organizaciones de per"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 21/2005."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-52",
+      "Artículo 52. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-60",
+      "Artículo 60. Graduación."
     ]
   ],
   "publicara": [
@@ -23867,6 +23909,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones del productor de residuos de c"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y contenido del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-4",
+      "Artículo 4. Lengua de publicación del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-6",
+      "Artículo 6. Utilización por la entidad gestora del DOGC"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-5",
+      "Artículo 312-5. Principio de responsabilidad."
     ]
   ],
   "publicacion": [
@@ -25335,6 +25401,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Comercio."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
     ]
   ],
   "publicado": [
@@ -28499,6 +28571,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-538",
       "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-60",
+      "Artículo 60. Graduación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-60",
+      "Artículo 60. Publicidad protagonizada por niños y adole"
     ]
   ],
   "pura": [
@@ -29643,6 +29727,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-40",
       "Artículo 40. Incumplimiento de la ejecución y caducidad"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y obligaciones de los viajeros."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-26",
+      "Artículo 26. Duración de las prestaciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 18/2007 (derecho a"
     ]
   ],
   "puestas": [
@@ -30679,6 +30799,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-37",
+      "Artículo 37. Faltas y sanciones relacionadas con la con"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-13",
+      "Artículo 13. Conductas perjudiciales para la convivenci"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-136",
+      "Artículo 136. Incumplimiento de los deberes de conviven"
     ]
   ],
   "publicandose": [
@@ -30981,6 +31119,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-138",
+      "Artículo 138. Base imponible."
     ]
   ],
   "publicaciones": [
@@ -34337,6 +34481,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores en materia de vivienda."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-55",
+      "Artículo 55. Derechos y deberes en el espacio urbano."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-14",
+      "Artículo 14. Vivienda."
     ]
   ],
   "pueblo": [
@@ -36043,6 +36241,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-286",
       "Artículo 286. Supuestos de rescisión de los contratos e"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-60",
+      "Artículo 60. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-127",
+      "Artículo 127. Igualdad de género en el desarrollo rural"
     ]
   ],
   "publicarlas": [
@@ -36329,6 +36539,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-186",
       "Artículo 186. Carácter de utilidad pública."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-23",
+      "Artículo 23. Comprobación de datos."
     ]
   ],
   "publicarlo": [
@@ -36399,6 +36615,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
     ]
   ],
   "puja": [
@@ -37901,6 +38123,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-56",
       "Artículo 56. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-35",
+      "Artículo 35. Modificación del informe ambiental estraté"
     ]
   ],
   "publicandolos": [
@@ -38175,6 +38415,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-8",
+      "Artículo 8. Coordinación de intereses."
     ]
   ],
   "puentes": [
@@ -38501,6 +38753,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-176",
       "Artículo 176. Alcance del dominio público."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-13",
+      "Artículo 13. Delimitación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-40",
+      "Artículo 40. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-108",
+      "Artículo 108. Adición de un capítulo XXIV al título XXV"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-34",
+      "Artículo 34. Zona de dominio público."
     ]
   ],
   "publicitarios": [
@@ -39079,6 +39367,78 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-544",
       "Artículo 544. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-31",
+      "Artículo 31. Colocación de elementos exteriores."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-135",
+      "Artículo 135. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-41",
+      "Artículo 41. Detección de utilizaciones y situaciones a"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-59",
+      "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-60",
+      "Artículo 60. Publicidad protagonizada por niños y adole"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "publicitario": [
@@ -39483,6 +39843,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-119",
       "Artículo 119. Tarifas."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-89",
+      "Artículo 89. Publicidad de las acciones de responsabili"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-6",
+      "Artículo 252-6. Servicios de marca."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-162",
+      "Artículo 162. Acumulación de sanciones."
     ]
   ],
   "puros": [
@@ -40377,6 +40767,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-38",
       "Artículo 38. Sistemas térmicos de los edificios de uso "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y obligaciones de los viajeros."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-44",
+      "Artículo 44. Infracciones leves."
     ]
   ],
   "puntuales": [
@@ -40847,6 +41273,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-30",
+      "Artículo 30. Presupuestos participativos de juventud."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-17",
+      "Artículo 17. El destino del suelo a vivienda de protecc"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter de las prestaciones."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title1",
+      "art-7",
+      "Artículo 7. Forma de las prestaciones."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-30",
+      "Artículo 30. Prestaciones de urgencia social."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-14",
+      "Artículo 14. Coordinación con el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipología."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-22",
+      "Artículo 22. Permisos de flexibilidad horaria recuperab"
     ]
   ],
   "punible": [
@@ -42919,6 +43399,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-53",
+      "Artículo 53. Decretos Forales Legislativos de armonizac"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-19",
+      "Artículo 19. Comunicación, imagen, publicidad instituci"
     ]
   ],
   "pudo": [
@@ -43315,6 +43807,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones leves."
     ]
   ],
   "puerta": [
@@ -43923,6 +44427,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "publicando": [
@@ -44759,6 +45269,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "publicandolas": [
@@ -45415,6 +45937,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-12",
       "Artículo 12. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title9",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title12",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-10",
+      "Artículo 237-10. Cumplimiento de la obligación."
     ]
   ],
   "puntuaciones": [
@@ -45753,6 +46293,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-28",
       "Artículo 28. Baremo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-119",
+      "Artículo 119. Sistema de ingreso a la función pública d"
     ]
   ],
   "pulverulentos": [
@@ -46967,6 +47513,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "purgar": [
@@ -47405,6 +47957,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "publicitarlos": [
@@ -48129,6 +48687,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
     ]
   ],
   "pure": [
@@ -49345,6 +49909,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación profesional, universidades e inv"
+    ]
+  ],
+  "pulgada": [
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
     ]
   ]
 };

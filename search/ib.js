@@ -1031,6 +1031,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Transporte marítimo o aéreo con destino a l"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-88-bis",
+      "Artículo 88 bis."
     ]
   ],
   "ibc": [
@@ -1275,6 +1281,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-13",
       "Artículo 13. Becarios."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-15",
+      "Artículo 15. Cauces de participación juvenil."
     ]
   ],
   "iberoamerica": [
@@ -1729,6 +1741,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-26",
+      "Artículo 26. De los avales."
     ]
   ],
   "iberoamericanas": [
@@ -2081,6 +2099,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "ibr4": [
@@ -2309,6 +2333,68 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "ibavi": [
+    [
+      "BOE-A-2018-9774",
+      "title2",
+      "art-9",
+      "Artículo 9. Instituto Balear de la Vivienda (IBAVI)."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Procedimiento para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-sexies",
+      "Artículo 26 sexies. Procedimiento para el ejercicio del"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-31",
+      "Artículo 31. Actuaciones preventivas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicio de acompañamiento en materia de v"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-34",
+      "Artículo 34. Convenios o acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-42",
+      "Artículo 42. Cesión de viviendas desocupadas de grandes"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-74",
+      "Artículo 74. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-sexies",
+      "Artículo 75 sexies. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-81",
+      "Artículo 81. Administraciones competentes."
     ]
   ]
 };

@@ -3729,6 +3729,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-46",
       "Artículo 46. Medidas para la aplicación del principio d"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-36",
+      "Artículo 36. Servicios públicos de transporte ferroviar"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "tarifario": [
@@ -4193,6 +4205,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes coordinados de servicios."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-26",
+      "Artículo 26. Anteproyecto de construcción y explotación"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title2",
+      "art-18",
+      "Artículo 18. Requisitos de la concesión."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "tasa": [
@@ -6395,6 +6455,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-105",
+      "Artículo 105. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-10",
+      "Artículo 235-10. Presunciones de paternidad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-11",
+      "Artículo 236-11. Ejercicio de la potestad parental en c"
     ]
   ],
   "tareas": [
@@ -7893,6 +7971,102 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Departamento competente en"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-57",
+      "Artículo 57. Educación básica."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-80",
+      "Artículo 80. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-106",
+      "Artículo 106. Medidas para la valoración y la protecció"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-131",
+      "Artículo 131. Adquisición de grados docentes."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-11",
+      "Artículo 631-11. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-6",
+      "Artículo 632-6. Requisitos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-311-4",
+      "Artículo 311-4. Coordinación entre órganos administrati"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-50",
+      "Artículo 50. Niños y adolescentes que encuentran limita"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-74",
+      "Artículo 74. Prevención general."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-32",
+      "Artículo 32. La familia en el ámbito de la escuela."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-34",
+      "Artículo 34. Familia y protección del menor o la menor "
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-313-3",
+      "Artículo 313-3. Libros de actas y otros libros o regist"
     ]
   ],
   "taquillas": [
@@ -8821,6 +8995,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-9",
       "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-54",
+      "Artículo 54. Calendario escolar y jornada escolar."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333-11",
+      "Artículo 333-11. Auditoría de cuentas."
     ]
   ],
   "tacita": [
@@ -9339,6 +9531,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-68",
       "Artículo 68. Afectación tácita."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-3",
+      "Artículo 331-3. Infracciones en materia de transaccione"
     ]
   ],
   "tablon": [
@@ -10441,6 +10639,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-24",
       "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-22",
+      "Artículo 22. De las subvenciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-2",
+      "Artículo 262-2. Transparencia con relación a los precio"
     ]
   ],
   "tasacion": [
@@ -12543,6 +12753,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-48",
       "Artículo 48. Transición al vehículo eléctrico o cero em"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "tabaquica": [
@@ -13503,6 +13719,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes de movilidad sostenible."
     ]
   ],
   "tardar": [
@@ -15735,6 +15957,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-10",
+      "Artículo 10. Proyectos y construcción."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación y efectos."
     ]
   ],
   "tarifa": [
@@ -16879,6 +17113,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-12",
+      "Artículo 235-12. Requisitos del reconocimiento de la pa"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-11",
+      "Artículo 236-11. Ejercicio de la potestad parental en c"
     ]
   ],
   "tasador": [
@@ -17025,6 +17271,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones."
     ]
   ],
   "talonarios": [
@@ -17869,6 +18121,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "tarjetas": [
@@ -20017,6 +20275,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de aplicación en las zonas de domin"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-39",
+      "Artículo 39. Utilización de la zona de afectación."
     ]
   ],
   "tampones": [
@@ -20723,6 +20993,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-320",
       "Artículo 320. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
     ]
   ],
   "tarjeta": [
@@ -23929,6 +24211,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividad docente e investigadora."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-4",
+      "Artículo 4. Oportunidades y responsabilidades de las pe"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-9",
+      "Artículo 9. La Estrategia Foral de Juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-21",
+      "Artículo 21. Jóvenes y espíritu emprendedor."
     ]
   ],
   "tamanos": [
@@ -24601,6 +24907,198 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21-ter",
+      "Artículo 21 ter. Alcance de la declaración de áreas de "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21-quater",
+      "Artículo 21 quater. Convenios de rehabilitación."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-ter",
+      "Artículo 26 ter. Derecho de tanteo y retracto sobre la "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quater",
+      "Artículo 26 quater. Derechos de adquisición preferente "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Procedimiento para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-sexies",
+      "Artículo 26 sexies. Procedimiento para el ejercicio del"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-36",
+      "Artículo 36. La vivienda desocupada."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75",
+      "Artículo 75. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-bis",
+      "Artículo 75 bis. Derechos de adquisición en favor de la"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-ter",
+      "Artículo 75 ter. El derecho de tanteo de la Administrac"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-quinquies",
+      "Artículo 75 quinquies. Ejercicio del derecho de tanteo."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-sexies",
+      "Artículo 75 sexies. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-77",
+      "Artículo 77. Destino de los bienes adquiridos."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-88",
+      "Artículo 88. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-91",
+      "Artículo 91. Del Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-92",
+      "Artículo 92. De los consejos insulares."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-8",
+      "Artículo 8. Junta de Valoración de Bienes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title7",
+      "art-51",
+      "Artículo 51. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-8",
+      "Artículo 641-7. Bonificación de la cuota por la transmi"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaración de áreas sujetas a los derecho"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-37",
+      "Artículo 37. Alcance de la declaración."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-39",
+      "Artículo 39. Convenios de rehabilitación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-43",
+      "Artículo 43. Actuaciones para evitar la sobreocupación "
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-76",
+      "Artículo 76. El Fondo de solidaridad urbana."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-134",
+      "Artículo 134. Garantías para ejercer los derechos de ad"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-136",
+      "Artículo 136. Constancia registral de actuaciones admin"
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "tangible": [
@@ -24767,6 +25265,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "taxativamente": [
@@ -24867,6 +25371,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-215",
+      "Artículo 215."
     ]
   ],
   "tapones": [
@@ -25189,6 +25699,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-47",
+      "Artículo 47. El Comité Ejecutivo del Consejo General de"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-25",
+      "Artículo 232-25. Régimen."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-72",
+      "Artículo 72. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad de las carreteras."
     ]
   ],
   "taximetro": [
@@ -25251,6 +25791,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-39",
+      "Artículo 39. Características de los vehículos."
     ]
   ],
   "taxi": [
@@ -25379,6 +25925,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-50",
       "Artículo 50. Promoción de la movilidad eléctrica y cero"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-34",
+      "Artículo 34. Concepto de autotaxi."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "tardia": [
@@ -25531,6 +26089,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-17",
       "Artículo 17. Sanciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-48",
+      "Artículo 48. Corresponsabilización de todos los centros"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-49",
+      "Artículo 49. Proceso de admisión de alumnos"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-81",
+      "Artículo 81. Criterios de organización pedagógica de lo"
     ]
   ],
   "tacha": [
@@ -25601,6 +26177,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-85-bis",
+      "Artículo 85 bis. Empresa municipal de vivienda."
     ]
   ],
   "tactico": [
@@ -27009,6 +27591,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-333",
       "Artículo 333. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
     ]
   ],
   "tarifados": [
@@ -27227,6 +27821,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-93",
       "Artículo 93. Carácter, anotación y publicidad de las de"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad pública."
     ]
   ],
   "tas": [
@@ -27903,6 +28503,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-38",
+      "Artículo 38. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de proyecto de especial interés es"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tacitos": [
@@ -28169,6 +28787,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-14",
       "Artículo 14. Consorcio de Compensación de Seguros."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "tantalio": [
@@ -28655,6 +29279,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-23",
       "Artículo 23. Modificación de la Ley de Procedimiento La"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-4",
+      "Artículo 211-4. Atención a las personas consumidoras."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del artículo 72.9 del texto r"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "tasarse": [
@@ -28853,6 +29495,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-segundo-vivienda-con-proteccion-publica",
       "Artículo segundo. Vivienda con protección pública."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "tarado": [
@@ -31159,6 +31807,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-139",
       "Artículo 139. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-103",
+      "Artículo 103. Modificación del capítulo V del título XX"
     ]
   ],
   "taludes": [
@@ -31233,6 +31887,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-176",
       "Artículo 176. Alcance del dominio público."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos técnicos."
     ]
   ],
   "tangil": [
@@ -31989,6 +32661,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
     ]
   ],
   "tablero": [
@@ -33783,6 +34461,44 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-49",
       "Artículo 49. Derechos de tanteo y retracto."
+    ]
+  ],
+  "tamiento": [
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-78",
+      "Artículo 78."
+    ]
+  ],
+  "tarias": [
+    [
+      "BOE-A-2007-1896",
+      "title9",
+      "art-144",
+      "Artículo 144."
+    ]
+  ],
+  "talidomida": [
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-13",
+      "Artículo 612-13. Deducción por las ayudas recibidas por"
+    ]
+  ],
+  "talarlos": [
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ]
 };

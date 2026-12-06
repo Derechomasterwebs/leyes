@@ -7061,6 +7061,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-77",
       "Artículo 77. Protección del origen o procedencia extrem"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-9",
+      "Artículo 9. Protección y promoción pública."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-53",
+      "Artículo 53. Competencia para determinar el currículo."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación."
     ]
   ],
   "garantizara": [
@@ -20635,6 +20665,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-11",
       "Artículo 11. Se modifica el artículo 14 del capítulo II"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "ganaderia": [
@@ -21575,6 +21641,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-33",
+      "Artículo 33. Protección contra el acoso escolar y contr"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-13",
+      "Artículo 13. Atención a niños, adolescentes, jóvenes, p"
     ]
   ],
   "gases": [
@@ -25863,6 +25941,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-39",
       "Artículo 39. Información a ofrecer en la venta de vivie"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-11",
+      "Artículo 11. Liderazgo y emprendimiento."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-26",
+      "Artículo 26. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-10",
+      "Artículo 252-10. Garantía de los viajes combinados."
     ]
   ],
   "garantes": [
@@ -26039,6 +26159,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-15",
       "Artículo 15. Asamblea ciudadana navarra del cambio clim"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-24",
+      "Artículo 24. El Consejo de Calidad, Sostenibilidad e In"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-65",
+      "Artículo 65. Documentación que es preciso entregar a lo"
     ]
   ],
   "gaciones": [
@@ -26079,6 +26211,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-180",
+      "Artículo 180. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-13",
+      "Artículo 211-13. Concursos y sorteos."
     ]
   ],
   "ganadores": [
@@ -26111,6 +26255,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-85",
       "Artículo 85. Procedimiento negociado sin publicidad."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-13",
+      "Artículo 211-13. Concursos y sorteos."
     ]
   ],
   "gasolinas": [
@@ -26599,6 +26749,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-135",
+      "Artículo 135. Tipo de gravamen."
     ]
   ],
   "gasoleos": [
@@ -27365,6 +27521,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-62",
+      "Artículo 62. Viviendas protegidas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-92",
+      "Artículo 92. Sanciones complementarias."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-77",
+      "Artículo 77. Definición de vivienda con protección ofic"
     ]
   ],
   "galvanicos": [
@@ -28579,6 +28753,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-68",
       "Artículo 68. Exenciones objetivas."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title6",
+      "art-46",
+      "Artículo 46. Concepto y régimen jurídico de las estacio"
     ]
   ],
   "gaseosas": [
@@ -30001,6 +30181,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-30",
       "Artículo 30. De los Gabinetes."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-19",
+      "Artículo 19. Gabinetes."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-12",
+      "Artículo 12. Retribuciones del personal eventual."
     ]
   ],
   "garantista": [
@@ -31143,6 +31335,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75",
+      "Artículo 75. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-32",
+      "Artículo 631-32. Bienes comunes de los cónyuges."
     ]
   ],
   "gastronomia": [
@@ -31175,6 +31379,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción y comercialización de la gastron"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title5",
+      "art-18",
+      "Artículo 18. Líneas de actuación."
     ]
   ],
   "ganados": [
@@ -31591,6 +31807,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-225",
       "Artículo 225. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-29",
+      "Artículo 232-29. Régimen."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "garantizarlo": [
@@ -31943,6 +32171,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-135",
+      "Artículo 135. Tipo de gravamen."
     ]
   ],
   "gasoleo": [
@@ -32575,6 +32809,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-38",
       "Artículo 38. Sistemas térmicos de los edificios de uso "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-135",
+      "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-136",
+      "Artículo 136. Tipo autonómico de devolución del gasóleo"
     ]
   ],
   "gaseoso": [
@@ -32773,6 +33019,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-16",
+      "Artículo 16. Diversidad sexual y de género."
     ]
   ],
   "garantizaba": [
@@ -34413,6 +34665,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-21",
       "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-13",
+      "Artículo 211-13. Concursos y sorteos."
     ]
   ],
   "gastados": [
@@ -34571,6 +34829,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-32",
       "Artículo 32. Terminales de transporte, talleres de mate"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "gancho": [
@@ -34735,6 +34999,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-8",
+      "Artículo 235-8. La fecundación asistida de la mujer cas"
     ]
   ],
   "garantizandoles": [
@@ -34749,6 +35019,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-21",
+      "Artículo 21. Cuerpos y fuerzas de seguridad."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-8",
+      "Artículo 8. Clasificación."
     ]
   ],
   "gastar": [
@@ -34885,6 +35167,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
     ]
   ],
   "garantir": [
@@ -35145,6 +35433,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "gava": [
@@ -36269,6 +36563,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Denominación de los planes de emergencia nu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la disposición adicional q"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la disposición adicional s"
     ]
   ],
   "gallocanta": [
@@ -36681,6 +36987,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción y comercialización de la gastron"
     ]
   ],
   "gana": [
@@ -37839,6 +38151,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-45",
+      "Artículo 45. Declaración y régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-55",
+      "Artículo 55. Concepto."
     ]
   ],
   "gastadores": [
@@ -37881,6 +38211,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-42",
+      "Artículo 42. Regulación de las infracciones y de la con"
     ]
   ],
   "gazapos": [
@@ -38089,6 +38425,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-47",
       "Artículo 47. Competencias."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Departamento competente en"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-49",
+      "Artículo 49. Galardones de juventud."
     ]
   ],
   "gargantillo": [
@@ -38175,6 +38523,38 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-36",
       "Artículo 36. Redes públicas."
+    ]
+  ],
+  "ganaran": [
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-29",
+      "Artículo 232-29. Régimen."
+    ]
+  ],
+  "ganadoras": [
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ]
+  ],
+  "gaseta": [
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-54",
+      "Artículo 54."
+    ]
+  ],
+  "garraf": [
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-90",
+      "Artículo 90."
     ]
   ]
 };

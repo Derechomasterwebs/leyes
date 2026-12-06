@@ -2111,6 +2111,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-10",
       "Artículo 10. Inventario nacional de parques zoológicos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "zoologia": [
@@ -2205,6 +2211,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-85-bis",
       "Artículo 85 bis. Transferencias de aprovechamiento en s"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-23",
+      "Artículo 23. Paradas urbanas de servicios interurbanos "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-25",
+      "Artículo 25. Áreas urbanas."
     ]
   ],
   "zonificacion": [
@@ -2489,6 +2507,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title11",
       "art-97",
       "Artículo 97. Declaración de Zonas de Mercado Residencia"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-23",
+      "Artículo 23. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "zonificaran": [
@@ -2589,6 +2619,42 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-10",
       "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-22",
+      "Artículo 22. Coordinación previa."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-23",
+      "Artículo 23. Paradas urbanas de servicios interurbanos "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-26",
+      "Artículo 26. Supuestos y regulación."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-42",
+      "Artículo 42. Modalidad de contratación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad de las carreteras."
     ]
   ],
   "zoonosis": [
@@ -2783,6 +2849,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-6",
       "Artículo 6. El Servicio de Intervención Rápida."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "zootecnica": [
@@ -4637,6 +4715,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-7",
       "Artículo 7. Movimiento en relación con las explotacione"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos en el ámbito de la producción y l"
     ]
   ],
   "zocalos": [
@@ -4795,6 +4879,22 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-9",
       "Artículo 9. Estabilidad y francobordo."
+    ]
+  ],
+  "zonificara": [
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-23",
+      "Artículo 23. Zonificación del litoral."
+    ]
+  ],
+  "zonifica": [
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-24",
+      "Artículo 24. Tipología de usos."
     ]
   ]
 };

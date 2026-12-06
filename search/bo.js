@@ -3465,6 +3465,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-20",
       "Artículo 20. Autorización y registro."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "bonos": [
@@ -5005,6 +5017,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-11",
       "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-3",
+      "Artículo 652-3. Base imponible y tipo de gravamen de la"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura del DOGC."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 21/2005."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-209",
+      "Artículo 209. Modificación de la Ley 15/1984 (juego)."
     ]
   ],
   "bolsa": [
@@ -5637,6 +5673,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-446",
       "Artículo 446. Tarifas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-140",
+      "Artículo 140. Bonificaciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-122",
+      "Artículo 122. Selección del personal interino docente."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas para la adquisición, rehabilitación"
     ]
   ],
   "bolsas": [
@@ -6527,6 +6599,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-447",
       "Artículo 447. Devengo."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-32",
+      "Artículo 32. Jóvenes y voluntariado."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
     ]
   ],
   "bonificacion": [
@@ -8289,6 +8373,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Comisión de coordinación de políticas de ca"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-45",
+      "Artículo 45. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title6",
+      "art-53",
+      "Artículo 53. Función."
     ]
   ],
   "botanicos": [
@@ -8351,6 +8447,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Especies objeto de la ayuda."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
     ]
   ],
   "botella": [
@@ -8943,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-54",
       "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-11",
+      "Artículo 11. Objetivos en el ámbito de la producción fo"
     ]
   ],
   "botanica": [
@@ -10163,6 +10277,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-5",
       "Artículo 5. La Secretaría General."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-73",
+      "Artículo 73. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-18",
+      "Artículo 18. Trámites y plazos de la evaluación ambient"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-20",
+      "Artículo 20. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-31",
+      "Artículo 31. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-32",
+      "Artículo 32. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para la aprobación de los Pro"
     ]
   ],
   "bonificara": [
@@ -10225,6 +10381,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-29",
       "Artículo 29. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-27",
+      "Artículo 27. Privación de ayudas y subvenciones pública"
     ]
   ],
   "bombeo": [
@@ -11043,6 +11205,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "bonificada": [
@@ -11235,6 +11403,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-2018-1997-de-2",
       "Artículo quinto. Modificación del Real Decreto 2018/199"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
+      "Artículo primero. Impuesto sobre el Valor de la Producc"
     ]
   ],
   "bonificados": [
@@ -11749,6 +11923,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-32",
+      "Artículo 32. Jóvenes y voluntariado."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-25",
+      "Artículo 25. Modificación del título XXII del texto ref"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-91",
+      "Artículo 91. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
     ]
   ],
   "borde": [
@@ -12177,6 +12375,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-33",
+      "Artículo 33. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-13",
+      "Artículo 13. Delimitación."
     ]
   ],
   "bombas": [
@@ -12599,6 +12809,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-54",
       "Artículo 54. Directrices para la protección de acuífero"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "boquillas": [
@@ -13297,6 +13513,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-150",
+      "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "bovino": [
@@ -13911,6 +14145,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "bolsos": [
@@ -14249,6 +14489,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title8",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
     ]
   ],
   "boya": [
@@ -14743,6 +14989,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-28",
       "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-106",
+      "Artículo 106. Modificación del capítulo XX del título X"
     ]
   ],
   "bonificado": [
@@ -14847,6 +15105,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-89-bis",
       "Artículo 89 bis. Obligación de ofrecimiento de alquiler"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631",
+      "Artículo 631-1. Base liquidable."
     ]
   ],
   "bolonia": [
@@ -15195,6 +15459,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
     ]
   ],
   "bovinos": [
@@ -15981,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-29",
       "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bonificarse": [
@@ -17169,6 +17445,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-22",
+      "Artículo 22. Ineficacia y revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-58",
+      "Artículo 58. Caducidad y revocación."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-9",
+      "Artículo 9. Permiso por matrimonio."
     ]
   ],
   "botones": [
@@ -17543,6 +17837,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "bombeados": [
@@ -17807,6 +18107,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-96",
       "Artículo 96. Tarifas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-25",
+      "Artículo 25. Modificación del título XXII del texto ref"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-91",
+      "Artículo 91. Modificación del capítulo III del título X"
     ]
   ],
   "bompus": [
@@ -18181,6 +18493,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "boboras": [
@@ -18481,6 +18799,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-226",
       "Artículo 226. Tala y derribo de árboles."
+    ]
+  ],
+  "bombardeos": [
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ]
+  ],
+  "bonifican": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-106",
+      "Artículo 106. Modificación del capítulo XX del título X"
     ]
   ]
 };

@@ -5096,5 +5096,19 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "art-5",
       "Artículo 5. Inspecciones de los vehículos."
     ]
+  ],
+  "islamofobia": [
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-28",
+      "Artículo 28. Planificación estratégica para la igualdad"
+    ]
   ]
 };

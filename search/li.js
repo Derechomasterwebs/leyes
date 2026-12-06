@@ -17345,6 +17345,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Prueba de uso."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-56",
+      "Artículo 56. Intervenciones de urgencia."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "libertades": [
@@ -20751,6 +20763,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-2",
       "Artículo 2. Prohibición de tala."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-26",
+      "Artículo 26. Supuestos y regulación."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-102",
+      "Artículo 102. Modificación del capítulo II del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
     ]
   ],
   "liderazgo": [
@@ -21101,6 +21149,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-100",
+      "Artículo 100. Fomento y apoyo al liderazgo educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-143",
+      "Artículo 143. Selección y nombramiento del director o d"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-182",
+      "Artículo 182. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-11",
+      "Artículo 11. Liderazgo y emprendimiento."
     ]
   ],
   "ligados": [
@@ -21751,6 +21829,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2002-917",
+      "title1",
+      "art-2",
+      "Artículo 2. Capacidad y requisitos personales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-24",
+      "Artículo 24. Prestadores de servicios turísticos de fue"
     ]
   ],
   "licito": [
@@ -26621,6 +26711,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoasistencia."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-59",
+      "Artículo 221-59. Funciones de la persona que ejerce la "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225-3",
+      "Artículo 225-3. Funciones del guardador de hecho."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-212",
+      "Artículo 212-1. Requisitos de los precios y las condici"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-29",
+      "Artículo 29. Modalidades de financiación."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "librar": [
@@ -27261,6 +27381,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-36",
       "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación funcional."
     ]
   ],
   "litigios": [
@@ -28809,6 +28941,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-225",
       "Artículo 225. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title11",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "limiten": [
@@ -30085,6 +30223,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-82",
       "Artículo 82. Tributos y afiliación obligatoria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-6",
+      "Artículo 314-6. Operaciones de liquidación."
     ]
   ],
   "liquidables": [
@@ -30303,6 +30453,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-31",
+      "Artículo 631-31. Base de las reducciones."
     ]
   ],
   "liquidado": [
@@ -30803,6 +30959,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-122",
       "Artículo 122. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-24",
+      "Artículo 232-24. Actos en perjuicio del crédito."
     ]
   ],
   "limitativo": [
@@ -31657,6 +31819,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-2",
+      "Artículo 2. Vinculación de los crédios."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-177",
+      "Artículo 177. Devengo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-207",
+      "Artículo 207."
     ]
   ],
   "limitara": [
@@ -32873,6 +33071,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-29",
       "Artículo 29. Causas generales de revocación."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la participación juvenil."
     ]
   ],
   "liquidar": [
@@ -34867,6 +35071,84 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen lingüístico."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho y deber de conocer las lenguas ofi"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-12",
+      "Artículo 12. Lenguas extranjeras."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-14",
+      "Artículo 14. Proyecto lingüístico."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-16",
+      "Artículo 16. El catalán, lengua oficial de la Administr"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen lingüístico en los centros educati"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-91",
+      "Artículo 91. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-97",
+      "Artículo 97. Ámbito de la autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-161",
+      "Artículo 161. Régimen específico para Arán."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "linguistica": [
@@ -35523,6 +35805,114 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones posteriores a la remisión."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title7",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-70",
+      "Artículo 70. Derecho de atención en catalán y en las de"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho y deber de conocer las lenguas ofi"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-11",
+      "Artículo 11. El catalán, lengua vehicular y de aprendiz"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencia lingüística del profesorado, d"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-15",
+      "Artículo 15. Programas de inmersión lingüística."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-16",
+      "Artículo 16. El catalán, lengua oficial de la Administr"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen lingüístico en los centros educati"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-86",
+      "Artículo 86. Servicios educativos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-6",
+      "Artículo 612-6. Deducción por donaciones a entidades qu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-78",
+      "Artículo 78. Naturaleza, régimen jurídico y objeto."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-79",
+      "Artículo 79. Funciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-128",
+      "Artículo 128-1. Derechos lingüísticos de las personas c"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-5",
+      "Artículo 211-5. Requisitos lingüísticos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-81",
+      "Artículo 81. Adición de un capítulo III al título XVIII"
     ]
   ],
   "linguisticos": [
@@ -35729,6 +36119,72 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title7",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-65",
+      "Artículo 65. Jóvenes y euskera."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-14",
+      "Artículo 14. Proyecto lingüístico."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen lingüístico en los centros educati"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-18",
+      "Artículo 18. Uso y fomento del catalán."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-121-2",
+      "Artículo 121-2. Derechos protegidos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-128",
+      "Artículo 128-1. Derechos lingüísticos de las personas c"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-5",
+      "Artículo 211-5. Requisitos lingüísticos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
     ]
   ],
   "libres": [
@@ -36831,6 +37287,66 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho y deber de conocer las lenguas ofi"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-15",
+      "Artículo 15. Programas de inmersión lingüística."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-61",
+      "Artículo 61. Bachillerato."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-119",
+      "Artículo 119. Sistema de ingreso a la función pública d"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-5",
+      "Artículo 211-5. Requisitos lingüísticos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-211",
+      "Artículo 211. Acreditación de los conocimientos de una "
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "litoral": [
@@ -37559,6 +38075,180 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la ordenación del li"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración y coordinación interadministra"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoque ecosistémico."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-8",
+      "Artículo 8. Uso de evidencias científicas disponibles."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de la Generalitat Valenciana."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los ayuntamientos costeros"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión Interdepartamental de Coordinació"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title2",
+      "art-12",
+      "Artículo 12. Redes y asociaciones."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-14",
+      "Artículo 14. Las directrices de ordenación del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-15",
+      "Artículo 15. El Plan de ordenación costera."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-17",
+      "Artículo 17. Los planes especiales de núcleos urbanos d"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-22",
+      "Artículo 22. Uso sostenible del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-23",
+      "Artículo 23. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-24",
+      "Artículo 24. Tipología de usos."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-25",
+      "Artículo 25. Espacios incluidos en el área de protecció"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-26",
+      "Artículo 26. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-32",
+      "Artículo 32. Espacios incluidos en el área de mejora am"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-33",
+      "Artículo 33. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-38",
+      "Artículo 38. Espacios incluidos en el área de reordenac"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-39",
+      "Artículo 39. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-42",
+      "Artículo 42. Títulos de intervención administrativa."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-43",
+      "Artículo 43. Autorizaciones y concesiones sobre el domi"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title6",
+      "art-46",
+      "Artículo 46. Normas adicionales."
     ]
   ],
   "literarias": [
@@ -37795,6 +38485,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title8",
+      "art-75",
+      "Artículo 75. Contenido del patrimonio bibliográfico."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
     ]
   ],
   "licuados": [
@@ -39319,6 +40027,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-193",
+      "Artículo 193."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "liquidadores": [
@@ -42911,6 +43661,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "liquidativo": [
@@ -44981,6 +45749,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-202",
       "Artículo 202. Fines."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "licitaciones": [
@@ -45295,6 +46075,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-59",
       "Artículo 59. Exenciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-155",
+      "Artículo 155. Modificación de la Ley 15/2001 (Servicio "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-162",
+      "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
     ]
   ],
   "licitadores": [
@@ -46457,6 +47249,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-27",
+      "Artículo 27. Jóvenes y cultura."
     ]
   ],
   "litigiosas": [
@@ -46665,6 +47463,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-46",
       "Artículo 46. Reducción del plazo para la devolución o c"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title4",
+      "art-24",
+      "Artículo 24. Contratos de gestión de servicios públicos"
     ]
   ],
   "licite": [
@@ -47379,6 +48183,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-61",
       "Artículo 61. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-49",
+      "Artículo 49. Modificación del título X del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-112",
+      "Artículo 112. Modificación del capítulo V del título XX"
     ]
   ],
   "licitante": [
@@ -48249,6 +49065,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-15",
+      "Artículo 15. Adscripción a las cámaras."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-7",
+      "Artículo 631-7. Concepto de actividad empresarial o pro"
     ]
   ],
   "libranzas": [
@@ -48807,6 +49635,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Infracciones muy graves específicas en"
     ]
   ],
   "litros": [
@@ -50359,6 +51199,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-17",
+      "Artículo 17. Jóvenes y seguridad vial."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-25",
+      "Artículo 25. Jóvenes y servicios sociales."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-68",
+      "Artículo 68. Jóvenes, movilidad y transporte público."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-127",
+      "Artículo 127. Provisión de puestos de trabajo no docent"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas de actuación."
     ]
   ],
   "lingotes": [
@@ -52173,6 +53043,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-153",
       "Artículo 153. Toma de posesión."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-159",
+      "Artículo 159. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-183",
+      "Artículo 183. Naturaleza y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-193",
+      "Artículo 193. Naturaleza y régimen de funcionamiento de"
     ]
   ],
   "lienzos": [
@@ -52187,6 +53075,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "liquidara": [
@@ -52801,6 +53695,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-359",
       "Artículo 359. Liquidación."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-177",
+      "Artículo 177. Devengo."
     ]
   ],
   "liquidadas": [
@@ -53211,6 +54117,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-57",
       "Artículo 57. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-51",
+      "Artículo 51. Personas obligadas al reintegro."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-80",
+      "Artículo 80. Responsabilidades."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-25",
+      "Artículo 25. Créditos afectados por tasas y otros ingre"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-11",
+      "Artículo 682-11. Aplazamiento y fraccionamiento por los"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 19/2010."
     ]
   ],
   "literatura": [
@@ -53471,6 +54425,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición del Patronato del Instituto Cer"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-11",
+      "Artículo 11. El catalán, lengua vehicular y de aprendiz"
     ]
   ],
   "licitos": [
@@ -53653,6 +54613,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-25",
+      "Artículo 25. Concepto y régimen."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-19",
+      "Artículo 231-19. Contenido."
     ]
   ],
   "liquidadoras": [
@@ -53703,6 +54675,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-76",
       "Artículo 76. Competencias de ejecución."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-5",
+      "Artículo 314-5. Órgano de liquidación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-6",
+      "Artículo 314-6. Operaciones de liquidación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-8",
+      "Artículo 314-8. Informes de liquidación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-2",
+      "Artículo 315-2. Constancia registral de las personas ju"
     ]
   ],
   "limitrofe": [
@@ -54523,6 +55519,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-63",
       "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-21",
+      "Artículo 233-21. Exclusión y límites de la atribución d"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-24",
+      "Artículo 24. Concurrencia pública."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
     ]
   ],
   "limitativas": [
@@ -55145,6 +56159,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas derivadas de la actividad de los S"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-158",
+      "Artículo 158."
     ]
   ],
   "limitandose": [
@@ -55327,6 +56347,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-62",
       "Artículo 62. Ocupación de cargos vacantes durante un ma"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-6",
+      "Artículo 6. Cese y continuación en funciones."
     ]
   ],
   "litigar": [
@@ -57437,6 +58463,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-77",
       "Artículo 77. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspección y vigilancia."
     ]
   ],
   "liquidas": [
@@ -58093,6 +59125,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
       "Artículo sexto. Modificación de la Ley Orgánica de Fina"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-70",
+      "Artículo 70. Autonomía de las entidades del sector públ"
     ]
   ],
   "liberado": [
@@ -59189,6 +60227,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-44",
       "Artículo 44. Responsabilidad financiera derivada de la "
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-27",
+      "Artículo 27. Anticipos a Corporaciones Locales."
     ]
   ],
   "librados": [
@@ -59395,6 +60439,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-10",
       "Artículo 10. Realizados con fondos librados a justifica"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-223",
+      "Artículo 223."
     ]
   ],
   "limita": [
@@ -59847,6 +60897,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-116",
       "Artículo 116. Gestión del sistema de cooperación."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-80",
+      "Artículo 80. Responsabilidades."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-38",
+      "Artículo 38. Financiación de las cámaras."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-33",
+      "Artículo 33. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-223-4",
+      "Artículo 223-4. Contenido."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-3",
+      "Artículo 224-3. Actuación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-8",
+      "Artículo 631-8. Bienes afectos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-261",
+      "Artículo 261-1. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-116",
+      "Artículo 116. Régimen de relación y visitas."
     ]
   ],
   "limpias": [
@@ -61495,6 +62593,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Dirección efectiva de las entidades asegur"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-35",
+      "Artículo 35. Secretaría general."
     ]
   ],
   "liquidan": [
@@ -61539,6 +62643,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-187",
       "Artículo 187. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del capítulo XIV del título X"
     ]
   ],
   "liquidarse": [
@@ -61727,6 +62837,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y obligaciones que pueden integra"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-18",
+      "Artículo 232-18. Inicio de la liquidación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-38",
+      "Artículo 38. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del capítulo XIV del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-70",
+      "Artículo 70. Adición de un capítulo IX al título XIV de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-72",
+      "Artículo 72. Adición de un capítulo XI al título XIV de"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-4",
+      "Artículo 314-4. Modalidades y período de liquidación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-8",
+      "Artículo 331-8. Fundaciones temporales."
     ]
   ],
   "liquidable": [
@@ -63165,6 +64317,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-106",
       "Artículo 106. Tarifas."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-88",
+      "Artículo 88. Reglas de liquidación."
     ]
   ],
   "litigiosos": [
@@ -63645,6 +64803,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-204",
       "Artículo 204. Exenciones."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-24",
+      "Artículo 24. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
     ]
   ],
   "lisboa": [
@@ -64073,6 +65243,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-174",
+      "Artículo 174. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
     ]
   ],
   "liberalizadoras": [
@@ -64643,6 +65831,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "liquidatorias": [
@@ -66389,6 +67583,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-13",
       "Artículo 13. Efectos sobre las órdenes de transferencia"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-242-ter",
+      "Artículo 242 ter."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-247",
+      "Artículo 247."
     ]
   ],
   "liar": [
@@ -67463,6 +68675,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-138",
+      "Artículo 138. Base imponible."
     ]
   ],
   "liberen": [
@@ -68093,6 +69311,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-38",
       "Artículo 38. Deberes específicos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-6",
+      "Artículo 233-6. Mediación."
     ]
   ],
   "literales": [
@@ -68763,6 +69987,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-97",
+      "Artículo 97. Ámbito de la autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "listo": [
@@ -70141,6 +71389,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-29",
       "Artículo 29. Costes cubiertos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-29",
+      "Artículo 29. Pactos en previsión de ruptura matrimonial"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-20",
+      "Artículo 231-20. Pactos en previsión de una ruptura mat"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-14",
+      "Artículo 235-14. Eficacia limitada."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-10",
+      "Artículo 211-10. Requisitos en materia de consumo para "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
     ]
   ],
   "licenciatario": [
@@ -71155,6 +72451,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación a través de las organizacion"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-48",
+      "Artículo 48. Igualdad en la Investigación."
     ]
   ],
   "libera": [
@@ -71723,6 +73031,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité Ejecutivo de Salvamento Marítimo."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los ayuntamientos costeros"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-14",
+      "Artículo 14. Las directrices de ordenación del litoral."
     ]
   ],
   "life": [
@@ -71841,6 +73167,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-21",
       "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-5",
+      "Artículo 252-5. Servicios de trato continuado."
     ]
   ],
   "libraran": [
@@ -72543,6 +73875,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-88",
+      "Artículo 88. Reglas de liquidación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-6",
+      "Artículo 232-6. Reglas de cálculo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-19",
+      "Artículo 232-19. Determinación del patrimonio final."
     ]
   ],
   "liberaran": [
@@ -72809,6 +74159,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-324-7",
+      "Artículo 324-7. Suspensión de la publicidad registral."
     ]
   ],
   "lince": [
@@ -73277,6 +74633,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-decimo-modificacion-de-las-disposicion-adicional-se",
       "Artículo décimo. Modificación de las disposición adicio"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-81",
+      "Artículo 81. Los titulares de viviendas de protección o"
     ]
   ],
   "liberal": [
@@ -73655,6 +75017,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación a través de las organizacion"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-127",
+      "Artículo 127. Igualdad de género en el desarrollo rural"
     ]
   ],
   "limitase": [
@@ -73689,6 +75063,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title33",
       "art-1706",
       "Artículo 1706."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del capítulo III de la Ley 8/2"
     ]
   ],
   "lino": [
@@ -74431,6 +75811,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lignocelulosicos": [
@@ -74801,6 +76187,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-103",
+      "Artículo 103. Infracciones leves."
     ]
   ],
   "limpiarlos": [
@@ -74943,6 +76335,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Confidencialidad e información al público."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-141",
+      "Artículo 141. Modificación de la Ley de la Función Públ"
     ]
   ],
   "librilla": [
@@ -75083,6 +76481,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-106",
       "Artículo 106. Solicitud y tramitación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-51",
+      "Artículo 51. Conservación de inmuebles."
     ]
   ],
   "listada": [
@@ -76143,6 +77547,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-20",
       "Artículo 20. Encargado interino de la Oficina consular "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-69",
+      "Artículo 221-69. Régimen de relaciones personales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-8",
+      "Artículo 228-8. Régimen de relaciones personales."
     ]
   ],
   "liquenes": [
@@ -76957,6 +78373,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-69",
+      "Artículo 69. Régimen general."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-216",
+      "Artículo 216. Modificación de la Ley 7/2011."
     ]
   ],
   "liberalizarlas": [
@@ -77695,6 +79123,142 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-62",
       "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-48",
+      "Artículo 48. Afección de bienes."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-56",
+      "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-57",
+      "Artículo 57. Objeto y forma."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-58",
+      "Artículo 58. Caducidad y revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-61",
+      "Artículo 61. Concepto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-62",
+      "Artículo 62. Momento de otorgamiento."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-63",
+      "Artículo 63. Forma e inscripción."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-64",
+      "Artículo 64. Capacidad."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-66",
+      "Artículo 66. Modificación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-68",
+      "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-69",
+      "Artículo 69. Determinación del régimen."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-70",
+      "Artículo 70. Modificación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-73",
+      "Artículo 73. Concepto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-78",
+      "Artículo 78. Extinción del régimen de separación de bie"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-82",
+      "Artículo 82. Forma."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-84",
+      "Artículo 84. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-86",
+      "Artículo 86. Extinción del régimen."
+    ]
+  ],
+  "liberadores": [
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Procedimiento para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-sexies",
+      "Artículo 26 sexies. Procedimiento para el ejercicio del"
+    ]
+  ],
+  "liderarlo": [
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-97",
+      "Artículo 97. Ámbito de la autonomía pedagógica."
     ]
   ]
 };

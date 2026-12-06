@@ -44,5 +44,21 @@ window.BOE_SEARCH_SHARDS["fd"] = {
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
     ]
+  ],
+  "fdx1": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
+    ]
+  ],
+  "fdx": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
+    ]
   ]
 };

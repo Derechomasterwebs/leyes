@@ -4563,6 +4563,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-34",
       "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title7",
+      "art-31",
+      "Artículo 31. Información al Parlamento de Andalucía."
     ]
   ],
   "avalados": [
@@ -4829,6 +4835,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-54",
       "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "avanza": [
@@ -5151,6 +5163,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-25",
       "Artículo 25. Convocatoria."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias del Consejero de Hacienda y Pl"
     ]
   ],
   "avalar": [
@@ -5297,6 +5315,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-44",
       "Artículo 44. Personal auxiliar de la policía municipal."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
     ]
   ],
   "avanzadas": [
@@ -5629,6 +5665,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de proyecto de especial interés es"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-17",
+      "Artículo 233-17. Pago de la prestación compensatoria."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-10",
+      "Artículo 237-10. Cumplimiento de la obligación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-7",
+      "Artículo 211-7. Pago por avanzado."
     ]
   ],
   "avalista": [
@@ -7513,6 +7573,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-14",
+      "Artículo 14. Daños materiales."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "aviones": [
@@ -9399,6 +9471,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-7",
+      "Artículo 211-7. Pago por avanzado."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación del capítulo II del título IX"
     ]
   ],
   "avanzar": [
@@ -9683,6 +9779,60 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-57",
+      "Artículo 57. Jóvenes e igualdad entre hombres y mujeres"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title5",
+      "art-28",
+      "Artículo 28. Investigación científica y divulgación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de acción positiva a favor de las "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-92",
+      "Artículo 92. De la conciliación de la vida personal, fa"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-98",
+      "Artículo 98. Problemas de salud específicos de las muje"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-10",
+      "Artículo 10. Empleo."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title4",
+      "art-25",
+      "Artículo 25. Planes territoriales de conciliación horar"
     ]
   ],
   "averiguacion": [
@@ -11483,6 +11633,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-70",
       "Artículo 70. Suspensión cautelar de los Planes de Orden"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title2",
+      "art-7",
+      "Artículo 7. Seguimiento de los planes estratégicos."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-11",
+      "Artículo 11. Evaluación de las políticas de juventud."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-175",
+      "Artículo 175. Modificación de la Ley 31/2010 (área metr"
     ]
   ],
   "avanzados": [
@@ -11827,6 +12001,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-139",
       "Artículo 139. Contratación con empresas de asistencia t"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "avisar": [
@@ -12083,6 +12269,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-177",
+      "Artículo 177. Devengo."
     ]
   ],
   "avenamiento": [
@@ -12663,6 +12855,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-14",
       "Artículo 14. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-49",
+      "Artículo 235-49. Derecho a la información sobre el prop"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-109",
+      "Artículo 109. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-127",
+      "Artículo 127. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-128",
+      "Artículo 128. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title12",
+      "art-341-2",
+      "Artículo 341-2. Diligencias previas."
     ]
   ],
   "avalistas": [
@@ -12875,6 +13097,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-22",
+      "Artículo 22. De la protección en materia de vivienda."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-10",
+      "Artículo 123-10. Créditos o préstamos hipotecarios sobr"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-261-2",
+      "Artículo 261-2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
     ]
   ],
   "averiguados": [
@@ -13597,6 +13843,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-58",
       "Artículo 58. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-8",
+      "Artículo 8. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-2",
+      "Artículo 211-2. Requisitos exigibles en materia de segu"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-323",
+      "Artículo 323-1. Cuestiones generales."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-44",
+      "Artículo 44. Infracciones leves."
     ]
   ],
   "avisado": [
@@ -14663,6 +14933,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-48",
+      "Artículo 48. Modificación del anexo 6 del texto refundi"
     ]
   ],
   "averien": [
@@ -17429,6 +17705,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Objetivos de reutilización."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-31",
+      "Artículo 31. Transporte."
     ]
   ],
   "aventura": [
@@ -17527,6 +17809,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-37",
+      "Artículo 37. Empresas de turismo activo."
     ]
   ],
   "avalan": [
@@ -17643,6 +17931,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-32",
       "Artículo 32. Resolución del contrato marco."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
     ]
   ],
   "aviares": [
@@ -17967,6 +18267,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "avestruces": [
@@ -18193,6 +18499,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ]
+  ],
+  "averigua": [
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-33",
+      "Artículo 33. Declaración de inhabitabilidad."
     ]
   ]
 };

@@ -10739,6 +10739,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-212",
       "Artículo 212. Deslinde."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-21",
+      "Artículo 21. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-66",
+      "Artículo 66. Instituto Superior de las Artes."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-46",
+      "Artículo 46. Normas de seguridad."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-117",
+      "Artículo 117. Modificación de la disposición adicional "
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335",
+      "Artículo 335-1. Modificación de estatutos."
     ]
   ],
   "idioma": [
@@ -14089,6 +14125,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-93",
       "Artículo 93. Asiento de inscripción."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-36",
+      "Artículo 36. Otorgamiento de licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-39",
+      "Artículo 39. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "ideas": [
@@ -14367,6 +14427,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-93",
+      "Artículo 93. Carácter y proyecto educativo de los centr"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto."
     ]
   ],
   "identificarse": [
@@ -15991,6 +16069,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-219",
       "Artículo 219. Modificaciones de trazado."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "identica": [
@@ -18103,6 +18187,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-16",
       "Artículo 16. Conexión entre los Registros provinciales "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-83",
+      "Artículo 83. Deber de colaboración."
     ]
   ],
   "idoneo": [
@@ -18711,6 +18801,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-78",
       "Artículo 78. Ordenación pormenorizada."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-10",
+      "Artículo 127-10. Fomento de las organizaciones de perso"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title7",
+      "art-242-2",
+      "Artículo 242-2. Garantías."
     ]
   ],
   "ideologicas": [
@@ -19959,6 +20067,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-30",
       "Artículo 30. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-20",
+      "Artículo 233-20. Atribución o distribución del uso de l"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-56",
+      "Artículo 56. Zonas y equipamientos recreativos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-4",
+      "Artículo 336-4. Intervención judicial."
     ]
   ],
   "identifique": [
@@ -22435,6 +22561,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-48",
       "Artículo 48. Registro de la denominación."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-69",
+      "Artículo 69. Jóvenes en el exterior."
     ]
   ],
   "identificadores": [
@@ -22797,6 +22929,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-131",
+      "Artículo 131. Suministro de información sobre el otorga"
     ]
   ],
   "identificador": [
@@ -25623,6 +25761,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-178",
       "Artículo 178. Catálogo de caminos públicos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-2",
+      "Artículo 227-2. Patrimonio protegido."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-193",
+      "Artículo 193. Naturaleza y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-195",
+      "Artículo 195. Protección de los términos referidos a la"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-80",
+      "Artículo 80. Competencias de las intervenciones sociale"
     ]
   ],
   "identificandose": [
@@ -25697,6 +25865,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-44",
       "Artículo 44. Votación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-74",
+      "Artículo 74. Fomento de la composición equilibrada del "
     ]
   ],
   "idiomaticos": [
@@ -26121,6 +26295,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-13",
       "Artículo 13. Objetivos de la Ordenación del Territorio."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-2",
+      "Artículo 224-2. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233",
+      "Artículo 233-1. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-10",
+      "Artículo 233-10. Eercicio de la guarda."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-54",
+      "Artículo 54. La prestación personal."
     ]
   ],
   "ideales": [
@@ -26485,6 +26683,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-50",
       "Artículo 50. Sanciones no pecuniarias."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-26",
+      "Artículo 26. Anteproyecto de construcción y explotación"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311-7",
+      "Artículo 311-7. Uso indebido de la denominación del tip"
     ]
   ],
   "identification": [
@@ -26761,6 +26977,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
     ]
   ],
   "ideologia": [
@@ -26985,6 +27207,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-12",
       "Artículo 12. Misión, principios y valores de las biblio"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "identificarlas": [
@@ -26999,6 +27239,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-94-bis",
       "Artículo 94 bis."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-7",
+      "Artículo 7. Catálogo de carreteras."
     ]
   ],
   "identificarlo": [
@@ -27141,6 +27387,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalización del procedimiento de declarac"
     ]
   ],
   "ideacion": [
@@ -27325,6 +27583,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-14",
       "Artículo 14. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "idem": [
@@ -27435,6 +27699,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición, organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-39",
+      "Artículo 39. Información."
     ]
   ],
   "ideologicos": [
@@ -27633,6 +27909,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-20",
+      "Artículo 20. Cultura e identidad regional."
     ]
   ],
   "identificaron": [
@@ -27785,6 +28067,22 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ]
+  ],
+  "ideologias": [
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "identitarios": [
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-16",
+      "Artículo 16. Integración del enfoque de interseccionali"
     ]
   ]
 };

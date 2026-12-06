@@ -6025,6 +6025,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-543",
       "Artículo 543. Tarifas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
     ]
   ],
   "gravemente": [
@@ -9393,6 +9399,84 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-89",
       "Artículo 89. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-39",
+      "Artículo 39. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-75",
+      "Artículo 75. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-3",
+      "Artículo 221-3. Gratuidad."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-43",
+      "Artículo 43. Principios ordenadores de la prestación de"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-50",
+      "Artículo 50. Garantías de gratuidad."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-197",
+      "Artículo 197. Principios específicos para la gestión de"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-199",
+      "Artículo 199. Financiación de la escolarización obligat"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-201",
+      "Artículo 201. Financiación extraordinaria para alcanzar"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación no universitaria."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-13",
+      "Artículo 13. Universidad."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-31",
+      "Artículo 31. Transporte."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-16",
+      "Artículo 322-16. Gratuidad de los cargos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-10",
+      "Artículo 332-10. Gratuidad de los cargos."
     ]
   ],
   "gratuita": [
@@ -11241,6 +11325,60 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-3",
+      "Artículo 642-3. Bonificación por la escritura pública d"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-4",
+      "Artículo 642-4. Bonificación de las escrituras de subro"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-5",
+      "Artículo 642-5. Bonificación de los actos notariales en"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-6",
+      "Artículo 642-6. Bonificación por adquisición de la vivi"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-7",
+      "Artículo 642-7. Bonificación para las escrituras públic"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-8",
+      "Artículo 642-8. Bonificación para la escritura pública "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-9",
+      "Artículo 642-9. Bonificación de las escrituras públicas"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-10",
+      "Artículo 642-10. Bonificación de las escrituras pública"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-22",
+      "Artículo 22. Calidad del parque inmobiliario."
     ]
   ],
   "grafica": [
@@ -12375,6 +12513,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-3",
       "Artículo 3. Solicitud."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-16",
+      "Artículo 16. Naturaleza jurídica."
     ]
   ],
   "grabacion": [
@@ -14613,6 +14757,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-31",
       "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-60",
+      "Artículo 60. Programas de cualificación profesional ini"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del título IX del texto refund"
     ]
   ],
   "grados": [
@@ -18317,6 +18479,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-41",
       "Artículo 41. Habilitación reglamentaria."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-75",
+      "Artículo 75. Desarrollo reglamentario del régimen de in"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-4",
+      "Artículo 312-4. Principio de tipicidad."
     ]
   ],
   "gravedad": [
@@ -19341,6 +19515,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-12",
       "Artículo 12. Multas."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-70",
+      "Artículo 70. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-2",
+      "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-60",
+      "Artículo 60. Graduación."
     ]
   ],
   "graduaran": [
@@ -19631,6 +19823,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-91",
+      "Artículo 91. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "grandes": [
@@ -20565,6 +20781,72 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-51",
       "Artículo 51. Sindicatura de Greuges."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title10",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-17",
+      "Artículo 17. Ejercicio de los derechos propios por los "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-29",
+      "Artículo 29. El defensor o defensora de los derechos de"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-118",
+      "Artículo 118. El procurador o procuradora de los niños "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación de la Adm"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-29",
+      "Artículo 29. Colaboración entre instituciones públicas."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-35",
+      "Artículo 35. Relación con el Síndic de Greuges."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-31",
+      "Artículo 31. Traslado de niños y adolescentes a otros p"
     ]
   ],
   "gravamen": [
@@ -22867,6 +23149,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-82",
+      "Artículo 82. Formas de transmisión y de cesión de uso d"
     ]
   ],
   "grava": [
@@ -23145,6 +23433,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-291",
       "Artículo 291. Objeto del tributo."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
+      "Artículo primero. Impuesto sobre el Valor de la Producc"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-tercero-impuesto-sobre-los-depositos-en-las-entidad",
+      "Artículo tercero. Impuesto sobre los Depósitos en las E"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-133",
+      "Artículo 133. Naturaleza."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-159",
+      "Artículo 159. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-179",
+      "Artículo 179. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title3",
+      "art-621-2",
+      "Artículo 621-2. Tarifa."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del artículo 3 de la Ley 8/200"
     ]
   ],
   "gratuitas": [
@@ -23699,6 +24035,96 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-82",
       "Artículo 82. Destino del dominio público."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-91",
+      "Artículo 91. Acciones en defensa del crédito de millora"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-ter",
+      "Artículo 75 ter. El derecho de tanteo de la Administrac"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-47",
+      "Artículo 221-47. Denegación de la renuncia de adquisici"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-45",
+      "Artículo 222-45. Denegación de la renuncia de adquisici"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-29",
+      "Artículo 236-29. denegación de la renuncia de adquisici"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title2",
+      "art-5",
+      "Artículo 5. Enseñanzas obligatorias y enseñanzas declar"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title2",
+      "art-6",
+      "Artículo 6. Becas y ayudas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-42",
+      "Artículo 42. Definición y ámbito del Servicio de Educac"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-43",
+      "Artículo 43. Principios ordenadores de la prestación de"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-50",
+      "Artículo 50. Garantías de gratuidad."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-199",
+      "Artículo 199. Financiación de la escolarización obligat"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-200",
+      "Artículo 200. Financiación de la escolarización postobl"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-205",
+      "Artículo 205. Financiación del sostenimiento de los cen"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-88",
+      "Artículo 88. El derecho de opción de la Administración."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la Ley de Patrimonio."
     ]
   ],
   "graficos": [
@@ -23935,6 +24361,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-61",
       "Artículo 61. Tarifas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
     ]
   ],
   "gratuitos": [
@@ -24489,6 +24921,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title7",
+      "art-56",
+      "Artículo 56. Naturaleza y realización del depósito."
     ]
   ],
   "gramos": [
@@ -24923,6 +25361,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Infracciones muy graves específicas en"
     ]
   ],
   "gratuitamente": [
@@ -25995,6 +26457,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333",
+      "Artículo 333-1. Actos de disposición."
     ]
   ],
   "gravados": [
@@ -26741,6 +27209,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Informe técnico de valoración."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-15",
+      "Artículo 231-15. Régimen de los bienes adquiridos con p"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-28",
+      "Artículo 231-28. Donaciones condicionales, modales y de"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligados al pago."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-141",
+      "Artículo 141. Devengo y período impositivo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-103",
+      "Artículo 103. Ejercicio de la autonomía de los centros "
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "grasas": [
@@ -28037,6 +28547,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-158",
+      "Artículo 158."
     ]
   ],
   "gravado": [
@@ -28893,6 +29439,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-89",
       "Artículo 89. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-88",
+      "Artículo 88. Reglas de liquidación."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-105",
+      "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title7",
+      "art-241",
+      "Artículo 241-1. Información en la oferta para la venta "
     ]
   ],
   "granalla": [
@@ -29533,6 +30103,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-87",
       "Artículo 87. Servicio de mediación en materia de vivien"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-36",
+      "Artículo 36. La vivienda desocupada."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-22",
+      "Artículo 632-22. Supuesto de aplicación."
     ]
   ],
   "grandeza": [
@@ -29759,6 +30347,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-22",
+      "Artículo 221-22. Excusas para no ejercer cargos tutelar"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-18",
+      "Artículo 222-18. Excusas para no ejercer cargos tutelar"
     ]
   ],
   "grabara": [
@@ -30383,6 +30983,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-514",
       "Artículo 514. Tarifas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-92",
+      "Artículo 92. Contribución pública al régimen de visitas"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-45",
+      "Artículo 45. Sanciones."
     ]
   ],
   "grabado": [
@@ -31031,6 +31643,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "gravimetrica": [
@@ -31179,6 +31815,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-180",
       "Artículo 180. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-184",
+      "Artículo 184. Hecho imponible."
     ]
   ],
   "grandezas": [
@@ -31575,6 +32217,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-8",
+      "Artículo 8. Adición de una disposición adicional tercer"
     ]
   ],
   "granjas": [
@@ -31897,6 +32545,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-71",
       "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-26",
+      "Artículo 232-26. Administración."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-653",
+      "Artículo 653-1. Plazos y requisitos."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title9",
+      "art-57",
+      "Artículo 57. Régimen jurídico, devengo y gestión."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de los artículos 1 y 2 de la L"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del artículo 3 de la Ley 8/200"
     ]
   ],
   "grad": [
@@ -32155,6 +32833,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-55",
       "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-32",
+      "Artículo 32. La expropiación o la ocupación temporal en"
     ]
   ],
   "gravosas": [
@@ -32283,6 +32967,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-245",
       "Artículo 245. Nulidad de los convenios urbanísticos de "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-126",
+      "Artículo 126. Derecho preferente en el acceso a la vivi"
     ]
   ],
   "graficas": [
@@ -32827,6 +33517,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-8",
+      "Artículo 262-8. Servicios de asesoramiento."
     ]
   ],
   "graneles": [
@@ -33197,6 +33893,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Advertencia acústica."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
     ]
   ],
   "granada": [
@@ -33499,6 +34207,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-23",
+      "Artículo 23. Presupuestos de las Universidades competen"
     ]
   ],
   "graciable": [
@@ -33531,6 +34245,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "grooming": [
@@ -33705,6 +34425,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-149",
       "Artículo 149. Bases provisionales."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
     ]
   ],
   "granallas": [
@@ -35411,6 +36137,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "grunerita": [
@@ -35495,6 +36227,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-91",
+      "Artículo 91. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-49",
+      "Artículo 49. Reintegro parcial."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title7",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-115",
+      "Artículo 115. Inhabilitación de los infractores."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-46",
+      "Artículo 46. Gradación de las sanciones."
     ]
   ],
   "grifos": [
@@ -35689,6 +36457,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-68",
+      "Artículo 68. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-46",
+      "Artículo 46. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "grabo": [
@@ -35731,6 +36517,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios que orientan la organización ped"
     ]
   ],
   "grupaje": [
@@ -36245,6 +37037,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-71",
+      "Artículo 71. Adquisición y disposición de bienes."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
     ]
   ],
   "gravare": [
@@ -36639,6 +37455,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-18",
+      "Artículo 126-18. Formación en consumo."
     ]
   ],
   "gruista": [
@@ -36759,6 +37581,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-25",
       "Artículo 25. Información sobre los canales interno y ex"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-60",
+      "Artículo 60. Oferta para la venta."
     ]
   ],
   "graneleros": [
@@ -37611,6 +38439,46 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Principios constitutivos, ámbito territoria"
+    ]
+  ],
+  "graduable": [
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y deberes de las personas jóvenes."
+    ]
+  ],
+  "grafias": [
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ]
+  ],
+  "gramaje": [
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ]
+  ],
+  "grabable": [
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
+    ]
+  ],
+  "gravimetrias": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ]
 };

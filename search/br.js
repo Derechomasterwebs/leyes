@@ -1513,6 +1513,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-20",
       "Artículo 20. Publicidad de la información."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-64",
+      "Artículo 64. Jóvenes y sociedad de la información."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-58",
+      "Artículo 58. La discriminación salarial."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
     ]
   ],
   "breve": [
@@ -4829,6 +4847,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-18",
       "Artículo 18. Liquidaciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-35",
+      "Artículo 221-35. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-31",
+      "Artículo 222-31. Cuentas anuales."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-105",
+      "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652",
+      "Artículo 652-1. Base imponible y tipos de gravamen gene"
     ]
   ],
   "bruta": [
@@ -5611,6 +5653,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-8",
+      "Artículo 8. Crecimiento de las retribuciones."
     ]
   ],
   "brinda": [
@@ -5889,6 +5937,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-47",
       "Artículo 47. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-47",
+      "Artículo 47. Calidad en el empleo en el ámbito de la ju"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-77",
+      "Artículo 77. Informe de la Realidad Social de la Juvent"
     ]
   ],
   "brinden": [
@@ -6223,6 +6283,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-142",
+      "Artículo 142. Importe de los trienios del personal esta"
     ]
   ],
   "brazoladas": [
@@ -6435,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-122",
+      "Artículo 122-1. Obligación general."
     ]
   ],
   "brea": [
@@ -7191,6 +7269,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "brucelica": [

@@ -2219,6 +2219,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "nacional": [
@@ -4001,6 +4019,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Embarcaciones de recreo o deportivas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-204",
+      "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
     ]
   ],
   "navegaciones": [
@@ -6263,6 +6287,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de las empresas navieras."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligatoriedad de presentación de declaraci"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-15",
+      "Artículo 15. Adscripción a las cámaras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-16",
+      "Artículo 16. Censo público de empresas."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de las personas el"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-25",
+      "Artículo 25. Composición del pleno de la cámara."
     ]
   ],
   "naviera": [
@@ -6601,6 +6661,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligatoriedad de presentación de declaraci"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title3",
+      "art-14",
+      "Artículo 14. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-15",
+      "Artículo 15. Adscripción a las cámaras."
     ]
   ],
   "navales": [
@@ -9649,6 +9727,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Seguro de embarcaciones extranjeras."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nautica": [
@@ -10059,6 +10143,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-118",
+      "Artículo 118. Modificación del artículo 20 del texto ar"
     ]
   ],
   "naval": [
@@ -11107,6 +11209,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-10",
       "Artículo 10. Entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación de nuevas cámaras."
     ]
   ],
   "nacida": [
@@ -11663,6 +11777,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-103",
+      "Artículo 103. Modificación del capítulo V del título XX"
     ]
   ],
   "navegar": [
@@ -14673,6 +14793,84 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-73",
       "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-21",
+      "Artículo 21. Categorías de tramos de playa."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-7",
+      "Artículo 7. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación ambiental de planes, programas "
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-38",
+      "Artículo 38. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-46",
+      "Artículo 46. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-52",
+      "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-27",
+      "Artículo 631-27. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-57",
+      "Artículo 57. Modificación del capítulo IX del título XI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "nacera": [
@@ -15997,6 +16195,66 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Animales de reproducción o producción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-5",
+      "Artículo 235-5. Paternidad matrimonial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-8",
+      "Artículo 235-8. La fecundación asistida de la mujer cas"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-9",
+      "Artículo 235-9. Establecimiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-13",
+      "Artículo 235-13. La fecundación asistida de la mujer."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-47",
+      "Artículo 47. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-110",
+      "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314",
+      "Artículo 314-1. Fusión."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-7",
+      "Artículo 314-7. Cesión global del activo y el pasivo."
     ]
   ],
   "nacion": [
@@ -17821,6 +18079,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Prescripciones de seguridad de los buques d"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-204",
+      "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
     ]
   ],
   "naciones": [
@@ -19663,6 +19939,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title2",
+      "art-12",
+      "Artículo 12. Órganos colegiados consultivos y de coordi"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-39",
+      "Artículo 39. Red de Servicios de Información y Asesoram"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-44",
+      "Artículo 44. Instalaciones y equipamientos de juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-76",
+      "Artículo 76. Planes de juventud."
     ]
   ],
   "navarro": [
@@ -20007,6 +20307,120 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
+      "Artículo primero. Impuesto sobre el Valor de la Producc"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Departamento competente en"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title2",
+      "art-11",
+      "Artículo 11. Instituto Navarro de la Juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title2",
+      "art-12",
+      "Artículo 12. Órganos colegiados consultivos y de coordi"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-15",
+      "Artículo 15. Cauces de participación juvenil."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-27",
+      "Artículo 27. Parlamento Joven de Navarra."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-39",
+      "Artículo 39. Red de Servicios de Información y Asesoram"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-40",
+      "Artículo 40. Educación no formal."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-44",
+      "Artículo 44. Instalaciones y equipamientos de juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-46",
+      "Artículo 46. Capacitación de las personas profesionales"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-48",
+      "Artículo 48. Red de Profesionales de Juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-51",
+      "Artículo 51. La política de juventud como pieza clave d"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-52",
+      "Artículo 52. Informe de impacto intergeneracional."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-55",
+      "Artículo 55. Jóvenes y vivienda."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-76",
+      "Artículo 76. Planes de juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-91",
+      "Artículo 91. Órganos competentes."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-151",
+      "Artículo 151. Sujeto pasivo."
     ]
   ],
   "nacionalidades": [
@@ -20919,6 +21333,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ley aplicable."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-26",
+      "Artículo 232-26. Administración."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-4",
+      "Artículo 312-4. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-11",
+      "Artículo 11. Salud."
     ]
   ],
   "nace": [
@@ -21245,6 +21683,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-6",
+      "Artículo 235-6. Concepción antes del matrimonio."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-42",
+      "Artículo 42. Pago."
     ]
   ],
   "navegado": [
@@ -21633,6 +22089,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-86",
       "Artículo 86. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-2",
+      "Artículo 227-2. Patrimonio protegido."
     ]
   ],
   "nave": [
@@ -22423,6 +22885,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-5",
+      "Artículo 235-5. Paternidad matrimonial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-7",
+      "Artículo 235-7. Nacimiento antes del matrimonio."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-8",
+      "Artículo 235-8. La fecundación asistida de la mujer cas"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-13",
+      "Artículo 235-13. La fecundación asistida de la mujer."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-12",
+      "Artículo 631-12. Concepto de entidad que gestiona un pa"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestaciones económicas y ayudas."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica sometida al nivel de "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-14",
+      "Artículo 14. Ayudas por niños nacidos con daños que req"
     ]
   ],
   "nacionalizado": [
@@ -23229,6 +23745,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-80",
       "Artículo 80. Sucesión de órganos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-4",
+      "Artículo 227-4. Administración del patrimonio protegido"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-3",
+      "Artículo 252-3. Servicio sobre los bienes."
     ]
   ],
   "narraran": [
@@ -23639,6 +24167,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "naceran": [
@@ -23937,6 +24471,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-24",
+      "Artículo 24. Jóvenes, movilidad e internacionalización."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-210-bis",
+      "Artículo 210 bis."
     ]
   ],
   "nafo": [
@@ -24567,6 +25119,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-15",
+      "Artículo 641-14. Bonificación para la transmisión de in"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-8",
+      "Artículo 642-8. Bonificación para la escritura pública "
     ]
   ],
   "nazantini": [
@@ -25693,6 +26257,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211",
+      "Artículo 211-1. Personalidad civil."
     ]
   ],
   "naufragada": [
@@ -25881,6 +26451,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "nabitantes": [
@@ -26037,6 +26613,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-6",
       "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestaciones económicas y ayudas."
     ]
   ],
   "naoh": [
@@ -26153,6 +26741,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
     ]
   ],
   "nanotecnologia": [
@@ -26675,6 +27269,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-62",
       "Artículo 62. Irrevocabilidad y excepciones."
+    ]
+  ],
+  "nasuvinsa": [
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-186",
+      "Artículo 186. Exenciones."
     ]
   ]
 };

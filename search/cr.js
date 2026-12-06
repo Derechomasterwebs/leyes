@@ -10063,6 +10063,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-73",
+      "Artículo 73. Control e inspección de la función social "
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de aplicación en las zonas de domin"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-47",
+      "Artículo 47. Normas generales."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-48",
+      "Artículo 48. Supresión y reordenación de pasos a nivel."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-108",
+      "Artículo 108. Adición de un capítulo XXIV al título XXV"
     ]
   ],
   "cruces": [
@@ -10845,6 +10887,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-221",
       "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-40",
+      "Artículo 40. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-44",
+      "Artículo 44. Circulación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-47",
+      "Artículo 47. Normas generales."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-48",
+      "Artículo 48. Supresión y reordenación de pasos a nivel."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-45",
+      "Artículo 45. Accesos."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "cria": [
@@ -12247,6 +12325,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación no universitaria."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-17",
+      "Artículo 126-17. Educación en consumo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-4",
+      "Artículo 252-4. Servicios básicos."
     ]
   ],
   "criticos": [
@@ -12819,6 +12927,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-4",
+      "Artículo 252-4. Servicios básicos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-86",
+      "Artículo 86. Modificación del Capítulo VII del título X"
     ]
   ],
   "creadas": [
@@ -14473,6 +14593,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-22",
+      "Artículo 22. De la protección en materia de vivienda."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "criterio": [
@@ -15899,6 +16031,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-78",
       "Artículo 78. Modificaciones del ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-28",
+      "Artículo 28. Programa de cesión de viviendas."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-10",
+      "Artículo 10. De los registros."
     ]
   ],
   "crearse": [
@@ -16771,6 +16915,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-76",
       "Artículo 76. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title11",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-157",
+      "Artículo 157. Comunidad educativa y administración de l"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-168",
+      "Artículo 168. Cooperación con las universidades."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-56",
+      "Artículo 56. Carácter de los registros."
     ]
   ],
   "creen": [
@@ -18251,6 +18425,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-116",
       "Artículo 116. Gestión del sistema de cooperación."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-29",
+      "Artículo 221-29. Número de titulares."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-25",
+      "Artículo 222-25. Número de titulares."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-117",
+      "Artículo 117. Modificación de la disposición adicional "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-176",
+      "Artículo 176. Modificación de la Ley de Carreteras."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Tasa por el uso de las carreteras por "
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "creados": [
@@ -20379,6 +20607,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title5",
+      "art-50",
+      "Artículo 50. Función."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-21",
+      "Artículo 21. Jóvenes y espíritu emprendedor."
     ]
   ],
   "crueldad": [
@@ -20929,6 +21169,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Igualdad de trato y oportunidades."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-93",
+      "Artículo 93. Carácter y proyecto educativo de los centr"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-30",
+      "Artículo 30. Estadísticas y estudios."
     ]
   ],
   "creatividad": [
@@ -21357,6 +21621,72 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title10",
+      "art-80",
+      "Artículo 80. El 1,5 por cien cultural."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-4",
+      "Artículo 4. Oportunidades y responsabilidades de las pe"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-14",
+      "Artículo 14. Políticas específicas de juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-19",
+      "Artículo 19. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-21",
+      "Artículo 21. Jóvenes y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-27",
+      "Artículo 27. Jóvenes y cultura."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-43",
+      "Artículo 43. Actividades juveniles."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-61",
+      "Artículo 61. Jóvenes y cultura."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-64",
+      "Artículo 64. Jóvenes y sociedad de la información."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
     ]
   ],
   "crimen": [
@@ -22599,6 +22929,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-24",
+      "Artículo 24. Protección adicional en materia de viviend"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-26",
+      "Artículo 26. De los avales."
     ]
   ],
   "criticas": [
@@ -23327,6 +23669,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-18-quinquies",
       "Artículo 18 quinquies. Planes Estratégicos Municipales."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-7",
+      "Artículo 7. Supuestos excluidos de evaluación ambiental"
     ]
   ],
   "criados": [
@@ -25119,6 +25467,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-48",
+      "Artículo 48. Supresión y reordenación de pasos a nivel."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "criminales": [
@@ -25439,6 +25799,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-59",
       "Artículo 59. Exenciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-64",
+      "Artículo 64. Medios de comunicación social."
     ]
   ],
   "crucen": [
@@ -25513,6 +25879,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-198",
       "Artículo 198. Instalaciones subterráneas y aéreas."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-40",
+      "Artículo 40. Dominio público y zonas de protección."
     ]
   ],
   "cronicidad": [
@@ -26173,6 +26545,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-39",
       "Artículo 39. Decano."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title6",
+      "art-144",
+      "Artículo 144. Régimen jurídico."
     ]
   ],
   "creaciones": [
@@ -26277,6 +26655,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Otros derechos anteriores."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title5",
+      "art-67",
+      "Artículo 67. Bienes etnológicos inmateriales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-45",
+      "Artículo 45. Declaración y régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-42",
+      "Artículo 221-42. Administración de los bienes."
     ]
   ],
   "creibles": [
@@ -26673,6 +27093,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicación de los originales."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-313",
+      "Artículo 313-1. Deberes contables."
     ]
   ],
   "creciente": [
@@ -26891,6 +27317,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-51-bis",
       "Artículo 51 bis. Ejercicio de los derechos de adquisici"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-32",
+      "Artículo 32. Mejora o ampliación de centros educativos "
     ]
   ],
   "cruzadas": [
@@ -27013,6 +27445,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-179",
+      "Artículo 179. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-182",
+      "Artículo 182. Tipo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-183",
+      "Artículo 183. Devengo."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-5",
+      "Artículo 5. Clasificación técnica."
     ]
   ],
   "creadores": [
@@ -27659,6 +28115,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-17",
+      "Artículo 126-17. Educación en consumo."
     ]
   ],
   "crecidas": [
@@ -28405,6 +28891,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-146",
+      "Artículo 146. Naturaleza y hecho imponible."
     ]
   ],
   "creosota": [
@@ -28821,6 +29313,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "criar": [
@@ -29465,6 +29963,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-8",
+      "Artículo 8. Crecimiento de las retribuciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "crecimientoyalamejora": [
@@ -29661,6 +30171,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title2",
+      "art-6",
+      "Artículo 6. De las entidades locales de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title6",
+      "art-147",
+      "Artículo 147. Tipología de las Infracciones."
     ]
   ],
   "creativa": [
@@ -29765,6 +30287,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico y campo de act"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores del sistema educativo."
     ]
   ],
   "criticamente": [
@@ -29883,6 +30411,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-84",
       "Artículo 84. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-23",
+      "Artículo 23. Protección de los consumidores en materia "
     ]
   ],
   "cronicas": [
@@ -29957,6 +30491,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-114",
+      "Artículo 114. Salud mental."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-11",
+      "Artículo 11. Salud."
     ]
   ],
   "crece": [
@@ -30135,6 +30681,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-24",
       "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
     ]
   ],
   "cruzamientos": [
@@ -30361,6 +30913,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Técnico en elaboración de vinos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-42",
+      "Artículo 42. Liquidación de créditos y deudas entre los"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-79",
+      "Artículo 79. Liquidación de créditos y deudas entre los"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-5",
+      "Artículo 232-5. Compensación económica por razón de tra"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-6",
+      "Artículo 6. Desarrollo de las potencialidades personale"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-37",
+      "Artículo 37. Responsabilidad en la crianza y la formaci"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-78",
+      "Artículo 78. Prevención de la desprotección."
     ]
   ],
   "criminalizacion": [
@@ -30711,6 +31305,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-54",
       "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
     ]
   ],
   "cruda": [
@@ -32059,6 +32659,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
     ]
   ],
   "cronograma": [
@@ -32265,6 +32871,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-313",
       "Artículo 313. Cronograma del procedimiento electoral."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
     ]
   ],
   "creador": [
@@ -33029,6 +33641,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-59",
+      "Artículo 59. Publicidad dirigida a los niños y a los ad"
     ]
   ],
   "creencia": [
@@ -33115,6 +33733,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y finalidad de procedimiento."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-19",
+      "Artículo 19. Libertad religiosa."
     ]
   ],
   "criador": [
@@ -33415,6 +34051,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-184",
+      "Artículo 184. Principios."
     ]
   ],
   "cromatografico": [
@@ -33513,6 +34155,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "cruzaron": [
@@ -33877,6 +34531,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3-quinquies",
       "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-45",
+      "Artículo 45. Igualdad en el acceso y la ocupación de la"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "criptograficas": [
@@ -34503,6 +35169,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Sacrificio en mataderos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
     ]
   ],
   "crotal": [
@@ -34577,6 +35249,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
     ]
   ],
   "crioscopico": [
@@ -34817,6 +35495,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-61",
       "Artículo 61. Paso de puentes u obras de paso señalizado"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-47",
+      "Artículo 47. Normas generales."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
     ]
   ],
   "cruzandola": [
@@ -35257,6 +35947,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "criptologia": [
@@ -35517,6 +36219,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-37",
       "Artículo 37. Participaciones recíprocas entre sociedade"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "crt": [
@@ -35533,6 +36241,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-12",
+      "Artículo 12. Respeto y apoyo a las responsabilidades pa"
     ]
   ],
   "criminologos": [
@@ -36041,6 +36755,84 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ]
+  ],
+  "cromatismo": [
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ]
+  ],
+  "credios": [
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-2",
+      "Artículo 2. Vinculación de los crédios."
+    ]
+  ],
+  "cremalleras": [
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "crustaceo": [
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ]
+  ],
+  "cruzan": [
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-5",
+      "Artículo 5. Clasificación técnica."
+    ]
+  ],
+  "crearlas": [
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
+    ]
+  ],
+  "cronificada": [
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
+    ]
+  ],
+  "cronificacion": [
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
+    ]
+  ],
+  "cristianofobia": [
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

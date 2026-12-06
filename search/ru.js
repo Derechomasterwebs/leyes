@@ -403,6 +403,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title5",
+      "art-21",
+      "Artículo 21. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "rural": [
@@ -3035,6 +3053,78 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-tercero-modificacion-de-secciones-de-la-ley-30-1992",
       "Artículo tercero. Modificación de secciones de la Ley 3"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del título XXIV del texto ref"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-29",
+      "Artículo 29. Modificación del título XXV del Texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-41",
+      "Artículo 41. Modificación del capítulo VI del título VI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-47",
+      "Artículo 47. Modificación del capítulo IV del título IX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-57",
+      "Artículo 57. Modificación del capítulo IX del título XI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del capítulo XIV del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-85",
+      "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-103",
+      "Artículo 103. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-204",
+      "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
     ]
   ],
   "rurales": [
@@ -4065,6 +4155,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-42",
       "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbito material, requisitos y limitaciones"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-21",
+      "Artículo 21. Revocación."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-5",
+      "Artículo 5. Formulación y gestión de los Proyectos Estr"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-7",
+      "Artículo 7. Documentación de los Proyectos Estratégicos"
     ]
   ],
   "ruina": [
@@ -4277,6 +4415,72 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-172",
       "Artículo 172. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21-ter",
+      "Artículo 21 ter. Alcance de la declaración de áreas de "
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-42",
+      "Artículo 42. Procedimiento de ruina."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-19",
+      "Artículo 19. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-40",
+      "Artículo 40. Ruina."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen de protección."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-31",
+      "Artículo 31. Los límites del deber de conservación y re"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-34",
+      "Artículo 34. Derecho general de información y regreso d"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-37",
+      "Artículo 37. Alcance de la declaración."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-51",
+      "Artículo 51. Conservación de inmuebles."
     ]
   ],
   "ruptura": [
@@ -4531,6 +4735,150 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-62",
       "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-11",
+      "Artículo 11. Guarda y régimen de visita de los hijos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-25",
+      "Artículo 25. Concepto y régimen."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-29",
+      "Artículo 29. Pactos en previsión de ruptura matrimonial"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-31",
+      "Artículo 31. Ineficacia."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-41",
+      "Artículo 41. Extinción del régimen de separación de bie"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-78",
+      "Artículo 78. Extinción del régimen de separación de bie"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-31",
+      "Artículo 31. Colocación de elementos exteriores."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-19",
+      "Artículo 231-19. Contenido."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-20",
+      "Artículo 231-20. Pactos en previsión de una ruptura mat"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-26",
+      "Artículo 231-26. Ineficacia por nulidad, separación jud"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-7",
+      "Artículo 232-7. Pactos sobre la compensación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-5",
+      "Artículo 233-5. Pactos fuera de convenio regulador."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-14",
+      "Artículo 233-14. Prestación compensatoria."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-16",
+      "Artículo 233-16. Pactos sobre la prestación compensator"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-21",
+      "Artículo 233-21. Exclusión y límites de la atribución d"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234-4",
+      "Artículo 234-4. Causas de extinción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-44",
+      "Artículo 235-44. Adopción internacional de menores."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-47",
+      "Artículo 235-47. Efectos específicos de la adopción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-4",
+      "Artículo 240-4. Acuerdos."
     ]
   ],
   "ruinosas": [
@@ -5027,6 +5375,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-144",
       "Artículo 144. Actos de parcelación rústica."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-21",
+      "Artículo 631-21. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-17",
+      "Artículo 632-17. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-16",
+      "Artículo 641-15. Bonificación por la transmisión de bie"
     ]
   ],
   "rusticos": [
@@ -5551,6 +5923,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-69",
       "Artículo 69. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la Ley de Patrimonio."
     ]
   ],
   "ruedas": [
@@ -6231,6 +6609,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-514",
       "Artículo 514. Tarifas."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rubi": [
@@ -7265,6 +7655,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores en materia de vivienda."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "rumores": [
@@ -7617,6 +8025,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-37",
       "Artículo 37. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-146",
+      "Artículo 146. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631",
+      "Artículo 631-1. Base liquidable."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-20",
+      "Artículo 631-20. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-27",
+      "Artículo 631-27. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632",
+      "Artículo 632-1. Base liquidable."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-16",
+      "Artículo 632-16. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-108",
+      "Artículo 108. Adición de un capítulo XXIV al título XXV"
     ]
   ],
   "ruinas": [
@@ -7637,6 +8093,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-104",
+      "Artículo 104. Sujetos pasivos."
     ]
   ],
   "rubricas": [
@@ -7849,6 +8323,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-48",
       "Artículo 48. Competencias."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "ruidos": [
@@ -8061,6 +8541,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "rumania": [
@@ -8145,6 +8655,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "articulo-cuarenta",
       "Artículo cuarenta"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-64",
+      "Artículo 64. Titularidad y destino del producto de las "
     ]
   ],
   "ruralidad": [
@@ -8391,6 +8919,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-51",
+      "Artículo 51. Conservación de inmuebles."
     ]
   ],
   "rubricados": [
@@ -8891,6 +9425,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "ruleta": [

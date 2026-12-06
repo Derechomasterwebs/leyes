@@ -3481,6 +3481,132 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title6",
       "art-162",
       "Artículo 162. Gestión del Fondo de Tierras."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Departamento competente en"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-9",
+      "Artículo 9. La Estrategia Foral de Juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-10",
+      "Artículo 10. Los Planes de Juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-15",
+      "Artículo 15. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-16",
+      "Artículo 16. Jóvenes y deporte."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-17",
+      "Artículo 17. Jóvenes y seguridad vial."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-18",
+      "Artículo 18. Jóvenes y relaciones interpersonales."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-20",
+      "Artículo 20. Jóvenes y empleo."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-21",
+      "Artículo 21. Jóvenes y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-22",
+      "Artículo 22. Jóvenes y familia."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-23",
+      "Artículo 23. Jóvenes y vivienda."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-24",
+      "Artículo 24. Jóvenes, movilidad e internacionalización."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-27",
+      "Artículo 27. Jóvenes y cultura."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-29",
+      "Artículo 29. Jóvenes y nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-30",
+      "Artículo 30. Jóvenes y consumo."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-31",
+      "Artículo 31. Jóvenes y participación cívica."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-35",
+      "Artículo 35. El Consejo de la Juventud de Navarra."
     ]
   ],
   "joyas": [
@@ -3567,6 +3693,36 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-14",
+      "Artículo 14. Conceptos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-51",
+      "Artículo 51. Concepto de vivienda y ajuar familiar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-27",
+      "Artículo 221-27. Depósito de valores y objetos precioso"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-23",
+      "Artículo 222-23. Depósito de valores y objetos precioso"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-30",
+      "Artículo 231-30. Derecho al ajuar de la vivienda."
     ]
   ],
   "joyeria": [
@@ -3883,6 +4039,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "joiosa": [
@@ -3951,6 +4119,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación y domicilio institucional."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "joyerias": [

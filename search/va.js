@@ -14255,6 +14255,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-6",
+      "Artículo 6. Utilización por la entidad gestora del DOGC"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "valorada": [
@@ -14785,6 +14797,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-240",
       "Artículo 240. Procedimiento ordinario y procedimiento a"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-10",
+      "Artículo 10. Los Planes de Juventud."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-92",
+      "Artículo 92. Contribución pública al régimen de visitas"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-104",
+      "Artículo 104. Medidas de atención social y educativa an"
     ]
   ],
   "validaciones": [
@@ -15017,6 +15047,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-155",
       "Artículo 155. Actos sometidos a declaración responsable"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "valores": [
@@ -19267,6 +19333,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-15",
+      "Artículo 15. Financiación pública."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title3",
+      "art-11",
+      "Artículo 11. Estructura."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-83-bis",
+      "Artículo 83 bis. Determinación del precio de venta máxi"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatoria de las prestaciones."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-30",
+      "Artículo 30. Prestaciones de urgencia social."
     ]
   ],
   "variables": [
@@ -23555,6 +23651,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "articulo-decimonoveno-excedencia-por-cuidado-de-familiares",
       "Artículo decimonoveno. Excedencia por cuidado de famili"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title12",
+      "art-341-5",
+      "Artículo 341-5. Prueba."
     ]
   ],
   "valoraciones": [
@@ -25961,6 +26063,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen jurídico de autorizaciones y licenc"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-16",
+      "Artículo 16. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos de los alumnos."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-10",
+      "Artículo 10. Proyectos y construcción."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación y efectos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-83",
+      "Artículo 83. Planes de colaboración y protocolos de pro"
     ]
   ],
   "valorando": [
@@ -27413,6 +27545,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "vascoparlantes": [
@@ -27645,6 +27783,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Clasificación de la Escala de Conductores "
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-143",
+      "Artículo 143. Selección y nombramiento del director o d"
     ]
   ],
   "vasco": [
@@ -28819,6 +28963,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-327",
       "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto y ámbito de la educación de adultos"
     ]
   ],
   "valorado": [
@@ -29433,6 +29583,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-37",
       "Artículo 37. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligados al pago."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-681-3",
+      "Artículo 681-3. Acuerdos de valoración previa vinculant"
     ]
   ],
   "valoren": [
@@ -29657,6 +29819,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-262",
       "Artículo 262. Usos autorizables en los montes de domini"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-32",
+      "Artículo 32. La familia en el ámbito de la escuela."
     ]
   ],
   "variar": [
@@ -30289,6 +30457,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-69",
       "Artículo 69. Modificación de los Planes de Ordenación U"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-5",
+      "Artículo 236-5. Denegación, suspensión y modificación d"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
     ]
   ],
   "valorativas": [
@@ -30623,6 +30815,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Personas capacitadas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-33",
+      "Artículo 232-33. Administración y disposición de los bi"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-332-4",
+      "Artículo 332-4. Infracciones muy graves."
     ]
   ],
   "valer": [
@@ -31447,6 +31651,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-51",
       "Artículo 51. Naturaleza del Inventario General."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-20",
+      "Artículo 231-20. Pactos en previsión de una ruptura mat"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-5",
+      "Artículo 233-5. Pactos fuera de convenio regulador."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-4",
+      "Artículo 211-4. Atención a las personas consumidoras."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title2",
+      "art-5",
+      "Artículo 5. Excedencia voluntaria para cuidar de famili"
     ]
   ],
   "varien": [
@@ -32917,6 +33145,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
     ]
   ],
   "variaran": [
@@ -33413,6 +33659,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-18",
+      "Artículo 18. Fomento de la conservación y la rehabilita"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-15",
+      "Artículo 233-15. Determinación de la prestación compens"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-61",
+      "Artículo 61. Bachillerato."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-91",
+      "Artículo 91. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-129",
+      "Artículo 129. Promoción interna."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-133",
+      "Artículo 133. Otros reconocimientos de la carrera profe"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-154",
+      "Artículo 154. Menores de catorce años que cometen infra"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title3",
+      "art-26",
+      "Artículo 26. Construcción y explotación de las instalac"
     ]
   ],
   "valorados": [
@@ -34171,6 +34477,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-144",
       "Artículo 144. Aprobación del Decreto."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-108",
+      "Artículo 108. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-87",
+      "Artículo 87. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Prestación para menores de edad en sit"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-24",
+      "Artículo 24. Tutela administrativa y judicial y medidas"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-25",
+      "Artículo 25. Efectos de la contravención de la Ley."
     ]
   ],
   "valorizacion": [
@@ -35533,6 +35875,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-15",
+      "Artículo 15. Acoso escolar."
     ]
   ],
   "valencia": [
@@ -37067,6 +37415,150 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-7",
+      "Artículo 7. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-8",
+      "Artículo 8. Junta de Valoración de Bienes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-13",
+      "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-24",
+      "Artículo 24. Limitaciones a su transmisión."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-29",
+      "Artículo 29. Inscripción y publicidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-42",
+      "Artículo 42. Depósito y exposición."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-47",
+      "Artículo 47. Formación de los Catálogos de Bienes y Esp"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-48",
+      "Artículo 48. Inclusión en el Inventario General."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-63",
+      "Artículo 63. Actuaciones arqueológicas o paleontológica"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-64",
+      "Artículo 64. Titularidad y destino del producto de las "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-71",
+      "Artículo 71. Creación y reconocimiento de museos y cole"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-74",
+      "Artículo 74. Acceso a los museos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-76",
+      "Artículo 76. Bienes integrantes del patrimonio document"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-81",
+      "Artículo 81. Sistema Archivístico Valenciano y Sistema "
     ]
   ],
   "valenciano": [
@@ -37183,6 +37675,396 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de bienes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-3",
+      "Artículo 3. Divulgación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración entre las administraciones púb"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-8",
+      "Artículo 8. Junta de Valoración de Bienes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-9",
+      "Artículo 9. Protección y promoción pública."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-10",
+      "Artículo 10. Suspensión de intervenciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-11",
+      "Artículo 11. Impacto ambiental y transformación del ter"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-12",
+      "Artículo 12. Comercio de bienes muebles."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-13",
+      "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-16",
+      "Artículo 16. Elaboración del Inventario."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de derribo."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-21",
+      "Artículo 21. Expropiación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-24",
+      "Artículo 24. Limitaciones a su transmisión."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-25",
+      "Artículo 25. Bienes inmateriales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-29",
+      "Artículo 29. Inscripción y publicidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-30",
+      "Artículo 30. Extinción de la declaración de Bien de Int"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de visitas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-40",
+      "Artículo 40. Ruina."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-45",
+      "Artículo 45. Declaración y régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-47",
+      "Artículo 47. Formación de los Catálogos de Bienes y Esp"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-52",
+      "Artículo 52. Procedimiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-66",
+      "Artículo 66. Áreas de reserva arqueológica."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-67",
+      "Artículo 67. Restricciones a la publicidad de los datos"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-70",
+      "Artículo 70. Sistema Valenciano de Museos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-71",
+      "Artículo 71. Creación y reconocimiento de museos y cole"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-72",
+      "Artículo 72. Inclusión en el Inventario General del Pat"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-73",
+      "Artículo 73. Depósito y salida de fondos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-74",
+      "Artículo 74. Acceso a los museos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-75",
+      "Artículo 75. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-76",
+      "Artículo 76. Bienes integrantes del patrimonio document"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-78",
+      "Artículo 78. Censo y Catálogo."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-79",
+      "Artículo 79. Inclusión en el Inventario General del Pat"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-80",
+      "Artículo 80. Archivos y bibliotecas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-81",
+      "Artículo 81. Sistema Archivístico Valenciano y Sistema "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-82",
+      "Artículo 82. Depósito y salida de fondos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-87",
+      "Artículo 87. Interés público."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-88",
+      "Artículo 88. Educación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-89",
+      "Artículo 89. Reconocimiento oficial."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-90",
+      "Artículo 90. Uso de los inmuebles de titularidad públic"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-91",
+      "Artículo 91. Ayuda directa a la conservación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-93",
+      "Artículo 93. Inversiones culturales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-95",
+      "Artículo 95. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-96",
+      "Artículo 96. Pago con bienes culturales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-41",
+      "Artículo 41. Solicitud de desafectación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title6",
+      "art-47",
+      "Artículo 47. Compatibilidad con los objetivos de calida"
     ]
   ],
   "valencianos": [
@@ -37263,6 +38145,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-45",
+      "Artículo 45. Declaración y régimen de protección."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
     ]
   ],
   "valencianidad": [
@@ -37303,6 +38197,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración entre las administraciones púb"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-8",
+      "Artículo 8. Junta de Valoración de Bienes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-80",
+      "Artículo 80. Archivos y bibliotecas."
     ]
   ],
   "valencianes": [
@@ -37447,6 +38365,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-28",
+      "Artículo 28. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-29",
+      "Artículo 29. Campings."
     ]
   ],
   "valorarlo": [
@@ -38109,6 +39039,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-121",
+      "Artículo 121. Acceso al Cuerpo de Inspectores de Educac"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-132",
+      "Artículo 132. Categoría superior de senior."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
     ]
   ],
   "vacacional": [
@@ -38425,6 +39373,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 18/2007 (derecho a"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-10",
+      "Artículo 332-10. Gratuidad de los cargos."
     ]
   ],
   "variabilidad": [
@@ -38673,6 +39651,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de calidad e innovación en mater"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos exigibles a las viviendas."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "valuable": [
@@ -39043,6 +40039,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "varie": [
@@ -39909,6 +40917,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-44",
       "Artículo 44. Aprobación y homologación de aparatos, ele"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-47",
+      "Artículo 47. Normas generales."
     ]
   ],
   "variedades": [
@@ -41341,6 +42361,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-8",
       "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "variante": [
@@ -41799,6 +42831,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Servicios esenciales de la comunidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "valle": [
@@ -42005,6 +43043,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-5",
       "Artículo 5. Reducción de tarifas eléctricas de consumid"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-29",
+      "Artículo 232-29. Régimen."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-8",
+      "Artículo 8. Recursos de las agrupaciones tradicionales."
     ]
   ],
   "vallado": [
@@ -42253,6 +43303,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-cuarto-inicio-de-las-obras-preparatorias-de-acondic",
       "Artículo cuarto. Inicio de las obras preparatorias de a"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "valorizar": [
@@ -42635,6 +43691,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-93",
       "Artículo 93. Subasta."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-42",
+      "Artículo 42. Actuaciones para evitar la desocupación pe"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "varian": [
@@ -42709,6 +43777,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-70",
       "Artículo 70. Revisión de las tasas aplicables al sistem"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-7",
+      "Artículo 233-7. Modificación de medidas."
     ]
   ],
   "valvulas": [
@@ -45195,6 +46269,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-99",
+      "Artículo 99. Sanciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-quinquies",
+      "Artículo 66 quinquies. Renta y negocios jurídicos para "
     ]
   ],
   "vacancias": [
@@ -45393,6 +46479,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-85",
       "Artículo 85. El Plan de Vivienda de Navarra."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-55",
+      "Artículo 55. Jóvenes y vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-12",
+      "Artículo 12. El Plan territorial sectorial de vivienda."
     ]
   ],
   "vales": [
@@ -46461,6 +47565,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-13",
+      "Artículo 13. Regulación del Centro de Alto Rendimiento "
     ]
   ],
   "valorativos": [
@@ -47113,6 +48235,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-119",
+      "Artículo 119. Sistema de ingreso a la función pública d"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-121",
+      "Artículo 121. Acceso al Cuerpo de Inspectores de Educac"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-143",
+      "Artículo 143. Selección y nombramiento del director o d"
     ]
   ],
   "varilla": [
@@ -47333,6 +48473,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-65",
       "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-4",
+      "Artículo 633-4. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 19/2010."
     ]
   ],
   "vanguardia": [
@@ -47415,6 +48567,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Exenciones de notificación y entrega de de"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-17",
+      "Artículo 221-17. Remuneración."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-13",
+      "Artículo 222-13. Remuneración."
     ]
   ],
   "valiera": [
@@ -47905,6 +49069,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-20",
+      "Artículo 20. Cultura e identidad regional."
     ]
   ],
   "valijas": [
@@ -47963,6 +49133,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
     ]
   ],
   "valedero": [
@@ -48095,6 +49271,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "valverde": [
@@ -48595,6 +49777,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-48",
+      "Artículo 48. Modificación del anexo 6 del texto refundi"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "valorizara": [
@@ -48623,6 +49817,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "vanos": [
@@ -48885,6 +50085,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-25",
       "Artículo 25. Licencias obligatorias por dependencia."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "varones": [
@@ -48989,6 +50195,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Internos calificados de peligrosidad extre"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-99",
+      "Artículo 99. Sanciones."
     ]
   ],
   "validara": [
@@ -49181,6 +50393,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Otras excepciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
     ]
   ],
   "vaga": [
@@ -50009,6 +51227,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-48",
+      "Artículo 48. Modificación del anexo 6 del texto refundi"
     ]
   ],
   "vaciar": [
@@ -50083,6 +51307,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vaciarse": [
@@ -50577,6 +51807,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
     ]
   ],
   "valdecanas": [
@@ -50777,6 +52013,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-45",
+      "Artículo 45. Declaración y régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-55",
+      "Artículo 55. Concepto."
     ]
   ],
   "vacunal": [
@@ -51423,6 +52677,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-95",
+      "Artículo 95. La Junta Interinsular del Patrimonio Histó"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-96",
+      "Artículo 96. Instituciones consultivas."
     ]
   ],
   "valorase": [
@@ -52051,6 +53317,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-7",
+      "Artículo 7. Instituciones consultivas y órganos asesore"
     ]
   ],
   "valorizaran": [
@@ -52441,6 +53713,28 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipos."
+    ]
+  ],
+  "vandalicas": [
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ]
+  ],
+  "valoro": [
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-253",
+      "Artículo 253."
     ]
   ]
 };

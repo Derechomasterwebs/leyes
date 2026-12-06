@@ -223,6 +223,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-29",
       "Artículo 29. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-16",
+      "Artículo 16. Jóvenes y deporte."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-62",
+      "Artículo 62. Jóvenes y deporte."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-159",
+      "Artículo 159. Naturaleza y hecho imponible."
     ]
   ],
   "ceuta": [
@@ -4409,6 +4427,120 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-222",
       "Artículo 222. Datos de población."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-91",
+      "Artículo 91. Del Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones del ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación de nuevas cámaras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-16",
+      "Artículo 16. Censo público de empresas."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-19",
+      "Artículo 19. Censo electoral."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-61",
+      "Artículo 61. Disolución o extinción por inviabilidad ec"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-46",
+      "Artículo 221-46. Autorización judicial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-44",
+      "Artículo 222-44. Autorización judicial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-156",
+      "Artículo 156. Gestión."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-12",
+      "Artículo 12. El Plan territorial sectorial de vivienda."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
     ]
   ],
   "cesion": [
@@ -10705,6 +10837,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-57",
       "Artículo 57. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-89",
+      "Artículo 89. Publicidad de las acciones de responsabili"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-69",
+      "Artículo 69. Multas coercitivas."
     ]
   ],
   "certificado": [
@@ -15343,6 +15487,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "censo": [
@@ -20811,6 +20961,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-73",
       "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-168",
+      "Artículo 168. Exenciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-41",
+      "Artículo 41. Detección de utilizaciones y situaciones a"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-74",
+      "Artículo 74. Definición de viviendas destinadas a polít"
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "celebrar": [
@@ -25677,6 +25851,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-541",
       "Artículo 541. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-33",
+      "Artículo 33. Modalidades."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-133",
+      "Artículo 133. Aportación o entrega de declaraciones tri"
     ]
   ],
   "celeridad": [
@@ -26363,6 +26549,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Instrumentos de aseguramiento de las renta"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-32",
+      "Artículo 32. Mejora o ampliación de centros educativos "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-23",
+      "Artículo 221-23. Alegación y aceptación de la excusa."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-4",
+      "Artículo 4. Declaración de urgencia residencial."
     ]
   ],
   "cesionaria": [
@@ -26761,6 +26977,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-174",
       "Artículo 174. Bienes integrantes de los patrimonios púb"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quater",
+      "Artículo 26 quater. Derechos de adquisición preferente "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Procedimiento para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-sexies",
+      "Artículo 26 sexies. Procedimiento para el ejercicio del"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-88",
+      "Artículo 88. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-quater",
+      "Artículo 66 quater. Arrendamiento de habitaciones en zo"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-quinquies",
+      "Artículo 66 quinquies. Renta y negocios jurídicos para "
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-48",
+      "Artículo 48. Traspaso de vías."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-7",
+      "Artículo 314-7. Cesión global del activo y el pasivo."
     ]
   ],
   "cedente": [
@@ -27755,6 +28019,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de visitas."
     ]
   ],
   "cesionario": [
@@ -31089,6 +31359,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-66",
       "Artículo 66. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del capítulo I del título XII"
     ]
   ],
   "cerrado": [
@@ -33333,6 +33609,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-70",
       "Artículo 70. Inasistencia a las reuniones de los órgano"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-19",
+      "Artículo 19. Gabinetes."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-41",
+      "Artículo 41. Atribuciones."
     ]
   ],
   "cesado": [
@@ -34519,6 +34807,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-91",
       "Artículo 91. Obtención de los terrenos destinados para "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-67",
+      "Artículo 67. Modificación del capítulo I del título XII"
     ]
   ],
   "cesionarias": [
@@ -34695,6 +34989,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-88",
       "Artículo 88. Condiciones para el ejercicio de la activi"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quater",
+      "Artículo 26 quater. Derechos de adquisición preferente "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la Ley de Patrimonio."
     ]
   ],
   "cerrada": [
@@ -35545,6 +35851,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-5",
+      "Artículo 312-5. Reunión."
     ]
   ],
   "celebrarlo": [
@@ -35577,6 +35889,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-114",
       "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-64",
+      "Artículo 64. Capacidad."
     ]
   ],
   "celebrarlos": [
@@ -37913,6 +38231,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-6",
+      "Artículo 6. Cese y continuación en funciones."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-28",
+      "Artículo 28. El Presidente en funciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-6",
+      "Artículo 232-6. Reglas de cálculo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-20",
+      "Artículo 232-20. Determinación del patrimonio inicial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-32",
+      "Artículo 232-32. Bienes privativos."
     ]
   ],
   "cesa": [
@@ -38305,6 +38653,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Del cese."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-27",
+      "Artículo 27. Cese del Presidente."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-14",
+      "Artículo 221-14. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-34",
+      "Artículo 221-34. Cese."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-10",
+      "Artículo 222-10. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-30",
+      "Artículo 222-30. Cese de un tutor o de un administrador"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-55",
+      "Artículo 222-55. Régimen."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-27",
+      "Artículo 235-27. Impugnación del reconocimiento de la p"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-36",
+      "Artículo 235-36. Cese del acogimiento preadoptivo."
     ]
   ],
   "cedido": [
@@ -39797,6 +40193,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-192",
       "Artículo 192. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-101",
+      "Artículo 101. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-102",
+      "Artículo 102. Viviendas de protección oficial promovida"
     ]
   ],
   "certificaran": [
@@ -42335,6 +42749,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-73",
+      "Artículo 73. Adición de un capítulo XII al título XIV d"
     ]
   ],
   "centralizados": [
@@ -42615,6 +43035,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-96",
       "Artículo 96. Cesión de la participación de la comunidad"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-42",
+      "Artículo 42. Cesión de viviendas desocupadas de grandes"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspección y vigilancia."
     ]
   ],
   "ceder": [
@@ -44529,6 +44961,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-76",
       "Artículo 76. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-86",
+      "Artículo 86. Registro unificado de maltratos infantiles"
     ]
   ],
   "centralizacion": [
@@ -44783,6 +45221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-232",
+      "Artículo 232."
     ]
   ],
   "celebro": [
@@ -44869,6 +45313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-2",
+      "Artículo 232-2. Bienes propios."
     ]
   ],
   "ceda": [
@@ -45225,6 +45675,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Condición temporal y requisitos aplicables "
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-334-7",
+      "Artículo 334-7. Destino del patrimonio restante."
     ]
   ],
   "cedulas": [
@@ -45665,6 +46121,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-394",
       "Artículo 394. Tarifas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones para el diseño y la habitabili"
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "cedula": [
@@ -46417,6 +46885,150 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-392",
       "Artículo 392. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-16",
+      "Artículo 16. Cédula de habitabilidad."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-64",
+      "Artículo 64. Calificación de vivienda protegida."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-86",
+      "Artículo 86. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-88",
+      "Artículo 88. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-26",
+      "Artículo 26. La cédula de habitabilidad."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-50",
+      "Artículo 50. Los promotores de viviendas."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-58",
+      "Artículo 58. La publicidad y su carácter vinculante."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-60",
+      "Artículo 60. Oferta para la venta."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-61",
+      "Artículo 61. Oferta para el arrendamiento."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-62",
+      "Artículo 62. Principios contractuales en la transmisión"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-65",
+      "Artículo 65. Documentación que es preciso entregar a lo"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66",
+      "Artículo 66. Requisitos para el arrendamiento de vivien"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-ter",
+      "Artículo 66 ter. Arrendamiento de habitaciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-89",
+      "Artículo 89. El deber de notificación de la decisión de"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-112",
+      "Artículo 112. Obras de reparación exigibles a los promo"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-125",
+      "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-132",
+      "Artículo 132. Requisitos para transmitir o ceder el uso"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-135",
+      "Artículo 135. Requisitos para la inscripción registral."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title7",
+      "art-241-2",
+      "Artículo 241-2. Información en la oferta para el arrend"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-67",
+      "Artículo 67. Modificación del capítulo I del título XII"
     ]
   ],
   "cesen": [
@@ -47127,6 +47739,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Causas de incapacidad e inhabilitación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-124",
+      "Artículo 124. Procedimiento de provisión especial."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-12",
+      "Artículo 332-12. Cese en el cargo."
     ]
   ],
   "cerramientos": [
@@ -47489,6 +48113,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "cerveza": [
@@ -48641,6 +49271,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "centralicen": [
@@ -49331,6 +49967,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-312",
       "Artículo 312. Tarifas."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-8",
+      "Artículo 8. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo III del título V"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-49",
+      "Artículo 49. Modificación del título X del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-112",
+      "Artículo 112. Modificación del capítulo V del título XX"
     ]
   ],
   "cesionarios": [
@@ -49723,6 +50383,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-94",
       "Artículo 94. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Hoteles en régimen de propiedad horizo"
     ]
   ],
   "cedan": [
@@ -49971,6 +50643,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-42",
+      "Artículo 42. Cesión de viviendas desocupadas de grandes"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-12",
+      "Artículo 12. Cambio de titularidad de carreteras entre "
     ]
   ],
   "cero": [
@@ -51201,6 +51885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "articulo-decimo-proteccion-de-la-maternidad",
       "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-26",
+      "Artículo 26. Anulación de distinciones, nombramientos, "
     ]
   ],
   "certifique": [
@@ -51773,6 +52463,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Prestación única para atender necesida"
     ]
   ],
   "centesima": [
@@ -52003,6 +52699,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-4",
+      "Artículo 633-4. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 19/2010."
     ]
   ],
   "celebraran": [
@@ -52875,6 +53583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-70",
       "Artículo 70. Procedimiento de votación, escrutinio y pr"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "censal": [
@@ -55599,6 +56313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-150",
       "Artículo 150. Procedimiento, aprobación y eficacia."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-19",
+      "Artículo 19. Gabinetes."
     ]
   ],
   "cesaron": [
@@ -56301,6 +57021,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-192",
       "Artículo 192. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-108",
+      "Artículo 108. Inspección."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-5",
+      "Artículo 322-5. Valor probatorio de las actas de inspec"
     ]
   ],
   "censales": [
@@ -56603,6 +57335,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-16",
+      "Artículo 16. Censo público de empresas."
     ]
   ],
   "centrarse": [
@@ -56635,6 +57373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Niveles genéricos de referencia."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
     ]
   ],
   "cementerio": [
@@ -56879,6 +57623,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-38",
       "Artículo 38. Del cese."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-49",
+      "Artículo 49. Cese."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-55",
+      "Artículo 222-55. Régimen."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-17",
+      "Artículo 322-17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-18",
+      "Artículo 322-18. Cese en el cargo."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-11",
+      "Artículo 332-11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-12",
+      "Artículo 332-12. Cese en el cargo."
     ]
   ],
   "centralizara": [
@@ -58073,6 +58853,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "cederse": [
@@ -58357,6 +59143,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-48",
       "Artículo 48. Ejecución."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-42",
+      "Artículo 42. Actuaciones para evitar la desocupación pe"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos de uso de la capacidad de infraes"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-321",
+      "Artículo 321-1. Concepto y principios."
     ]
   ],
   "cercanas": [
@@ -58569,6 +59373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-32",
+      "Artículo 32. Jóvenes y voluntariado."
     ]
   ],
   "centenario": [
@@ -59169,6 +59979,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-17",
+      "Artículo 232-17. Retroacción de los efectos de la extin"
     ]
   ],
   "cercas": [
@@ -59213,6 +60029,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-350",
       "Artículo 350. Infracciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "centimetros": [
@@ -60429,6 +61251,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-36",
       "Artículo 36. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-16",
+      "Artículo 16. Difusión de los derechos de los niños y lo"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-120",
+      "Artículo 120. Tipología de las medidas."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title4",
+      "art-22",
+      "Artículo 22. Servicios de atención a niños."
     ]
   ],
   "cercarlo": [
@@ -60535,6 +61375,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-105",
+      "Artículo 105. Supuestos de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ],
   "centralizado": [
@@ -61135,6 +61987,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Depósito de cuentas anuales."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333-7",
+      "Artículo 333-7. Inventario y cuentas anuales."
     ]
   ],
   "centrada": [
@@ -61197,6 +62055,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-53",
       "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-19",
+      "Artículo 19. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-12",
+      "Artículo 12. Servicios sociales."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "cercanos": [
@@ -61415,6 +62297,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
     ]
   ],
   "cerramiento": [
@@ -62507,6 +63395,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-175",
       "Artículo 175. Base imponible."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "celebrandose": [
@@ -62841,6 +63735,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-309",
       "Artículo 309. Censo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-156",
+      "Artículo 156. Gestión."
     ]
   ],
   "cesadas": [
@@ -63305,6 +64205,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-13",
       "Artículo 13. Reparación e indemnización de los daños."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
     ]
   ],
   "cederlas": [
@@ -63379,6 +64297,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-82",
+      "Artículo 82. Formas de transmisión y de cesión de uso d"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-130",
+      "Artículo 130. Administraciones competentes."
     ]
   ],
   "cederlo": [
@@ -63695,6 +64625,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-5",
+      "Artículo 652-5. Cuotas fijas de las máquinas recreativa"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-127",
+      "Artículo 127. Modificación de la Ley 21/2001."
     ]
   ],
   "centralizando": [
@@ -64009,6 +64951,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-267",
       "Artículo 267. Modificación de la cubierta vegetal."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "centra": [
@@ -64085,6 +65033,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "centralizadamente": [
@@ -64607,6 +65561,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-37",
+      "Artículo 37. Estatuto de los Presidentes cesantes."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatuto de los Consejeros cesantes."
     ]
   ],
   "censados": [
@@ -66107,6 +67073,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-28",
       "Artículo 28. Del Secretario."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "cerraran": [
@@ -66885,6 +67857,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-110",
+      "Artículo 110. Adición de un capítulo XXVI al título XXV"
     ]
   ],
   "centimetro": [
@@ -66911,6 +67889,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 4/1997."
     ]
   ],
   "centralizaran": [
@@ -68645,6 +69629,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "cebra": [
@@ -69815,6 +70805,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
     ]
   ],
   "cerrarlas": [
@@ -70095,6 +71091,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-2",
+      "Artículo 123-2. Protección contra los abusos contractua"
     ]
   ],
   "centrar": [
@@ -71915,6 +72923,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-35",
       "Artículo 35. Escrutinio."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-44",
+      "Artículo 222-44. Autorización judicial."
     ]
   ],
   "cesi": [
@@ -72125,6 +73139,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-58",
       "Artículo 58. Renuncia."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title6",
+      "art-68",
+      "Artículo 68. Código de conducta en relación con delitos"
     ]
   ],
   "cerro": [
@@ -72729,6 +73749,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-43",
+      "Artículo 43. Mantenimiento y conservación de la infraes"
     ]
   ],
   "centrando": [
@@ -73289,6 +74315,46 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-285",
       "Artículo 285. Tarifas."
+    ]
+  ],
+  "cenir": [
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-73",
+      "Artículo 73."
+    ]
+  ],
+  "centrebit": [
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ]
+  ],
+  "celiaca": [
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-15",
+      "Artículo 612-15. Deducción por enfermedad celiaca."
+    ]
+  ],
+  "cerquen": [
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-16",
+      "Artículo 16. Directrices para el planeamiento urbanísti"
+    ]
+  ],
+  "ceremonioso": [
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

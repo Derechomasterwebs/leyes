@@ -6493,6 +6493,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-297",
       "Artículo 297. Conceptos objeto de deducción."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-13",
+      "Artículo 13. Fiestas de interés turístico."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-7",
+      "Artículo 251-7. Recargos y suplementos en el precio del"
     ]
   ],
   "fenomenos": [
@@ -7089,6 +7119,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores en materia de vivienda."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title6",
+      "art-48",
+      "Artículo 48. Estabilidad costera."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-14",
+      "Artículo 14. Vivienda."
     ]
   ],
   "fechadas": [
@@ -7129,6 +7201,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-25",
+      "Artículo 25. Composición del pleno de la cámara."
     ]
   ],
   "federacion": [
@@ -12979,6 +13057,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias municipales."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-26",
+      "Artículo 26. De los avales."
     ]
   ],
   "ferroviarios": [
@@ -15033,6 +15117,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-121",
+      "Artículo 121. Acciones positivas en la gestión cultural"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-13",
+      "Artículo 13. Fomento y apoyo a la educación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
     ]
   ],
   "fedatario": [
@@ -15401,6 +15509,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de expedición del título."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-26",
+      "Artículo 26. La cédula de habitabilidad."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-132",
+      "Artículo 132. Requisitos para transmitir o ceder el uso"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-261",
+      "Artículo 261-1. Definiciones."
     ]
   ],
   "federal": [
@@ -16213,6 +16339,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-66",
       "Artículo 66. Adaptación al cambio climático en materia "
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-8",
+      "Artículo 8. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-10",
+      "Artículo 10. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-24",
+      "Artículo 24. Responsabilidad por las infracciones en ma"
     ]
   ],
   "fermentada": [
@@ -16445,6 +16595,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-320",
       "Artículo 320. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-28",
+      "Artículo 28. Usos sujetos a título de intervención admi"
     ]
   ],
   "feder": [
@@ -16639,6 +16807,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-29",
       "Artículo 29. Control y reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias del Consejo de Gobierno."
     ]
   ],
   "fermentadas": [
@@ -17483,6 +17657,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "articulo-decimo-proteccion-de-la-maternidad",
       "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-69",
+      "Artículo 69. Embarazo y maternidad."
     ]
   ],
   "felicitaciones": [
@@ -17691,6 +17871,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-37",
       "Artículo 37. Reglas específicas para la graduación de l"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación a través de las organizacion"
     ]
   ],
   "fes": [
@@ -17863,6 +18049,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-92",
+      "Artículo 92. De la conciliación de la vida personal, fa"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-123",
+      "Artículo 123. Medidas para promover el deporte femenino"
     ]
   ],
   "federativa": [
@@ -18385,6 +18583,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
     ]
   ],
   "federatario": [
@@ -18671,6 +18881,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-28",
       "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title2",
+      "art-6",
+      "Artículo 6. De las entidades locales de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano competente en materia de igualdad de"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-55",
+      "Artículo 55. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-73",
+      "Artículo 73. Acceso al empleo público en la Administrac"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-74",
+      "Artículo 74. Fomento de la composición equilibrada del "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-123",
+      "Artículo 123. Medidas para promover el deporte femenino"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-124",
+      "Artículo 124. Igualdad en el medio ambiente."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-127",
+      "Artículo 127. Igualdad de género en el desarrollo rural"
     ]
   ],
   "fehacientes": [
@@ -19119,6 +19377,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13. Jornada electoral."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-7",
+      "Artículo 251-7. Recargos y suplementos en el precio del"
     ]
   ],
   "ferreas": [
@@ -19289,6 +19553,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-221",
       "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-48",
+      "Artículo 48. Supresión y reordenación de pasos a nivel."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
     ]
   ],
   "ferrea": [
@@ -19405,6 +19681,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-48",
+      "Artículo 48. Supresión y reordenación de pasos a nivel."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "fecales": [
@@ -19613,6 +19907,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "fechado": [
@@ -19713,6 +20013,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-95",
       "Artículo 95. Cometido y fines."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-62",
+      "Artículo 62. Integración de la perspectiva de género en"
     ]
   ],
   "fernando": [
@@ -22505,6 +22811,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-43",
+      "Artículo 43. Traslados."
     ]
   ],
   "fein": [
@@ -22537,6 +22849,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-20",
       "Artículo 20. Préstamos inmobiliarios en moneda extranje"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262",
+      "Artículo 262-1. Transparencia con relación a los contra"
     ]
   ],
   "fertilizacion": [
@@ -22701,6 +23019,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-56",
       "Artículo 56. Nutrición del suelo."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-8",
+      "Artículo 8. Líneas de actuación."
     ]
   ],
   "ferreteria": [
@@ -23559,6 +23883,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "fernandez": [
@@ -23731,6 +24061,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-105",
       "Artículo 105. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-120",
+      "Artículo 120. Igualdad en las actividades artísticas y "
     ]
   ],
   "festividad": [
@@ -23953,6 +24289,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
     ]
   ],
   "fenosa": [
@@ -25227,6 +25569,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-3",
+      "Artículo 235-3. Determinación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-8",
+      "Artículo 235-8. La fecundación asistida de la mujer cas"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-13",
+      "Artículo 235-13. La fecundación asistida de la mujer."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-27",
+      "Artículo 235-27. Impugnación del reconocimiento de la p"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-28",
+      "Artículo 235-28. La prueba en la impugnación de la pate"
     ]
   ],
   "ferrosos": [
@@ -25901,6 +26273,38 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ]
+  ],
+  "feminismo": [
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-54",
+      "Artículo 54. Jóvenes y educación."
+    ]
+  ],
+  "felib": [
+    [
+      "BOE-A-2018-6405",
+      "title6",
+      "art-30",
+      "Artículo 30. Comisión Técnica de Memoria y Reconocimien"
+    ]
+  ],
+  "feminizados": [
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-58",
+      "Artículo 58. La discriminación salarial."
+    ]
+  ],
+  "feminicidios": [
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

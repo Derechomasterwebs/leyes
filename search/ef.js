@@ -12327,6 +12327,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-9",
       "Artículo 9. Exenciones y dispensas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-105",
+      "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title2",
+      "art-19",
+      "Artículo 19. Establecimiento de instalaciones."
     ]
   ],
   "efectuara": [
@@ -22813,6 +22825,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title9",
       "art-23",
       "Artículo 23. Relaciones jurídicas de Seguridad Social."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "efectuarla": [
@@ -23253,6 +23271,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificaciones de vagones cisterna y conte"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-25",
+      "Artículo 25. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-12",
+      "Artículo 231-12. Presunción de donación."
     ]
   ],
   "eficazmente": [
@@ -23819,6 +23849,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-30",
       "Artículo 30. Inspecciones."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-311-4",
+      "Artículo 311-4. Coordinación entre órganos administrati"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title6",
+      "art-36",
+      "Artículo 36. Potestad de inspección."
     ]
   ],
   "eficientes": [
@@ -24541,6 +24589,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "efectuando": [
@@ -25035,6 +25089,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-59",
       "Artículo 59. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-11",
+      "Artículo 331-11. Funciones de suplencia."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-6",
+      "Artículo 332-6. Falta de miembros del patronato."
     ]
   ],
   "efectuarlas": [
@@ -25187,6 +25253,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-18",
+      "Artículo 18. Los equipamientos comunitarios de alojamie"
     ]
   ],
   "efectuaron": [
@@ -25731,6 +25803,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-86",
       "Artículo 86. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-2",
+      "Artículo 227-2. Patrimonio protegido."
     ]
   ],
   "efluente": [
@@ -26119,6 +26197,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "efectuarle": [
@@ -26227,6 +26311,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-22",
+      "Artículo 22. Calidad del parque inmobiliario."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-24",
+      "Artículo 24. El Consejo de Calidad, Sostenibilidad e In"
     ]
   ],
   "efe": [

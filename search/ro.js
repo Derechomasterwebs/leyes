@@ -373,6 +373,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-47",
       "Artículo 47. Insignias de la Medalla Militar."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-136",
+      "Artículo 136. Exenciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-150",
+      "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
     ]
   ],
   "rol": [
@@ -687,6 +717,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-25",
       "Artículo 25. Promoción de investigación, desarrollo e i"
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "rojo": [
@@ -1851,6 +1887,60 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Períodos y actividades computables para la "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de calidad e innovación en mater"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-57",
+      "Artículo 57. Jóvenes e igualdad entre hombres y mujeres"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-18",
+      "Artículo 18. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-30",
+      "Artículo 30. Implantación de un modelo coeducativo."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-34",
+      "Artículo 34. Orientación educativa y profesional."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-37",
+      "Artículo 37. Introducción de objetivos coeducativos en "
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos exigibles a las viviendas."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rodeado": [
@@ -2185,6 +2275,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-312",
       "Artículo 312. Especialidades de los contratos de servic"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "rotatoriamente": [
@@ -2675,6 +2771,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-89",
+      "Artículo 89. Adición de un capítulo XXV al título XXI d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-115",
+      "Artículo 115. Modificación del título XXVI bis del text"
     ]
   ],
   "rodio": [
@@ -2919,6 +3027,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la extinción por muerte o decla"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-14",
+      "Artículo 14. Conceptos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-51",
+      "Artículo 51. Concepto de vivienda y ajuar familiar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-30",
+      "Artículo 231-30. Derecho al ajuar de la vivienda."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
     ]
   ],
   "ropas": [
@@ -3195,6 +3333,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rollet": [
@@ -3545,6 +3689,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-5",
+      "Artículo 211-5. Requisitos lingüísticos."
     ]
   ],
   "roca": [
@@ -4121,6 +4277,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-165",
       "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "rogado": [
@@ -4165,6 +4327,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-150",
+      "Artículo 150. Exenciones."
     ]
   ],
   "rollos": [
@@ -4615,6 +4783,48 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-155",
       "Artículo 155. Actos sometidos a declaración responsable"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-31",
+      "Artículo 31. Colocación de elementos exteriores."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "rodadura": [
@@ -4713,6 +4923,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-176",
       "Artículo 176. Alcance del dominio público."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-44",
+      "Artículo 44. Circulación."
     ]
   ],
   "rodante": [
@@ -5063,6 +5297,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-34",
       "Artículo 34. Afectación del importe de las tasas y los "
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-46",
+      "Artículo 46. Normas de seguridad."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title9",
+      "art-54",
+      "Artículo 54. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-66",
+      "Artículo 66. Sanciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-70",
+      "Artículo 70. Procedimiento sancionador."
     ]
   ],
   "rodado": [
@@ -5407,6 +5689,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-36",
       "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
     ]
   ],
   "rotulo": [
@@ -5655,6 +5949,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-11",
+      "Artículo 11. Protección de los derechos de los usuarios"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "rotaciones": [
@@ -5907,6 +6219,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-78",
+      "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-103",
+      "Artículo 103. Intervención de los servicios sociales."
     ]
   ],
   "romanos": [
@@ -6215,6 +6545,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Vehículos robados."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
     ]
   ],
   "roma": [
@@ -6463,6 +6799,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "robustos": [
@@ -7587,6 +7929,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "romfea": [
@@ -8437,6 +8785,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "roth": [
@@ -9749,6 +10103,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-61",
       "Artículo 61. Tarifas."
+    ]
+  ],
+  "roncal": [
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-8",
+      "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ]
+  ],
+  "roturaciones": [
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ]
+  ],
+  "romafobia": [
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

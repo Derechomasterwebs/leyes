@@ -595,6 +595,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-4",
+      "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title2",
+      "art-23",
+      "Artículo 23. Inembargabilidad de la instalación y const"
     ]
   ],
   "historico": [
@@ -5275,6 +5293,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidades familiares."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-5",
+      "Artículo 236-5. Denegación, suspensión y modificación d"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-8",
+      "Artículo 236-8. Ejercicio conjunto de la potestad paren"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-94",
+      "Artículo 94. Promoción del ejercicio de derechos de con"
     ]
   ],
   "hijos": [
@@ -7339,6 +7387,114 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-38",
       "Artículo 38. Aplazamientos y bajas de los cursos de cap"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612",
+      "Artículo 612-1. Deducción por nacimiento o adopción de "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-11",
+      "Artículo 612-11. Deducción por alquiler de la vivienda "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-2",
+      "Artículo 631-2. Reducción por parentesco."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-25",
+      "Artículo 632-25. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-2",
+      "Artículo 641-2. Tipo de gravamen en la adquisición de l"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-3",
+      "Artículo 641-3. Tipo de gravamen en la adquisición de l"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-18",
+      "Artículo 18. Deberes y responsabilidades."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones generales."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title2",
+      "art-4",
+      "Artículo 4. Excedencia voluntaria para cuidar de un hij"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Permiso por maternidad."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-13",
+      "Artículo 13. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-15",
+      "Artículo 15. Permiso para atender a hijos prematuros."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-17",
+      "Artículo 17. Permisos para atender a hijos discapacitad"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title4",
+      "art-24",
+      "Artículo 24. Reducción de jornada con reducción proporc"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title4",
+      "art-26",
+      "Artículo 26. Reducción de jornada de un tercio o de la "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-17",
+      "Artículo 17. Impuestos cedidos a la generalidad."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de conciliación de la vida familia"
     ]
   ],
   "historica": [
@@ -7935,6 +8091,102 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-59",
+      "Artículo 59. Intervenciones arqueológicas o paleontológ"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-38",
+      "Artículo 38. Guías de turismo."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-54",
+      "Artículo 54. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-10",
+      "Artículo 10. Espacios de Memoria y Reconocimiento Democ"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-90",
+      "Artículo 90. Uso de los inmuebles de titularidad públic"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-37",
+      "Artículo 37. Introducción de objetivos coeducativos en "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-121",
+      "Artículo 121. Acciones positivas en la gestión cultural"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-37",
+      "Artículo 37. Centro de Memoria Histórica y Documentació"
     ]
   ],
   "historicos": [
@@ -9199,6 +9451,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title8",
+      "art-75",
+      "Artículo 75. Contenido del patrimonio bibliográfico."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-63",
+      "Artículo 63. Actuaciones arqueológicas o paleontológica"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title3",
+      "art-20",
+      "Artículo 20. Regiones policiales."
     ]
   ],
   "hidraulicos": [
@@ -11295,6 +11589,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-37",
       "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "historia": [
@@ -14705,6 +15005,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de proyecto de especial interés es"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-16",
+      "Artículo 16. Vías de acceso."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "hidraulico": [
@@ -21923,6 +22253,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-8",
+      "Artículo 262-8. Servicios de asesoramiento."
     ]
   ],
   "hipotecados": [
@@ -24703,6 +25039,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-37",
       "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones del Servicio de acompañamiento e"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-131-3",
+      "Artículo 131-3. Sistemas extrajudiciales de resolución "
     ]
   ],
   "hipotecado": [
@@ -25257,6 +25605,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido de la declaración."
     ]
   ],
   "hicieren": [
@@ -25939,6 +26293,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-103",
       "Artículo 103. Declaración de puesta en riego."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-51",
+      "Artículo 51. Personas obligadas al reintegro."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-35",
+      "Artículo 35. Autorización de intervenciones."
     ]
   ],
   "hitos": [
@@ -26685,6 +27051,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-213",
       "Artículo 213. Amojonamiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-86",
+      "Artículo 86. Sobre el patrimonio informático y los bien"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-26",
+      "Artículo 26. Declaración ambiental estratégica."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "hidroelectricos": [
@@ -27517,6 +27913,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-18",
       "Artículo 18. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-21",
+      "Artículo 21. Presentación de solicitudes."
     ]
   ],
   "hipocarbonicos": [
@@ -27955,6 +28357,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-67",
       "Artículo 67. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-9",
+      "Artículo 222-9. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-2",
+      "Artículo 227-2. Patrimonio protegido."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-5",
+      "Artículo 237-5. Nacimiento del derecho"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-8",
+      "Artículo 333-8. Rectificaciones públicas."
     ]
   ],
   "higienicas": [
@@ -30169,6 +30595,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-43",
       "Artículo 43. Previsiones de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-38",
+      "Artículo 38. Estudio de impacto ambiental."
     ]
   ],
   "hidrico": [
@@ -31175,6 +31607,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-30",
       "Artículo 30. Energía hidroeléctrica."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 71.4 del texto r"
     ]
   ],
   "hidroelectrico": [
@@ -31565,6 +32003,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-7",
       "Artículo 7. Medidas de reducción de precios en los serv"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "hidrocarburo": [
@@ -32383,6 +32827,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-225",
       "Artículo 225. Infracción de normas higiénico-sanitarias"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-122-4",
+      "Artículo 122-4. Bienes y servicios destinados a la salu"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-9",
+      "Artículo 123-9. Vivienda."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "hibridada": [
@@ -32417,6 +32879,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "higienizado": [
@@ -34571,6 +35039,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de no causar da"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-29",
+      "Artículo 29. Principio de igualdad en la Educación."
     ]
   ],
   "hito": [
@@ -35799,6 +36279,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-97",
       "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
     ]
   ],
   "hilados": [
@@ -36557,6 +37049,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-36",
       "Artículo 36. Impuesto sobre Actividades de Juego."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-2",
+      "Artículo 652-2. Base imponible y tipos de gravamen de l"
     ]
   ],
   "hidromasaje": [
@@ -37779,6 +38277,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-49-ter",
       "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-46",
+      "Artículo 46. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-52",
+      "Artículo 52. Solicitud de inicio de la evaluación de im"
     ]
   ],
   "hidrogenadas": [
@@ -38127,6 +38637,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-3-bis",
       "Artículo 3 bis. Fiadores, avalistas e hipotecantes no d"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-10",
+      "Artículo 123-10. Créditos o préstamos hipotecarios sobr"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-261-2",
+      "Artículo 261-2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
     ]
   ],
   "hipc": [
@@ -39725,6 +40253,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-187",
       "Artículo 187. Tarifas."
+    ]
+  ],
+  "higienicosanitarias": [
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-72",
+      "Artículo 72. Espacios colectivos diurnos."
     ]
   ]
 };

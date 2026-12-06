@@ -1605,6 +1605,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-187",
       "Artículo 187. Tarifas."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-51",
+      "Artículo 51. La política de juventud como pieza clave d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-64",
+      "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "piensos": [
@@ -3207,6 +3225,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-13",
       "Artículo 13. Mutualidad de deportistas profesionales."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-36",
+      "Artículo 36. Otorgamiento de licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-37",
+      "Artículo 221-37. Nombramiento del nuevo cargo tutelar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-34",
+      "Artículo 222-34. Nombramiento de nuevo cargo tutelar."
     ]
   ],
   "pierdan": [
@@ -3491,6 +3527,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-56",
       "Artículo 56. Contenido de los pactos sucesorios."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones derivadas de la inscripción."
     ]
   ],
   "piden": [
@@ -3529,6 +3571,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-67",
+      "Artículo 221-67. Guarda por la entidad pública."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-6",
+      "Artículo 228-6. Guarda por la entidad pública."
     ]
   ],
   "piscicolas": [
@@ -3633,6 +3687,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "pisos": [
@@ -3857,6 +3923,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-68",
       "Artículo 68. Exenciones objetivas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-32",
+      "Artículo 32. Alojamientos rurales."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-16",
+      "Artículo 16. Ayudas para arrendatarios."
     ]
   ],
   "pignoraticios": [
@@ -4475,6 +4559,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-8",
       "Artículo 8. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-43",
+      "Artículo 43. El Pleno del Consejo General de las Cámara"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-50",
+      "Artículo 50. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-31",
+      "Artículo 231-31. Año de viudedad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-14",
+      "Artículo 233-14. Prestación compensatoria."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-7",
+      "Artículo 240-7. Pensión periódica en caso de defunción."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
     ]
   ],
   "pignoracion": [
@@ -6379,6 +6499,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalización del procedimiento de declarac"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-321-2",
+      "Artículo 321-2. Competencias."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-135",
+      "Artículo 135."
     ]
   ],
   "pidieren": [
@@ -6859,6 +6997,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-277",
       "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "piedra": [
@@ -7443,6 +7593,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Locales de características especiales."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-56",
+      "Artículo 56. Zonas y equipamientos recreativos."
     ]
   ],
   "pivat": [
@@ -9441,6 +9609,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "pilas": [
@@ -10093,6 +10267,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-36",
       "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-22",
+      "Artículo 22. Protección general."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-55",
+      "Artículo 222-55. Régimen."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-10",
+      "Artículo 123-10. Créditos o préstamos hipotecarios sobr"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-9",
+      "Artículo 126-9. Información sobre los sistemas de recla"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-89",
+      "Artículo 89. Adición de un capítulo XXV al título XXI d"
     ]
   ],
   "pide": [
@@ -10317,6 +10527,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-26",
       "Artículo 26. Presentación y contenido de la solicitud d"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-80",
+      "Artículo 80. División de los bienes en comunidad ordina"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-49",
+      "Artículo 235-49. Derecho a la información sobre el prop"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la Ley 6/2012 (estabilida"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "pidiera": [
@@ -10965,6 +11205,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-93",
       "Artículo 93. Asiento de inscripción."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-73",
+      "Artículo 73. Adición de un capítulo XII al título XIV d"
     ]
   ],
   "pii": [
@@ -12117,6 +12363,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-283",
       "Artículo 283. Incentivos económicos en montes."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "pignorado": [
@@ -13363,6 +13615,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-21",
+      "Artículo 21. Cuerpos y fuerzas de seguridad."
     ]
   ],
   "picadas": [
@@ -15807,6 +16077,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos generales sobre información y co"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos y espacios abiertos al pú"
     ]
   ],
   "pielegniarstwa": [
@@ -15981,6 +16257,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "pistolas": [
@@ -18953,6 +19241,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-60",
       "Artículo 60. Personas instituidas."
+    ]
+  ],
+  "pitiuses": [
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-61",
+      "Artículo 61. Concepto."
     ]
   ]
 };

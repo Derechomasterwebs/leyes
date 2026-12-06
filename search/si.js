@@ -5105,6 +5105,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-27",
       "Artículo 27. Contenido y documentos de las propuestas d"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-21",
+      "Artículo 21. Revocación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-37",
+      "Artículo 37. Utilización de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-41",
+      "Artículo 41. Supuestos especiales de la línea de edific"
     ]
   ],
   "situadas": [
@@ -11559,6 +11577,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-4",
+      "Artículo 4. Declaración de urgencia residencial."
     ]
   ],
   "sindical": [
@@ -16455,6 +16479,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbito material, requisitos y limitaciones"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-72",
+      "Artículo 72. Sistema de prestaciones para el pago del a"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "significar": [
@@ -16969,6 +17017,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-45",
+      "Artículo 45. Igualdad en el acceso y la ocupación de la"
     ]
   ],
   "signos": [
@@ -19697,6 +19751,66 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-31",
+      "Artículo 31. Colocación de elementos exteriores."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbito material, requisitos y limitaciones"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-31",
+      "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-16",
+      "Artículo 16. Directrices para el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title3",
+      "art-20",
+      "Artículo 20. Regiones policiales."
     ]
   ],
   "sitio": [
@@ -28035,6 +28149,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-54",
       "Artículo 54. Ámbito."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-25",
+      "Artículo 25. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title8",
+      "art-206",
+      "Artículo 206. Modificación de la Ley 13/2006 (prestacio"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title3",
+      "art-31",
+      "Artículo 31. Vigencia y contenido de la autorización ad"
     ]
   ],
   "sincronicas": [
@@ -30131,6 +30269,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-69",
       "Artículo 69. Adaptación en materia de salud y sectores "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-141",
+      "Artículo 141. Modificación de la Ley de la Función Públ"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "simultaneidad": [
@@ -30379,6 +30535,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-48",
       "Artículo 48. Ejecución."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-53",
+      "Artículo 53. Prestación personal y de transporte. Norma"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-55",
+      "Artículo 55. Educación no presencial."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-16",
+      "Artículo 16. Difusión de los derechos de los niños y lo"
     ]
   ],
   "significativa": [
@@ -31405,6 +31579,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos técnicos."
     ]
   ],
   "similar": [
@@ -34019,6 +34199,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-10",
       "Artículo 10. Deber de sigilo profesional."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title5",
+      "art-43",
+      "Artículo 43. Acción inspectora."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title5",
+      "art-40",
+      "Artículo 40. Personal inspector."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-16",
+      "Artículo 16. Censo público de empresas."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-81",
+      "Artículo 81. Personal inspector."
     ]
   ],
   "simultanearse": [
@@ -34671,6 +34875,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 25/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y catálogos insulares"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title7",
+      "art-31",
+      "Artículo 31. Información al Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación y relaciones entre Administracion"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-12",
+      "Artículo 12. El Plan territorial sectorial de vivienda."
     ]
   ],
   "siniestros": [
@@ -36909,6 +37143,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8. Facultades de los Subinspectores Laborales."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-64",
+      "Artículo 64. Investigación en salud laboral."
     ]
   ],
   "significativas": [
@@ -39285,6 +39525,60 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-4",
+      "Artículo 227-4. Administración del patrimonio protegido"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la evaluación de im"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-8",
+      "Artículo 631-8. Bienes afectos."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-12",
+      "Artículo 12. Consideración urbanística de las infraestr"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-9",
+      "Artículo 262-9. Prácticas vinculadas y combinadas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title4",
+      "art-24",
+      "Artículo 24. Contratos de gestión de servicios públicos"
     ]
   ],
   "simplicidad": [
@@ -41513,6 +41807,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores en materia de vivienda."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Departamento competente en"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-34",
+      "Artículo 34. Asociacionismo juvenil y otras entidades j"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-20",
+      "Artículo 20. Promoción del asociacionismo y las organiz"
     ]
   ],
   "singularidades": [
@@ -41815,6 +42145,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen jurídico común."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-95",
+      "Artículo 95. Requisitos de los solicitantes."
     ]
   ],
   "situa": [
@@ -41979,6 +42327,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-39",
       "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-32",
+      "Artículo 32. Mejora o ampliación de centros educativos "
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-14",
+      "Artículo 14. Línea límite de edificación."
     ]
   ],
   "singularidad": [
@@ -42437,6 +42797,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-100",
       "Artículo 100. Explotación por particulares."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-100",
+      "Artículo 100. Gestión, cooperación y financiación de lo"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title8",
+      "art-75",
+      "Artículo 75. Contenido del patrimonio bibliográfico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-13",
+      "Artículo 13. Fiestas de interés turístico."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-170",
+      "Artículo 170. Base imponible, cuota y devengo."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-73-quater",
+      "Artículo 73 quáter. Estructura y régimen de los equipam"
     ]
   ],
   "sirva": [
@@ -46271,6 +46673,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Principios constitutivos, ámbito territoria"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-2",
+      "Artículo 251-2. Clasificación de servicios."
     ]
   ],
   "simple": [
@@ -47817,6 +48231,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-250",
       "Artículo 250. Plan Forestal de Extremadura."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación funcional."
     ]
   ],
   "simbolico": [
@@ -47897,6 +48329,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencia para la enajenación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-106",
+      "Artículo 106. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-10",
+      "Artículo 10. Espacios de Memoria y Reconocimiento Democ"
     ]
   ],
   "siglos": [
@@ -48039,6 +48483,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "sindic": [
@@ -48071,6 +48521,72 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-38",
       "Artículo 38. El Síndic de Greuges."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title10",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-17",
+      "Artículo 17. Ejercicio de los derechos propios por los "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-29",
+      "Artículo 29. El defensor o defensora de los derechos de"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-118",
+      "Artículo 118. El procurador o procuradora de los niños "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación de la Adm"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-29",
+      "Artículo 29. Colaboración entre instituciones públicas."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-35",
+      "Artículo 35. Relación con el Síndic de Greuges."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-31",
+      "Artículo 31. Traslado de niños y adolescentes a otros p"
     ]
   ],
   "sindica": [
@@ -48091,6 +48607,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-94",
       "Artículo 94. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title10",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-29",
+      "Artículo 29. El defensor o defensora de los derechos de"
     ]
   ],
   "sindicatura": [
@@ -48153,6 +48681,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-77",
       "Artículo 77. Fiscalización del Tribunal de Cuentas y de"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-41-septies",
+      "Artículo 41 septies. Justificación y control de las com"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-103",
+      "Artículo 103. Ejercicio de la autonomía de los centros "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-137",
+      "Artículo 137. Modificación de la ley de finanzas públic"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title10",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "sindicos": [
@@ -48517,6 +49075,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-309",
       "Artículo 309. Censo."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación de la evaluación ambie"
     ]
   ],
   "siquiera": [
@@ -48891,6 +49455,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-19",
       "Artículo 19. Responsabilidad por deudas del donante."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "simplificados": [
@@ -49301,6 +49871,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-252",
       "Artículo 252. Instrucciones de ordenación y aprovechami"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de procedimiento de concesión."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-235",
+      "Artículo 235."
     ]
   ],
   "significativos": [
@@ -52713,6 +53295,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Estudios sistemáticos."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "significativamente": [
@@ -55299,6 +55893,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-67",
+      "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-72",
+      "Artículo 72. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-44",
+      "Artículo 44. Igualdad de trato y de oportunidades en la"
     ]
   ],
   "simples": [
@@ -56033,6 +56645,54 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-65",
       "Artículo 65. Modalidades."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-67",
+      "Artículo 67. Inscripción registral y escritura pública."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de conservación."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo III del título V"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-49",
+      "Artículo 49. Modificación del título X del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-112",
+      "Artículo 112. Modificación del capítulo V del título XX"
     ]
   ],
   "sirvieron": [
@@ -56635,6 +57295,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-100",
       "Artículo 100. Inscripciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-20",
+      "Artículo 20. Clasificaciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-28",
+      "Artículo 28. Vigencia de la declaración ambiental estra"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-48",
+      "Artículo 48. Vigencia de la declaración de impacto ambi"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-55",
+      "Artículo 55. Prórroga de la vigencia del informe de imp"
     ]
   ],
   "siga": [
@@ -57839,6 +58523,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "signifiquen": [
@@ -58185,6 +58893,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
     ]
   ],
   "singladuras": [
@@ -58939,6 +59653,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-31",
       "Artículo 31. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
     ]
   ],
   "silla": [
@@ -59479,6 +60205,54 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Gerencia del Ayuntamiento de Palma."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y catálogos insulares"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-10",
+      "Artículo 10. Espacios de Memoria y Reconocimiento Democ"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-90",
+      "Artículo 90. Uso de los inmuebles de titularidad públic"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title4",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "simbologia": [
@@ -60401,6 +61175,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-93",
       "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
     ]
   ],
   "signifique": [
@@ -60735,6 +61515,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-292",
       "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-136",
+      "Artículo 136. Exenciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-143",
+      "Artículo 143. Gestión del impuesto"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
     ]
   ],
   "sirvieren": [
@@ -60853,6 +61663,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-90",
       "Artículo 90. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-37",
+      "Artículo 37. Empresas de turismo activo."
     ]
   ],
   "singularizados": [
@@ -61357,6 +62173,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-18",
+      "Artículo 18. Estadísticas y estudios."
     ]
   ],
   "situen": [
@@ -61641,6 +62463,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-98",
       "Artículo 98. Contención de precios en las zonas de merc"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-61",
+      "Artículo 61. Disolución o extinción por inviabilidad ec"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "simplificada": [
@@ -62333,6 +63185,138 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Justificación de la aplicación de subvencio"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la evaluación de im"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-30",
+      "Artículo 30. Trámites y plazos de la evaluación ambient"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-31",
+      "Artículo 31. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-33",
+      "Artículo 33. Informe ambiental estratégico."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-35",
+      "Artículo 35. Modificación del informe ambiental estraté"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-51",
+      "Artículo 51. Trámites y plazos de la evaluación de impa"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-52",
+      "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-54",
+      "Artículo 54. Informe de impacto ambiental."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-55",
+      "Artículo 55. Prórroga de la vigencia del informe de imp"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-58",
+      "Artículo 58. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-59",
+      "Artículo 59. Ámbito de aplicación de esta sección."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-60",
+      "Artículo 60. Trámites conjuntos de la autorización ambi"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-61",
+      "Artículo 61. Ámbito de aplicación de esta sección."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-62",
+      "Artículo 62. Coordinación con los trámites administrati"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-68",
+      "Artículo 68. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-7",
+      "Artículo 7. Documentación de los Proyectos Estratégicos"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-15",
+      "Artículo 322-15. Deberes de elaboración de las cuentas "
     ]
   ],
   "sindrome": [
@@ -64413,6 +65397,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-30",
       "Artículo 30. Programas territoriales de objetivos."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-78",
+      "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-13",
+      "Artículo 13. Conductas perjudiciales para la convivenci"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "simplificara": [
@@ -64687,6 +65689,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "sinteticas": [
@@ -65185,6 +66193,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ],
   "simular": [
@@ -65925,6 +66939,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-5",
+      "Artículo 315-5. Requisitos de acceso a los registros."
     ]
   ],
   "simultaneas": [
@@ -66095,6 +67115,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Suelo urbano."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-11",
+      "Artículo 632-11. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-20",
+      "Artículo 632-20. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-25",
+      "Artículo 632-25. Supuesto de aplicación."
     ]
   ],
   "sintesis": [
@@ -68335,6 +69373,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-100",
       "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-104",
+      "Artículo 104. La producción estadística sanitaria."
     ]
   ],
   "sistematicas": [
@@ -68505,6 +69549,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-57",
       "Artículo 57. Actuación inspectora."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-15",
+      "Artículo 15. Objeto y contenido del Inventario."
     ]
   ],
   "simplifiquen": [
@@ -68951,6 +70007,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-66",
       "Art. 66."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331",
+      "Artículo 331-1. Conceptos y principios."
     ]
   ],
   "sida": [
@@ -70655,6 +71717,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-15",
       "Artículo 15. Comisiones de servicio en puestos vacantes"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-45",
+      "Artículo 45. Análisis técnico del expediente."
     ]
   ],
   "situarlas": [
@@ -71267,6 +72335,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-198",
       "Artículo 198. Instalaciones subterráneas y aéreas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "sistematizar": [
@@ -72885,6 +73959,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-10",
+      "Artículo 10. Espacios de Memoria y Reconocimiento Democ"
     ]
   ],
   "simbolicos": [
@@ -72929,6 +74009,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "siose": [
@@ -73005,6 +74097,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-75",
       "Artículo 75. Personas LGTBI en situación de sinhogarism"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-11",
+      "Artículo 11. Salud."
     ]
   ],
   "sicore": [
@@ -73409,6 +74507,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-11",
+      "Artículo 11. Salud."
     ]
   ],
   "silicio": [
@@ -74041,6 +75145,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-33",
+      "Artículo 33. Autorización de obras de mejora o ampliaci"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "sinergistas": [
@@ -74429,6 +75551,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "siavi": [
@@ -75161,6 +76289,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-37",
+      "Artículo 37. Actuaciones previas: consultas a las Admin"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-38",
+      "Artículo 38. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-39",
+      "Artículo 39. Presentación del estudio de impacto ambien"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-41",
+      "Artículo 41. Consulta a las Administraciones públicas a"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-52",
+      "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-53",
+      "Artículo 53. Consultas a las Administraciones públicas "
     ]
   ],
   "simule": [
@@ -75849,6 +77013,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "sid": [
@@ -76767,6 +77937,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-76",
       "Artículo 76. Consorcios urbanísticos."
+    ]
+  ],
+  "siguientres": [
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-28",
+      "Artículo 28. De la Deuda pública."
+    ]
+  ],
+  "silencie": [
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ]
+  ],
+  "siscat": [
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ]
 };

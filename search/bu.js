@@ -6611,6 +6611,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-31",
       "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
     ]
   ],
   "buceo": [
@@ -7297,6 +7303,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-204",
+      "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
     ]
   ],
   "bursatil": [
@@ -7605,6 +7617,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la regulación del tratamie"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-9",
+      "Artículo 612-9. Deducción en concepto de inversión por "
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-52",
+      "Artículo 52. Deducción en concepto de inversión por un "
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-53",
+      "Artículo 53. Deducción por inversión en acciones de ent"
     ]
   ],
   "busquen": [
@@ -8813,6 +8843,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-5",
       "Artículo 5. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
     ]
   ],
   "butlleti": [
@@ -8833,6 +8869,54 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-95",
       "Artículo 95. El Presidente o la Presidenta del Tribunal"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quater",
+      "Artículo 26 quater. Derechos de adquisición preferente "
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-19",
+      "Artículo 19. Declaración como PEIE."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-21",
+      "Artículo 21. Revocación."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-28",
+      "Artículo 28. Tramitación de proyectos promovidos por la"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-13",
+      "Artículo 13. Modificación y cancelación de la inscripci"
     ]
   ],
   "busquedas": [
@@ -9647,6 +9731,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-12",
       "Artículo 12. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-98",
+      "Artículo 98. Problemas de salud específicos de las muje"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-17",
+      "Artículo 126-17. Educación en consumo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-53",
+      "Artículo 53. Los niños y los adolescentes como ciudadan"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-75",
+      "Artículo 75. Promoción y sensibilización ciudadana."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-103",
+      "Artículo 103. Intervención de los servicios sociales."
     ]
   ],
   "buscaran": [
@@ -9739,6 +9853,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-18",
       "Artículo 18. Efectos jurídicos de la inclusión de los m"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-34",
+      "Artículo 34. Convenios o acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas educativas."
     ]
   ],
   "burunduky": [
@@ -10611,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-39",
       "Artículo 39. Evaluación continuada de las políticas act"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "bujias": [
@@ -12109,6 +12241,64 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "bullicios": [
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ]
+  ],
+  "bungalow": [
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-30",
+      "Artículo 30. Elementos fijos de alojamiento."
+    ]
+  ],
+  "bulos": [
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-64",
+      "Artículo 64. Jóvenes y sociedad de la información."
+    ]
+  ],
+  "burocracia": [
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ]
+  ],
+  "bulimia": [
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-122",
+      "Artículo 122-1. Obligación general."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-2",
+      "Artículo 211-2. Requisitos exigibles en materia de segu"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
     ]
   ]
 };

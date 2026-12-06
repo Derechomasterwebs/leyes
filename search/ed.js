@@ -2405,6 +2405,66 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-22",
       "Artículo 22. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-99",
+      "Artículo 99. Caducidad."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-143",
+      "Artículo 143. Gestión del impuesto"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-41",
+      "Artículo 41. Detección de utilizaciones y situaciones a"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-129",
+      "Artículo 129. Caducidad."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y contenido del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title3",
+      "art-12",
+      "Artículo 12. Tasa por la publicación de anuncios en el "
     ]
   ],
   "edicto": [
@@ -2653,6 +2713,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-69",
       "Artículo 69. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title12",
+      "art-341-6",
+      "Artículo 341-6. Caducidad."
     ]
   ],
   "editar": [
@@ -2769,6 +2835,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-45",
       "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-37",
+      "Artículo 37. Centro de Memoria Histórica y Documentació"
     ]
   ],
   "educacion": [
@@ -8713,6 +8791,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Animales de reproducción o producción."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-34",
+      "Artículo 34. Asociacionismo juvenil y otras entidades j"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-64",
+      "Artículo 64. Jóvenes y sociedad de la información."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-93",
+      "Artículo 93. Organización de espacios y horarios y crea"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
     ]
   ],
   "edificio": [
@@ -9731,6 +9845,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75",
+      "Artículo 75. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-ter",
+      "Artículo 75 ter. El derecho de tanteo de la Administrac"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes urbanísticos de conjuntos histórico"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligados al pago."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-10",
+      "Artículo 10. Proyectos y construcción."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "edificar": [
@@ -10021,6 +10189,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-69",
       "Artículo 69. Tarifas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21-quater",
+      "Artículo 21 quater. Convenios de rehabilitación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-31",
+      "Artículo 31. Los límites del deber de conservación y re"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-39",
+      "Artículo 39. Convenios de rehabilitación."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-10",
+      "Artículo 10. Fomento de la construcción de viviendas su"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-11",
+      "Artículo 11. Cómputo de la edificabilidad de las terraz"
     ]
   ],
   "edificaciones": [
@@ -11087,6 +11285,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-96",
       "Artículo 96. Cesión de la participación de la comunidad"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-16",
+      "Artículo 16. Directrices para el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
     ]
   ],
   "editores": [
@@ -11817,6 +12033,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
     ]
   ],
   "editor": [
@@ -13301,6 +13523,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-430",
       "Artículo 430. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title8",
+      "art-75",
+      "Artículo 75. Contenido del patrimonio bibliográfico."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-76",
+      "Artículo 76. Bienes integrantes del patrimonio document"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-9",
+      "Artículo 9. Consulta, distribución y custodia de la edi"
     ]
   ],
   "edictal": [
@@ -13935,6 +14193,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-42",
       "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-37",
+      "Artículo 37. Autorización de obras."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-6",
+      "Artículo 6. Determinaciones de ordenación de los Proyec"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-10",
+      "Artículo 10. Fomento de la construcción de viviendas su"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-11",
+      "Artículo 11. Cómputo de la edificabilidad de las terraz"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "editoras": [
@@ -14161,6 +14473,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-538",
       "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-38",
+      "Artículo 38. Materiales curriculares."
     ]
   ],
   "editara": [
@@ -14545,6 +14863,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-222",
       "Artículo 222. Edificación en parcela inferior a la míni"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-63-bis",
+      "Artículo 63 bis. Índice de intensidad residencial para "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "editando": [
@@ -14795,6 +15137,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-85",
       "Artículo 85. El Plan de Vivienda de Navarra."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-18",
+      "Artículo 18. Fomento de la conservación y la rehabilita"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-12",
+      "Artículo 12. El Plan territorial sectorial de vivienda."
     ]
   ],
   "edificatorio": [
@@ -14863,6 +15223,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-176",
       "Artículo 176. Destino de los bienes integrantes de los "
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
     ]
   ],
   "editado": [
@@ -15025,6 +15391,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-9",
       "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title8",
+      "art-75",
+      "Artículo 75. Contenido del patrimonio bibliográfico."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
     ]
   ],
   "educador": [
@@ -15093,6 +15471,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-12",
+      "Artículo 12. Medios personales."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-144",
+      "Artículo 144. Aplicación de la medida."
     ]
   ],
   "educadores": [
@@ -15209,6 +15605,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-23",
       "Artículo 23. Educación sobre cambio climático y transic"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-33",
+      "Artículo 33. Libertad de pensamiento, conciencia y reli"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-28",
+      "Artículo 28. Medidas de apoyo a niños y adolescentes."
     ]
   ],
   "ede": [
@@ -15471,6 +15879,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-39",
+      "Artículo 39. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 11/2018, de 21 de di"
     ]
   ],
   "editen": [
@@ -15903,6 +16329,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-17",
+      "Artículo 17. El destino del suelo a vivienda de protecc"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-10",
+      "Artículo 10. Fomento de la construcción de viviendas su"
     ]
   ],
   "edifica": [
@@ -16117,6 +16555,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-222",
       "Artículo 222. Edificación en parcela inferior a la míni"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "edifico": [
@@ -16241,6 +16685,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-40",
+      "Artículo 221-40. Deber de educación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-37",
+      "Artículo 222-37. Deber de educación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-79",
+      "Artículo 79. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-80",
+      "Artículo 80. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-10",
+      "Artículo 126-10. Servicios públicos de consumo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-50",
+      "Artículo 50. Niños y adolescentes que encuentran limita"
     ]
   ],
   "edu": [
@@ -16323,6 +16803,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-28",
+      "Artículo 28. Tramitación de proyectos promovidos por la"
     ]
   ],
   "edafologia": [
@@ -16701,6 +17187,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-17",
+      "Artículo 236-17. Relaciones entre padres e hijos."
     ]
   ],
   "educarlo": [
@@ -16727,6 +17219,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-11",
       "Artículo 11. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-9",
+      "Artículo 228-9. El acogimiento familiar como medida de "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-34",
+      "Artículo 235-34. La medida de acogimiento preadoptivo."
     ]
   ],
   "edificando": [
@@ -16837,6 +17341,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-9",
       "Artículo 9. El precio fijo."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
     ]
   ],
   "edite": [
@@ -17003,6 +17513,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-23",
       "Artículo 23. Educación sobre cambio climático y transic"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title6",
+      "art-45",
+      "Artículo 45. Programas y servicios de atención a las fa"
     ]
   ],
   "edic": [
@@ -17077,6 +17593,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Perros de asistencia."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-27",
+      "Artículo 27. Apoyo formativo a las familias."
     ]
   ],
   "edipsa": [
@@ -17131,6 +17653,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-38",
+      "Artículo 235-38. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-127",
+      "Artículo 127. Acogimiento en familia extensa y acogimie"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-129",
+      "Artículo 129. Formalización del acogimiento."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-144",
+      "Artículo 144. Aplicación de la medida."
     ]
   ],
   "edulcorado": [
@@ -17225,6 +17771,44 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-15",
       "Artículo 15. Fomento de la rehabilitación."
+    ]
+  ],
+  "educarla": [
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-70",
+      "Artículo 221-70. El acogimiento familiar como medida de"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-125",
+      "Artículo 125. Medida de acogimiento familiar."
+    ]
+  ],
+  "educados": [
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos de los alumnos."
+    ]
+  ],
+  "edadismo": [
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "eduque": [
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-32",
+      "Artículo 32. La familia en el ámbito de la escuela."
     ]
   ]
 };

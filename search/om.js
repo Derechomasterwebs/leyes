@@ -2781,6 +2781,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "omitido": [
@@ -3245,6 +3269,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-51",
       "Artículo 51. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-sexies",
+      "Artículo 26 sexies. Procedimiento para el ejercicio del"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-75-sexies",
+      "Artículo 75 sexies. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-91",
+      "Artículo 91. Ejercicio del derecho de retracto."
     ]
   ],
   "omitida": [
@@ -4461,6 +4509,22 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "omiso": [
+    [
+      "BOE-A-2018-6405",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ]
+  ],
+  "omitirlo": [
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ]
 };

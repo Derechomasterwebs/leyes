@@ -9263,6 +9263,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-45",
       "Artículo 45. Suspensión, sobreseimiento y reanudación d"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-19",
+      "Artículo 19. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-69",
+      "Artículo 69. Sanciones correspondientes a las infraccio"
     ]
   ],
   "ejercitar": [
@@ -11171,6 +11183,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title2",
+      "art-18",
+      "Artículo 18. Aprobación del proyecto."
     ]
   ],
   "ejecuta": [
@@ -11593,6 +11617,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-115",
       "Artículo 115. Características del sistema de cooperació"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-47",
+      "Artículo 47. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-102",
+      "Artículo 102. Modificación del capítulo II del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
     ]
   ],
   "ejecutar": [
@@ -12881,6 +12935,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-72",
       "Artículo 72. Medidas en relación con viviendas deshabit"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title7",
+      "art-57",
+      "Artículo 57. Ejecutividad."
     ]
   ],
   "ejes": [
@@ -13237,6 +13297,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-172",
       "Artículo 172. Clasificación."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-26",
+      "Artículo 26. Mesas territoriales de infancia."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-28",
+      "Artículo 28. Planificación estratégica para la igualdad"
     ]
   ],
   "eje": [
@@ -13743,6 +13833,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-13",
+      "Artículo 13. Delimitación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipología."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos y principios."
     ]
   ],
   "ejecutiva": [
@@ -21651,6 +21759,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-93",
       "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos de tanteo y retracto."
     ]
   ],
   "ejercitarse": [
@@ -22791,6 +22905,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios inspiradores de la ejecución de "
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-71",
+      "Artículo 71. Jóvenes y consumo sostenible."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-22",
+      "Artículo 221-22. Excusas para no ejercer cargos tutelar"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-56",
+      "Artículo 221-56. El consejo de tutela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-18",
+      "Artículo 222-18. Excusas para no ejercer cargos tutelar"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-54",
+      "Artículo 222-54. Consejo de tutela."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-10",
+      "Artículo 126-10. Servicios públicos de consumo."
     ]
   ],
   "ejercerla": [
@@ -22931,6 +23081,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-42-quinquies",
       "Artículo 42 quinquies. Tramitación del procedimiento de"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-41",
+      "Artículo 222-41. Bienes sujetos a administración especi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-223-3",
+      "Artículo 223-3. Preexistencia de tutela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-10",
+      "Artículo 224-10. Bienes sujetos a administración especi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-27",
+      "Artículo 235-27. Impugnación del reconocimiento de la p"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title6",
+      "art-36",
+      "Artículo 36. Potestad de inspección."
     ]
   ],
   "ejecutarse": [
@@ -23827,6 +24013,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-59",
       "Artículo 59. Registro de la huella de carbono de produc"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "ejecutivos": [
@@ -26425,6 +26617,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-94",
+      "Artículo 94. Promoción del ejercicio de derechos de con"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-37",
+      "Artículo 37. Ejercicio de la inspección."
     ]
   ],
   "ejemplo": [
@@ -28585,6 +28789,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-27",
       "Artículo 27. Régimen de Seguridad Social del personal d"
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-14",
+      "Artículo 14. Control de la legalidad e impugnación de l"
     ]
   ],
   "ejecutoriedad": [
@@ -28931,6 +29141,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-14",
       "Artículo 14. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-27",
+      "Artículo 27. Incumplimiento del deber de conservación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Convenios especiales de financiación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-12",
+      "Artículo 12. Consideración urbanística de las infraestr"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-4",
+      "Artículo 331-4. Carta fundacional."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-334-3",
+      "Artículo 334-3. Contenido del acta de constitución."
     ]
   ],
   "ejercerse": [
@@ -33303,6 +33543,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-57",
       "Artículo 57. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-41-sexies",
+      "Artículo 41 sexies. Financiación de la compensación eco"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-52",
+      "Artículo 52. Competencia para la resolución del procedi"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-33",
+      "Artículo 33. Planificación."
     ]
   ],
   "ejecutarla": [
@@ -33443,6 +33707,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-3",
+      "Artículo 331-3. Modalidades de constitución."
     ]
   ],
   "ejecutando": [
@@ -34373,6 +34643,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-42-quinquies",
       "Artículo 42 quinquies. Tramitación del procedimiento de"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-22",
+      "Artículo 22. De las subvenciones."
     ]
   ],
   "ejecutarlas": [
@@ -34477,6 +34753,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Confirmación oficial y actuaciones inmediat"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-113",
+      "Artículo 113. Multas coercitivas no sancionadoras."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "ejecute": [
@@ -36689,6 +36977,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Normas particulares de procedimiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-55",
+      "Artículo 221-55. Desaprobación de las cuentas."
     ]
   ],
   "ejercitada": [
@@ -37159,6 +37453,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-23",
+      "Artículo 23. Acción de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-35",
+      "Artículo 35. Revocación de las donaciones entre cónyuge"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-72",
+      "Artículo 72. Revocación de las donaciones entre cónyuge"
     ]
   ],
   "ejerciten": [
@@ -37871,6 +38183,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-30",
       "Artículo 30. Facultades de los cargos de la organizació"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Procedimiento para el ejercicio "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-23",
+      "Artículo 221-23. Alegación y aceptación de la excusa."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-19",
+      "Artículo 222-19. Alegación y aceptación de la excusa."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-20",
+      "Artículo 222-20. Caución."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-5",
+      "Artículo 224-5. Régimen jurídico."
     ]
   ],
   "ejecutables": [
@@ -37951,6 +38293,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-undecimo-ejecucion-de-las-garantias",
       "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ejecutoria": [
@@ -38457,6 +38805,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-186",
       "Artículo 186. Tanteo y retracto ejercidos sobre transmi"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaración de áreas sujetas a los derecho"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-1",
+      "Artículo 1. Supresión del Instituto para la Promoción y"
     ]
   ],
   "ejemplaridad": [
@@ -38585,6 +38963,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-77",
       "Artículo 77. Auditorías energéticas en las administraci"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Departamento competente en"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-49",
+      "Artículo 49. Galardones de juventud."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-9",
+      "Artículo 333-9. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-165",
+      "Artículo 165. Procedimiento sancionador."
     ]
   ],
   "ejercientes": [
@@ -39965,6 +40367,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-83",
       "Artículo 83. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-45",
+      "Artículo 45. Sanciones."
     ]
   ],
   "ejercitasen": [
@@ -40405,6 +40813,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-44",
       "Artículo 44. Votación."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-8",
+      "Artículo 8. Coordinación de intereses."
     ]
   ],
   "ejecutoriados": [
@@ -40517,6 +40931,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. Reparación e indemnización de los daños."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title8",
+      "art-58",
+      "Artículo 58. Restauración de la realidad física alterad"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-3",
+      "Artículo 333-3. Reincidencia y reiteración."
     ]
   ],
   "ejecutaba": [
@@ -40563,6 +40989,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Incapacidad Permanente."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
     ]
   ],
   "ejecutante": [
@@ -41595,6 +42027,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-24",
       "Artículo 24. Responsables del pago."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "ejercitandose": [
@@ -42089,6 +42527,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-10",
+      "Artículo 10. Proyectos y construcción."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación y efectos."
     ]
   ],
   "ejemplos": [
@@ -42207,6 +42657,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-35",
       "Artículo 35. Intervención temporal."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-19",
+      "Artículo 221-19. Aptitud para el ejercicio de cargos tu"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-15",
+      "Artículo 222-15. Aptitud para ejercer cargos tutelares."
     ]
   ],
   "ejercerlas": [
@@ -42251,6 +42713,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Información."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-6",
+      "Artículo 632-6. Requisitos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-10",
+      "Artículo 312-10. Principio de competencia territorial."
     ]
   ],
   "ejecutor": [
@@ -42411,6 +42885,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-28",
       "Artículo 28. Carácter público de los fondos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-2",
+      "Artículo 336-2. Funciones."
     ]
   ],
   "ejerciere": [
@@ -42787,6 +43267,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-21",
+      "Artículo 221-21. Exclusión por conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-17",
+      "Artículo 222-17. Exclusión por conflicto de intereses."
     ]
   ],
   "ejecutaron": [
@@ -44979,6 +45471,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Revisión y modificación o supresión de los "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-53",
+      "Artículo 222-53. Desaprobación de las cuentas."
     ]
   ],
   "ejecutandose": [
@@ -45219,6 +45717,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso y ejercicio de profesión."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-12",
+      "Artículo 236-12. Deber de información."
     ]
   ],
   "ejercitaron": [
@@ -45329,6 +45833,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "ejecutivs": [
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-24",
+      "Artículo 24. Limitación del gasto público."
     ]
   ]
 };

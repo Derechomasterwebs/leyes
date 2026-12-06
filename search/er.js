@@ -3079,6 +3079,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-73",
       "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-8",
+      "Artículo 8. Líneas de actuación."
     ]
   ],
   "erradicar": [
@@ -3309,6 +3315,120 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-31",
+      "Artículo 31. Actuaciones preventivas."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-31",
+      "Artículo 31. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-133",
+      "Artículo 133. Género y sociedad de la información."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-135",
+      "Artículo 135. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-11",
+      "Artículo 612-11. Deducción por alquiler de la vivienda "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-25",
+      "Artículo 632-25. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-26",
+      "Artículo 632-26. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-4",
+      "Artículo 633-4. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-6",
+      "Artículo 641-5 bis. Tipo de gravamen reducido en la adq"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-43",
+      "Artículo 43. Actuaciones para evitar la sobreocupación "
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-44",
+      "Artículo 44. Actuaciones para evitar las situaciones de"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-90",
+      "Artículo 90. Protección en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-95",
+      "Artículo 95. Atención a niños y adolescentes que conviv"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-14",
+      "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-28",
+      "Artículo 28. Planificación estratégica para la igualdad"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-42",
+      "Artículo 42. Regulación de las infracciones y de la con"
     ]
   ],
   "eran": [
@@ -3503,6 +3623,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-94",
       "Artículo 94. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-38",
+      "Artículo 232-38. División de los bienes comunes."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-7",
+      "Artículo 240-7. Pensión periódica en caso de defunción."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-167",
+      "Artículo 167. Modificación de la Ley de Urbanismo."
     ]
   ],
   "erupciones": [
@@ -4051,6 +4189,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-12",
       "Artículo 12. Declaración de instalaciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-6",
+      "Artículo 127-6. Deberes de las organizaciones de person"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 26/2010 en relació"
     ]
   ],
   "eruptivos": [
@@ -4439,6 +4589,60 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la extinción por muerte o decla"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-6",
+      "Artículo 240-6. Efectos de la extinción de las relacion"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-11",
+      "Artículo 631-11. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-18",
+      "Artículo 631-18. Requisitos."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-46",
+      "Artículo 46. Aplicación de las agravaciones previstas."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-17",
+      "Artículo 322-17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-11",
+      "Artículo 332-11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-334-7",
+      "Artículo 334-7. Destino del patrimonio restante."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-6",
+      "Artículo 335-6. Destino del patrimonio restante."
     ]
   ],
   "erasmus": [
@@ -4647,6 +4851,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-8",
       "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-27",
+      "Artículo 27. Capacitación del personal al servicio de l"
     ]
   ],
   "erige": [
@@ -4753,6 +4963,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-32",
       "Artículo 32. Otras infracciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "erha": [
@@ -5593,6 +5809,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-64",
       "Artículo 64. Efectos de la entrada en vigor de los Plan"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "erosiones": [
@@ -5703,6 +5925,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-62",
+      "Artículo 62. Integración de la perspectiva de género en"
     ]
   ],
   "erradicarlas": [
@@ -5711,6 +5939,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-10",
+      "Artículo 10. Líneas de actuación."
     ]
   ],
   "erte": [
@@ -5995,6 +6229,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-16",
       "Artículo 16. Evaluación de riesgos y planificación de l"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-87",
+      "Artículo 87. Organización de los espacios escolares y d"
     ]
   ],
   "ero": [
@@ -6157,6 +6397,22 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "erradicara": [
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-24",
+      "Artículo 24. Uso no sexista del lenguaje en el ámbito a"
+    ]
+  ],
+  "erotico": [
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-59",
+      "Artículo 59. Publicidad dirigida a los niños y a los ad"
     ]
   ]
 };

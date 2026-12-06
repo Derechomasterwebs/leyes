@@ -2245,6 +2245,144 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-51-bis",
       "Artículo 51 bis. Ejercicio de los derechos de adquisici"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-39",
+      "Artículo 39. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-75",
+      "Artículo 75. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-19",
+      "Artículo 19. Declaración de necesidad de rehabilitación"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title7",
+      "art-51",
+      "Artículo 51. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-3",
+      "Artículo 232-3. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234-3",
+      "Artículo 234-3. Régimen durante la convivencia."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641",
+      "Artículo 641-1. Tipo de gravamen en negocios sobre bien"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-8",
+      "Artículo 641-7. Bonificación de la cuota por la transmi"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-10",
+      "Artículo 641-9. Bonificación de los arrendamientos de v"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-11",
+      "Artículo 641-10. Bonificación por la transmisión de viv"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-12",
+      "Artículo 641-11. Bonificación en la transmisión de obra"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-13",
+      "Artículo 641-12. Régimen de bonificación de las coopera"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-14",
+      "Artículo 641-13. Bonificación para la transmisión de ed"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-16",
+      "Artículo 641-15. Bonificación por la transmisión de bie"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-17",
+      "Artículo 641-16. Bonificación por expedientes de domini"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-683-5",
+      "Artículo 683-5. Plazo de presentación de la autoliquida"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-683-6",
+      "Artículo 683-6. No obligación de presentación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-130",
+      "Artículo 130. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-17",
+      "Artículo 17. Impuestos cedidos a la generalidad."
     ]
   ],
   "onzas": [
@@ -2621,6 +2759,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-45",
       "Artículo 45. Comunicación de las transmisiones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21-quater",
+      "Artículo 21 quater. Convenios de rehabilitación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-18",
+      "Artículo 18. Los equipamientos comunitarios de alojamie"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-39",
+      "Artículo 39. Convenios de rehabilitación."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "onomastica": [
@@ -2685,6 +2847,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-9",
       "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-34",
+      "Artículo 34. Libre contratación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-71",
+      "Artículo 71. Libre contratación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-4",
+      "Artículo 262-4. Información previa al contrato de crédi"
     ]
   ],
   "onda": [
@@ -2909,6 +3089,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-66",
       "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "onr": [
@@ -3089,6 +3275,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-334",
+      "Artículo 334-1. Sujetos responsables."
     ]
   ],
   "ondas": [
@@ -3979,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-8",
+      "Artículo 8. Derecho de acceso a los documentos."
     ]
   ],
   "onobrychis": [
@@ -4187,6 +4391,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-39",
+      "Artículo 39. Adquisiciones onerosas."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-88",
+      "Artículo 88. Reglas de liquidación."
     ]
   ],
   "ont": [

@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-54",
       "Artículo 54. Régimen de prestación."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "cheques": [
@@ -669,6 +675,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-231",
+      "Artículo 231."
     ]
   ],
   "chipre": [
@@ -1773,6 +1785,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-56",
       "Artículo 56. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-14",
+      "Artículo 14. Vivienda."
     ]
   ],
   "chabolas": [
@@ -2267,6 +2285,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-17",
+      "Artículo 17. Información previa de seguridad a las pers"
     ]
   ],
   "chasis": [
@@ -3855,6 +3879,48 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-187",
       "Artículo 187. Tarifas."
+    ]
+  ],
+  "chicas": [
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-10",
+      "Artículo 10. Perspectiva de género y de diversidad func"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-47",
+      "Artículo 47. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
+    ]
+  ],
+  "chicos": [
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-10",
+      "Artículo 10. Perspectiva de género y de diversidad func"
+    ]
+  ],
+  "chica": [
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-47",
+      "Artículo 47. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
     ]
   ]
 };

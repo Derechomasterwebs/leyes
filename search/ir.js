@@ -229,6 +229,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-12",
       "Artículo 12. Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-105",
+      "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-323-2",
+      "Artículo 323-2. Procedimiento para la adopción de medid"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
     ]
   ],
   "iran": [
@@ -3113,6 +3143,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-70",
       "Artículo 70. De la competencia."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-12",
+      "Artículo 237-12. Características del derecho a los alim"
     ]
   ],
   "irretroactividad": [
@@ -3169,6 +3205,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-130",
       "Artículo 130. Del ejercicio de la potestad sancionadora"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-3",
+      "Artículo 312-3. Principio de irretroactividad."
     ]
   ],
   "irregulares": [
@@ -3423,6 +3465,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-66",
       "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-104",
+      "Artículo 104. La función docente."
     ]
   ],
   "irregularidades": [
@@ -4423,6 +4477,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-74",
       "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-22",
+      "Artículo 22. Ineficacia y revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-58",
+      "Artículo 58. Caducidad y revocación."
     ]
   ],
   "irrevocabilidad": [
@@ -4515,6 +4581,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-62",
       "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-51",
+      "Artículo 235-51. Irrevocabilidad e impugnación."
     ]
   ],
   "irregularidad": [
@@ -5141,6 +5213,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-87",
       "Artículo 87. Personas responsables."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-22",
+      "Artículo 22. De las subvenciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-60",
+      "Artículo 222-60. Personas ante las que se realiza la re"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-61",
+      "Artículo 222-61. Procedimiento, plazos y efectos de la "
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 18/2007 (derecho a"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "irrevocable": [
@@ -5551,6 +5659,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-28",
       "Artículo 28. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-8",
+      "Artículo 211-8. Formas de emancipación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-51",
+      "Artículo 235-51. Irrevocabilidad e impugnación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-4",
+      "Artículo 331-4. Carta fundacional."
     ]
   ],
   "irse": [
@@ -5571,6 +5697,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-39",
       "Artículo 39. Autorizaciones globales y supuestos especi"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 10/1997."
     ]
   ],
   "irrigacion": [
@@ -5725,6 +5857,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-101",
       "Artículo 101. Del recurso de alzada."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones derivadas de la inscripción."
     ]
   ],
   "irrelevante": [
@@ -5889,6 +6027,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-355",
       "Artículo 355. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la Ley de Patrimonio."
     ]
   ],
   "irroguen": [
@@ -6133,6 +6283,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-42-bis",
       "Artículo 42 bis. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-5",
+      "Artículo 312-5. Reunión."
     ]
   ],
   "irrecurribles": [
@@ -6543,6 +6705,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-32",
+      "Artículo 32. Espacios incluidos en el área de mejora am"
     ]
   ],
   "irrogarian": [
@@ -6583,6 +6751,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-58",
       "Artículo 58. Irrenunciabilidad de la competencia. Deleg"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-112-3",
+      "Artículo 112-3. Irrenunciabilidad de los derechos."
     ]
   ],
   "irreducibles": [
@@ -6591,6 +6765,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-89",
       "Artículo 89. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-189",
+      "Artículo 189. Devengo."
     ]
   ],
   "irremediable": [
@@ -6833,6 +7013,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-13",
       "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-4",
+      "Artículo 4. Regulación de la convivencia."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-112-3",
+      "Artículo 112-3. Irrenunciabilidad de los derechos."
     ]
   ],
   "irrelevantes": [
@@ -7053,6 +7245,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-396",
       "Artículo 396. Reclamaciones sujetas a limitación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-17",
+      "Artículo 17. Ineficacia de los actos de disposición o g"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-53",
+      "Artículo 53. Ineficacia de los actos de disposición o g"
     ]
   ],
   "irresponsables": [
@@ -7407,6 +7611,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-88",
       "Artículo 88. Entregas a cuenta de la participación de l"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-45",
+      "Artículo 45. Pagos anticipados y a cuenta."
     ]
   ],
   "irrogase": [

@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-99",
+      "Artículo 99. Adición de un Capítulo V al Título XXIV de"
     ]
   ],
   "icp": [
@@ -153,6 +159,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "ico": [
@@ -2605,6 +2617,34 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ]
+  ],
+  "icane": [
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-50",
+      "Artículo 50. Visibilización del trabajo doméstico."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-59",
+      "Artículo 59. Estadísticas e indicadores."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-104",
+      "Artículo 104. La producción estadística sanitaria."
+    ]
+  ],
+  "ics": [
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-162",
+      "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
     ]
   ]
 };

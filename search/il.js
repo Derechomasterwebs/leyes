@@ -571,6 +571,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos técnicos."
     ]
   ],
   "ilicitas": [
@@ -879,6 +891,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-10",
       "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-5",
+      "Artículo 127-5. Derechos de las organizaciones de perso"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-2",
+      "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335",
+      "Artículo 335-1. Modificación de estatutos."
     ]
   ],
   "ilegal": [
@@ -2523,6 +2553,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-90",
       "Artículo 90. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-60",
+      "Artículo 60. Autorizaciones de actuaciones."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-138",
+      "Artículo 138. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-58",
+      "Artículo 58. La publicidad y su carácter vinculante."
     ]
   ],
   "ilicito": [
@@ -3407,6 +3455,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-51",
+      "Artículo 51. Criterios de graduación de las sanciones."
     ]
   ],
   "ilegalidad": [
@@ -3643,6 +3709,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-50",
       "Artículo 50. Competencias."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-22",
+      "Artículo 22. Reparación jurídica de las víctimas de la "
     ]
   ],
   "ilimitada": [
@@ -3807,6 +3879,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-11",
+      "Artículo 11. Seguros."
     ]
   ],
   "ilegalidades": [
@@ -4021,6 +4099,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-347",
       "Artículo 347. Decomisos."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-36",
+      "Artículo 36. La vivienda desocupada."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-28",
+      "Artículo 28. Reparación de daños."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-13",
+      "Artículo 13. Exportación."
     ]
   ],
   "ilicitos": [
@@ -4473,6 +4569,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-23",
       "Artículo 23. Derecho de acceso a las grabaciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233",
+      "Artículo 233-1. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333",
+      "Artículo 333-1. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-40",
+      "Artículo 40. Traslados y retenciones ilícitos."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-42",
+      "Artículo 42. Regulación de las infracciones y de la con"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-34",
+      "Artículo 34. Familia y protección del menor o la menor "
     ]
   ],
   "ilustrisima": [
@@ -6075,6 +6201,48 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-37",
+      "Artículo 37. Autorización de obras."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-54",
+      "Artículo 54. Intervenciones ilegales."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-105",
+      "Artículo 105. Responsabilidad."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-106",
+      "Artículo 106. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-37",
+      "Artículo 37. Obras ilegales."
     ]
   ],
   "ilegitimamente": [
@@ -6143,6 +6311,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-251",
       "Artículo 251. Eficacia traslativa."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-11",
+      "Artículo 312-11. Legitimación para la impugnación."
     ]
   ],
   "ilicitud": [
@@ -6295,6 +6469,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen jurídico de la inscripción."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-5",
+      "Artículo 312-5. Principio de responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-3",
+      "Artículo 315-3. Calificación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-324-4",
+      "Artículo 324-4. Causas de disolución."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-335-4",
+      "Artículo 335-4. Causas de disolución."
     ]
   ],
   "ilegitimos": [
@@ -6483,6 +6681,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-14",
       "Artículo 14. Actuación profesional del registrador."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-2",
+      "Artículo 123-2. Protección contra los abusos contractua"
     ]
   ],
   "ilicitamente": [
@@ -6753,6 +6957,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-5",
       "Artículo 5. Tratamiento legal."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ilustrativa": [

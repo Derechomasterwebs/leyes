@@ -3941,6 +3941,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-24",
       "Artículo 24. Régimen de cancelación de grabaciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-25",
+      "Artículo 25. Libro del edificio."
     ]
   ],
   "ajena": [
@@ -10923,6 +10929,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-14",
+      "Artículo 14. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ajustandose": [
@@ -11651,6 +11669,54 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-11",
       "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación y definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejecución de actuaciones arqueológicas y p"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-98",
+      "Artículo 98. Personas responsables."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-94",
+      "Artículo 94. Promoción del ejercicio de derechos de con"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-38",
+      "Artículo 38. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la Ley 6/2012 (estabilida"
     ]
   ],
   "ajusten": [
@@ -14321,6 +14387,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-57",
       "Artículo 57. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-137",
+      "Artículo 137. Modificación de la ley de finanzas públic"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-52",
+      "Artículo 52. Medidas cautelares."
     ]
   ],
   "ajeno": [
@@ -15169,6 +15253,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3-quater",
       "Artículo 3 quáter. Sistema de deducciones fiscales para"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-159",
+      "Artículo 159. Infracciones muy graves."
     ]
   ],
   "ajuar": [
@@ -15267,6 +15375,96 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la extinción por muerte o decla"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-10",
+      "Artículo 10. Aportación de la vivienda y el ajuar famil"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-14",
+      "Artículo 14. Conceptos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-15",
+      "Artículo 15. Legitimación para los actos de disposición"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-19",
+      "Artículo 19. Predetracción del ajuar familiar."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-46",
+      "Artículo 46. Levantamiento directo de las cargas famili"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-51",
+      "Artículo 51. Concepto de vivienda y ajuar familiar."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-52",
+      "Artículo 52. Legitimación y requisitos para los actos d"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho de predetracción del ajuar familia"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-30",
+      "Artículo 231-30. Derecho al ajuar de la vivienda."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233",
+      "Artículo 233-1. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-2",
+      "Artículo 233-2. Medidas definitivas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-4",
+      "Artículo 233-4. Medidas definitivas acordadas por la au"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-20",
+      "Artículo 233-20. Atribución o distribución del uso de l"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234-8",
+      "Artículo 234-8. Atribución o distribución del uso de la"
     ]
   ],
   "ajustaren": [
@@ -15811,6 +16009,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "ajustadores": [
@@ -15849,6 +16053,14 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ajuntament": [
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ]
 };

@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-94",
       "Artículo 94. Declaración de interés general."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-64",
+      "Artículo 64. Jóvenes y sociedad de la información."
     ]
   ],
   "doce": [
@@ -8207,6 +8213,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-47",
       "Artículo 47. Definición y sucesión intestada."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-21",
+      "Artículo 21. Objeto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-24",
+      "Artículo 24. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-42",
+      "Artículo 42. Liquidación de créditos y deudas entre los"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-57",
+      "Artículo 57. Objeto y forma."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-60",
+      "Artículo 60. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-79",
+      "Artículo 79. Liquidación de créditos y deudas entre los"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-90",
+      "Artículo 90. Uso de los inmuebles de titularidad públic"
     ]
   ],
   "donaciones": [
@@ -14299,6 +14347,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-60",
+      "Artículo 60. Tutela antidiscriminatoria."
     ]
   ],
   "dotaran": [
@@ -14751,6 +14805,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentos para la planificación, impleme"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "doctorado": [
@@ -15587,6 +15647,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-19",
       "Artículo 19. Certificados y diplomas."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-5",
+      "Artículo 612-5. Deducción por el pago de intereses de p"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-51",
+      "Artículo 51. Deducción por el pago de intereses de prés"
     ]
   ],
   "dominar": [
@@ -15889,6 +15961,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-42",
       "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-104",
+      "Artículo 104. La función docente."
     ]
   ],
   "doctor": [
@@ -20115,6 +20193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-87",
+      "Artículo 87. Protección ante la victimización secundari"
     ]
   ],
   "documental": [
@@ -22449,6 +22533,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones."
     ]
   ],
   "domingos": [
@@ -22733,6 +22823,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-297",
       "Artículo 297. Conceptos objeto de deducción."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-7",
+      "Artículo 251-7. Recargos y suplementos en el precio del"
     ]
   ],
   "domingo": [
@@ -23199,6 +23295,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-66",
       "Artículo 66. Adaptación al cambio climático en materia "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-46",
+      "Artículo 46. Hospitalización."
     ]
   ],
   "dotados": [
@@ -24745,6 +24847,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-76",
       "Artículo 76. Consorcios urbanísticos."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-28",
+      "Artículo 28. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-14",
+      "Artículo 14. Disposiciones especiales."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-5",
+      "Artículo 5. Clasificación técnica."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311-4",
+      "Artículo 311-4. Denominación."
     ]
   ],
   "dota": [
@@ -25131,6 +25263,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-24",
       "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y contenido del DOGC."
     ]
   ],
   "dotada": [
@@ -25745,6 +25883,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title4",
+      "art-27-bis",
+      "Artículo 27 bis. Estructura, competencias y financiació"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title3",
+      "art-19",
+      "Artículo 19. Áreas básicas policiales."
     ]
   ],
   "dolor": [
@@ -26637,6 +26787,84 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-57",
       "Artículo 57. Mitigación en el sector residuos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title1",
+      "art-3",
+      "Artículo 3. La igualdad entre cónyuges."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de calidad e innovación en mater"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-6",
+      "Artículo 231-6. Contribución a los gastos familiares."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-5",
+      "Artículo 232-5. Compensación económica por razón de tra"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240",
+      "Artículo 240-1. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-4",
+      "Artículo 240-4. Acuerdos."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-50",
+      "Artículo 50. Visibilización del trabajo doméstico."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-92",
+      "Artículo 92. De la conciliación de la vida personal, fa"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-125",
+      "Artículo 125. Igualdad en las políticas de vivienda, or"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos exigibles a las viviendas."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-32",
+      "Artículo 32. La familia en el ámbito de la escuela."
     ]
   ],
   "doctrina": [
@@ -28541,6 +28769,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Retribución."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21-ter",
+      "Artículo 21 ter. Alcance de la declaración de áreas de "
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-62",
+      "Artículo 62. Aprobación y modificación del reglamento d"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-106",
+      "Artículo 106. Medidas para la valoración y la protecció"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-37",
+      "Artículo 37. Alcance de la declaración."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-196",
+      "Artículo 196. Mecanismos de control de la actuación del"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "documentar": [
@@ -29125,6 +29389,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Preservación de recursos genéticos."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-78",
+      "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-52",
+      "Artículo 52. Los constructores de viviendas."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-3",
+      "Artículo 211-3. Publicidad e información."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-8",
+      "Artículo 251-8. Refinanciación de créditos y deudas"
     ]
   ],
   "domiciliado": [
@@ -29691,6 +29985,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-27",
       "Artículo 27. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal y territorial de aplicación"
     ]
   ],
   "domiciliados": [
@@ -30561,6 +30861,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-97",
       "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
     ]
   ],
   "domiciliada": [
@@ -31253,6 +31559,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-43",
+      "Artículo 43. Inicio de los transportes interurbanos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-10",
+      "Artículo 126-10. Servicios públicos de consumo."
     ]
   ],
   "documentaran": [
@@ -31711,6 +32029,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-61",
       "Artículo 61. Tramitación de las actuaciones."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title6",
+      "art-61",
+      "Artículo 61. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "doloso": [
@@ -32571,6 +32907,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-66",
       "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "dominadas": [
@@ -33861,6 +34203,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-62",
+      "Artículo 62. Principios contractuales en la transmisión"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-6",
+      "Artículo 211-6. Requisitos formales de la documentación"
     ]
   ],
   "dotar": [
@@ -35299,6 +35653,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-41",
+      "Artículo 41. Extinción del régimen de separación de bie"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-78",
+      "Artículo 78. Extinción del régimen de separación de bie"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servicios."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-24",
+      "Artículo 24. Limitación del gasto público."
     ]
   ],
   "documentada": [
@@ -35793,6 +36171,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-139",
       "Artículo 139. Tarifas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones."
     ]
   ],
   "dolosa": [
@@ -36203,6 +36593,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-61",
       "Artículo 61. Responsabilidades."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title7",
+      "art-35",
+      "Artículo 35. Responsables."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-334",
+      "Artículo 334-1. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "dotandola": [
@@ -36539,6 +36953,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "donativos": [
@@ -36967,6 +37387,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title15",
       "art-83",
       "Artículo 83. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-6",
+      "Artículo 612-6. Deducción por donaciones a entidades qu"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-7",
+      "Artículo 612-7. Deducción por donaciones a entidades qu"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-8",
+      "Artículo 612-8. Deducción por donaciones a determinadas"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333-2",
+      "Artículo 333-2. Aplicación obligatoria."
     ]
   ],
   "documenten": [
@@ -37179,6 +37623,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-46",
       "Artículo 46. Elevación a escritura Pública e inscripció"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-52",
+      "Artículo 52. Documentación y registro de las intervenci"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-18",
+      "Artículo 641-17. Bonificación de la cuota en las escrit"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-2",
+      "Artículo 642-2. Bonificación de la cuota tributaria en "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-10",
+      "Artículo 642-10. Bonificación de las escrituras pública"
     ]
   ],
   "dominante": [
@@ -39363,6 +39837,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-49",
+      "Artículo 49. Potestad doméstica."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-50",
+      "Artículo 50. Responsabilidad ante terceros."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-31",
+      "Artículo 31. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-125",
+      "Artículo 125. Igualdad en las políticas de vivienda, or"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 69 del texto ref"
     ]
   ],
   "domicilios": [
@@ -39953,6 +40457,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-41",
+      "Artículo 221-41. Lugar de residencia y domicilio."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-39",
+      "Artículo 222-39. Lugar de residencia y domicilio."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title6",
+      "art-145",
+      "Artículo 145. Funciones."
     ]
   ],
   "doctrinal": [
@@ -39999,6 +40533,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-334",
+      "Artículo 334-1. Naturaleza."
     ]
   ],
   "dotado": [
@@ -44235,6 +44781,114 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-45",
       "Artículo 45. Definición y sucesión contractual."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-22",
+      "Artículo 22. Ineficacia y revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-23",
+      "Artículo 23. Acción de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-24",
+      "Artículo 24. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-58",
+      "Artículo 58. Caducidad y revocación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-29",
+      "Artículo 231-29. Revocación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-4",
+      "Artículo 632-4. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-7",
+      "Artículo 632-7. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-9",
+      "Artículo 632-9. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-10",
+      "Artículo 632-10. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-12",
+      "Artículo 632-12. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-13",
+      "Artículo 632-13. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-15",
+      "Artículo 632-15. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-19",
+      "Artículo 632-19. Regla de mantenimiento de los bienes o"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-21",
+      "Artículo 632-21. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-24",
+      "Artículo 632-24. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-26",
+      "Artículo 632-26. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-27",
+      "Artículo 632-27. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-28",
+      "Artículo 632-28. Requisitos."
     ]
   ],
   "donativo": [
@@ -44359,6 +45013,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación y declaración informativa de "
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-60",
+      "Artículo 60. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-23",
+      "Artículo 221-23. Alegación y aceptación de la excusa."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-19",
+      "Artículo 222-19. Alegación y aceptación de la excusa."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-28",
+      "Artículo 231-28. Donaciones condicionales, modales y de"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-11",
+      "Artículo 632-11. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-12",
+      "Artículo 632-12. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-20",
+      "Artículo 632-20. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-25",
+      "Artículo 632-25. Supuesto de aplicación."
     ]
   ],
   "donataria": [
@@ -44385,6 +45087,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-59",
+      "Artículo 59. Ejercicio de la facultad de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-60",
+      "Artículo 60. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-26",
+      "Artículo 632-26. Requisitos."
     ]
   ],
   "doblemente": [
@@ -44755,6 +45481,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-66",
       "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-21",
+      "Artículo 21 modificación del artículo 75.3 del texto re"
     ]
   ],
   "dolencias": [
@@ -45239,6 +45977,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-143",
       "Artículo 143. Actos de parcelación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-15",
+      "Artículo 641-14. Bonificación para la transmisión de in"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-6",
+      "Artículo 642-6. Bonificación por adquisición de la vivi"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-9",
+      "Artículo 642-9. Bonificación de las escrituras públicas"
     ]
   ],
   "dolosas": [
@@ -45277,6 +46033,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-69",
+      "Artículo 69. Régimen de responsabilidad."
     ]
   ],
   "documentandose": [
@@ -45457,6 +46219,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-3",
+      "Artículo 642-3. Bonificación por la escritura pública d"
     ]
   ],
   "domiciliarias": [
@@ -45501,6 +46269,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-223",
+      "Artículo 223-1. Concepto."
     ]
   ],
   "domina": [
@@ -46859,6 +47633,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-2",
+      "Artículo 231-2. Matrimonio."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title2",
+      "art-5",
+      "Artículo 5. De la Administración de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-43",
+      "Artículo 43. Educación, corresponsabilidad y conciliaci"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-91",
+      "Artículo 91. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-92",
+      "Artículo 92. De la conciliación de la vida personal, fa"
     ]
   ],
   "donantes": [
@@ -47377,6 +48181,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-25",
       "Artículo 25. Forma y plazos de las aportaciones al Fond"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del artículo 31 de la Ley 26/"
     ]
   ],
   "dote": [
@@ -47889,6 +48699,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Colaboración con instituciones."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-25",
+      "Artículo 25. Concepto y régimen."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-48",
+      "Artículo 48. Afección de bienes."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-68",
+      "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-173",
+      "Artículo 173."
     ]
   ],
   "dor": [
@@ -47959,6 +48799,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-309",
       "Artículo 309. Censo."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para la aprobación de los Pro"
     ]
   ],
   "dotacionales": [
@@ -48027,6 +48873,72 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-85-bis",
+      "Artículo 85 bis. Empresa municipal de vivienda."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho a la vivienda por situaciones de es"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quater",
+      "Artículo 26 quater. Derechos de adquisición preferente "
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-18",
+      "Artículo 18. Los equipamientos comunitarios de alojamie"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-74",
+      "Artículo 74. Definición de viviendas destinadas a polít"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-81",
+      "Artículo 81. Los titulares de viviendas de protección o"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-23",
+      "Artículo 23. Recursos y servicios."
     ]
   ],
   "doctoradas": [
@@ -48157,6 +49069,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-25",
+      "Artículo 25. Participación de las familias en el proces"
     ]
   ],
   "dotacional": [
@@ -48297,6 +49215,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho a la vivienda por situaciones de es"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-12",
+      "Artículo 12. El Plan territorial sectorial de vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-18",
+      "Artículo 18. Los equipamientos comunitarios de alojamie"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-99",
+      "Artículo 99. Cupos especiales de reserva."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-167",
+      "Artículo 167. Modificación de la Ley de Urbanismo."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311-9",
+      "Artículo 311-9. Fundaciones y asociaciones reguladas po"
     ]
   ],
   "dorado": [
@@ -48557,6 +49529,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-37",
       "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
     ]
   ],
   "docup": [
@@ -49517,6 +50495,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-59",
       "Artículo 59. Información previa a la utilización de la "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-6",
+      "Artículo 612-6. Deducción por donaciones a entidades qu"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-7",
+      "Artículo 612-7. Deducción por donaciones a entidades qu"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-8",
+      "Artículo 612-8. Deducción por donaciones a determinadas"
     ]
   ],
   "domain": [
@@ -49623,6 +50619,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-314",
       "Artículo 314. La escritura de ejecución del aumento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-642-8",
+      "Artículo 642-8. Bonificación para la escritura pública "
     ]
   ],
   "domos": [
@@ -50441,6 +51443,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-15",
       "Artículo 15. Áreas científico-tecnológicas del organism"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-41",
+      "Artículo 41. Consulta a las Administraciones públicas a"
     ]
   ],
   "dorso": [
@@ -51749,6 +52757,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-14",
       "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-14",
+      "Artículo 14. Las directrices de ordenación del litoral."
     ]
   ],
   "domiciliarla": [
@@ -53335,6 +54349,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-9",
+      "Artículo 9. Secciones museísticas de la Memoria Democrá"
     ]
   ],
   "donador": [
@@ -53369,6 +54389,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-25",
       "Artículo 25. Mutuo disenso."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-11",
+      "Artículo 632-11. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-20",
+      "Artículo 632-20. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-7",
+      "Artículo 682-7. Plazo de resolución en los procedimient"
     ]
   ],
   "dona": [
@@ -53807,6 +54845,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "doctrinas": [
@@ -54431,6 +55475,100 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "donatarias": [
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-25",
+      "Artículo 632-25. Supuesto de aplicación."
+    ]
+  ],
+  "dogc": [
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y contenido del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-4",
+      "Artículo 4. Lengua de publicación del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-6",
+      "Artículo 6. Utilización por la entidad gestora del DOGC"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicación de documentos en el DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación para ordenar la publicación de"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-9",
+      "Artículo 9. Consulta, distribución y custodia de la edi"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso al DOGC para personas con discapaci"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios adicionales o complementarios de"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title3",
+      "art-12",
+      "Artículo 12. Tasa por la publicación de anuncios en el "
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title3",
+      "art-13",
+      "Artículo 13. Convenios de colaboración para el cobro de"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ]
 };

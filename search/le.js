@@ -379,6 +379,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-77",
       "Artículo 77. Protección del origen o procedencia extrem"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "lecho": [
@@ -3369,6 +3375,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-150",
       "Artículo 150. Procedimiento, aprobación y eficacia."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-30",
+      "Artículo 30. Atribuciones, competencias y facultades de"
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title3",
+      "art-5",
+      "Artículo 5. El presidente o presidenta."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-323-2",
+      "Artículo 323-2. Procedimiento para la adopción de medid"
     ]
   ],
   "legales": [
@@ -13863,6 +13887,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-42",
       "Artículo 42. Bienes litigiosos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
     ]
   ],
   "lenguaje": [
@@ -15097,6 +15127,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-54",
+      "Artículo 54. Calendario escolar y jornada escolar."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas correctoras ante conductas perjudi"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas correctoras ante conductas graveme"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-19",
+      "Artículo 19. Plazos de prescripción."
     ]
   ],
   "lectiva": [
@@ -15417,6 +15477,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los cesionarios agrarios."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-22",
+      "Artículo 631-22. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-27",
+      "Artículo 632-27. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-16",
+      "Artículo 641-15. Bonificación por la transmisión de bie"
     ]
   ],
   "legitimada": [
@@ -16163,6 +16241,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-157",
       "Artículo 157. Régimen y efectos de las declaraciones re"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-6",
+      "Artículo 224-6. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-18",
+      "Artículo 235-18. Relaciones sexuales de la madre con ot"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-22",
+      "Artículo 235-22. Acumulación de pretensiones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-23",
+      "Artículo 235-23. Impugnación por el marido de la patern"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-29",
+      "Artículo 235-29. Impugnación de la maternidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-10",
+      "Artículo 331-10. Inscripción."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-5",
+      "Artículo 332-5. Aceptación y duración del cargo."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-7",
+      "Artículo 332-7. Convocatoria."
     ]
   ],
   "lesiona": [
@@ -19511,6 +19637,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-205",
       "Artículo 205. Personas responsables."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación a través de las organizacion"
     ]
   ],
   "legitimacion": [
@@ -21219,6 +21357,78 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-35",
       "Artículo 35. Reclamaciones por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title7",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-57",
+      "Artículo 222-57. Deberes de documentación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-226",
+      "Artículo 226-1. Concepto y tipo de designación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-226-7",
+      "Artículo 226-7. Modificación de la asistencia."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-12",
+      "Artículo 233-12. Relaciones personales con los abuelos "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-6",
+      "Artículo 236-6. Privación de la potestad parental."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-89",
+      "Artículo 89. Publicidad de las acciones de responsabili"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-84",
+      "Artículo 84. Priorización de la permanencia del niño o "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-26",
+      "Artículo 26. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-311-4",
+      "Artículo 311-4. Denominación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-11",
+      "Artículo 312-11. Legitimación para la impugnación."
     ]
   ],
   "legitima": [
@@ -22969,6 +23179,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Relaciones de cooperación y colaboración."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-97",
+      "Artículo 97. Colaboración."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la ordenación del li"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración y coordinación interadministra"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-2",
+      "Artículo 231-2. Matrimonio."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación y relaciones entre Administracion"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-21",
+      "Artículo 21. Principios de relación entre Administracio"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-14",
+      "Artículo 322-14. Ejercicio de las funciones de gobierno"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-8",
+      "Artículo 332-8. Ejercicio de las funciones de gobierno."
     ]
   ],
   "legislativas": [
@@ -24293,6 +24551,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-87",
       "Artículo 87. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-6",
+      "Artículo 6. Cese y continuación en funciones."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-12",
+      "Artículo 12. Forma de las decisiones del Gobierno de Na"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-30",
+      "Artículo 30. Atribuciones, competencias y facultades de"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-41",
+      "Artículo 41. Atribuciones."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-52",
+      "Artículo 52. Decretos Forales Legislativos."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-53",
+      "Artículo 53. Decretos Forales Legislativos de armonizac"
     ]
   ],
   "legislador": [
@@ -25655,6 +25955,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-96",
       "Artículo 96. De la declaración de lesividad de actos an"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-46",
+      "Artículo 46. Causas de invalidez de la resolución de la"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "legados": [
@@ -26649,6 +26961,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-112",
       "Artículo 112. Responsabilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-125",
+      "Artículo 125-1. Protección jurídica, administrativa y t"
     ]
   ],
   "lenguas": [
@@ -28737,6 +29061,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-22",
+      "Artículo 22. Disolución del Parlamento de Navarra."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-86",
+      "Artículo 86. Estabilidad presupuestaria."
     ]
   ],
   "legitimos": [
@@ -30141,6 +30483,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-70",
       "Artículo 70. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-311-3",
+      "Artículo 311-3. Colaboración de otros organismos o ente"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasas y precios públicos para familias en "
     ]
   ],
   "leve": [
@@ -32559,6 +32919,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Retirada de la autorización."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligación de levantamiento de las cargas f"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-54",
+      "Artículo 54. Retención de pagos."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-115",
+      "Artículo 115. Inhabilitación de los infractores."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-8",
+      "Artículo 312-8. Documentación de los acuerdos."
     ]
   ],
   "levantandose": [
@@ -33423,6 +33807,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-78",
       "Artículo 78. Ordenación pormenorizada."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title12",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-17",
+      "Artículo 17. Ineficacia de los actos de disposición o g"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-53",
+      "Artículo 53. Ineficacia de los actos de disposición o g"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-4",
+      "Artículo 227-4. Administración del patrimonio protegido"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-44-bis",
+      "Artículo 44 bis. Acciones para actuar frente a ocupacio"
     ]
   ],
   "leyendas": [
@@ -33527,6 +33947,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-9",
+      "Artículo 9. Secciones museísticas de la Memoria Democrá"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-24",
+      "Artículo 24. Censo de símbolos, leyendas y menciones fr"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-25",
+      "Artículo 25. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "legumbres": [
@@ -34843,6 +35287,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
       "Artículo segundo. Modificación de la Ley Orgánica 2/200"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
     ]
   ],
   "legalizadas": [
@@ -36309,6 +36759,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la política de transportes."
     ]
   ],
   "lesa": [
@@ -38435,6 +38891,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title12",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title12",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title12",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "leera": [
@@ -38925,6 +39399,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-74",
       "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-68",
+      "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-15",
+      "Artículo 15. Cauces de participación juvenil."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-26",
+      "Artículo 26. Adjudicación de capacidad de infraestructu"
     ]
   ],
   "lesionen": [
@@ -39209,6 +39701,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-10",
+      "Artículo 312-10. Ineficacia de acuerdos, decisiones y a"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-336-2",
+      "Artículo 336-2. Funciones."
     ]
   ],
   "legitime": [
@@ -39283,6 +39787,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-199",
       "Artículo 199. Revisión de licencias u órdenes de ejecuc"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title6",
+      "art-29",
+      "Artículo 29. Medidas provisionales."
     ]
   ],
   "legado": [
@@ -39873,6 +40383,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-72",
       "Artículo 72. Pactos con transmisión actual."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-23",
+      "Artículo 221-23. Alegación y aceptación de la excusa."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-19",
+      "Artículo 222-19. Alegación y aceptación de la excusa."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-11",
+      "Artículo 682-11. Aplazamiento y fraccionamiento por los"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-13",
+      "Artículo 682-13. Otros supuestos especiales."
     ]
   ],
   "lectivo": [
@@ -40049,6 +40601,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title2",
+      "art-6",
+      "Artículo 6. Becas y ayudas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-54",
+      "Artículo 54. Calendario escolar y jornada escolar."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-165",
+      "Artículo 165. Uso social de los centros educativos públ"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-186",
+      "Artículo 186. Modalidades de evaluación."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas correctoras ante conductas perjudi"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas correctoras ante conductas graveme"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-18",
+      "Artículo 18. Proporcionalidad y graduación de las medid"
     ]
   ],
   "lesionan": [
@@ -40317,6 +40911,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-42",
       "Artículo 42. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title3",
+      "art-14",
+      "Artículo 14. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-323",
+      "Artículo 323-1. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title6",
+      "art-37",
+      "Artículo 37. Funciones de los servicios de inspección."
     ]
   ],
   "legalizada": [
@@ -40409,6 +41027,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-267",
       "Artículo 267. Modificación de la cubierta vegetal."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "leerse": [
@@ -40915,6 +41539,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-192",
       "Artículo 192. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-10",
+      "Artículo 10. Suspensión de intervenciones."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-33",
+      "Artículo 33. Suspensión y revisión de licencias."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-47",
+      "Artículo 47. Formación de los Catálogos de Bienes y Esp"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-70",
+      "Artículo 70. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 18/2007 (derecho a"
     ]
   ],
   "legatarios": [
@@ -41223,6 +41877,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "leasing": [
@@ -41917,6 +42577,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación en protección radiológica del pac"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-54",
+      "Artículo 54. Calendario escolar y jornada escolar."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-22",
+      "Artículo 631-22. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-27",
+      "Artículo 632-27. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-16",
+      "Artículo 641-15. Bonificación por la transmisión de bie"
     ]
   ],
   "lechos": [
@@ -42589,6 +43279,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-476",
       "Artículo 476. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-26",
+      "Artículo 26. La cédula de habitabilidad."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-112",
+      "Artículo 112. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "leon": [
@@ -43703,6 +44411,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-87",
       "Artículo 87. Criterios."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-11",
+      "Artículo 312-11. Legitimación para la impugnación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-12",
+      "Artículo 312-12. Plazos de impugnación."
     ]
   ],
   "lento": [
@@ -43743,6 +44475,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-196",
+      "Artículo 196."
     ]
   ],
   "legitimamente": [
@@ -44113,6 +44851,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-31",
       "Artículo 31. Legitimación activa."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-15",
+      "Artículo 15. Cauces de participación juvenil."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title8",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
     ]
   ],
   "lesbianas": [
@@ -44181,6 +44931,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-16",
+      "Artículo 16. Diversidad sexual y de género."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-42",
+      "Artículo 42. Regulación de las infracciones y de la con"
     ]
   ],
   "legatario": [
@@ -44575,6 +45337,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "lecturas": [
@@ -44805,6 +45579,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de control."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del artículo 76 bis del texto"
     ]
   ],
   "leyenda": [
@@ -45717,6 +46503,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-59",
       "Artículo 59. Registro de la huella de carbono de produc"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
     ]
   ],
   "lenguajes": [
@@ -45845,6 +46637,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
     ]
   ],
   "lecto": [
@@ -45993,6 +46797,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-11",
+      "Artículo 11. Guarda y régimen de visita de los hijos."
     ]
   ],
   "lecciones": [
@@ -46263,6 +47073,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-5",
       "Artículo 5. Colegiación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-48",
+      "Artículo 48. Comercio."
     ]
   ],
   "lex": [
@@ -46687,6 +47503,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-12",
       "Artículo 12. Deberes generales de la propiedad del suel"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-38",
+      "Artículo 38. Comprobación de subvenciones."
     ]
   ],
   "leader": [
@@ -47171,6 +47993,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "ley38": [
@@ -47377,6 +48205,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Condiciones del proyecto."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "legalizarse": [
@@ -47521,6 +48355,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-7",
+      "Artículo 211-7. Pago por avanzado."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-3",
+      "Artículo 251-3. Obligaciones comunes para todo tipo de "
     ]
   ],
   "lea": [
@@ -48035,6 +48881,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-54",
       "Artículo 54. Deber general de colaboración en la defens"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-321",
+      "Artículo 321-1. La inspección y el control de mercado."
     ]
   ],
   "lema": [
@@ -48213,6 +49065,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-10",
+      "Artículo 211-10. Requisitos en materia de consumo para "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-11",
+      "Artículo 211-11. Reducción en el precio de los bienes o"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "legionella": [
@@ -48299,6 +49181,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-18",
       "Artículo 18. Formación del personal."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "legionelosis": [
@@ -48715,6 +49603,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-107",
       "Artículo 107. Procedimiento para la aceptación de la in"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "legitimando": [
@@ -48761,6 +49661,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-167-septies",
       "Artículo 167 septies. Suspensión de la autorización de "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "leonardo": [
@@ -49151,6 +50063,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-41",
       "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-17",
+      "Artículo 322-17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-11",
+      "Artículo 332-11. Responsabilidad."
     ]
   ],
   "legitimaban": [
@@ -50137,6 +51061,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "levadizos": [
@@ -50299,6 +51229,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-74",
       "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-2",
+      "Artículo 227-2. Patrimonio protegido."
     ]
   ],
   "legarse": [
@@ -50369,6 +51305,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-79",
       "Artículo 79. Concepto."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-13",
+      "Artículo 237-13. Extinción."
     ]
   ],
   "legarla": [
@@ -50829,6 +51771,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-104",
       "Artículo 104. Rótulo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-88",
+      "Artículo 88. Biblioteca escolar."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-116",
+      "Artículo 116. Modificación del título XXVII del texto r"
     ]
   ],
   "leishmaniosis": [
@@ -50849,6 +51803,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-395",
       "Artículo 395."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "leb": [
@@ -51051,6 +52011,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-110",
+      "Artículo 110. Medidas de cautela."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-321-3",
+      "Artículo 321-3. Constitución."
     ]
   ],
   "letizia": [
@@ -51715,6 +52687,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-102",
+      "Artículo 102. Modificación del capítulo II del título X"
     ]
   ],
   "legiti": [
@@ -51803,6 +52781,46 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ]
+  ],
+  "leerlos": [
+    [
+      "BOE-A-2010-13115",
+      "title7",
+      "art-242-3",
+      "Artículo 242-3. Medios aceptables para hacer efectiva l"
+    ]
+  ],
+  "legislacionbasica": [
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-261-2",
+      "Artículo 261-2. Ámbito de aplicación."
+    ]
+  ],
+  "leptospirosis": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
+    ]
+  ],
+  "legislen": [
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "legisle": [
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ]
 };

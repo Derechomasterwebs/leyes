@@ -291,6 +291,24 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación de la disposición adicional q"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la disposición adicional s"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-157",
+      "Artículo 157. Modificación de la regulación del Institu"
     ]
   ],
   "ebu": [

@@ -283,6 +283,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-52",
       "Artículo 52. Medidas para prevenir o reducir las reperc"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-133",
+      "Artículo 133. Centros o unidades de educación intensiva"
     ]
   ],
   "epoca": [
@@ -591,6 +597,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias municipales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-76",
+      "Artículo 76. Bienes integrantes del patrimonio document"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-53",
+      "Artículo 53. Prestación personal y de transporte. Norma"
     ]
   ],
   "epidemiologica": [
@@ -1079,6 +1097,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-30",
       "Artículo 30. Programas oficiales de vigilancia, control"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
     ]
   ],
   "epigrafes": [
@@ -3119,6 +3143,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas fitosanitarias en las zonas que no "
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-66",
+      "Artículo 66. Áreas de reserva arqueológica."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-17",
+      "Artículo 17. Adición de un apartado 12 al artículo 71 d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 72.7 del texto r"
     ]
   ],
   "epidemiologicas": [
@@ -3899,6 +3959,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
     ]
   ],
   "epidemiologia": [
@@ -5245,6 +5311,22 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-80",
       "Artículo 80. Ayudas sociales a los afectados por la hep"
+    ]
+  ],
+  "epsa": [
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-1",
+      "Artículo 1. Créditos iniciales y su financiación."
+    ]
+  ],
+  "epigrafia": [
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
     ]
   ]
 };

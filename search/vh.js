@@ -142,5 +142,13 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "art-6",
       "Artículo 6. Solicitud de inclusión en el censo."
     ]
+  ],
+  "vhs": [
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
+    ]
   ]
 };

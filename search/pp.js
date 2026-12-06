@@ -233,6 +233,12 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title2",
       "art-4",
       "Artículo 4. De las asociaciones de organizaciones de pr"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "ppme": [
@@ -433,6 +439,14 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title7",
       "art-89",
       "Artículo 89. Liquidación definitiva de la participación"
+    ]
+  ],
+  "ppa": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ]
 };

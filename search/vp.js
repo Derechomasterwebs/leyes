@@ -66,5 +66,13 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-10",
       "Artículo 10. Precio máximo de venta y renta."
     ]
+  ],
+  "vpij": [
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-138",
+      "Artículo 138. Base imponible."
+    ]
   ]
 };

@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
     ]
   ],
   "dpmt": [
@@ -183,6 +189,14 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección de datos."
+    ]
+  ],
+  "dpi": [
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
     ]
   ]
 };

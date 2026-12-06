@@ -98,5 +98,13 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
+  ],
+  "aqu": [
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-133",
+      "Artículo 133. Otros reconocimientos de la carrera profe"
+    ]
   ]
 };

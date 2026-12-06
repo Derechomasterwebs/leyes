@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "ojiva": [

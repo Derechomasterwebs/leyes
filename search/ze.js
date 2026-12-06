@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas de protección."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-173",
+      "Artículo 173. Modificación de la Ley reguladora de los "
     ]
   ],
   "zec": [

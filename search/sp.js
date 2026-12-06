@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "spas": [
@@ -279,6 +285,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title5",
       "art-25",
       "Artículo 25. Servicios y Unidades Técnicas de Protecció"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-88",
+      "Artículo 88. Infracciones muy graves."
     ]
   ],
   "sprays": [

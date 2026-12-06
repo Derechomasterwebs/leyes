@@ -787,6 +787,120 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-42",
+      "Artículo 42. Definición y ámbito del Servicio de Educac"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-33",
+      "Artículo 33. Adición de un capítulo XII al título IV de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-53",
+      "Artículo 53. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-54",
+      "Artículo 54. Modificación del capítulo IV del título XI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-56",
+      "Artículo 56. Modificación del capítulo VIII del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-57",
+      "Artículo 57. Modificación del capítulo IX del título XI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-58",
+      "Artículo 58. Modificación del capítulo XI del título XI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-59",
+      "Artículo 59. Modificación del capítulo XII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-60",
+      "Artículo 60. Modificación del capítulo XIII del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del capítulo XIV del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-62",
+      "Artículo 62. Adición de un capítulo XVII al título XII "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-63",
+      "Artículo 63. Adición de un capítulo XVIII al título XII"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-64",
+      "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-66",
+      "Artículo 66. Adición de un capítulo XXI al título XII d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-73",
+      "Artículo 73. Adición de un capítulo XII al título XIV d"
     ]
   ],
   "xiv": [
@@ -1257,6 +1371,54 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-35",
+      "Artículo 35. Adición de un capítulo XIV al título IV de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del capítulo XIV del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-70",
+      "Artículo 70. Adición de un capítulo IX al título XIV de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-71",
+      "Artículo 71. Adición de un capítulo X al título XIV del"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-72",
+      "Artículo 72. Adición de un capítulo XI al título XIV de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-73",
+      "Artículo 73. Adición de un capítulo XII al título XIV d"
     ]
   ],
   "xiii": [
@@ -1835,6 +1997,48 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del título XIII del texto ref"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-29",
+      "Artículo 29. Modificación del título XXV del Texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-34",
+      "Artículo 34. Adición de un capítulo XIII al título IV d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-60",
+      "Artículo 60. Modificación del capítulo XIII del título "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-67",
+      "Artículo 67. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-68",
+      "Artículo 68. Adición de un capítulo IV al título XIII d"
     ]
   ],
   "xiphias": [
@@ -2031,6 +2235,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-64",
+      "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-83",
+      "Artículo 83. Modificación del título XIX del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-105",
+      "Artículo 105. Modificación del capítulo XIX del título "
     ]
   ],
   "xinzo": [

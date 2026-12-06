@@ -3945,6 +3945,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-33",
       "Artículo 33. Energía Fotovoltaica."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbito material, requisitos y limitaciones"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-30",
+      "Artículo 30. Revocación de la declaración de PEIE."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-32",
+      "Artículo 32. Mejora o ampliación de centros educativos "
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-45",
+      "Artículo 45. Integración de Procedimientos."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-50",
+      "Artículo 50. Los promotores de viviendas."
     ]
   ],
   "ubicaciones": [
@@ -4289,6 +4325,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-42-quater",
       "Artículo 42 quáter. Obligaciones y contenido de la info"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-16",
+      "Artículo 16. Directrices para el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "ubiquen": [
@@ -5721,6 +5769,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-79",
       "Artículo 79. Información de acceso público."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-32",
+      "Artículo 32. Mejora o ampliación de centros educativos "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-143",
+      "Artículo 143. Selección y nombramiento del director o d"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-205",
+      "Artículo 205. Financiación del sostenimiento de los cen"
     ]
   ],
   "ubicada": [
@@ -7965,6 +8043,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-7",
       "Artículo 7. Información al servicio público de empleo."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen especial de los equipamientos e in"
     ]
   ],
   "ubicara": [
@@ -8099,6 +8183,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-19",
       "Artículo 19. Registro y eficacia de la toma de razón de"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-26",
+      "Artículo 26. Redacción y aprobación de proyectos de obr"
     ]
   ],
   "ubicuidad": [
@@ -8227,6 +8317,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ubm": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ]
 };

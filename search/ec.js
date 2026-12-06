@@ -7087,6 +7087,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-66",
+      "Artículo 66. Jóvenes, medio ambiente y ecología."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-8",
+      "Artículo 612-8. Deducción por donaciones a determinadas"
     ]
   ],
   "ecosistemas": [
@@ -8111,6 +8123,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-141",
+      "Artículo 141. Modificación de la Ley de la Función Públ"
     ]
   ],
   "eco": [
@@ -8293,6 +8311,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-57",
       "Artículo 57. Mitigación en el sector residuos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-162",
+      "Artículo 162. Cuota."
     ]
   ],
   "ecologicas": [
@@ -9731,6 +9755,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-41",
+      "Artículo 41. Extinción del régimen de separación de bie"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-78",
+      "Artículo 78. Extinción del régimen de separación de bie"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-24",
+      "Artículo 24. Limitaciones a su transmisión."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-11",
+      "Artículo 232-11. Ejercicio del derecho a la compensació"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-12",
+      "Artículo 232-12. División de los bienes en comunidad or"
     ]
   ],
   "eclesiastica": [
@@ -9769,6 +9823,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-61",
       "Artículo 61. Inscripción de la separación, nulidad y di"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de la Iglesia Católica."
     ]
   ],
   "ecologico": [
@@ -11489,6 +11549,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de planificación en el medio mari"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la ordenación del li"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoque ecosistémico."
     ]
   ],
   "ecu": [
@@ -12325,6 +12397,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-229",
       "Artículo 229. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-4",
+      "Artículo 4. Libertad de prestación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoque ecosistémico."
     ]
   ],
   "ecr": [
@@ -12987,6 +13083,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-131",
       "Artículo 131. Caza, pesca, actividades marítimas y orde"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-12",
+      "Artículo 12. Patrimonio natural, ecoturismo y turismo r"
     ]
   ],
   "ecirpfm": [
@@ -13899,6 +14001,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Impartición de enseñanzas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "ecoauditoria": [
@@ -14469,6 +14577,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Regla de la exclusividad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-44",
+      "Artículo 222-44. Autorización judicial."
     ]
   ],
   "ece": [
@@ -15027,6 +15141,78 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-23",
       "Artículo 23. Educación sobre cambio climático y transic"
+    ]
+  ],
+  "ecoeficiencia": [
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de calidad e innovación en mater"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos exigibles a las viviendas."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-25",
+      "Artículo 25. Libro del edificio."
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ]
+  ],
+  "ecoarqueologicas": [
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas y paleontológ"
+    ]
+  ],
+  "ecaea": [
+    [
+      "BOE-A-2020-4474",
+      "title4",
+      "art-72",
+      "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title4",
+      "art-73",
+      "Artículo 73. Funciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title4",
+      "art-75",
+      "Artículo 75. Autorización e inscripción en el Registro."
     ]
   ]
 };

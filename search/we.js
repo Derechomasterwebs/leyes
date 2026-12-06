@@ -975,6 +975,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-9",
       "Artículo 9. Iniciación de procedimiento."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-2",
+      "Artículo 262-2. Transparencia con relación a los precio"
     ]
   ],
   "western": [

@@ -4185,6 +4185,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones previas en situaciones de emerg"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoque ecosistémico."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos y principios."
     ]
   ],
   "hundimiento": [
@@ -10217,6 +10253,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-8",
       "Artículo 8. Habilitación de zonas para fumar."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-33",
+      "Artículo 33. Modalidades."
     ]
   ],
   "humo": [
@@ -10569,6 +10611,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-8",
       "Artículo 8. Habilitación de zonas para fumar."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "humanitaria": [
@@ -11183,6 +11237,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-45",
+      "Artículo 45. Pagos anticipados y a cuenta."
     ]
   ],
   "huelgas": [
@@ -11667,6 +11727,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-31",
+      "Artículo 31. Subvenciones de concesión directa en que s"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-32",
+      "Artículo 32. Aceptación y pago."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-37",
+      "Artículo 37. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "huevos": [
@@ -12701,6 +12785,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-69",
       "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-31",
+      "Artículo 31. Subvenciones de concesión directa en que s"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatoria de las prestaciones."
     ]
   ],
   "humanidad": [
@@ -12895,6 +13003,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-12",
       "Artículo 12. Denegación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-37",
+      "Artículo 37. Introducción de objetivos coeducativos en "
     ]
   ],
   "humillen": [
@@ -14031,6 +14157,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-45",
       "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-30",
+      "Artículo 235-30. Requisitos personales para adoptar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-32",
+      "Artículo 235-32. Adopción de menores de edad."
     ]
   ],
   "humanizacion": [
@@ -14531,6 +14669,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
     ]
   ],
   "huerfano": [
@@ -15455,6 +15599,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "hungria": [
@@ -16231,6 +16381,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-28",
+      "Artículo 28. Jóvenes y medio ambiente."
     ]
   ],
   "hurtados": [
@@ -16307,6 +16463,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-39",
+      "Artículo 221-39. Relaciones personales."
     ]
   ],
   "hundimientos": [
@@ -16401,6 +16563,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-28",
       "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "huertas": [
@@ -17901,6 +18069,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición de desplazado."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "huerga": [
@@ -17909,6 +18083,40 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "humanizar": [
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-23",
+      "Artículo 23. Zonificación del litoral."
+    ]
+  ],
+  "humillaciones": [
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-37",
+      "Artículo 37. Faltas y sanciones relacionadas con la con"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-18",
+      "Artículo 18. Proporcionalidad y graduación de las medid"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-138",
+      "Artículo 138. Incumplimientos de deberes gravemente per"
     ]
   ]
 };

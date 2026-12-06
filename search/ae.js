@@ -6351,6 +6351,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-36",
       "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-26",
+      "Artículo 26. Adjudicación de capacidad de infraestructu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-151",
+      "Artículo 151. Modificación de la Ley 14/2009 (Aeropuert"
     ]
   ],
   "aespj": [
@@ -8067,6 +8079,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-11",
       "Artículo 11. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-151",
+      "Artículo 151. Modificación de la Ley 14/2009 (Aeropuert"
     ]
   ],
   "aeronave": [
@@ -11567,6 +11585,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 4/1997."
     ]
   ],
   "aerodromos": [
@@ -13595,6 +13619,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-9",
       "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "aeepp": [
@@ -13725,6 +13755,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-30",
       "Artículo 30. Instalaciones renovables marinas innovador"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
     ]
   ],
   "aerogeneradores": [
@@ -20287,6 +20323,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-76",
       "Artículo 76. Consorcios urbanísticos."
+    ]
+  ],
+  "aezkoa": [
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-8",
+      "Artículo 8. Recursos de las agrupaciones tradicionales."
     ]
   ]
 };

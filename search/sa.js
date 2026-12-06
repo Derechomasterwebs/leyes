@@ -29687,6 +29687,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-204",
       "Artículo 204. Clases de infracciones y tipos legales."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-39",
+      "Artículo 39. Características de los vehículos."
     ]
   ],
   "salario": [
@@ -31035,6 +31041,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-52",
       "Artículo 52. Causas de expropiación."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 77.4 del texto r"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "satisfaga": [
@@ -36257,6 +36281,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-25",
       "Artículo 25. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho a la vivienda por situaciones de es"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-8",
+      "Artículo 8. Crecimiento de las retribuciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-23",
+      "Artículo 233-23. Obligaciones por razón de la vivienda."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligados al pago."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-12",
+      "Artículo 12. Respeto y apoyo a las responsabilidades pa"
     ]
   ],
   "sancionarse": [
@@ -36505,6 +36583,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-40",
       "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title7",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-70",
+      "Artículo 70. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-9",
+      "Artículo 312-9. Principio de concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -36969,6 +37089,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-149",
       "Artículo 149. Objeto."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-2",
+      "Artículo 126-2. Atención."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-4",
+      "Artículo 211-4. Atención a las personas consumidoras."
     ]
   ],
   "sancionaran": [
@@ -39089,6 +39221,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios para el devengo y cálculo de las"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-48",
+      "Artículo 221-48. Actos realizados sin autorización judi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-46",
+      "Artículo 222-46. Actos hechos sin autorización judicial"
     ]
   ],
   "sanitario": [
@@ -40811,6 +40955,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-12",
       "Artículo 12. Certificados."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-32",
+      "Artículo 32. Mediación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132",
+      "Artículo 132-1. Definición."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132-4",
+      "Artículo 132-4. Créditos o préstamos hipotecarios"
     ]
   ],
   "salvaguardando": [
@@ -41065,6 +41227,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Secreto de los envíos postales y protección"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "satisfacerla": [
@@ -41121,6 +41289,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-176",
+      "Artículo 176. Modificación de la Ley de Carreteras."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Tasa por el uso de las carreteras por "
     ]
   ],
   "sana": [
@@ -41735,6 +41915,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-16",
+      "Artículo 16. Jóvenes y deporte."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
     ]
   ],
   "saldos": [
@@ -43361,6 +43553,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios aplicables."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-105",
+      "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-39-ter",
+      "Artículo 39 ter. Cuotas de los convenios especiales de "
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title2",
+      "art-16",
+      "Artículo 16. Titularidad de los transportes regulares p"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-44",
+      "Artículo 44. Fondo de garantía de pensiones alimenticia"
     ]
   ],
   "satisfactoriamente": [
@@ -43675,6 +43891,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Clubes de razas y asociaciones de criadore"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title10",
+      "art-83",
+      "Artículo 83. Inversiones culturales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-14",
+      "Artículo 221-14. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-10",
+      "Artículo 222-10. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-3",
+      "Artículo 126-3. Utilización."
     ]
   ],
   "satisface": [
@@ -44115,6 +44355,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-18",
       "Artículo 18. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-205",
+      "Artículo 205. Financiación del sostenimiento de los cen"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-2",
+      "Artículo 123-2. Protección contra los abusos contractua"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-222-2",
+      "Artículo 222-2. Información a las personas consumidoras"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title6",
+      "art-231-2",
+      "Artículo 231-2. Información a las personas consumidoras"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-109",
+      "Artículo 109. Adición de un capítulo XXV al título XXV "
     ]
   ],
   "satisfagan": [
@@ -45687,6 +45957,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Generación de crédito en el Presupuesto de"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
     ]
   ],
   "sanatorios": [
@@ -45713,6 +45989,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "salvar": [
@@ -46559,6 +46841,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Utilización accesible."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título XV del texto refun"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-70",
+      "Artículo 70. Juegos de suerte, envite o azar y máquinas"
     ]
   ],
   "sabia": [
@@ -47519,6 +47813,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-230",
       "Artículo 230. Incumplimiento de las obligaciones de con"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "satisfara": [
@@ -47883,6 +48189,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-74",
+      "Artículo 74. Prevención general."
     ]
   ],
   "santa": [
@@ -48419,6 +48731,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Patronazgo."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "salvoconductos": [
@@ -50509,6 +50833,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-30",
       "Artículo 30. Regulación de las asistencias de los miemb"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-7",
+      "Artículo 251-7. Recargos y suplementos en el precio del"
     ]
   ],
   "sancione": [
@@ -50637,6 +50967,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-48",
       "Artículo 48. Incremento de la multa a imponer a quien e"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-29",
+      "Artículo 29. Concurrencia de infracciones."
     ]
   ],
   "saliente": [
@@ -51187,6 +51523,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-160",
       "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-22",
+      "Artículo 22. Funcionamiento de los órganos de gobierno "
     ]
   ],
   "salvaguardia": [
@@ -51987,6 +52329,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Fines de la Organización Colegial de la Odo"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-128",
+      "Artículo 128-1. Derechos lingüísticos de las personas c"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title10",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "salubridad": [
@@ -52349,6 +52715,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-13",
+      "Artículo 13. Calidad de la vivienda."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-22",
+      "Artículo 22. Calidad del parque inmobiliario."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-122-7",
+      "Artículo 122-7. Transportes y espacios de uso público."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-51",
+      "Artículo 51. Conservación de inmuebles."
     ]
   ],
   "salvaguardarse": [
@@ -52641,6 +53055,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-40",
       "Artículo 40. Faltas sancionables."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-63",
+      "Artículo 63. Concepto de infracción."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "salvado": [
@@ -52853,6 +53279,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-42",
       "Artículo 42. Responsabilidad de los que ejercen cargos "
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-65",
+      "Artículo 65. Supuestos de exención de responsabilidad."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "saneen": [
@@ -53477,6 +53915,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-35",
+      "Artículo 35. El Consejo de la Juventud de Navarra."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-63",
+      "Artículo 63. Jóvenes, ocio educativo y tiempo libre."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas de convivencia."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-27",
+      "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-17",
+      "Artículo 126-17. Educación en consumo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-54",
+      "Artículo 54. Medio ambiente."
     ]
   ],
   "satelite": [
@@ -54333,6 +54819,72 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-63",
       "Artículo 63. Producción integrada y otras menciones de "
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-4",
+      "Artículo 4. Oportunidades y responsabilidades de las pe"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-15",
+      "Artículo 15. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos de los alumnos."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación no universitaria."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-21",
+      "Artículo 21. Deporte."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-25",
+      "Artículo 25. Consumo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-2",
+      "Artículo 211-2. Requisitos exigibles en materia de segu"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
     ]
   ],
   "sancionen": [
@@ -55635,6 +56187,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-17",
+      "Artículo 231-17. Embargo y concurso."
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios de actuación."
     ]
   ],
   "salvamentos": [
@@ -55697,6 +56261,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-220",
       "Artículo 220. Tarifa."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-104",
+      "Artículo 104. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
     ]
   ],
   "sacas": [
@@ -55723,6 +56305,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-241",
       "Artículo 241. Del servicio postal en la zona franca."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "salidos": [
@@ -56151,6 +56739,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Visado."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 77.4 del texto r"
     ]
   ],
   "sabe": [
@@ -56651,6 +57245,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-10",
       "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 72.7 del texto r"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
     ]
   ],
   "salvaguardas": [
@@ -56827,6 +57433,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Administración."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-21",
+      "Artículo 21. Categorías de tramos de playa."
     ]
   ],
   "sabores": [
@@ -57171,6 +57783,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-118",
+      "Artículo 118. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-66",
+      "Artículo 66. Sanciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 9/2007 (Centro de "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 26/2010 en relació"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-161",
+      "Artículo 161. Sanciones en el ámbito de la presente Ley"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-45",
+      "Artículo 45. Sanciones."
     ]
   ],
   "sanos": [
@@ -57703,6 +58369,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Impresos electorales."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 19/2010."
     ]
   ],
   "sanitariamente": [
@@ -58187,6 +58865,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-45",
+      "Artículo 45. Incorporación de centros y plazas escolare"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-205",
+      "Artículo 205. Financiación del sostenimiento de los cen"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652",
+      "Artículo 652-1. Base imponible y tipos de gravamen gene"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 25/1998."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314",
+      "Artículo 314-1. Fusión."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314-7",
+      "Artículo 314-7. Cesión global del activo y el pasivo."
     ]
   ],
   "salvadas": [
@@ -58279,6 +58999,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
     ]
   ],
   "satelites": [
@@ -59233,6 +59959,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivo y fines generales."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
     ]
   ],
   "salieron": [
@@ -60959,6 +61691,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-14",
       "Artículo 14. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-46",
+      "Artículo 222-46. Actos hechos sin autorización judicial"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-223-8",
+      "Artículo 223-8. Falta de complemento de capacidad."
     ]
   ],
   "sahara": [
@@ -61289,6 +62033,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-13",
+      "Artículo 13. Regulación del Centro de Alto Rendimiento "
     ]
   ],
   "sahagun": [
@@ -61873,6 +62635,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "sancionatorio": [
@@ -62287,6 +63055,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-17",
+      "Artículo 17. Información previa de seguridad a las pers"
     ]
   ],
   "salio": [
@@ -62715,6 +63489,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title15",
       "art-15-2",
       "Artículo 15. Dotaciones de agua para otros usos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-78",
+      "Artículo 78. Modificación del capítulo IV del título XV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ],
   "salinizacion": [
@@ -63127,6 +63913,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 72.7 del texto r"
     ]
   ],
   "salobres": [
@@ -63585,6 +64377,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-39",
+      "Artículo 39. Objetivos de ordenación."
     ]
   ],
   "sars": [
@@ -64181,6 +64979,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-24",
       "Artículo 24. Publicación íntegra y en extracto."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title5",
+      "art-67",
+      "Artículo 67. Bienes etnológicos inmateriales."
     ]
   ],
   "sacado": [
@@ -64355,6 +65159,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title4",
+      "art-72",
+      "Artículo 72. Inclusión en el Inventario General del Pat"
     ]
   ],
   "saltar": [
@@ -64701,6 +65511,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title22",
       "art-196",
       "Artículo 196. Medidas tecnológicas: actos de elusión y "
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-17",
+      "Artículo 322-17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-11",
+      "Artículo 332-11. Responsabilidad."
     ]
   ],
   "sabian": [
@@ -64717,6 +65539,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-684-2",
+      "Artículo 684-2. Obligación de suministro de datos por p"
     ]
   ],
   "saliendo": [
@@ -64731,6 +65559,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-99",
+      "Artículo 99. Cupos especiales de reserva."
     ]
   ],
   "satelital": [
@@ -67147,6 +67981,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporaciones."
+    ]
+  ],
+  "sancho": [
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "sas": [
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-1",
+      "Artículo 1. Créditos iniciales y su financiación."
+    ]
+  ],
+  "salazar": [
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-8",
+      "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ]
+  ],
+  "satisfacian": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-27",
+      "Artículo 27. Adición de una disposición transitoria al "
+    ]
+  ],
+  "sanearlo": [
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-173",
+      "Artículo 173. Modificación de la Ley reguladora de los "
+    ]
+  ],
+  "sacrificarla": [
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
     ]
   ]
 };

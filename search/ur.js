@@ -10921,6 +10921,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-85",
       "Artículo 85. El Plan de Vivienda de Navarra."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title2",
+      "art-12",
+      "Artículo 12. Cohesión social."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Declaración de áreas de conservación y"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes urbanísticos de conjuntos histórico"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbito material, requisitos y limitaciones"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración entre las administraciones púb"
     ]
   ],
   "urbana": [
@@ -12053,6 +12095,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-50",
       "Artículo 50. Incumplimiento de la ejecución. Consecuenc"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-4",
+      "Artículo 4. Declaración de urgencia residencial."
     ]
   ],
   "url": [
@@ -12435,6 +12483,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-16",
+      "Artículo 16. Directrices para el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-48",
+      "Artículo 48. Supresión y reordenación de pasos a nivel."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-14",
+      "Artículo 14. Vivienda."
     ]
   ],
   "urbanas": [
@@ -13779,6 +13869,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-29",
       "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-30",
+      "Artículo 30. Centro de atención y gestión de emergencia"
     ]
   ],
   "urbanizado": [
@@ -14147,6 +14243,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-188",
       "Artículo 188. Obligación de comunicación de precios de "
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title2",
+      "art-12",
+      "Artículo 12. Cohesión social."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios de catalogación de las playas."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-21",
+      "Artículo 21. Categorías de tramos de playa."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-10",
+      "Artículo 10. Fomento de la construcción de viviendas su"
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
     ]
   ],
   "urbanizables": [
@@ -14257,6 +14395,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-85",
       "Artículo 85. Gestión por áreas de reparto en sectores d"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quater",
+      "Artículo 26 quater. Derechos de adquisición preferente "
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-13",
+      "Artículo 13. Delimitación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
     ]
   ],
   "urbanisticamente": [
@@ -14289,6 +14445,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-42",
       "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-83-bis",
+      "Artículo 83 bis. Determinación del precio de venta máxi"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-88",
+      "Artículo 88. El derecho de opción de la Administración."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-90",
+      "Artículo 90. Ejercicio del derecho de opción."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-101",
+      "Artículo 101. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-101-bis",
+      "Artículo 101 bis. Adjudicación de viviendas con protecc"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-101-ter",
+      "Artículo 101 ter. Procedimiento de selección de adjudic"
     ]
   ],
   "urbanizadas": [
@@ -14579,6 +14771,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-176",
       "Artículo 176. Destino de los bienes integrantes de los "
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-23",
+      "Artículo 23. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-5",
+      "Artículo 5. Formulación y gestión de los Proyectos Estr"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-7",
+      "Artículo 7. Documentación de los Proyectos Estratégicos"
     ]
   ],
   "urbanizarse": [
@@ -14905,6 +15115,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-75",
       "Artículo 75. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-23",
+      "Artículo 23. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-9",
+      "Artículo 9. Proyectos Estratégicos para Vivienda Asequi"
     ]
   ],
   "urgel": [

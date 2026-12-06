@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["dy"] = {
       "art-45",
       "Artículo 45. Derechos adquiridos específicos de las enf"
     ]
+  ],
+  "dya": [
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ]
   ]
 };

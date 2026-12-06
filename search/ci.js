@@ -18079,6 +18079,132 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-85",
       "Artículo 85. El Plan de Vivienda de Navarra."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title6",
+      "art-67",
+      "Artículo 67. Transparencia en la acción del Gobierno y "
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-131",
+      "Artículo 131. Acciones positivas para la promoción de l"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-59",
+      "Artículo 59. Racionalización del número de entidades."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-53",
+      "Artículo 53. Los niños y los adolescentes como ciudadan"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Seguridad de Cataluña."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-9",
+      "Artículo 9. Las Juntas Locales de Seguridad."
     ]
   ],
   "ciclo": [
@@ -22445,6 +22571,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de variedad."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-170-bis",
+      "Artículo 170 bis. Bonificaciones potestativas."
     ]
   ],
   "citara": [
@@ -24867,6 +24999,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-59",
       "Artículo 59. Exenciones."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title12",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-2",
+      "Artículo 322-2. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
     ]
   ],
   "ciencia": [
@@ -29167,6 +29317,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos electorales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-47",
+      "Artículo 47. El Comité Ejecutivo del Consejo General de"
     ]
   ],
   "circunscripcion": [
@@ -30161,6 +30329,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-4",
+      "Artículo 4. Oportunidades y responsabilidades de las pe"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-54",
+      "Artículo 54. Jóvenes y educación."
     ]
   ],
   "civica": [
@@ -30265,6 +30451,66 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
       "Artículo segundo. Modificación de la Ley Orgánica 2/200"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-31",
+      "Artículo 31. Jóvenes y participación cívica."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y deberes de las personas jóvenes."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-42",
+      "Artículo 42. Programa Carné Joven Europeo."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-54",
+      "Artículo 54. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-39",
+      "Artículo 39. Formación del profesorado."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-9",
+      "Artículo 9. Espacios de participación política, cívica "
     ]
   ],
   "cinegeticos": [
@@ -35191,6 +35437,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-100",
+      "Artículo 100. Clases."
     ]
   ],
   "cinematograficas": [
@@ -35931,6 +36183,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-544",
       "Artículo 544. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title8",
+      "art-75",
+      "Artículo 75. Contenido del patrimonio bibliográfico."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
     ]
   ],
   "ciegos": [
@@ -36559,6 +36829,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-17",
+      "Artículo 17. Adición de un apartado 12 al artículo 71 d"
     ]
   ],
   "cigarrillos": [
@@ -39635,6 +39911,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-16",
       "Artículo 16. Testamentos y codicilos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-29",
+      "Artículo 235-29. Impugnación de la maternidad."
     ]
   ],
   "circos": [
@@ -40341,6 +40623,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-514",
       "Artículo 514. Tarifas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-162",
+      "Artículo 162. Cuota."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-683-6",
+      "Artículo 683-6. No obligación de presentación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-34",
+      "Artículo 34. Zona de dominio público."
     ]
   ],
   "cinegeticas": [
@@ -40715,6 +41015,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-23",
+      "Artículo 631-23. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-27",
+      "Artículo 632-27. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-28",
+      "Artículo 632-28. Requisitos."
     ]
   ],
   "cines": [
@@ -40771,6 +41095,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-27",
+      "Artículo 27. Jóvenes y cultura."
     ]
   ],
   "cif": [
@@ -41191,6 +41521,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-125-bis",
+      "Artículo 125 bis."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-57",
+      "Artículo 57. Educación en el tiempo libre."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title6",
+      "art-45",
+      "Artículo 45. Programas y servicios de atención a las fa"
     ]
   ],
   "circuito": [
@@ -42621,6 +42969,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "cifrada": [
@@ -42689,6 +43043,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-56",
       "Artículo 56. Sistema de planificación del Ayuntamiento "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-200",
+      "Artículo 200."
     ]
   ],
   "circulo": [
@@ -43637,6 +44003,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-69",
       "Artículo 69. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-26",
+      "Artículo 26. Consultas a la juventud."
     ]
   ],
   "ciclista": [
@@ -44057,6 +44429,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-4",
+      "Artículo 4. El Sistema Ferroviario de Cataluña."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title2",
+      "art-7",
+      "Artículo 7. El Plan de infraestructuras de transporte d"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas generales."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-46",
+      "Artículo 46. Normas de seguridad."
     ]
   ],
   "circunscribiran": [
@@ -44173,6 +44575,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
     ]
   ],
   "circulen": [
@@ -44853,6 +45261,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos del usuario."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-4",
+      "Artículo 4. El Sistema Ferroviario de Cataluña."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-44",
+      "Artículo 44. Circulación."
     ]
   ],
   "circenses": [
@@ -45087,6 +45513,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "cisternas": [
@@ -45785,6 +46217,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-31",
       "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "cisterna": [
@@ -47025,6 +47463,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de expedición del título."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-3",
+      "Artículo 322-3. Deberes de las personas inspeccionadas."
     ]
   ],
   "cite": [
@@ -47253,6 +47697,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-3",
+      "Artículo 322-3. Deberes de las personas inspeccionadas."
     ]
   ],
   "citando": [
@@ -47533,6 +47983,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-22",
       "Artículo 22. Retirada de los vehículos."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cimentaciones": [
@@ -48497,6 +48953,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
     ]
   ],
   "circunscriba": [
@@ -49023,6 +49491,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-19",
       "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
     ]
   ],
   "cin": [
@@ -49369,6 +49849,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas correctoras ante conductas perjudi"
     ]
   ],
   "cinta": [
@@ -49599,6 +50085,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
     ]
   ],
   "circundado": [
@@ -49741,6 +50233,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-82",
       "Artículo 82. Ejercicio de las funciones inspectoras."
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ],
   "cierres": [
@@ -49971,6 +50469,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-338",
       "Artículo 338. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-37",
+      "Artículo 37. Utilización de la zona de servidumbre."
     ]
   ],
   "ciemat": [
@@ -50813,6 +51323,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la participación juvenil."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-54",
+      "Artículo 54. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "ciclistas": [
@@ -51335,6 +51881,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-64",
+      "Artículo 64. Adición de un capítulo XIX al título XII d"
     ]
   ],
   "citandoles": [
@@ -52115,6 +52673,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas generales de circulación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-66",
+      "Artículo 66. Sanciones."
     ]
   ],
   "citarle": [
@@ -52971,6 +53535,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-27",
       "Artículo 27. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
     ]
   ],
   "circuladas": [
@@ -53197,6 +53767,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-180",
       "Artículo 180. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del capítulo I del título XII"
     ]
   ],
   "ciclismo": [
@@ -54775,6 +55357,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "ciberdefensa": [
@@ -54953,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Accesibilidad al público."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas educativas."
     ]
   ],
   "circense": [
@@ -55927,6 +56527,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-125-bis",
+      "Artículo 125 bis."
     ]
   ],
   "ciberamenaza": [
@@ -56161,6 +56767,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-64",
+      "Artículo 64. Adición de un capítulo XIX al título XII d"
     ]
   ],
   "cibernetica": [
@@ -56833,6 +57445,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ]
+  ],
+  "cidad": [
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ]
+  ],
+  "ciprinidos": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-78",
+      "Artículo 78. Modificación del capítulo IV del título XV"
     ]
   ]
 };

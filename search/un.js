@@ -2243,6 +2243,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-29",
       "Artículo 29. Causas generales de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
     ]
   ],
   "uniformes": [
@@ -2725,6 +2731,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Inventario municipal del arbolado urbano."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-83",
+      "Artículo 83. Planes de colaboración y protocolos de pro"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-25",
+      "Artículo 25. Coordinación de las policías locales."
     ]
   ],
   "unicamente": [
@@ -4741,6 +4759,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title6",
+      "art-46",
+      "Artículo 46. Concepto y régimen jurídico de las estacio"
     ]
   ],
   "universal": [
@@ -13835,6 +13859,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura y convocatoria del proceso electo"
     ]
   ],
   "unilateral": [
@@ -14485,6 +14515,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3-quinquies",
       "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-68",
+      "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-83",
+      "Artículo 83. Modalidades de acolliment."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-89",
+      "Artículo 89. Crédito resultante del acolliment."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title3",
+      "art-11",
+      "Artículo 11. Estructura."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-5",
+      "Artículo 240-5. Extinción de las relaciones de conviven"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-45",
+      "Artículo 45. Igualdad en el acceso y la ocupación de la"
     ]
   ],
   "unilaterales": [
@@ -14815,6 +14881,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-212",
       "Artículo 212. Deslinde."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
     ]
   ],
   "uniendose": [
@@ -17009,6 +17087,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-39",
+      "Artículo 39. Objetivos de ordenación."
     ]
   ],
   "unanimidad": [
@@ -17401,6 +17485,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Del cese."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-28",
+      "Artículo 28. Funcionamiento del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-30",
+      "Artículo 30. Funcionamiento del comité ejecutivo de la "
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-48",
+      "Artículo 48. Funcionamiento del Comité Ejecutivo del Co"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-144",
+      "Artículo 144. Modificación de la Ley 3/1995 (Universita"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-9",
+      "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-5",
+      "Artículo 312-5. Reunión."
     ]
   ],
   "unidas": [
@@ -19333,6 +19459,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Facultades dispositivas del donante."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-29",
+      "Artículo 29. Jóvenes y nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores del sistema educativo."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132-2",
+      "Artículo 132-2. Principios."
     ]
   ],
   "unificacion": [
@@ -19821,6 +19983,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-140",
       "Artículo 140. Devengo."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title5",
+      "art-35",
+      "Artículo 35. Atención a los ciudadanos."
     ]
   ],
   "unitario": [
@@ -20911,6 +21079,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Funcionamiento del Comité Español del Progr"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-8",
+      "Artículo 8. Derecho de acceso a los documentos."
     ]
   ],
   "univocamente": [
@@ -22675,6 +22849,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-154",
       "Artículo 154. Procedimiento de las licencias urbanístic"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-10",
+      "Artículo 10. Adopción de decisiones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-9",
+      "Artículo 9. Áreas de transporte."
     ]
   ],
   "unida": [
@@ -23693,6 +23891,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-2",
+      "Artículo 251-2. Clasificación de servicios."
     ]
   ],
   "unipersonales": [
@@ -24493,6 +24697,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-309",
       "Artículo 309. Censo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-101",
+      "Artículo 101. Ejercicio de la autonomía organizativa."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-139",
+      "Artículo 139. Órganos de gobierno unipersonales y coleg"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-144",
+      "Artículo 144. Proyecto de dirección."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-145",
+      "Artículo 145. Formación y reconocimiento del ejercicio "
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-147",
+      "Artículo 147. Equipo directivo."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-10",
+      "Artículo 312-10. Ineficacia de acuerdos, decisiones y a"
     ]
   ],
   "unspsc": [
@@ -25939,6 +26179,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Policía de Cataluña."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-25",
+      "Artículo 25. Coordinación de las policías locales."
     ]
   ],
   "univoca": [
@@ -27473,6 +27725,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-86",
+      "Artículo 86. Registro unificado de maltratos infantiles"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-24",
+      "Artículo 24. Informaciones policiales."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-30",
+      "Artículo 30. Centro de atención y gestión de emergencia"
     ]
   ],
   "unit": [
@@ -28559,6 +28829,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-30",
       "Artículo 30. Causas específicas de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-21",
+      "Artículo 21. Objeto."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title2",
+      "art-5",
+      "Artículo 5. Enseñanzas obligatorias y enseñanzas declar"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-133-4",
+      "Artículo 133-4. El sector público y el arbitraje de con"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-34",
+      "Artículo 34. Familia y protección del menor o la menor "
     ]
   ],
   "uniran": [
@@ -28789,6 +29089,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-241",
+      "Artículo 241."
     ]
   ],
   "uniforme": [
@@ -30607,6 +30913,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-96",
+      "Artículo 96. Autonomía pedagógica y organizativa de los"
     ]
   ],
   "unificar": [
@@ -30777,6 +31095,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-10",
       "Artículo 10. Comisión de Catalogación de Defensa."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Interinsular de Protección de M"
     ]
   ],
   "unira": [
@@ -32807,6 +33137,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-205",
       "Artículo 205. Personas responsables."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
     ]
   ],
   "unifican": [
@@ -32931,6 +33279,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-50",
       "Artículo 50. Informe técnico y otros documentos."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-38",
+      "Artículo 38. Comprobación de subvenciones."
     ]
   ],
   "unificadora": [
@@ -33075,6 +33429,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Informe de inspección."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-24",
+      "Artículo 24. Informaciones policiales."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-27",
+      "Artículo 27. Convenios."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-29",
+      "Artículo 29. Servicios unificados y de gestión conjunta"
     ]
   ],
   "unitarias": [
@@ -33701,6 +34073,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-15",
       "Artículo 15. Acometidas e instalaciones de enlace."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unicliente": [
@@ -33845,6 +34223,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-93",
       "Artículo 93. Asiento de inscripción."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-32",
+      "Artículo 32. Alojamientos rurales."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-50",
+      "Artículo 50. Los promotores de viviendas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-73",
+      "Artículo 73. Adición de un capítulo XII al título XIV d"
     ]
   ],
   "uniformados": [
@@ -33871,6 +34273,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-25",
+      "Artículo 25. Coordinación de las policías locales."
     ]
   ],
   "unirlos": [
@@ -34037,6 +34445,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title12",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "unidireccionales": [
@@ -34303,6 +34717,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Otras excepciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-64",
+      "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-10",
+      "Artículo 10. Seguridad viaria."
     ]
   ],
   "univoco": [
@@ -34495,6 +34921,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-48",
+      "Artículo 235-48. Apellidos del adoptado."
     ]
   ],
   "unesa": [
@@ -34767,6 +35199,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Niveles de los diplomas y atribución de com"
+    ]
+  ],
+  "universitria": [
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-23",
+      "Artículo 23. Presupuestos de las Universidades competen"
+    ]
+  ],
+  "universalicen": [
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la participación juvenil."
+    ]
+  ],
+  "universitat": [
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title3",
+      "art-144",
+      "Artículo 144. Modificación de la Ley 3/1995 (Universita"
     ]
   ]
 };

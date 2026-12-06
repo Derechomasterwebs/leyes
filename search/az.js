@@ -935,6 +935,108 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-56",
       "Artículo 56. Tarifas."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-60",
+      "Artículo 60. Bienes arqueológicos de titularidad públic"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis. Uso de detectores de metales y otros i"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-65",
+      "Artículo 65. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652",
+      "Artículo 652-1. Base imponible y tipos de gravamen gene"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-5",
+      "Artículo 652-5. Cuotas fijas de las máquinas recreativa"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-653",
+      "Artículo 653-1. Plazos y requisitos."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título XV del texto refun"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-13",
+      "Artículo 211-13. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-224-2",
+      "Artículo 224-2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-127",
+      "Artículo 127. Modificación de la Ley 21/2001."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-70",
+      "Artículo 70. Juegos de suerte, envite o azar y máquinas"
     ]
   ],
   "azucares": [
@@ -1725,6 +1827,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-4",
       "Artículo 4. Papeletas y sobres."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "azudes": [
@@ -2265,6 +2379,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "azulejos": [

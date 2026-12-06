@@ -492,5 +492,13 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-20",
       "Artículo 20. Financiación del Plan."
     ]
+  ],
+  "eercicio": [
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-10",
+      "Artículo 233-10. Eercicio de la guarda."
+    ]
   ]
 };

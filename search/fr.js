@@ -2545,6 +2545,108 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-230",
       "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios de catalogación de las playas."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-21",
+      "Artículo 21. Categorías de tramos de playa."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-32",
+      "Artículo 32. Espacios incluidos en el área de mejora am"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-40",
+      "Artículo 40. Usos en el área de reordenación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-13",
+      "Artículo 13. Delimitación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-40",
+      "Artículo 40. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-5",
+      "Artículo 5. Clasificación técnica."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-34",
+      "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de la zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-59",
+      "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-66",
+      "Artículo 66. Productos comercializados para el uso o el"
     ]
   ],
   "fresco": [
@@ -3921,6 +4023,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-192",
+      "Artículo 192. Definición de la producción integrada."
     ]
   ],
   "frontera": [
@@ -6357,6 +6465,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
       "Artículo segundo. Reducción de la jornada por motivos f"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-14",
+      "Artículo 14. Permiso por lactancia."
     ]
   ],
   "fraccionada": [
@@ -6533,6 +6665,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-5",
       "Artículo 5. Información obligatoria del etiquetado"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-141",
+      "Artículo 141. Devengo y período impositivo."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-4",
+      "Artículo 252-4. Servicios básicos."
     ]
   ],
   "fraccionaria": [
@@ -7169,6 +7319,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "francas": [
@@ -7465,6 +7627,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Aplicación del recurso."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-26",
+      "Artículo 26. Adjudicación de capacidad de infraestructu"
     ]
   ],
   "fronterizos": [
@@ -8107,6 +8275,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title5",
+      "art-18",
+      "Artículo 18. Líneas de actuación."
     ]
   ],
   "frecuencia": [
@@ -9591,6 +9765,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-34",
+      "Artículo 34. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-12",
+      "Artículo 682-12. Fraccionamiento de la liquidación por "
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del título IX del texto refund"
     ]
   ],
   "frecuentes": [
@@ -10663,6 +10855,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Despacho de equipajes personales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
     ]
   ],
   "frio": [
@@ -12833,6 +13031,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-ter",
+      "Artículo 66 ter. Arrendamiento de habitaciones."
     ]
   ],
   "frutas": [
@@ -15715,6 +15919,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-66",
       "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-19",
+      "Artículo 232-19. Determinación del patrimonio final."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-2",
+      "Artículo 333-2. Graduación de las sanciones."
     ]
   ],
   "fronterizas": [
@@ -16373,6 +16601,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 77.4 del texto r"
     ]
   ],
   "fraccionados": [
@@ -17227,6 +17467,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de cálculo del recurso en los"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
+      "Artículo primero. Impuesto sobre el Valor de la Producc"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-38",
+      "Artículo 38. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-45",
+      "Artículo 45. Pagos anticipados y a cuenta."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación de la evaluación de im"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-3",
+      "Artículo 211-3. Publicidad e información."
     ]
   ],
   "frustrado": [
@@ -17307,6 +17577,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title5",
+      "art-54",
+      "Artículo 54. Retención de pagos."
     ]
   ],
   "fraccionado": [
@@ -17891,6 +18167,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-62",
       "Artículo 62. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
+      "Artículo primero. Impuesto sobre el Valor de la Producc"
     ]
   ],
   "franjas": [
@@ -18265,6 +18547,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-230",
       "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-27",
+      "Artículo 27. Parlamento Joven de Navarra."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-26",
+      "Artículo 26. Adjudicación de capacidad de infraestructu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-36",
+      "Artículo 36. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-38",
+      "Artículo 38. Zona de afectación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-59",
+      "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-64",
+      "Artículo 64. Medios de comunicación social."
     ]
   ],
   "frustrar": [
@@ -18309,6 +18645,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-108",
+      "Artículo 108. Inspección."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-321-3",
+      "Artículo 321-3. Estatuto personal de los inspectores de"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-4",
+      "Artículo 322-4. Las actas de inspección."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-17",
+      "Artículo 17. Ejercicio de los derechos propios por los "
     ]
   ],
   "fraccionamiento": [
@@ -19293,6 +19653,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title10",
+      "art-80",
+      "Artículo 80. El 1,5 por cien cultural."
     ]
   ],
   "fraccionables": [
@@ -19319,6 +19685,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "fraccionar": [
@@ -19471,6 +19843,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-67",
       "Artículo 67. Ejecución de la sanción de pérdida de habe"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "fraccionamientos": [
@@ -19647,6 +20025,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-20",
       "Artículo 20. Pago."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del título IX del texto refund"
     ]
   ],
   "fraudulento": [
@@ -19745,6 +20141,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-20",
+      "Artículo 20. Jóvenes y empleo."
     ]
   ],
   "fracaso": [
@@ -19789,6 +20191,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-19",
+      "Artículo 19. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-32",
+      "Artículo 32. La familia en el ámbito de la escuela."
     ]
   ],
   "framework": [
@@ -20265,6 +20685,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "frenado": [
@@ -20597,6 +21023,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección del suelo rural de valor agrícol"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-33",
+      "Artículo 33. Objetivos de ordenación."
     ]
   ],
   "frutales": [
@@ -20863,6 +21295,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-70",
+      "Artículo 70. Juegos de suerte, envite o azar y máquinas"
     ]
   ],
   "fruto": [
@@ -21141,6 +21579,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-266",
       "Artículo 266. Cambio del uso forestal."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Prestación única para atender necesida"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-13",
+      "Artículo 211-13. Concursos y sorteos."
     ]
   ],
   "fracturacion": [
@@ -22553,6 +23021,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
       "Artículo segundo. Reforma de la disposición adicional ú"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-25",
+      "Artículo 25. Jóvenes y servicios sociales."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-25",
+      "Artículo 25. Análisis técnico del expediente."
     ]
   ],
   "franquicias": [
@@ -23009,6 +23489,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-28",
+      "Artículo 28. De la Deuda pública."
     ]
   ],
   "frasco": [
@@ -23739,6 +24225,84 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de Víctimas de la Guerra Civil y la D"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentos de la Memoria Democrática de las"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-9",
+      "Artículo 9. Secciones museísticas de la Memoria Democrá"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento de la actividad de las entidades m"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-22",
+      "Artículo 22. Reparación jurídica de las víctimas de la "
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-26",
+      "Artículo 26. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title5",
+      "art-28",
+      "Artículo 28. Investigación científica y divulgación."
     ]
   ],
   "franquistas": [
@@ -23747,6 +24311,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-31",
       "Artículo 31. Incautaciones de bienes y sanciones económ"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-9",
+      "Artículo 9. Secciones museísticas de la Memoria Democrá"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-24",
+      "Artículo 24. Censo de símbolos, leyendas y menciones fr"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-25",
+      "Artículo 25. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "franquismo": [
@@ -23767,6 +24355,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-23",
+      "Artículo 23. Actos contrarios a la Memoria Democrática."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title6",
+      "art-30",
+      "Artículo 30. Comisión Técnica de Memoria y Reconocimien"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "fragiles": [
@@ -24165,6 +24777,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
     ]
   ],
   "freaticas": [
@@ -24249,6 +24867,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-14",
       "Artículo 14. Urbanización de frentes de parcela."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "freatica": [
@@ -25249,6 +25873,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-5",
+      "Artículo 331-5. Dotación inicial e incrementos de dotac"
     ]
   ],
   "franquiciados": [
@@ -25985,6 +26615,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-17",
       "Artículo 17. Presentación de la información obligatoria"
+    ]
+  ],
+  "fracasan": [
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-33",
+      "Artículo 33. Protección contra el acoso escolar y contr"
+    ]
+  ],
+  "frecuentan": [
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-55",
+      "Artículo 55. Derechos y deberes en el espacio urbano."
+    ]
+  ],
+  "fragmentaciones": [
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

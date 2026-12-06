@@ -2069,6 +2069,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-11",
       "Artículo 11. Informe técnico de valoración."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-122",
+      "Artículo 122-1. Obligación general."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la Ley de Patrimonio."
     ]
   ],
   "uso": [
@@ -5191,6 +5203,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-42-bis",
       "Artículo 42 bis. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-64",
+      "Artículo 64. Calificación de vivienda protegida."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-83-bis",
+      "Artículo 83 bis. Determinación del precio de venta máxi"
     ]
   ],
   "usados": [
@@ -7327,6 +7351,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-28",
       "Artículo 28. Obligaciones de espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos de uso de la capacidad de infraes"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "usando": [
@@ -7509,6 +7545,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-31",
+      "Artículo 231-31. Año de viudedad."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usufructo": [
@@ -8529,6 +8577,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho a la propiedad."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-30",
+      "Artículo 30. El deber de conservación y rehabilitación "
     ]
   ],
   "usaran": [
@@ -9529,6 +9583,78 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-15",
+      "Artículo 15. Definición de persona usuaria."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-quater",
+      "Artículo 66 quater. Arrendamiento de habitaciones en zo"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-quinquies",
+      "Artículo 66 quinquies. Renta y negocios jurídicos para "
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-3",
+      "Artículo 251-3. Obligaciones comunes para todo tipo de "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-8",
+      "Artículo 252-8. Servicios de las empresas concesionaria"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-10",
+      "Artículo 252-10. Garantía de los viajes combinados."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title1",
+      "art-10",
+      "Artículo 10. Vehículos."
     ]
   ],
   "usen": [
@@ -9789,6 +9915,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "usufructuario": [
@@ -10391,6 +10523,42 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-68",
+      "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-31",
+      "Artículo 231-31. Año de viudedad."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligados al pago."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-23",
+      "Artículo 631-23. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-27",
+      "Artículo 632-27. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-28",
+      "Artículo 632-28. Requisitos."
     ]
   ],
   "usufructos": [
@@ -10569,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Protección de la información facilitada en "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-53",
+      "Artículo 53. Modificación del capítulo III del título X"
     ]
   ],
   "usado": [
@@ -10943,6 +11117,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-203",
+      "Artículo 203. Mecanismos adicionales para la financiaci"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 67 del texto ref"
     ]
   ],
   "usual": [
@@ -11179,6 +11365,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-35",
       "Artículo 35. Enajenación de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-122",
+      "Artículo 122-1. Obligación general."
     ]
   ],
   "usura": [
@@ -11781,6 +11979,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
     ]
   ],
   "usada": [
@@ -11921,6 +12125,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-57",
       "Artículo 57. Caducidad por falta de uso de la marca."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-132",
+      "Artículo 132. Requisitos para transmitir o ceder el uso"
     ]
   ],
   "usb": [
@@ -12293,6 +12503,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title11",
       "art-98",
       "Artículo 98. Contención de precios en las zonas de merc"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-87",
+      "Artículo 87. Infracciones graves."
     ]
   ],
   "usarlo": [
@@ -12423,6 +12639,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-57",
       "Artículo 57. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-27-bis",
+      "Artículo 27 bis."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-64-bis",
+      "Artículo 64 bis. Régimen de acceso a vivienda de protec"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-70",
+      "Artículo 70. Registro público de demandantes de viviend"
     ]
   ],
   "usurpados": [

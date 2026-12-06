@@ -5639,6 +5639,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Área de influencia económica."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-92",
+      "Artículo 92. Contribución pública al régimen de visitas"
     ]
   ],
   "beneficioso": [
@@ -5737,6 +5743,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-120",
+      "Artículo 120. Tipología de las medidas."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-132",
+      "Artículo 132. Adopción de la medida de acogimiento en c"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-46",
+      "Artículo 46. Gradación de las sanciones."
     ]
   ],
   "bellas": [
@@ -6243,6 +6267,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-7",
+      "Artículo 7. Instituciones consultivas y órganos asesore"
     ]
   ],
   "beneficas": [
@@ -6587,6 +6617,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-28",
       "Artículo 28. Cuantía."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-32",
+      "Artículo 32. Cuantía."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-150",
+      "Artículo 150. Exenciones."
     ]
   ],
   "benefico": [
@@ -6787,6 +6829,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-178",
       "Artículo 178. Disposición de los bienes de los patrimon"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "becas": [
@@ -8387,6 +8441,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-162",
       "Artículo 162. Repercusión."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligados al pago."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-104",
+      "Artículo 104. Sujetos pasivos."
     ]
   ],
   "bebidas": [
@@ -9501,6 +9567,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-19",
       "Artículo 19. Definición."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "beneficiarse": [
@@ -10933,6 +11005,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-56",
       "Artículo 56. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "beneficencia": [
@@ -11393,6 +11471,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-67",
+      "Artículo 67. Bebidas alcohólicas y tabaco"
     ]
   ],
   "belico": [
@@ -11515,6 +11599,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-28",
       "Artículo 28. Sistema de cooperación en materia de Prote"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-44",
+      "Artículo 235-44. Adopción internacional de menores."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "beneficia": [
@@ -11595,6 +11691,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Multifuncionalidad de los montes."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-44",
+      "Artículo 44. Requisitos para proceder al pago."
     ]
   ],
   "becada": [
@@ -11899,6 +12007,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-66",
       "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-38",
+      "Artículo 38. Financiación de las cámaras."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-68-bis",
+      "Artículo 68 bis. Índice de referencia de precios de alq"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-129",
+      "Artículo 129. Formalización del acogimiento."
     ]
   ],
   "benefician": [
@@ -12069,6 +12195,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
     ]
   ],
   "beneficiara": [
@@ -12521,6 +12659,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-196",
       "Artículo 196. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-104",
+      "Artículo 104. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-29",
+      "Artículo 29. Modalidades de financiación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
     ]
   ],
   "benefactores": [
@@ -13403,6 +13565,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-17",
       "Artículo 17. Cómputo de determinadas ayudas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación del título IX del texto refund"
     ]
   ],
   "becarios": [
@@ -13639,6 +13813,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-29",
       "Artículo 29. Becarios."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación del título IX del texto refund"
     ]
   ],
   "benefica": [
@@ -13719,6 +13905,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-3",
+      "Artículo 652-3. Base imponible y tipo de gravamen de la"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 21/2005."
     ]
   ],
   "belicismo": [
@@ -13851,6 +14049,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-41",
       "Artículo 41. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-2",
+      "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-190",
+      "Artículo 190. Sanciones en materia de producción agroal"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-201",
+      "Artículo 201. Sanciones en materia de producción integr"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-10",
+      "Artículo 332-10. Gratuidad de los cargos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-333",
+      "Artículo 333-1. Actos de disposición."
     ]
   ],
   "beneficiosas": [
@@ -14003,6 +14231,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Prácticas beneficiosas para la agricultura "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-7",
+      "Artículo 123-7. Integración contractual de la oferta, l"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-10",
+      "Artículo 211-10. Requisitos en materia de consumo para "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-11",
+      "Artículo 211-11. Reducción en el precio de los bienes o"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-6",
+      "Artículo 312-6. Principio de proporcionalidad."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-261-2",
+      "Artículo 261-2. Ámbito de aplicación."
     ]
   ],
   "belleza": [
@@ -14683,6 +14941,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de la política autonómica en mat"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
     ]
   ],
   "beneficiase": [
@@ -16255,6 +16519,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "becerro": [

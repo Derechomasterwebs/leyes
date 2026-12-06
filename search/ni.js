@@ -4667,6 +4667,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-42",
       "Artículo 42. Supuestos de notificaciones con dos intent"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Infracciones muy graves específicas en"
     ]
   ],
   "niegue": [
@@ -6155,6 +6167,462 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-78",
+      "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-150",
+      "Artículo 150. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-159",
+      "Artículo 159. Competencias de los entes locales."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal y territorial de aplicación"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-4",
+      "Artículo 4. Interpretación de las normas relativas a lo"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-5",
+      "Artículo 5. El interés superior del niño o el adolescen"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección contra los maltratos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-13",
+      "Artículo 13. Fomento y apoyo a la educación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-19",
+      "Artículo 19. Conocimiento riguroso y divulgación de la "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-24",
+      "Artículo 24. Actuación de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-29",
+      "Artículo 29. El defensor o defensora de los derechos de"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-31",
+      "Artículo 31. Libertad de expresión."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-35",
+      "Artículo 35. Libertad de asociación y reunión."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho a la protección del honor, la dign"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-38",
+      "Artículo 38. Derechos de relación y convivencia."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-49",
+      "Artículo 49. Atención educativa de niños o adolescentes"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-51",
+      "Artículo 51. Atención educativa al niño o adolescente e"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-52",
+      "Artículo 52. No-escolarización, absentismo y abandono e"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-53",
+      "Artículo 53. Los niños y los adolescentes como ciudadan"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-78",
+      "Artículo 78. Prevención de la desprotección."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-79",
+      "Artículo 79. Elaboración de listas de indicadores y de "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-84",
+      "Artículo 84. Priorización de la permanencia del niño o "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-86",
+      "Artículo 86. Registro unificado de maltratos infantiles"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-89",
+      "Artículo 89. Protección en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-92",
+      "Artículo 92. Servicio de atención inmediata mediante re"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-96",
+      "Artículo 96. Determinación de las situaciones de maltra"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-99",
+      "Artículo 99. Competencia en materia de riesgo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-100",
+      "Artículo 100. Deber de comunicación, intervención y den"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-101",
+      "Artículo 101. Expediente de el niño y el adolescente."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-103",
+      "Artículo 103. Intervención de los servicios sociales."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-104",
+      "Artículo 104. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-106",
+      "Artículo 106. Procedimiento de desamparo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-107",
+      "Artículo 107. Procedimiento simplificado."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-109",
+      "Artículo 109. Efectos de la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-110",
+      "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-111",
+      "Artículo 111. Atención inmediata y transitoria en famil"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-114",
+      "Artículo 114. Acumulación procesal."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-115",
+      "Artículo 115. Cambio de circunstancias."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-116",
+      "Artículo 116. Régimen de relación y visitas."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-117",
+      "Artículo 117. Información al niño o adolescente desampa"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-119",
+      "Artículo 119. Guarda protectora."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-120",
+      "Artículo 120. Tipología de las medidas."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-122",
+      "Artículo 122. Revisión y modificación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-123",
+      "Artículo 123. Impugnación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-124",
+      "Artículo 124. Extinción."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-125",
+      "Artículo 125. Medida de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-126",
+      "Artículo 126. Clases."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-127",
+      "Artículo 127. Acogimiento en familia extensa y acogimie"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-129",
+      "Artículo 129. Formalización del acogimiento."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-130",
+      "Artículo 130. Finalización del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-132",
+      "Artículo 132. Adopción de la medida de acogimiento en c"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-133",
+      "Artículo 133. Centros o unidades de educación intensiva"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-139",
+      "Artículo 139. Medidas educativas en caso de incumplimie"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-140",
+      "Artículo 140. Criterios para la aplicación de las medid"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-142",
+      "Artículo 142. Contenido y función de las medidas educat"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-144",
+      "Artículo 144. Aplicación de la medida."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-147",
+      "Artículo 147. Medida de acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-148",
+      "Artículo 148. Resolución de acogimiento."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-150",
+      "Artículo 150. Finalización del acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-157",
+      "Artículo 157. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-159",
+      "Artículo 159. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-167",
+      "Artículo 167. Prescripción de las infracciones y de las"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-5",
+      "Artículo 5. Niños y adolescentes."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica sometida al nivel de "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-17",
+      "Artículo 17. Impuestos cedidos a la generalidad."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-28",
+      "Artículo 28. Medidas de apoyo a niños y adolescentes."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-31",
+      "Artículo 31. Traslado de niños y adolescentes a otros p"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-32",
+      "Artículo 32. La familia en el ámbito de la escuela."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-33",
+      "Artículo 33. Promoción de plazas de educación infantil "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-43",
+      "Artículo 43. Drogadicción y demás conductas que generan"
     ]
   ],
   "nivelacion": [
@@ -6445,6 +6913,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-205",
+      "Artículo 205."
     ]
   ],
   "niquel": [
@@ -7855,6 +8335,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-133",
       "Artículo 133. La Sección personal ferroviario."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-24",
+      "Artículo 632-24. Requisitos."
     ]
   ],
   "nietos": [
@@ -8837,6 +9323,60 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias que se transfieren a los conse"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-30",
+      "Artículo 30. Implantación de un modelo coeducativo."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-99",
+      "Artículo 99. Prevalencia del derecho a la salud."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-119",
+      "Artículo 119. Tráfico y explotación sexual."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-122",
+      "Artículo 122. Igualdad de género en el deporte."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-123",
+      "Artículo 123. Medidas para promover el deporte femenino"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y concepto."
     ]
   ],
   "nina": [
@@ -8941,6 +9481,54 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-12",
       "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-78",
+      "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-150",
+      "Artículo 150. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-159",
+      "Artículo 159. Competencias de los entes locales."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-17",
+      "Artículo 17. Impuestos cedidos a la generalidad."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-33",
+      "Artículo 33. Promoción de plazas de educación infantil "
     ]
   ],
   "niegan": [
@@ -8973,6 +9561,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-2",
+      "Artículo 212-2. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-9",
+      "Artículo 322-9. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-103",
+      "Artículo 103. Intervención de los servicios sociales."
     ]
   ],
   "nitratos": [
@@ -9317,6 +9923,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-66",
       "Artículo 66. Adaptación al cambio climático en materia "
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-25",
+      "Artículo 25. Tipificación de las infracciones cometidas"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
     ]
   ],
   "nieve": [
@@ -9469,6 +10087,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-41",
       "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "nicotina": [
@@ -10653,6 +11277,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-28",
+      "Artículo 28. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
     ]
   ],
   "niif": [
@@ -11567,6 +12215,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "nid": [
@@ -11729,6 +12383,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-103",
+      "Artículo 103. Ejercicio de la autonomía de los centros "
     ]
   ],
   "niendo": [
@@ -11919,6 +12579,22 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-3",
       "Artículo 3. Emblema oficial y bandera."
+    ]
+  ],
+  "nidad": [
+    [
+      "BOE-A-2007-1896",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ]
+  ],
+  "ninera": [
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-33",
+      "Artículo 33. Promoción de plazas de educación infantil "
     ]
   ]
 };

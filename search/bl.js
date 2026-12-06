@@ -2429,6 +2429,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación del capítulo II del título IX"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "bloqueada": [
@@ -5101,6 +5119,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "blasones": [

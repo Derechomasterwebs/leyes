@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-06T01:02:20.448158+00:00",
+  "generado": "2026-12-06T01:32:53.329899+00:00",
   "desde": "2026-11-06",
   "hasta": "2026-12-06",
-  "total": 94,
+  "total": 101,
   "items": [
     {
       "idBoe": "BOE-A-2026-23176",
@@ -462,6 +462,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2007-6820/indice.js"
     },
     {
+      "idBoe": "BOE-A-2007-13685",
+      "titulo": "Ley 2/2007, de 5 de junio, del Diari Oficial de la Generalitat de Catalunya.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 13,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2007-13685/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2006-20764",
       "titulo": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
       "rango": "Ley",
@@ -700,6 +712,249 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2005-19154/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-25031",
+      "titulo": "Ley Foral 16/2026, de 5 de noviembre, de Juventud y Justicia Intergeneracional.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-09",
+      "totalArticulos": 91,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-25031/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2011-7411",
+      "titulo": "Ley Foral 11/2011, de 1 de abril, de Juventud.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-09",
+      "totalArticulos": 42,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2011-7411/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-25364",
+      "titulo": "Ley 6/2026, de 13 de noviembre, del régimen patrimonial del matrimonio.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-12-03",
+      "totalArticulos": 92,
+      "modificados": 92,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y aplicación.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La igualdad entre cónyuges.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La familia y su dirección.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Domicilio familiar.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De las cargas familiares y sus beneficiarios.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligación de levantamiento de las cargas familiares.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contribución al levantamiento de las cargas familiares.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Trabajo para la familia.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Aportación de la vivienda y el ajuar familiar por uno de los cónyuges.",
+          "nota": "Ref. BOE-A-2026-25364 (vigencia 2027-01-17)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-25364/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-25031",
+      "titulo": "Ley Foral 16/2026, de 5 de noviembre, de Juventud y Justicia Intergeneracional.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-28",
+      "totalArticulos": 91,
+      "modificados": 91,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos y deberes de las personas jóvenes.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Administraciones públicas con competencias en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos de competencias en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias de la Administración de la Comunidad Foral de Navarra en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias del departamento competente en materia de juventud.",
+          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-25031/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-25030",
+      "titulo": "Ley 14/2026, de 21 de octubre, de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación y del Consejo General de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-28",
+      "totalArticulos": 72,
+      "modificados": 72,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades de las cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de las cámaras.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Participación en otras entidades.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones entre cámaras y con otras entidades o instituciones.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planes camerales.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Delegaciones, oficinas y puntos de servicio.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificaciones del ámbito territorial.",
+          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-25030/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-25029",
@@ -1808,6 +2063,79 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24702/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24504",
+      "titulo": "Ley de Cantabria 11/2026, de 10 de noviembre, de Autoridad del Profesorado y de la Convivencia Escolar en los centros educativos de la Comunidad Autónoma de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-23",
+      "totalArticulos": 20,
+      "modificados": 20,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos del profesorado en el ejercicio de la función docente.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoridad pública.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Apoyo y reconocimiento.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Normas de convivencia.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas educativas.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas correctoras.",
+          "nota": "Ref. BOE-A-2026-24504 (vigencia 2026-11-17)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24504/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24439",

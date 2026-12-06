@@ -593,6 +593,48 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title3",
       "art-58",
       "Artículo 58. Interpretación e integración."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-92",
+      "Artículo 92. De los consejos insulares."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-24",
+      "Artículo 24. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-11",
+      "Artículo 11. Coste efectivo."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-12",
+      "Artículo 12. Medios personales."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-13",
+      "Artículo 13. Medios materiales."
     ]
   ],
   "einecs": [
@@ -805,6 +847,14 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "eivissencs": [
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-96",
+      "Artículo 96. Instituciones consultivas."
     ]
   ]
 };

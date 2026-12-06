@@ -373,6 +373,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Clases de suelo y categorías."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-200",
+      "Artículo 200."
     ]
   ],
   "clasificacion": [
@@ -2407,6 +2419,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-233",
       "Artículo 233. Clasificación de los montes de la Comunid"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-25",
+      "Artículo 25. Libro del edificio."
     ]
   ],
   "clausulas": [
@@ -17039,6 +17057,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-76",
       "Artículo 76. Inventario y huella de carbono."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-66",
+      "Artículo 66. Jóvenes, medio ambiente y ecología."
     ]
   ],
   "claramente": [
@@ -18333,6 +18357,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-15",
       "Artículo 15. Asamblea ciudadana navarra del cambio clim"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
     ]
   ],
   "clave": [
@@ -19375,6 +19405,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-357",
       "Artículo 357. Tarifas."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title6",
+      "art-48",
+      "Artículo 48. Estabilidad costera."
     ]
   ],
   "claras": [
@@ -19647,6 +19683,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-12",
+      "Artículo 211-12. Obsequios."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
     ]
   ],
   "clasificaciones": [
@@ -20231,6 +20279,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-211",
       "Artículo 211. Clasificación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-20",
+      "Artículo 20. Clasificaciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-200",
+      "Artículo 200."
     ]
   ],
   "clemencia": [
@@ -22449,6 +22509,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-16",
       "Artículo 16. Suelo no urbanizable de protección."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-19",
+      "Artículo 19. Catálogo de playas de la Comunitat Valenci"
     ]
   ],
   "claros": [
@@ -23039,6 +23105,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-9",
+      "Artículo 262-9. Prácticas vinculadas y combinadas."
     ]
   ],
   "claro": [
@@ -23743,6 +23815,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Papeletas y sobres."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-39",
+      "Artículo 221-39. Relaciones personales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-36",
+      "Artículo 222-36. Relaciones entre tutores y tutelados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-17",
+      "Artículo 236-17. Relaciones entre padres e hijos."
     ]
   ],
   "clinicos": [
@@ -25001,6 +25097,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-164",
+      "Artículo 164. Conservación, mantenimiento y vigilancia "
     ]
   ],
   "clinicas": [
@@ -27657,6 +27759,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-78",
       "Artículo 78. Planes de actuación energética para la red"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-29",
+      "Artículo 29. Derechos y deberes de los maestros y los p"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-30",
+      "Artículo 30. Derecho y deber de convivencia."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos del profesorado en el ejercicio de"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas de convivencia."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas educativas."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-38",
+      "Artículo 38. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-52",
+      "Artículo 52. Solicitud de inicio de la evaluación de im"
     ]
   ],
   "clientela": [
@@ -29057,6 +29213,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-82",
       "Artículo 82. Objetivos de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-16",
+      "Artículo 16. Directrices para el planeamiento urbanísti"
     ]
   ],
   "climaticamente": [
@@ -29589,6 +29751,78 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-25",
       "Artículo 25. Recursos."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-94",
+      "Artículo 94. Régimen jurídico de los proyectos educativ"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-95",
+      "Artículo 95. Régimen jurídico de los proyectos educativ"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-98",
+      "Artículo 98. Ámbito de la autonomía organizativa."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-139",
+      "Artículo 139. Órganos de gobierno unipersonales y coleg"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-143",
+      "Artículo 143. Selección y nombramiento del director o d"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-146",
+      "Artículo 146. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-147",
+      "Artículo 147. Equipo directivo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-149",
+      "Artículo 149. Órganos de gobierno y de coordinación doc"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-151",
+      "Artículo 151. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-153",
+      "Artículo 153. Órganos de gobierno y de coordinación doc"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-155",
+      "Artículo 155. El claustro del profesorado."
     ]
   ],
   "clasico": [
@@ -29821,6 +30055,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Clases de suelo y categorías."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
     ]
   ],
   "clasifiquen": [
@@ -29991,6 +30231,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-266",
       "Artículo 266. Cambio del uso forestal."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "clasifique": [
@@ -30571,6 +30817,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-73",
       "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-7",
+      "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-17",
+      "Artículo 17. Los planes especiales de núcleos urbanos d"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title6",
+      "art-48",
+      "Artículo 48. Estabilidad costera."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title6",
+      "art-49",
+      "Artículo 49. Impacto económico y social."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-8",
+      "Artículo 8. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cloro": [
@@ -31453,6 +31741,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Cooperación y asistencia."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-23",
+      "Artículo 23. Comprobación de datos."
     ]
   ],
   "clerigos": [
@@ -31797,6 +32091,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-29",
       "Artículo 29. Competencias de la Administración del Esta"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-323",
+      "Artículo 323-1. Cuestiones generales."
     ]
   ],
   "clasicos": [
@@ -33023,6 +33323,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-68",
       "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "cl2006m": [
@@ -33613,6 +33919,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-8",
       "Artículo 8. Características de los productos terminados"
+    ]
+  ],
+  "clasificatorias": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-78",
+      "Artículo 78. Modificación del capítulo IV del título XV"
+    ]
+  ],
+  "clasista": [
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
     ]
   ]
 };

@@ -262,5 +262,13 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "art-17",
       "Artículo 17. Gestión y plazos."
     ]
+  ],
+  "aox": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ]
   ]
 };

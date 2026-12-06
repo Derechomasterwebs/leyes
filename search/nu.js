@@ -8007,6 +8007,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-26",
+      "Artículo 231-26. Ineficacia por nulidad, separación jud"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-27",
+      "Artículo 235-27. Impugnación del reconocimiento de la p"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-112-3",
+      "Artículo 112-3. Irrenunciabilidad de los derechos."
     ]
   ],
   "nula": [
@@ -9439,6 +9457,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-243",
       "Artículo 243. Concepto, alcance y naturaleza."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-56",
+      "Artículo 56. Jerarquía normativa y reserva de Ley."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-84",
+      "Artículo 84. Prohibición de sobreprecio."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-85",
+      "Artículo 85. Obligación de someter los actos y contrato"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-10",
+      "Artículo 123-10. Créditos o préstamos hipotecarios sobr"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-54",
+      "Artículo 54. Nulidad de autorizaciones y licencias."
     ]
   ],
   "nulos": [
@@ -10925,6 +10973,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-140",
+      "Artículo 140. Bonificaciones."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-3",
+      "Artículo 612-3. Deducción por alquiler de la vivienda h"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-2",
+      "Artículo 641-2. Tipo de gravamen en la adquisición de l"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios de las medidas de apoyo a las"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica sometida al nivel de "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-17",
+      "Artículo 17. Impuestos cedidos a la generalidad."
     ]
   ],
   "nuclear": [
@@ -13481,6 +13571,66 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-177",
       "Artículo 177. Exenciones."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-139-bis",
+      "Artículo 139 bis."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios de prioridad en el acceso."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-3",
+      "Artículo 612-3. Deducción por alquiler de la vivienda h"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-2",
+      "Artículo 641-2. Tipo de gravamen en la adquisición de l"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del título XXIV del texto ref"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-49",
+      "Artículo 49. Deducción por alquiler de la vivienda habi"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas para la adquisición, rehabilitación"
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title3",
+      "art-17",
+      "Artículo 17. Impuestos cedidos a la generalidad."
     ]
   ],
   "nucleo": [
@@ -14323,6 +14473,66 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Inventario municipal del arbolado urbano."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title1",
+      "art-4",
+      "Artículo 4. La familia y su dirección."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title2",
+      "art-12",
+      "Artículo 12. Cohesión social."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-17",
+      "Artículo 17. Los planes especiales de núcleos urbanos d"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-62",
+      "Artículo 221-62. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228",
+      "Artículo 228-1. Menores desamparados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231",
+      "Artículo 231-1. La heterogeneidad del hecho familiar."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "numerados": [
@@ -16619,6 +16829,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho del cónyuge supérstite al mantenim"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-54",
+      "Artículo 54. Derecho del cónyuge viudo al mantenimiento"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-62",
+      "Artículo 62. Momento de otorgamiento."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
     ]
   ],
   "nuestro": [
@@ -17251,6 +17491,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-19",
+      "Artículo 19. Comunicación, imagen, publicidad instituci"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-135",
+      "Artículo 135. Medios de comunicación social."
     ]
   ],
   "nucleares": [
@@ -19151,6 +19409,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-160",
       "Artículo 160. Constitución."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de atención solidaria de suministros"
     ]
   ],
   "nuda": [
@@ -19261,6 +19525,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-30",
+      "Artículo 631-30. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-18",
+      "Artículo 632-18. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-11",
+      "Artículo 682-11. Aplazamiento y fraccionamiento por los"
     ]
   ],
   "nudo": [
@@ -19611,6 +19893,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-68",
+      "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-23",
+      "Artículo 631-23. Requisitos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-27",
+      "Artículo 632-27. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-28",
+      "Artículo 632-28. Requisitos."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipología."
     ]
   ],
   "numeral": [
@@ -20479,6 +20791,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-13",
+      "Artículo 13. Fiestas de interés turístico."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-18",
+      "Artículo 18. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-119",
+      "Artículo 119. Tráfico y explotación sexual."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación no universitaria."
     ]
   ],
   "nube": [
@@ -20971,6 +21307,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-56",
       "Artículo 56. Nutrición del suelo."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
     ]
   ],
   "numera": [
@@ -21027,6 +21369,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
     ]
   ],
   "nutria": [
@@ -21135,6 +21483,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 4/1997."
     ]
   ],
   "numerario": [
@@ -21861,6 +22215,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-108",
+      "Artículo 108. Inspección."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-4",
+      "Artículo 322-4. Las actas de inspección."
     ]
   ],
   "numerado": [
@@ -22155,6 +22521,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-15",
       "Artículo 15. Objetivos."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "numeraciones": [
@@ -22745,6 +23117,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
     ]
   ],
   "nutricionistas": [
@@ -23157,6 +23535,26 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "nuptias": [
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-23",
+      "Artículo 23. Acción de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-59",
+      "Artículo 59. Ejercicio de la facultad de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
     ]
   ]
 };

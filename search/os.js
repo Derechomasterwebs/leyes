@@ -3691,6 +3691,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-4",
+      "Artículo 262-4. Información previa al contrato de crédi"
     ]
   ],
   "ostentaran": [
@@ -4323,6 +4329,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-40",
       "Artículo 40. Derecho de los colegiados a participar en "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencia."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ostentada": [
@@ -6129,6 +6147,48 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-42-quinquies",
       "Artículo 42 quinquies. Tramitación del procedimiento de"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title7",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-156",
+      "Artículo 156. Administración educativa."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-177",
+      "Artículo 177. Definición y condición."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación del órgano ambiental y del ó"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 9/2007 (Centro de "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
     ]
   ],
   "ostentando": [
@@ -6629,6 +6689,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-143",
+      "Artículo 143. Gestión del impuesto"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title1",
+      "art-8",
+      "Artículo 8. Abono y régimen fiscal de las prestaciones."
     ]
   ],
   "ostentaria": [
@@ -7025,6 +7103,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title8",
+      "art-54",
+      "Artículo 54. Sanciones."
     ]
   ],
   "ostensiblemente": [
@@ -8117,6 +8207,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-334",
+      "Artículo 334-1. Sujetos responsables."
     ]
   ],
   "osce": [
@@ -8487,6 +8583,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ]
+  ],
+  "osasunbidea": [
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-56",
+      "Artículo 56. Jóvenes y salud."
     ]
   ]
 };

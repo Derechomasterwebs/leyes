@@ -1841,6 +1841,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-11",
       "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-44",
+      "Artículo 44. Instalaciones y equipamientos de juventud."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-225-2",
+      "Artículo 225-2. Relaciones de consumo ambulantes o itin"
     ]
   ],
   "italia": [
@@ -3283,6 +3295,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-3",
       "Artículo 3. Medios de prueba."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-26",
+      "Artículo 26. Jóvenes y medio rural."
     ]
   ],
   "ites": [
@@ -3697,6 +3715,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-86",
       "Artículo 86. Devengo."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "items": [

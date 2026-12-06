@@ -220,5 +220,13 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
+  ],
+  "kmy": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-110",
+      "Artículo 110. Adición de un capítulo XXVI al título XXV"
+    ]
   ]
 };

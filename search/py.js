@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-59",
+      "Artículo 59. Modificación del capítulo XII del título X"
     ]
   ],
   "pymes": [

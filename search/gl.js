@@ -271,6 +271,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title8",
       "art-66",
       "Artículo 66. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title9",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y concepto de subvención."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-136",
+      "Artículo 136. Exenciones."
     ]
   ],
   "globales": [
@@ -2185,6 +2203,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-49",
       "Artículo 49. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-78",
+      "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-79",
+      "Artículo 79. Criterios de organización pedagógica en la"
     ]
   ],
   "glp": [

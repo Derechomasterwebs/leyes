@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-29",
       "Artículo 29. Fijación o modificación de las cuantías."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-153",
+      "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
     ]
   ],
   "totalidad": [
@@ -2899,6 +2905,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-105",
+      "Artículo 105. Modificación del capítulo XIX del título "
     ]
   ],
   "toxicas": [
@@ -3597,6 +3609,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-138",
+      "Artículo 138. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Infracciones muy graves específicas en"
     ]
   ],
   "totalmente": [
@@ -5901,6 +5931,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-15",
       "Artículo 15. Asamblea ciudadana navarra del cambio clim"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-70",
+      "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-97",
+      "Artículo 97. Perspectiva de género en los Planes de Sal"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "torax": [
@@ -6825,6 +6873,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-4",
+      "Artículo 4. Oportunidades y responsabilidades de las pe"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-35",
+      "Artículo 35. Definición."
     ]
   ],
   "totalizara": [
@@ -8405,6 +8465,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-segundo-garantias-por-cambio-de-empresario",
       "Artículo segundo. Garantías por cambio de empresario."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-65",
+      "Artículo 65. Supuestos de exención de responsabilidad."
     ]
   ],
   "toxicomania": [
@@ -14955,6 +15021,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de riesgos y control interno."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-196",
+      "Artículo 196. Mecanismos de control de la actuación del"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tomadora": [
@@ -17339,6 +17417,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-56",
       "Artículo 56. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-6",
+      "Artículo 211-6. Interés superior del menor."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "tomen": [
@@ -18067,6 +18157,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-153",
       "Artículo 153. Toma de posesión."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-18",
+      "Artículo 18. Actuaciones de la UAPE y la CAPE."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "toxicomanos": [
@@ -18335,6 +18443,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-102",
+      "Artículo 102. Modificación del capítulo II del título X"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido."
     ]
   ],
   "toneladas": [
@@ -20107,6 +20233,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
     ]
   ],
   "toxico": [
@@ -20791,6 +20923,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del capítulo III de la Ley 8/2"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-135",
+      "Artículo 135. Tipo de gravamen."
     ]
   ],
   "toponimia": [
@@ -20841,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-24",
       "Artículo 24. Nomenclátor Geográfico Básico de España."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "topografico": [
@@ -23057,6 +23207,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-105",
+      "Artículo 105. Concepto."
     ]
   ],
   "totalizados": [
@@ -23235,6 +23391,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "tomarlo": [
@@ -24299,6 +24467,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-25",
       "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
     ]
   ],
   "tocante": [
@@ -24529,6 +24703,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-19",
       "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección frente al acoso sexual y al aco"
     ]
   ],
   "torre": [
@@ -24717,6 +24897,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
     ]
   ],
   "tomarlos": [
@@ -25471,6 +25657,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-63",
       "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del capítulo III de la Ley 8/2"
     ]
   ],
   "toleren": [
@@ -27149,6 +27341,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-56",
       "Artículo 56. Tarifas."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-3",
+      "Artículo 652-3. Base imponible y tipo de gravamen de la"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título XV del texto refun"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-13",
+      "Artículo 211-13. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 21/2005."
     ]
   ],
   "torremolinos": [
@@ -27955,6 +28177,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-54",
       "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-27",
+      "Artículo 27. Privación de ayudas y subvenciones pública"
     ]
   ],
   "tos": [
@@ -29013,6 +29241,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-28",
+      "Artículo 232-28. Régimen."
     ]
   ],
   "torremocha": [
@@ -30269,6 +30503,38 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-119",
       "Artículo 119. Tarifas."
+    ]
+  ],
+  "top": [
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-22",
+      "Artículo 22. Reparación jurídica de las víctimas de la "
+    ]
+  ],
+  "tombola": [
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
+    ]
+  ],
+  "toc": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
+    ]
+  ],
+  "tota": [
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-3",
+      "Artículo 315-3. Calificación."
     ]
   ]
 };

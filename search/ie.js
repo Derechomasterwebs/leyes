@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title5",
       "art-167-quater",
       "Artículo 167 quater. Procedimiento para la inscripción "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-196",
+      "Artículo 196. Mecanismos de control de la actuación del"
     ]
   ],
   "iet": [

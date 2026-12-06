@@ -501,6 +501,90 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-58",
+      "Artículo 58. Jóvenes y diversidad sexual y de género."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-64",
+      "Artículo 64. Jóvenes y sociedad de la información."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Prestación única para atender necesida"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-21",
+      "Artículo 21. Cuerpos y fuerzas de seguridad."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas específicas de apoyo a las víctima"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-26",
+      "Artículo 26. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-38",
+      "Artículo 38. Observatorio de la Discriminación."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-39",
+      "Artículo 39. Comisión para la Protección y la Promoción"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-40",
+      "Artículo 40. Protocolo de atención a les víctimas."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-41",
+      "Artículo 41. Campañas y apoyo a las organizaciones y en"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "odontologo": [

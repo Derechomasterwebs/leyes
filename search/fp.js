@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["fp"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias y obligaciones en materia de "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "fpup": [

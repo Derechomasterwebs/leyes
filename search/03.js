@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["03"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "03a": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
+    ]
+  ],
+  "03b": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
+    ]
   ]
 };

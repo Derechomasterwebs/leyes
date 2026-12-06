@@ -12399,6 +12399,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-355",
       "Artículo 355. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-64",
+      "Artículo 64. Responsables."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-121",
+      "Artículo 121. Instrucción de causa penal."
     ]
   ],
   "tiempos": [
@@ -13723,6 +13741,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-25",
+      "Artículo 25. Tipificación de las infracciones cometidas"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-68",
+      "Artículo 68. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-12",
+      "Artículo 312-12. Principio pro persona consumidora."
     ]
   ],
   "titulados": [
@@ -15433,6 +15475,66 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-167-decies",
       "Artículo 167 decies. Sanciones de las entidades privada"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-25",
+      "Artículo 25. Tipificación de las infracciones cometidas"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title12",
+      "art-341",
+      "Artículo 341-1. Inicio."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 77.4 del texto r"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "tipicidad": [
@@ -15519,6 +15621,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-130",
       "Artículo 130. Del ejercicio de la potestad sancionadora"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-4",
+      "Artículo 312-4. Principio de tipicidad."
     ]
   ],
   "tipificar": [
@@ -15605,6 +15713,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-323-7",
+      "Artículo 323-7. Régimen disciplinario."
     ]
   ],
   "tir": [
@@ -16529,6 +16655,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-21",
       "Artículo 21. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-29",
+      "Artículo 29. Campings."
     ]
   ],
   "tiendan": [
@@ -16825,6 +16957,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la política de desarrollo ru"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title4",
+      "art-14",
+      "Artículo 14. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-135",
+      "Artículo 135."
     ]
   ],
   "ticu": [
@@ -17417,6 +17579,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipologías fisiopatológicas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-19",
+      "Artículo 19. Catálogo de playas de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-71",
+      "Artículo 71. Propiedad compartida."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-26",
+      "Artículo 26. Anteproyecto de construcción y explotación"
     ]
   ],
   "tipologia": [
@@ -18649,6 +18853,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-25",
       "Artículo 25. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-91",
+      "Artículo 91. Gradación de las sanciones."
     ]
   ],
   "tipicos": [
@@ -22859,6 +23069,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-85",
       "Artículo 85. Tarifas del impuesto."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "tim": [
@@ -24145,6 +24361,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-206",
       "Artículo 206. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones en materia de juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "ticket": [
@@ -24373,6 +24601,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-34",
       "Artículo 34. Cumplimiento de trámites por los inspeccio"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-70",
+      "Artículo 70. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-175",
+      "Artículo 175. Modificación de la Ley 31/2010 (área metr"
     ]
   ],
   "tipologicas": [
@@ -24387,6 +24627,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Planificación eléctrica."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
     ]
   ],
   "tipifican": [
@@ -24557,6 +24803,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-12",
+      "Artículo 12. Conductas contrarias a las normas de convi"
     ]
   ],
   "titularidades": [
@@ -25051,6 +25303,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-54",
       "Artículo 54. Deber general de colaboración en la defens"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-40",
+      "Artículo 40. Determinación de titularidades."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-76",
+      "Artículo 76. Determinación de titularidades."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-4",
+      "Artículo 232-4. Titularidades dudosas."
     ]
   ],
   "tireostatico": [
@@ -25111,6 +25381,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-212-2",
+      "Artículo 212-2. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title7",
+      "art-242-3",
+      "Artículo 242-3. Medios aceptables para hacer efectiva l"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-251-3",
+      "Artículo 251-3. Obligaciones comunes para todo tipo de "
     ]
   ],
   "tickets": [
@@ -25685,6 +25973,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "tipicamente": [
@@ -26167,6 +26461,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-78",
       "Artículo 78. Ámbito."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title5",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "tipograficamente": [
@@ -26471,6 +26771,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de declaración de utilidad pú"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-22",
+      "Artículo 22. Grupos informales de personas jóvenes."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-57",
+      "Artículo 57. Modificación del Decreto legislativo 1/200"
     ]
   ],
   "tiva": [
@@ -26493,6 +26805,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-28",
       "Artículo 28. Tipos."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-54",
+      "Artículo 54. Atención a mujeres con especiales dificult"
     ]
   ],
   "tirarlos": [
@@ -27133,6 +27451,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
       "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-37",
+      "Artículo 37. Faltas y sanciones relacionadas con la con"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-66",
+      "Artículo 66. Sanciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-68",
+      "Artículo 68. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-312-12",
+      "Artículo 312-12. Principio pro persona consumidora."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333",
+      "Artículo 333-1. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 9/2007 (Centro de "
     ]
   ],
   "tirfaa": [
@@ -27227,6 +27587,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-56",
+      "Artículo 56. Tipificación."
     ]
   ],
   "tipo1": [
@@ -27391,6 +27769,96 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-61",
       "Artículo 61. Tarifas."
+    ]
+  ],
+  "tivas": [
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-109",
+      "Artículo 109."
+    ]
+  ],
+  "tipomorfologia": [
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ]
+  ],
+  "tipologicos": [
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ]
+  ],
+  "tica": [
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-51",
+      "Artículo 51. Principios generales."
+    ]
+  ],
+  "tiquets": [
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
+    ]
+  ],
+  "titula": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-41",
+      "Artículo 41. Modificación del capítulo VI del título VI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-47",
+      "Artículo 47. Modificación del capítulo IV del título IX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-57",
+      "Artículo 57. Modificación del capítulo IX del título XI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del capítulo XIV del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-85",
+      "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-103",
+      "Artículo 103. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-204",
+      "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
     ]
   ]
 };

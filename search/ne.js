@@ -5381,6 +5381,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-70",
       "Artículo 70. Suspensión cautelar de los Planes de Orden"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Obligación de oferta de alquiler socia"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-62",
+      "Artículo 62. Integración de la perspectiva de género en"
     ]
   ],
   "necesario": [
@@ -11089,6 +11101,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-167-2",
       "Artículo 167 nonies. Infracciones de las entidades priv"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones y sanciones específicas en ma"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-334",
+      "Artículo 334-1. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -11739,6 +11775,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title6",
+      "art-147",
+      "Artículo 147. Tipología de las Infracciones."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-3",
+      "Artículo 331-3. Infracciones en materia de transaccione"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "negra": [
@@ -12151,6 +12235,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-538",
       "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo III del título V"
     ]
   ],
   "negociaciones": [
@@ -13677,6 +13773,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title4",
+      "art-51",
+      "Artículo 51. Autorizaciones."
     ]
   ],
   "negociados": [
@@ -15501,6 +15603,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-81",
+      "Artículo 81. Promoción de la participación de las mujer"
     ]
   ],
   "negociacion": [
@@ -18039,6 +18147,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-9",
+      "Artículo 9. Efectos de la extinción en vida."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-57",
+      "Artículo 57. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-62",
+      "Artículo 222-62. Validez de los actos realizados con o "
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-110",
+      "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Seguridad de Cataluña."
     ]
   ],
   "negociar": [
@@ -20953,6 +21097,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-86",
+      "Artículo 86. Medidas específicas para prevenir el acoso"
     ]
   ],
   "negociables": [
@@ -23739,6 +23889,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. Acuerdos con organismos multilaterales de "
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-70",
+      "Artículo 70. Protección frente al acoso sexual y al aco"
     ]
   ],
   "negligentes": [
@@ -23765,6 +23921,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-15",
       "Artículo 15. Responsabilidad de las asociaciones inscri"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-17",
+      "Artículo 322-17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-11",
+      "Artículo 332-11. Responsabilidad."
     ]
   ],
   "neutral": [
@@ -24527,6 +24695,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "articulo-vigesimo-contratacion-a-plazo-de-energia-electrica",
       "Artículo vigésimo. Contratación a plazo de energía eléc"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-65",
+      "Artículo 65. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "neta": [
@@ -26289,6 +26463,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-80",
       "Artículo 80. Uso de modos sostenibles y combustibles al"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-6",
+      "Artículo 6. De las cargas familiares y sus beneficiario"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-44",
+      "Artículo 44. De las cargas familiares y sus beneficiari"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-5",
+      "Artículo 231-5. Gastos familiares."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-94",
+      "Artículo 94. Promoción del ejercicio de derechos de con"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-110",
+      "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-14",
+      "Artículo 14. Ayudas por niños nacidos con daños que req"
     ]
   ],
   "netos": [
@@ -30215,6 +30431,108 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-28",
+      "Artículo 28. Capacidad."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-43",
+      "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221",
+      "Artículo 221-1. Función de protección"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-21",
+      "Artículo 231-21. Capacidad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-16",
+      "Artículo 236-16. Progenitores menores."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-5",
+      "Artículo 237-5. Nacimiento del derecho"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen jurídico común."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-81",
+      "Artículo 81. Los titulares de viviendas de protección o"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-87",
+      "Artículo 87. Los derechos de adquisición en favor de la"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-99",
+      "Artículo 99. Cupos especiales de reserva."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331",
+      "Artículo 331-1. Infracciones en materia de seguridad y "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-41",
+      "Artículo 41. Derecho a un nivel básico de bienestar."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-4",
+      "Artículo 4. Persona en situación de dependencia."
     ]
   ],
   "negar": [
@@ -30421,6 +30739,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-68",
+      "Artículo 68. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title7",
+      "art-71",
+      "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-125",
+      "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -30671,6 +31019,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-62",
+      "Artículo 62. Principios contractuales en la transmisión"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-2",
+      "Artículo 123-2. Protección contra los abusos contractua"
     ]
   ],
   "neutralizacion": [
@@ -31123,6 +31483,120 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-28",
+      "Artículo 28. Capacidad."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-66",
+      "Artículo 66. Modificación."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-28",
+      "Artículo 28. Tramitación de proyectos promovidos por la"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-7",
+      "Artículo 211-7. Emancipación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-11",
+      "Artículo 211-11. Vida independiente del menor."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-12",
+      "Artículo 211-12. Actos que requieren complemento de cap"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-37",
+      "Artículo 222-37. Deber de educación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-44",
+      "Artículo 222-44. Autorización judicial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-223-4",
+      "Artículo 223-4. Contenido."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-226",
+      "Artículo 226-1. Concepto y tipo de designación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234-10",
+      "Artículo 234-10. Prestación alimentaria."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-11",
+      "Artículo 236-11. Ejercicio de la potestad parental en c"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-4",
+      "Artículo 237-4. Derecho a reclamar alimentos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-90",
+      "Artículo 90. Finalidad y ámbitos de la autonomía de los"
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas jóvenes."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-11",
+      "Artículo 333-11. Reducción de las sanciones:"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "negros": [
@@ -31185,6 +31659,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "negando": [
@@ -31205,6 +31685,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-85",
       "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-88",
+      "Artículo 88. Infracciones muy graves."
     ]
   ],
   "negociando": [
@@ -31793,6 +32279,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "nervio": [
@@ -31973,6 +32465,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3-quinquies",
       "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-45",
+      "Artículo 45. Igualdad en el acceso y la ocupación de la"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "neonatal": [
@@ -32937,6 +33441,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-22",
+      "Artículo 22. Informes de impacto de género."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-117",
+      "Artículo 117. Envejecimiento activo."
     ]
   ],
   "negandoles": [
@@ -33317,6 +33833,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-20",
+      "Artículo 233-20. Atribución o distribución del uso de l"
     ]
   ],
   "necesitare": [
@@ -33737,6 +34259,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la prevención, la protección y l"
     ]
   ],
   "neurologicas": [
@@ -34303,6 +34831,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-47",
       "Artículo 47. Restricciones generales en ámbitos no agra"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "neumaticas": [
@@ -35797,6 +36331,22 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-24",
       "Artículo 24. Novación de la donación universal."
+    ]
+  ],
+  "neospora": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
+    ]
+  ],
+  "necesidaddeautorizacion": [
+    [
+      "BOE-A-1999-2943",
+      "title3",
+      "art-24",
+      "Artículo 24. Necesidaddeautorización."
     ]
   ]
 };

@@ -5611,6 +5611,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-48",
       "Artículo 48. Registro de la denominación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "utiles": [
@@ -12411,6 +12417,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-90",
       "Artículo 90. Derechos conferidos por el registro."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-90",
+      "Artículo 90. Uso de los inmuebles de titularidad públic"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-164",
+      "Artículo 164. Extinción de la personalidad jurídica del"
+    ],
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-1",
+      "Artículo 1. Supresión del Instituto para la Promoción y"
     ]
   ],
   "utilizadas": [
@@ -15461,6 +15485,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-344",
       "Artículo 344. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-184",
+      "Artículo 184. Finalidades y competencias del Consejo Ca"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-194",
+      "Artículo 194. Finalidades y funciones del Consejo Catal"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title2",
+      "art-15",
+      "Artículo 15. Clasificación de los transportes públicos "
     ]
   ],
   "utensilios": [
@@ -15685,6 +15733,36 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-8",
       "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-113",
+      "Artículo 113. Medidas de protección."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title7",
+      "art-99",
+      "Artículo 99. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-30",
+      "Artículo 231-30. Derecho al ajuar de la vivienda."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-32",
+      "Artículo 232-32. Bienes privativos."
     ]
   ],
   "utilizo": [
@@ -16073,6 +16151,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-83",
       "Artículo 83. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la Ley de Patrimonio."
     ]
   ],
   "utiliza": [
@@ -17171,6 +17255,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title6",
+      "art-46",
+      "Artículo 46. Concepto y régimen jurídico de las estacio"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "utilidades": [
@@ -17347,6 +17449,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-11",
+      "Artículo 11. Objetivos en el ámbito de la producción fo"
     ]
   ],
   "utilizable": [
@@ -17511,6 +17619,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
     ]
   ],
   "utilizaciones": [
@@ -17861,6 +17975,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-41",
+      "Artículo 41. Detección de utilizaciones y situaciones a"
     ]
   ],
   "uti": [

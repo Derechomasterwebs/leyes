@@ -6715,6 +6715,78 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-29",
+      "Artículo 29. Pactos en previsión de ruptura matrimonial"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-13",
+      "Artículo 211-13. Falta de otorgamiento del complemento "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-20",
+      "Artículo 231-20. Pactos en previsión de una ruptura mat"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-72",
+      "Artículo 72. Sistema de prestaciones para el pago del a"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatoria de las prestaciones."
+    ],
+    [
+      "BOE-A-2009-13565",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-133-4",
+      "Artículo 133-4. El sector público y el arbitraje de con"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-9",
+      "Artículo 252-9. Servicios financieros y de inversión de"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title3",
+      "art-16",
+      "Artículo 16. El departamento titular de las competencia"
     ]
   ],
   "otorgue": [
@@ -9959,6 +10031,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-50",
       "Artículo 50. Definición amplia y sucesión intestada."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-20",
+      "Artículo 20. Clasificaciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-47",
+      "Artículo 47. Normas generales."
     ]
   ],
   "otorgaron": [
@@ -10033,6 +10117,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-63",
       "Artículo 63. Novación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-20",
+      "Artículo 231-20. Pactos en previsión de una ruptura mat"
     ]
   ],
   "otorgante": [
@@ -10431,6 +10521,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-51",
       "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-35",
+      "Artículo 35. Exigencia de licencia de autotaxi."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-3",
+      "Artículo 212-3. Documento de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-27",
+      "Artículo 235-27. Impugnación del reconocimiento de la p"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-2",
+      "Artículo 633-2. Tarifa reducida."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-101-bis",
+      "Artículo 101 bis. Adjudicación de viviendas con protecc"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-37",
+      "Artículo 37. Utilización de la zona de servidumbre."
     ]
   ],
   "otorgandole": [
@@ -10595,6 +10727,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-42",
       "Artículo 42. Solicitud de transformación de una marca d"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-31",
+      "Artículo 31. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-45",
+      "Artículo 45. Análisis técnico del expediente."
     ]
   ],
   "otorgantes": [
@@ -11035,6 +11185,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-56",
       "Artículo 56. Contenido de los pactos sucesorios."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-25",
+      "Artículo 25. Concepto y régimen."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title10",
+      "art-84",
+      "Artículo 84. Ayudas."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-20",
+      "Artículo 231-20. Pactos en previsión de una ruptura mat"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-2",
+      "Artículo 633-2. Tarifa reducida."
     ]
   ],
   "otorgaran": [
@@ -11951,6 +12137,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría de Estado de Telecomunicaciones "
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-69-bis",
+      "Artículo 69 bis."
     ]
   ],
   "otorga": [
@@ -12915,6 +13107,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-28",
       "Artículo 28. Acumulación y compatibilidad de las ayudas"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-27",
+      "Artículo 27. Reformulación de solicitudes."
     ]
   ],
   "otan": [
@@ -13265,6 +13463,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "otorgando": [
@@ -13657,6 +13861,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-38",
       "Artículo 38. El Presidente."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-25",
+      "Artículo 25. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-45",
+      "Artículo 45. Análisis técnico del expediente."
     ]
   ],
   "otorgaren": [
@@ -13817,6 +14045,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-11",
       "Artículo 11. Designación y renovación de los cargos que"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-35",
+      "Artículo 35. Vigencia de la autorización de empresa fer"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-331-11",
+      "Artículo 331-11. Funciones de suplencia."
     ]
   ],
   "otorgandose": [
@@ -14157,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-9",
       "Artículo 9. Fusión e integración de organizaciones sind"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-204",
+      "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
     ]
   ],
   "otorgare": [
@@ -14485,6 +14731,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-153",
       "Artículo 153. Régimen y alcance de las licencias urbaní"
+    ]
+  ],
+  "otorgandoseles": [
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-28",
+      "Artículo 28. Convocatoria abierta."
     ]
   ]
 };

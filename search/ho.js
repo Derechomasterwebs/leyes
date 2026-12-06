@@ -367,6 +367,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-161",
+      "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuerpos policiales."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Policía de Cataluña."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-25",
+      "Artículo 25. Coordinación de las policías locales."
     ]
   ],
   "horizonte": [
@@ -1005,6 +1029,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-78",
       "Artículo 78. Planes de actuación energética para la red"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-86",
+      "Artículo 86. Estabilidad presupuestaria."
     ]
   ],
   "homologaciones": [
@@ -1283,6 +1313,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-272",
       "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-45",
+      "Artículo 45. Formación de profesionales de Educación en"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title9",
+      "art-54",
+      "Artículo 54. Régimen jurídico."
     ]
   ],
   "homologacion": [
@@ -3563,6 +3605,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-272",
       "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-162",
+      "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-46",
+      "Artículo 46. Hospitalización."
     ]
   ],
   "hora": [
@@ -6655,6 +6715,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-33",
       "Artículo 33. Potestad de planeamiento."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la política de transportes."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación y definiciones."
     ]
   ],
   "homogeneidad": [
@@ -7979,6 +8057,72 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-71",
       "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title7",
+      "art-71",
+      "Artículo 71. Fondos de los museos."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title6",
+      "art-30",
+      "Artículo 30. Instituto Andaluz de la Mujer."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-10",
+      "Artículo 235-10. Presunciones de paternidad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-13",
+      "Artículo 235-13. La fecundación asistida de la mujer."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-18",
+      "Artículo 235-18. Relaciones sexuales de la madre con ot"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano competente en materia de igualdad de"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-29",
+      "Artículo 29. Principio de igualdad en la Educación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-74",
+      "Artículo 74. Fomento de la composición equilibrada del "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-4",
+      "Artículo 4. Interpretación de las normas relativas a lo"
     ]
   ],
   "homologado": [
@@ -15619,6 +15763,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-permisos-retribuidos",
       "Artículo primero. Permisos retribuidos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-46",
+      "Artículo 46. Hospitalización."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-49",
+      "Artículo 49. Atención educativa de niños o adolescentes"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-15",
+      "Artículo 15. Permiso para atender a hijos prematuros."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-19",
+      "Artículo 19. Permiso por muerte, accidente, hospitaliza"
     ]
   ],
   "hospitalizados": [
@@ -15843,6 +16011,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-46",
+      "Artículo 46. Hospitalización."
     ]
   ],
   "hospitalaria": [
@@ -16655,6 +16829,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-85",
+      "Artículo 85. Modificación del capítulo V del título XXI"
     ]
   ],
   "hospitalizado": [
@@ -16735,6 +16915,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-15",
+      "Artículo 15. Permiso para atender a hijos prematuros."
     ]
   ],
   "homogeneas": [
@@ -18107,6 +18293,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-85-bis",
       "Artículo 85 bis. Transferencias de aprovechamiento en s"
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad Turística."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificaciones de las plantillas presupues"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
     ]
   ],
   "homogeneizar": [
@@ -18295,6 +18511,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-31",
       "Artículo 31. Determinaciones reglamentarias."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-16",
+      "Artículo 16. Los planes especiales de las playas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-185",
+      "Artículo 185. Procedimientos de evaluación."
     ]
   ],
   "hoteles": [
@@ -18495,6 +18723,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-38",
       "Artículo 38. Entregas especiales de envíos postales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación y definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Hoteles en régimen de propiedad horizo"
     ]
   ],
   "hostales": [
@@ -18551,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación y definiciones."
     ]
   ],
   "hosteleria": [
@@ -19093,6 +19339,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-56",
       "Artículo 56. Tarifas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-136",
+      "Artículo 136. Exenciones."
     ]
   ],
   "homofobia": [
@@ -19125,6 +19377,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-42",
+      "Artículo 42. Regulación de las infracciones y de la con"
     ]
   ],
   "hogares": [
@@ -19541,6 +19805,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-97",
       "Artículo 97. Declaración de Zonas de Mercado Residencia"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title6",
+      "art-53",
+      "Artículo 53. Función."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "honorabilidad": [
@@ -20967,6 +21249,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-38",
       "Artículo 38. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-162",
+      "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-46",
+      "Artículo 46. Hospitalización."
     ]
   ],
   "honorables": [
@@ -22773,6 +23067,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-14",
+      "Artículo 14. Disposiciones especiales."
     ]
   ],
   "horizontal": [
@@ -25007,6 +25307,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-199",
       "Artículo 199. Señalización."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-34",
+      "Artículo 34. Adición de un capítulo XIII al título IV d"
     ]
   ],
   "hotelera": [
@@ -25361,6 +25667,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-21",
+      "Artículo 21. Día de recuerdo."
     ]
   ],
   "hoteleras": [
@@ -25411,6 +25729,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "hologramas": [
@@ -26395,6 +26719,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-89",
       "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-32",
+      "Artículo 32. Alojamientos rurales."
     ]
   ],
   "homologables": [
@@ -26427,6 +26763,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Condiciones para el ejercicio de la Procur"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-66",
+      "Artículo 66. Instituto Superior de las Artes."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-29",
+      "Artículo 29. Servicios unificados y de gestión conjunta"
     ]
   ],
   "horquilla": [
@@ -26763,6 +27111,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Adiestramiento."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-64",
+      "Artículo 64. Medios de comunicación social."
     ]
   ],
   "honores": [
@@ -27299,6 +27653,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. De las atribuciones."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-12",
+      "Artículo 12. Forma de las decisiones del Gobierno de Na"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-26",
+      "Artículo 26. Suplencia del Presidente."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-29",
+      "Artículo 29. Sustitución del Presidente."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-33",
+      "Artículo 33. Derechos honoríficos y protocolarios del P"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-37",
+      "Artículo 37. Estatuto de los Presidentes cesantes."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos honoríficos y protocolarios."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatuto de los Consejeros cesantes."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-26",
+      "Artículo 26. Anulación de distinciones, nombramientos, "
     ]
   ],
   "horarias": [
@@ -27889,6 +28297,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-63",
+      "Artículo 63. Alternancia entre formación y trabajo."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title4",
+      "art-26",
+      "Artículo 26. Adjudicación de capacidad de infraestructu"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-59",
+      "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-64",
+      "Artículo 64. Medios de comunicación social."
     ]
   ],
   "honorifica": [
@@ -28737,6 +29175,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-134",
+      "Artículo 134. Informe del perito tercero."
     ]
   ],
   "homologas": [
@@ -29891,6 +30335,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-77",
       "Artículo 77. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-46",
+      "Artículo 46. Hospitalización."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-49",
+      "Artículo 49. Atención educativa de niños o adolescentes"
     ]
   ],
   "hospederia": [
@@ -30409,6 +30865,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Empleos y condecoraciones extranjeras."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-33",
+      "Artículo 33. Derechos honoríficos y protocolarios del P"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-43",
+      "Artículo 43. Derechos honoríficos y protocolarios."
     ]
   ],
   "homologo": [
@@ -30883,6 +31351,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de homologación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-158",
+      "Artículo 158. Competencias de la Administración de la G"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-190",
+      "Artículo 190. Funciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Convenios especiales de financiación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-46",
+      "Artículo 46. Normas de seguridad."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title9",
+      "art-54",
+      "Artículo 54. Régimen jurídico."
     ]
   ],
   "homologarse": [
@@ -31043,6 +31541,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-14",
+      "Artículo 14. Línea límite de edificación."
     ]
   ],
   "hormigon": [
@@ -32099,6 +32603,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3-quinquies",
       "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-45",
+      "Artículo 45. Igualdad en el acceso y la ocupación de la"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hostiles": [
@@ -32397,6 +32913,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-106",
       "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262",
+      "Artículo 262-1. Transparencia con relación a los contra"
     ]
   ],
   "honestidad": [
@@ -32585,6 +33107,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. Faltas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores del sistema educativo."
     ]
   ],
   "hollin": [
@@ -32665,6 +33193,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-26",
+      "Artículo 26. Modalidades de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación y definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
     ]
   ],
   "homogeneizados": [
@@ -32929,6 +33481,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
     ]
   ],
   "homogeneamente": [
@@ -33103,6 +33661,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hormona": [
@@ -33347,6 +33911,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Actividades de la Academia."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-23",
+      "Artículo 23. Actos contrarios a la Memoria Democrática."
     ]
   ],
   "hongos": [
@@ -33927,6 +34503,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-25",
       "Artículo 25. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Hoteles en régimen de propiedad horizo"
     ]
   ],
   "hormigonado": [
@@ -34835,6 +35417,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "homoparentales": [
@@ -35309,6 +35897,38 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-39",
       "Artículo 39. Determinaciones sobre las edificabilidades"
+    ]
+  ],
+  "honorable": [
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ]
+  ],
+  "hoteleria": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del título XVI del texto refu"
+    ]
+  ],
+  "homofobicos": [
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-21",
+      "Artículo 21. Cuerpos y fuerzas de seguridad."
+    ]
+  ],
+  "homonimos": [
+    [
+      "BOE-A-2010-15126",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
     ]
   ]
 };

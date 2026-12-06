@@ -5399,6 +5399,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-63",
+      "Artículo 63. Tipo de promoción."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title6",
+      "art-21",
+      "Artículo 21. Administración agraria relacional."
     ]
   ],
   "llevarse": [
@@ -7859,6 +7871,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-60",
       "Artículo 60. Personas instituidas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-2",
+      "Artículo 212-2. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-5",
+      "Artículo 221-5. Medidas de control."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-13",
+      "Artículo 221-13. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-9",
+      "Artículo 222-9. Nombramiento."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 9/2007 (Centro de "
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-9",
+      "Artículo 9. Las Juntas Locales de Seguridad."
     ]
   ],
   "llevando": [
@@ -10073,6 +10121,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-211-2",
+      "Artículo 211-2. Conmoriencia y muerte consecutiva deriv"
     ]
   ],
   "llegue": [
@@ -13189,6 +13243,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title6",
+      "art-55",
+      "Artículo 55. Daños al dominio público viario."
     ]
   ],
   "llegasen": [
@@ -14365,6 +14437,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-organica-de-financia",
       "Artículo tercero. Modificación de la Ley Orgánica de Fi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-2",
+      "Artículo 222-2. Poder en previsión de pérdida sobreveni"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-15",
+      "Artículo 231-15. Régimen de los bienes adquiridos con p"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-19",
+      "Artículo 231-19. Contenido."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-5",
+      "Artículo 262-5. Tasación del bien y otros servicios acc"
     ]
   ],
   "llegado": [
@@ -15141,6 +15237,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-68",
       "Artículo 68. Revisión de los Planes de Ordenación Urban"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-59",
+      "Artículo 59. Ejercicio de la facultad de revocación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132-3",
+      "Artículo 132-3. Naturaleza de los acuerdos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
     ]
   ],
   "llevaron": [
@@ -15895,6 +16015,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-37",
       "Artículo 37. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-10",
+      "Artículo 10. Ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132-3",
+      "Artículo 132-3. Naturaleza de los acuerdos."
     ]
   ],
   "llegaren": [
@@ -16211,6 +16349,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-55",
       "Artículo 55. De los honorarios."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-40",
+      "Artículo 40. Ruina."
     ]
   ],
   "llengua": [
@@ -16431,6 +16575,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-63-bis",
       "Artículo 63 bis."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title5",
+      "art-28",
+      "Artículo 28. Tramitación de proyectos promovidos por la"
     ]
   ],
   "llamada": [
@@ -17943,6 +18093,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias municipales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-61",
+      "Artículo 61. Disolución o extinción por inviabilidad ec"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-56",
+      "Artículo 222-56. Deberes y facultades."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-62",
+      "Artículo 222-62. Validez de los actos realizados con o "
     ]
   ],
   "llamados": [
@@ -19331,6 +19499,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-51",
+      "Artículo 51. Los promotores sociales de viviendas."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-39-bis",
+      "Artículo 39 bis. Infracciones muy graves específicas en"
     ]
   ],
   "llevare": [
@@ -19587,6 +19773,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-36",
       "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "llevarlos": [
@@ -19673,6 +19865,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-184",
       "Artículo 184. Notificación al registro administrativo d"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-44",
+      "Artículo 44. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -20659,6 +20857,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-323",
       "Artículo 323. Devengo."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title8",
+      "art-58",
+      "Artículo 58. Restauración de la realidad física alterad"
     ]
   ],
   "llano": [
@@ -21629,6 +21833,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-64",
       "Artículo 64. Funciones de la Comisión de Coordinación y"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-47",
+      "Artículo 47. Normas generales."
     ]
   ],
   "llegan": [
@@ -21763,6 +21973,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-36",
       "Artículo 36. Laudo por acuerdo de las partes."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación y definiciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-2",
+      "Artículo 233-2. Medidas definitivas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-4",
+      "Artículo 233-4. Medidas definitivas acordadas por la au"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-33",
+      "Artículo 236-33. Prórroga."
     ]
   ],
   "llubi": [
@@ -22255,6 +22489,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-10",
       "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligatoriedad de presentación de declaraci"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title6",
+      "art-46",
+      "Artículo 46. Concepto y régimen jurídico de las estacio"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-16",
+      "Artículo 16. El catalán, lengua oficial de la Administr"
     ]
   ],
   "lleida": [
@@ -22353,6 +22605,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-47",
+      "Artículo 47. El Comité Ejecutivo del Consejo General de"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad de las carreteras."
     ]
   ],
   "llobregat": [
@@ -22397,6 +22667,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-42",
+      "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "llanes": [
@@ -23401,6 +23689,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-19",
+      "Artículo 19. Ejecución subsidiaria."
     ]
   ],
   "llamativos": [
@@ -23723,6 +24017,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
     ]
   ],
   "llitera": [
@@ -23763,6 +24063,34 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-79",
       "Artículo 79. Definición de la modalidad de gestión urba"
+    ]
+  ],
+  "llegados": [
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho y deber de conocer las lenguas ofi"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-60",
+      "Artículo 60. Programas de cualificación profesional ini"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-86",
+      "Artículo 86. Servicios educativos."
+    ]
+  ],
+  "lley": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-8",
+      "Artículo 8. Adición de una disposición adicional tercer"
     ]
   ]
 };

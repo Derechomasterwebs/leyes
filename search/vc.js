@@ -46,5 +46,13 @@ window.BOE_SEARCH_SHARDS["vc"] = {
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
     ]
+  ],
+  "vci0": [
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-138",
+      "Artículo 138. Base imponible."
+    ]
   ]
 };

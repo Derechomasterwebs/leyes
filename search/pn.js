@@ -404,5 +404,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-15",
       "Artículo 15. Valoración y aprobación de las propuestas."
     ]
+  ],
+  "pneumophila": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
+    ]
   ]
 };

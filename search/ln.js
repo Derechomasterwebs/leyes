@@ -117,6 +117,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios sociales comunitarios básicos y "
     ]
   ],
   "lnr": [

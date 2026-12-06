@@ -1571,6 +1571,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes camerales."
     ]
   ],
   "duelo": [
@@ -2747,6 +2759,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-57",
       "Artículo 57. De la aprobación o modificación de las est"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-82",
+      "Artículo 82. Adición de un capítulo IV al título XVIII "
     ]
   ],
   "duplicidad": [
@@ -3109,6 +3133,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-18-quinquies",
       "Artículo 18 quinquies. Planes Estratégicos Municipales."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-38",
+      "Artículo 38. Estudio de impacto ambiental."
     ]
   ],
   "duplicidades": [
@@ -3417,6 +3453,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-12",
       "Artículo 12. Becas."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-63",
+      "Artículo 63. Seguimiento de las declaraciones ambiental"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-64",
+      "Artículo 64. Seguimiento de las declaraciones de impact"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 62 del texto ref"
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "duplo": [
@@ -6073,6 +6139,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-173",
       "Artículo 173. Tarifas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título XV del texto refun"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación del título XV del texto refun"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación del capítulo I del título IX "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-115",
+      "Artículo 115. Modificación del título XXVI bis del text"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-116",
+      "Artículo 116. Modificación del título XXVII del texto r"
     ]
   ],
   "duda": [
@@ -6723,6 +6825,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-58",
       "Artículo 58. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-62",
+      "Artículo 62. Principios contractuales en la transmisión"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-35",
+      "Artículo 35. Vigencia de la autorización de empresa fer"
     ]
   ],
   "duren": [
@@ -9791,6 +9905,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-segundo-modificacion-de-las-disposiciones-de-la-par",
       "Artículo segundo. Modificación de las disposiciones de "
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 11/2018, de 21 de di"
     ]
   ],
   "duplicadas": [
@@ -10059,6 +10179,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-270",
       "Artículo 270."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title9",
+      "art-87",
+      "Artículo 87. Infracciones graves."
     ]
   ],
   "duradera": [
@@ -10367,6 +10493,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Alcance de la adquisición o enajenación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-6",
+      "Artículo 123-6. Conformidad de los bienes y servicios."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title7",
+      "art-242-3",
+      "Artículo 242-3. Medios aceptables para hacer efectiva l"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-4",
+      "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
     ]
   ],
   "dudar": [
@@ -10793,6 +10943,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
     ]
   ],
   "duenos": [
@@ -11263,6 +11425,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-347",
       "Artículo 347. Decomisos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-168",
+      "Artículo 168. Exenciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-169",
+      "Artículo 169. Sujetos pasivos."
     ]
   ],
   "duplicaran": [
@@ -11739,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-4",
+      "Artículo 232-4. Titularidades dudosas."
     ]
   ],
   "durar": [
@@ -11849,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-43",
       "Artículo 43. Suspensión provisional."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-63",
+      "Artículo 63. Actuaciones arqueológicas o paleontológica"
     ]
   ],
   "dura": [
@@ -11917,6 +12109,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-6",
+      "Artículo 233-6. Mediación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234",
+      "Artículo 234-1. Pareja estable."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-234-3",
+      "Artículo 234-3. Régimen durante la convivencia."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-17",
+      "Artículo 235-17. Medidas cautelares en el juicio de fil"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-31",
+      "Artículo 235-31. Prohibiciones para adoptar."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-116",
+      "Artículo 116. Suspensión de la inscripción en el regist"
     ]
   ],
   "durabilidad": [
@@ -12495,6 +12723,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones en el dominio público marítimo"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title4",
+      "art-21",
+      "Artículo 21. Categorías de tramos de playa."
     ]
   ],
   "duplique": [
@@ -12769,6 +13003,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-8",
       "Artículo 8. Exclusión, suspensión, minoración y pérdida"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-4",
+      "Artículo 235-4. Período legal de concepción."
     ]
   ],
   "dulces": [
@@ -12977,6 +13217,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del título XVII del texto ref"
     ]
   ],
   "duplicar": [
@@ -13541,6 +13787,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-23",
       "Artículo 23. Cooperación y asistencia."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-4",
+      "Artículo 232-4. Titularidades dudosas."
     ]
   ],
   "dualidad": [
@@ -13677,6 +13929,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-56",
       "Artículo 56. Formación y avances del planeamiento."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-21",
+      "Artículo 21. Planes de fomento de la rehabilitación."
     ]
   ],
   "duraste": [
@@ -13815,6 +14073,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
     ]
   ],
   "durare": [
@@ -13973,6 +14243,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación del capítulo III del título I"
     ]
   ],
   "duzca": [
@@ -14035,6 +14311,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ]
+  ],
+  "durane": [
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-26",
+      "Artículo 26. De los avales."
     ]
   ]
 };

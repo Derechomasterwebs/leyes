@@ -1133,6 +1133,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "ambiente": [
@@ -7617,6 +7623,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-202",
       "Artículo 202. Consecuencias legales de las infracciones"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligación de manifestar el carácter de la"
     ]
   ],
   "ampliara": [
@@ -12315,6 +12327,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-58",
       "Artículo 58. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-80",
+      "Artículo 80. Competencias de las intervenciones sociale"
     ]
   ],
   "ampliando": [
@@ -12437,6 +12467,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title27",
       "art-12-5",
       "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-28",
+      "Artículo 28. Vigencia de la declaración ambiental estra"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-48",
+      "Artículo 48. Vigencia de la declaración de impacto ambi"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-55",
+      "Artículo 55. Prórroga de la vigencia del informe de imp"
     ]
   ],
   "amistad": [
@@ -12589,6 +12637,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title5",
+      "art-240-2",
+      "Artículo 240-2. Requisitos personales."
     ]
   ],
   "ampliables": [
@@ -13161,6 +13215,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Superficie."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificaciones de las plantillas presupues"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-11",
+      "Artículo 11. Permiso por maternidad."
     ]
   ],
   "ampare": [
@@ -13457,6 +13535,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-10",
+      "Artículo 10. Fomento de la construcción de viviendas su"
     ]
   ],
   "ampliaciones": [
@@ -14639,6 +14723,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-272",
       "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "amejoramiento": [
@@ -14743,6 +14839,102 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-27",
       "Artículo 27. Adquisición de bienes y derechos por trasp"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title1",
+      "art-2",
+      "Artículo 2. Configuración del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y constitución."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-12",
+      "Artículo 12. Forma de las decisiones del Gobierno de Na"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-14",
+      "Artículo 14. Control de la actuación del Gobierno de Na"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title2",
+      "art-21",
+      "Artículo 21. Control parlamentario."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-23",
+      "Artículo 23. Elección del Presidente del Gobierno de Na"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-30",
+      "Artículo 30. Atribuciones, competencias y facultades de"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-36",
+      "Artículo 36. Fuero procesal del Presidente."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title4",
+      "art-46",
+      "Artículo 46. Fuero procesal."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-51",
+      "Artículo 51. De la iniciativa legislativa."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-52",
+      "Artículo 52. Decretos Forales Legislativos."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-54",
+      "Artículo 54. Decretos-leyes Forales."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title5",
+      "art-56",
+      "Artículo 56. Jerarquía normativa y reserva de Ley."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "amplien": [
@@ -15179,6 +15371,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Emblema oficial y bandera."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ampara": [
@@ -15565,6 +15763,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3-quinquies",
       "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231",
+      "Artículo 231-1. La heterogeneidad del hecho familiar."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-45",
+      "Artículo 45. Igualdad en el acceso y la ocupación de la"
     ]
   ],
   "ampliarse": [
@@ -18255,6 +18465,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-51-bis",
       "Artículo 51 bis. Ejercicio de los derechos de adquisici"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Procedimiento para el ejercicio "
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title6",
+      "art-60",
+      "Artículo 60. Modalidad de control financiero."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-10",
+      "Artículo 10. Fomento de la construcción de viviendas su"
     ]
   ],
   "amortizar": [
@@ -18569,6 +18803,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Documentación sobre el plan de reequilibri"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-19",
+      "Artículo 631-19. Regla de mantenimiento."
     ]
   ],
   "ambulancia": [
@@ -21081,6 +21321,96 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen económico de la pareja."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-64",
+      "Artículo 221-64. Efectos de la declaración de desamparo"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-67",
+      "Artículo 221-67. Guarda por la entidad pública."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-3",
+      "Artículo 228-3. Efectos de la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-6",
+      "Artículo 228-6. Guarda por la entidad pública."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-5",
+      "Artículo 231-5. Gastos familiares."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-6",
+      "Artículo 236-6. Privación de la potestad parental."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-17",
+      "Artículo 236-17. Relaciones entre padres e hijos."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title3",
+      "art-18",
+      "Artículo 18. Uso y fomento del catalán."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-5",
+      "Artículo 127-5. Derechos de las organizaciones de perso"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-8",
+      "Artículo 262-8. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-109",
+      "Artículo 109. Efectos de la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-119",
+      "Artículo 119. Guarda protectora."
     ]
   ],
   "amparandose": [
@@ -22317,6 +22647,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
     ]
   ],
   "amortizada": [
@@ -23437,6 +23773,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-322",
       "Artículo 322. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
     ]
   ],
   "amparara": [
@@ -23831,6 +24173,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
     ]
   ],
   "ampliatorio": [
@@ -24003,6 +24351,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-16",
+      "Artículo 16. Difusión de los derechos de los niños y lo"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title3",
+      "art-75",
+      "Artículo 75. Promoción y sensibilización ciudadana."
     ]
   ],
   "ampararan": [
@@ -24041,6 +24401,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-12",
+      "Artículo 12. Priorización de las políticas de juventud."
     ]
   ],
   "amonestados": [
@@ -24681,6 +25047,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-quinto-suspension-con-reserva-de-puesto-de-trabajo",
       "Artículo quinto. Suspensión con reserva de puesto de tr"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-24",
+      "Artículo 632-24. Requisitos."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-10",
+      "Artículo 10. Permiso por matrimonio de un familiar."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-19",
+      "Artículo 19. Permiso por muerte, accidente, hospitaliza"
     ]
   ],
   "amenazados": [
@@ -25415,6 +25799,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-38",
       "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "amenazada": [
@@ -25605,6 +26001,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto del real decreto."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title3",
+      "art-7",
+      "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-24",
+      "Artículo 24. Censo de símbolos, leyendas y menciones fr"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title6",
+      "art-30",
+      "Artículo 30. Comisión Técnica de Memoria y Reconocimien"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title12",
+      "art-341-6",
+      "Artículo 341-6. Caducidad."
     ]
   ],
   "amparen": [
@@ -25787,6 +26213,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-octavo-formalidades",
       "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-219",
+      "Artículo 219."
     ]
   ],
   "amateur": [
@@ -26481,6 +26913,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-40",
       "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas correctoras ante conductas perjudi"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-137",
+      "Artículo 137. Medidas educativas."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-161",
+      "Artículo 161. Sanciones en el ámbito de la presente Ley"
     ]
   ],
   "amparada": [
@@ -27083,6 +27533,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-5",
+      "Artículo 211-5. Requisitos lingüísticos."
     ]
   ],
   "amortizadas": [
@@ -27933,6 +28395,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-160",
       "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title1",
+      "art-4",
+      "Artículo 4. Oportunidades y responsabilidades de las pe"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-33",
+      "Artículo 33. Autorización de empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-104",
+      "Artículo 104. Modificación del capítulo X del título XX"
     ]
   ],
   "amplios": [
@@ -28097,6 +28577,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-5",
       "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-93",
+      "Artículo 93. Organización de espacios y horarios y crea"
     ]
   ],
   "ambulatorio": [
@@ -28231,6 +28717,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-85",
+      "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección contra los maltratos."
     ]
   ],
   "amistosos": [
@@ -28555,6 +29053,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-225-2",
+      "Artículo 225-2. Relaciones de consumo ambulantes o itin"
     ]
   ],
   "amparar": [
@@ -28947,6 +29457,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Estudios sistemáticos."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Departamento competente en"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias del departamento competente e"
     ]
   ],
   "amenace": [
@@ -29081,6 +29603,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-172",
       "Artículo 172. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "amigo": [
@@ -31015,6 +31543,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title3",
+      "art-18",
+      "Artículo 18. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-73-ter",
+      "Artículo 73 ter. Funciones del Consejo de Administració"
     ]
   ],
   "amistosas": [
@@ -32323,6 +32863,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-63",
       "Artículo 63. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ],
   "amonestaciones": [
@@ -32527,6 +33085,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-440",
       "Artículo 440. Comienzo y fin de la cobertura en el segu"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación del capítulo tercero del text"
     ]
   ],
   "amenidad": [
@@ -32961,6 +33525,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-4",
+      "Artículo 4. Libertad de prestación."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title2",
+      "art-31",
+      "Artículo 31. Solicitud de inicio de la evaluación ambie"
     ]
   ],
   "amplificacion": [
@@ -33057,6 +33657,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Incentivos a la reinversión en empresas de "
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title4",
+      "art-28",
+      "Artículo 28. De la Deuda pública."
     ]
   ],
   "amiga": [
@@ -34151,6 +34757,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-1",
+      "Artículo 1. Créditos iniciales y su financiación."
     ]
   ],
   "amor": [
@@ -34645,6 +35257,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title2",
+      "art-9",
+      "Artículo 9. La Estrategia Foral de Juventud."
     ]
   ],
   "amortizandose": [
@@ -34997,6 +35615,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-27",
       "Artículo 27. Consulta del fichero."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-28",
+      "Artículo 28. Delimitación de servicios."
     ]
   ],
   "amputaciones": [
@@ -35081,6 +35705,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title23",
       "art-31-2",
       "Artículo 31. Revisiones antes de la puesta en servicio."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del título V del texto refund"
     ]
   ],
   "amenazador": [
@@ -35591,6 +36221,46 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ]
+  ],
+  "amoldarlo": [
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-9",
+      "Artículo 233-9. Plan de parentalidad."
+    ]
+  ],
+  "americano": [
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652",
+      "Artículo 652-1. Base imponible y tipos de gravamen gene"
+    ]
+  ],
+  "amics": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del título XVI del texto refu"
+    ]
+  ],
+  "amable": [
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación."
+    ]
+  ],
+  "amenazantes": [
+    [
+      "BOE-A-2021-1663",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación y tipificación de las infrac"
     ]
   ]
 };

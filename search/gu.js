@@ -1527,6 +1527,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable."
     ]
   ],
   "guias": [
@@ -4733,6 +4739,78 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-38",
+      "Artículo 235-38. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-43",
+      "Artículo 235-43. Personas que deben ser escuchadas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 9/2007 (Centro de "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-17",
+      "Artículo 17. Ejercicio de los derechos propios por los "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-24",
+      "Artículo 24. Actuación de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-52",
+      "Artículo 52. No-escolarización, absentismo y abandono e"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title4",
+      "art-93",
+      "Artículo 93. Servicio de atención especializada a los n"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-104",
+      "Artículo 104. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-157",
+      "Artículo 157. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-165",
+      "Artículo 165. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title5",
+      "art-28",
+      "Artículo 28. Medidas de apoyo a niños y adolescentes."
     ]
   ],
   "guardador": [
@@ -4921,6 +4999,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225",
+      "Artículo 225-1. Guardador de hecho."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225-2",
+      "Artículo 225-2. Obligación de comunicar la guarda."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225-3",
+      "Artículo 225-3. Funciones del guardador de hecho."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225-4",
+      "Artículo 225-4. Indemnización."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225-5",
+      "Artículo 225-5. Extinción."
     ]
   ],
   "guardadora": [
@@ -5013,6 +5121,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-7",
       "Artículo 7. Nacimiento, duración, suspensión y extinció"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-14",
+      "Artículo 221-14. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-10",
+      "Artículo 222-10. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225",
+      "Artículo 225-1. Guardador de hecho."
     ]
   ],
   "guardara": [
@@ -7397,6 +7523,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-40",
       "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "guarde": [
@@ -8041,6 +8173,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-3",
       "Artículo 3. Prohibición de podas drásticas e indiscrimi"
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title2",
+      "art-8",
+      "Artículo 8. Crecimiento de las retribuciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligados al pago."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-65",
+      "Artículo 65. Regulación de las enseñanzas artísticas."
     ]
   ],
   "guie": [
@@ -10523,6 +10673,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-9",
       "Artículo 9. Emisión de los certificados de conformidad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-48",
+      "Artículo 235-48. Apellidos del adoptado."
     ]
   ],
   "guarderia": [
@@ -10717,6 +10873,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-288",
       "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-75",
+      "Artículo 75. Denominación de los centros públicos."
     ]
   ],
   "gubernamental": [
@@ -13347,6 +13509,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-10",
+      "Artículo 10. De los registros."
     ]
   ],
   "guinovart": [
@@ -13491,6 +13659,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title13",
+      "art-198",
+      "Artículo 198. Financiación del primer ciclo de educació"
     ]
   ],
   "guarismos": [
@@ -13657,6 +13837,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios y garantías del procedimiento di"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-2",
+      "Artículo 231-2. Matrimonio."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-117",
+      "Artículo 117. Criterios para la graduación de las sanci"
     ]
   ],
   "guardadas": [
@@ -14565,6 +14757,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-134",
+      "Artículo 134. Derechos de los niños y los adolescentes "
     ]
   ],
   "guiarse": [
@@ -16205,6 +16403,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del título XVII del texto ref"
     ]
   ],
   "guardagujas": [
@@ -16279,6 +16483,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-29",
       "Artículo 29. Formación."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "gules": [
@@ -16755,6 +16965,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-176",
       "Artículo 176. Alcance del dominio público."
+    ]
+  ],
+  "guadanyeria": [
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-29",
+      "Artículo 232-29. Régimen."
+    ]
+  ],
+  "gusto": [
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-195",
+      "Artículo 195. Protección de los términos referidos a la"
     ]
   ]
 };

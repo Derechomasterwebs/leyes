@@ -271,6 +271,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-31",
       "Artículo 31. Energía eólica."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-57",
+      "Artículo 57. Modificación del capítulo IX del título XI"
     ]
   ],
   "eolicas": [
@@ -357,6 +369,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-26",
       "Artículo 26. Fomento y gestión de las energías renovabl"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-57",
+      "Artículo 57. Modificación del capítulo IX del título XI"
     ]
   ],
   "eod": [

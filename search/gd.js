@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["gd"] = {
       "art-4",
       "Artículo 4. Evaluación de la discapacidad."
     ]
+  ],
+  "gde": [
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ]
   ]
 };

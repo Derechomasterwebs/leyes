@@ -19525,6 +19525,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-10",
+      "Artículo 10. Recursos de las mancomunidades."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuantía y determinación de las cuotas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "autonomo": [
@@ -21541,6 +21559,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-228",
       "Artículo 228. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title11",
+      "art-91",
+      "Artículo 91. Del Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title4",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "autoempleo": [
@@ -21831,6 +21879,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Acciones de inserción laboral."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-26",
+      "Artículo 26. Jóvenes y medio rural."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-55",
+      "Artículo 55. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-57",
+      "Artículo 57. Igualdad en los planes de formación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-124",
+      "Artículo 124. Igualdad en el medio ambiente."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-8",
+      "Artículo 8. Objetivos."
     ]
   ],
   "autonomicos": [
@@ -23113,6 +23191,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-86",
+      "Artículo 86. Modificación del Capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
     ]
   ],
   "automatico": [
@@ -27197,6 +27287,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-6",
+      "Artículo 235-6. Concepción antes del matrimonio."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-315-8",
+      "Artículo 315-8. Publicidad formal."
     ]
   ],
   "autos": [
@@ -32311,6 +32419,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-17",
+      "Artículo 233-17. Pago de la prestación compensatoria."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-5",
+      "Artículo 652-5. Cuotas fijas de las máquinas recreativa"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-5",
+      "Artículo 252-5. Servicios de trato continuado."
     ]
   ],
   "audiovisual": [
@@ -33761,6 +33899,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-538",
       "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo III del título V"
     ]
   ],
   "aulas": [
@@ -35315,6 +35459,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-543",
       "Artículo 543. Tarifas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-44",
+      "Artículo 44. Igualdad de trato y de oportunidades en la"
     ]
   ],
   "automaticas": [
@@ -35533,6 +35689,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-27",
+      "Artículo 27. Créditos presupuestarios y prorrogas autom"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-221",
+      "Artículo 221-1. Tipos de modalidades especiales."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-221-2",
+      "Artículo 221-2. Información a las personas consumidoras"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-224",
+      "Artículo 224-1. Concepto."
     ]
   ],
   "auxiliar": [
@@ -36893,6 +37079,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. De las suplencias y ausencias temporales."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 10/1997."
     ]
   ],
   "ausentarse": [
@@ -37207,6 +37399,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-31",
       "Artículo 31. Ausencias y desplazamientos de los cargos "
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-18",
+      "Artículo 18. Permiso prenatal."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-21",
+      "Artículo 21. Permisos por situaciones de violencia de g"
     ]
   ],
   "automatizados": [
@@ -37731,6 +37935,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Seguridad y confidencialidad."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-133",
+      "Artículo 133. Aportación o entrega de declaraciones tri"
     ]
   ],
   "automaticamente": [
@@ -43559,6 +43775,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-23",
+      "Artículo 23. Paradas urbanas de servicios interurbanos "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-44",
+      "Artículo 44. Supuestos especiales de demanda."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-162",
+      "Artículo 162. Cuota."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-207",
+      "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos técnicos."
     ]
   ],
   "autentico": [
@@ -46535,6 +46793,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-76",
       "Artículo 76. De la delegación de firma."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title7",
+      "art-49",
+      "Artículo 49. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-3",
+      "Artículo 652-3. Base imponible y tipo de gravamen de la"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-681-2",
+      "Artículo 681-2. Envío telemático de los documentos auto"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682",
+      "Artículo 682-1. Obligación de declarar y autoliquidar."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-132",
+      "Artículo 132. Requisitos para transmitir o ceder el uso"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-6",
+      "Artículo 262-6. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 21/2005."
     ]
   ],
   "auditados": [
@@ -50411,6 +50711,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-87",
+      "Artículo 87. Inicio de la liquidación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-88",
+      "Artículo 88. Reglas de liquidación."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias del Consejero de Hacienda y Pl"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-25",
+      "Artículo 232-25. Régimen."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-29",
+      "Artículo 232-29. Régimen."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-3",
+      "Artículo 331-3. Infracciones en materia de transaccione"
     ]
   ],
   "auditores": [
@@ -51447,6 +51783,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones posteriores a la remisión."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
     ]
   ],
   "autores": [
@@ -53111,6 +53453,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-8",
+      "Artículo 252-8. Servicios de las empresas concesionaria"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-5",
+      "Artículo 5. Clasificación técnica."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-31",
+      "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-34",
+      "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-36",
+      "Artículo 36. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-38",
+      "Artículo 38. Zona de afectación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
     ]
   ],
   "autoconsumo": [
@@ -54141,6 +54525,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-20",
       "Artículo 20. Reducción de requisitos para ejercer la co"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-21",
+      "Artículo 21 modificación del artículo 75.3 del texto re"
     ]
   ],
   "automovil": [
@@ -54431,6 +54821,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-68",
+      "Artículo 68. Jóvenes, movilidad y transporte público."
     ]
   ],
   "audio": [
@@ -55485,6 +55881,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-209",
       "Artículo 209. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-13",
+      "Artículo 612-13. Deducción por las ayudas recibidas por"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641",
+      "Artículo 641-1. Tipo de gravamen en negocios sobre bien"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-8",
+      "Artículo 682-8. Autoliquidaciones parciales a cuenta."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-11",
+      "Artículo 682-11. Aplazamiento y fraccionamiento por los"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-13",
+      "Artículo 682-13. Otros supuestos especiales."
     ]
   ],
   "autoturismos": [
@@ -55701,6 +56133,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "auditorios": [
@@ -55745,6 +56189,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "aumenten": [
@@ -56017,6 +56473,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-75",
       "Artículo 75. Cooperación al desarrollo y proyección int"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-324",
+      "Artículo 324-1. Estudios y prospecciones de mercado."
     ]
   ],
   "autorizarla": [
@@ -57215,6 +57677,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-47",
       "Artículo 47. Permuta de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-76",
+      "Artículo 76. Escritura pública e inscripción registral."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-23",
+      "Artículo 23. Escrituras públicas."
     ]
   ],
   "autorizo": [
@@ -57985,6 +58459,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-80",
       "Artículo 80. Uso de modos sostenibles y combustibles al"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title3",
+      "art-25",
+      "Artículo 25. Realización de transporte urbano con otras"
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title3",
+      "art-26",
+      "Artículo 26. Otorgamiento de autorizaciones por los Ayu"
     ]
   ],
   "autotutela": [
@@ -60739,6 +61225,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Entidad depositaria."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title6",
+      "art-29",
+      "Artículo 29. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-1",
+      "Artículo 1. Créditos iniciales y su financiación."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title3",
+      "art-23",
+      "Artículo 23. Presupuestos de las Universidades competen"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-3",
+      "Artículo 227-3. Constitución."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-84",
+      "Artículo 84. Prohibición de sobreprecio."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-9",
+      "Artículo 262-9. Prácticas vinculadas y combinadas."
     ]
   ],
   "auditada": [
@@ -61493,6 +62015,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-34",
+      "Artículo 34. Subcontratación de las actividades subvenc"
     ]
   ],
   "autoliquidaran": [
@@ -61841,6 +62369,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-23",
       "Artículo 23. Reconocimiento a la excelencia."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-185",
+      "Artículo 185. Procedimientos de evaluación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-186",
+      "Artículo 186. Modalidades de evaluación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-190",
+      "Artículo 190. Funciones."
     ]
   ],
   "autosuficiencia": [
@@ -61963,6 +62509,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos cuantitativos."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "automatizacion": [
@@ -63843,6 +64395,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito territorial y organización de los Co"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-73-quater",
+      "Artículo 73 quáter. Estructura y régimen de los equipam"
     ]
   ],
   "aumenta": [
@@ -64135,6 +64693,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-324",
       "Artículo 324. Autoliquidación."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
+      "Artículo primero. Impuesto sobre el Valor de la Producc"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-651",
+      "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682",
+      "Artículo 682-1. Obligación de declarar y autoliquidar."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación del artículo 75, apartados 4 "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del artículo 76 bis del texto"
     ]
   ],
   "aumentarse": [
@@ -64695,6 +65289,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación previa a la Administración."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-216",
+      "Artículo 216."
     ]
   ],
   "auditado": [
@@ -65111,6 +65711,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-330",
       "Artículo 330. Tarifa."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title4",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 6/1998 (secciones "
     ]
   ],
   "autoconsumidos": [
@@ -65255,6 +65867,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-29",
+      "Artículo 29. Campings."
     ]
   ],
   "autoliquidadas": [
@@ -65287,6 +65911,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "autoria": [
@@ -65487,6 +66123,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-41",
+      "Artículo 41. Uso y conservación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-121",
+      "Artículo 121. Acciones positivas en la gestión cultural"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-2",
+      "Artículo 123-2. Protección contra los abusos contractua"
     ]
   ],
   "autoliquidada": [
@@ -66069,6 +66723,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-11",
+      "Artículo 312-11. Legitimación para la impugnación."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-312-12",
+      "Artículo 312-12. Plazos de impugnación."
     ]
   ],
   "autoproductores": [
@@ -66439,6 +67105,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-30",
       "Artículo 30. Declaración de situación de excepción de c"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "autoseguimiento": [
@@ -66741,6 +67413,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Contenido."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2007-13685",
+      "title2",
+      "art-6",
+      "Artículo 6. Utilización por la entidad gestora del DOGC"
     ]
   ],
   "austria": [
@@ -67165,6 +67849,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-73",
       "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-10",
+      "Artículo 10. Líneas de actuación."
     ]
   ],
   "aularios": [
@@ -67215,6 +67905,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición, organización y funcionamiento"
     ]
   ],
   "autoproteccion": [
@@ -67655,6 +68351,72 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguridad e higiene."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title7",
+      "art-46",
+      "Artículo 46. Normas de seguridad."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-25",
+      "Artículo 25. Modificación del título XXII del texto ref"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-91",
+      "Artículo 91. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title1",
+      "art-5",
+      "Artículo 5. Seguridad de los usuarios."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title2",
+      "art-14",
+      "Artículo 14. Proyecto."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title3",
+      "art-28",
+      "Artículo 28. Informes."
     ]
   ],
   "autoestima": [
@@ -67717,6 +68479,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-78",
+      "Artículo 78. Criterios de organización pedagógica en la"
     ]
   ],
   "autoaprendizaje": [
@@ -67755,6 +68523,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Formación del enfermero especialista."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-80",
+      "Artículo 80. Criterios de organización pedagógica en la"
     ]
   ],
   "automatizado": [
@@ -68299,6 +69073,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-338",
       "Artículo 338. Exenciones."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-9",
+      "Artículo 332-9. Conflicto de intereses y autocontrataci"
     ]
   ],
   "autorregula": [
@@ -68597,6 +69377,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-40",
       "Artículo 40. Graduación de la cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-52",
+      "Artículo 52. Currículo."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-136",
+      "Artículo 136. Igualdad en los medios de titularidad pri"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-12",
+      "Artículo 127-12. Colaboración con la Administración."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-311-2",
+      "Artículo 311-2. Código de conducta."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
     ]
   ],
   "autoctonos": [
@@ -68865,6 +69675,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos técnicos."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
     ]
   ],
   "autoinmunes": [
@@ -69565,6 +70387,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-85",
       "Artículo 85. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-313-3",
+      "Artículo 313-3. Libros de actas y otros libros o regist"
     ]
   ],
   "autoliquidado": [
@@ -70221,6 +71049,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del título XVI del texto refu"
     ]
   ],
   "auditables": [
@@ -70609,6 +71449,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-81",
       "Artículo 81. Control e inspección."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
     ]
   ],
   "autenticado": [
@@ -71209,6 +72055,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "autopromocion": [
@@ -71319,6 +72171,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. La publicidad en la autopromoción."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-80",
+      "Artículo 80. Promoción de viviendas de protección ofici"
     ]
   ],
   "audiodescripcion": [
@@ -72127,6 +72985,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Fomento del empleo."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos en el ámbito de la modernización "
     ]
   ],
   "autodespacho": [
@@ -72187,6 +73051,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-16",
       "Artículo 16. Investigación y desarrollo."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos y espacios abiertos al pú"
     ]
   ],
   "autocopiativos": [
@@ -72635,6 +73505,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "autentificacion": [
@@ -73177,6 +74053,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-37",
       "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-33",
+      "Artículo 33. Adición de un capítulo XII al título IV de"
     ]
   ],
   "autologas": [
@@ -73825,6 +74707,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-15",
       "Artículo 15. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-15",
+      "Artículo 15. Financiación pública."
     ]
   ],
   "automovilisticos": [
@@ -73921,6 +74809,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
     ]
   ],
   "autosalvamento": [
@@ -74217,6 +75111,72 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Transporte en taxi adaptado."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y obligaciones de los viajeros."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen de prestación de los servicios dis"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-29",
+      "Artículo 29. Condiciones de prestación de los servicios"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-34",
+      "Artículo 34. Concepto de autotaxi."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-35",
+      "Artículo 35. Exigencia de licencia de autotaxi."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-36",
+      "Artículo 36. Otorgamiento de licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-39",
+      "Artículo 39. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-40",
+      "Artículo 40. Conducción de vehículos autotaxi."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-41",
+      "Artículo 41. Prestación de servicios de autotaxi."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-43",
+      "Artículo 43. Inicio de los transportes interurbanos."
     ]
   ],
   "aurata": [
@@ -74277,6 +75237,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-treinta-y-cinco-sistemas-o-regimenes-publicos-de-pr",
       "Artículo treinta y cinco. Sistemas o regímenes públicos"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title3",
+      "art-10",
+      "Artículo 10. Líneas de actuación."
     ]
   ],
   "autoliquidarse": [
@@ -74439,6 +75405,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-105",
+      "Artículo 105. Responsabilidad."
     ]
   ],
   "autosostenida": [
@@ -74677,6 +75649,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-13",
+      "Artículo 13. Conductas perjudiciales para la convivenci"
     ]
   ],
   "automutilaciones": [
@@ -74805,6 +75783,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-6",
       "Artículo 6. Disponibilidad y colocación."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título VIII del texto refu"
     ]
   ],
   "autodesplegables": [
@@ -75033,6 +76017,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title8",
+      "art-252-10",
+      "Artículo 252-10. Garantía de los viajes combinados."
     ]
   ],
   "audiodescritas": [
@@ -76379,6 +77369,92 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-258",
       "Artículo 258. Sujetos pasivos."
+    ]
+  ],
+  "auditabilidad": [
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura y convocatoria del proceso electo"
+    ]
+  ],
+  "auzalan": [
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-53",
+      "Artículo 53. Prestación personal y de transporte. Norma"
+    ]
+  ],
+  "auzolan": [
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-53",
+      "Artículo 53. Prestación personal y de transporte. Norma"
+    ]
+  ],
+  "autorizarles": [
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación en el tiempo libre."
+    ]
+  ],
+  "autoevaluarse": [
+    [
+      "BOE-A-2009-13038",
+      "title12",
+      "art-186",
+      "Artículo 186. Modalidades de evaluación."
+    ]
+  ],
+  "aunandose": [
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-13",
+      "Artículo 13. Relación entre la evaluación ambiental est"
+    ]
+  ],
+  "autoliquido": [
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-12",
+      "Artículo 641-11. Bonificación en la transmisión de obra"
+    ]
+  ],
+  "autopromotores": [
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-50",
+      "Artículo 50. Los promotores de viviendas."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title8",
+      "art-132",
+      "Artículo 132. Requisitos para transmitir o ceder el uso"
+    ]
+  ],
+  "aujezsky": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
+    ]
+  ],
+  "autorreguladores": [
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-16",
+      "Artículo 16. Medios de comunicación social y sociedad d"
     ]
   ]
 };

@@ -7693,6 +7693,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias generales de la Organización C"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-6",
+      "Artículo 331-6. Otras infracciones."
     ]
   ],
   "laudos": [
@@ -9289,6 +9295,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-69",
+      "Artículo 69. Embarazo y maternidad."
     ]
   ],
   "laborables": [
@@ -9591,6 +9603,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-49",
       "Artículo 49. Extensión de la red."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-12",
+      "Artículo 12. Permiso por nacimiento, adopción o acogimi"
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-19",
+      "Artículo 19. Permiso por muerte, accidente, hospitaliza"
     ]
   ],
   "laborable": [
@@ -9725,6 +9749,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Notificaciones, comunicaciones y cómputo de"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación del capítulo tercero del text"
     ]
   ],
   "labores": [
@@ -10771,6 +10807,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-21",
       "Artículo 21. Educación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores del sistema educativo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-93",
+      "Artículo 93. Carácter y proyecto educativo de los centr"
     ]
   ],
   "lagos": [
@@ -12681,6 +12729,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición de un apartado 11 al artículo 71 d"
     ]
   ],
   "lactantes": [
@@ -12905,6 +12959,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-48",
+      "Artículo 48. Modificación del anexo 6 del texto refundi"
     ]
   ],
   "laser": [
@@ -13867,6 +13927,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos técnicos."
     ]
   ],
   "laicos": [
@@ -13961,6 +14027,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-50",
       "Artículo 50. Competencias."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lamina": [
@@ -14101,6 +14173,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-75",
       "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "lateral": [
@@ -14517,6 +14601,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title4",
+      "art-32",
+      "Artículo 32. Áreas de servicio."
     ]
   ],
   "laminados": [
@@ -15193,6 +15283,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-87",
       "Artículo 87. Servicio de mediación en materia de vivien"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title1",
+      "art-3",
+      "Artículo 3. Situación de especial vulnerabilidad en mat"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-131-3",
+      "Artículo 131-3. Sistemas extrajudiciales de resolución "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-11",
+      "Artículo 211-11. Reducción en el precio de los bienes o"
     ]
   ],
   "largas": [
@@ -15629,6 +15737,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-14",
+      "Artículo 14. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipología."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-36",
+      "Artículo 36. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-38",
+      "Artículo 38. Zona de afectación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-40",
+      "Artículo 40. Línea de edificación."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto y régimen jurídico."
     ]
   ],
   "lapso": [
@@ -15715,6 +15859,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-69",
+      "Artículo 69. Multas coercitivas."
     ]
   ],
   "laminada": [
@@ -15833,6 +15983,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-326",
       "Artículo 326. Medidas de restauración de la legalidad d"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-113",
+      "Artículo 113. Multas coercitivas no sancionadoras."
     ]
   ],
   "laboratoriales": [
@@ -16875,6 +17031,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-35",
+      "Artículo 221-35. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-31",
+      "Artículo 222-31. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-58",
+      "Artículo 222-58. Rendición periódica y final de cuentas"
     ]
   ],
   "latentes": [
@@ -17611,6 +17785,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-59",
+      "Artículo 59. Racionalización del número de entidades."
     ]
   ],
   "largar": [
@@ -18245,6 +18425,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "lazaretos": [
@@ -19525,6 +19711,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "lavarse": [
@@ -20339,6 +20531,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 2 del texto refu"
     ]
   ],
   "lasesa": [
@@ -21361,6 +21559,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Documentación técnica."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "laboralidad": [
@@ -21845,6 +22049,22 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-42-sexies",
       "Artículo 42 sexies. Registro de Viviendas Deshabitadas."
+    ]
+  ],
+  "lazarillo": [
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ]
+  ],
+  "lavaix": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
     ]
   ]
 };

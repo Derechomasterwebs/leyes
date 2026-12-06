@@ -385,6 +385,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Suficiencia Adquisitiva por Renta Adecu"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "iprem": [

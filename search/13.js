@@ -152,5 +152,13 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "articulo-cuarto-superficie-maxima-y-tipos",
       "Artículo cuarto. Superficie máxima y tipos."
     ]
+  ],
+  "13eut": [
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-174",
+      "Artículo 174. Modificación de la legislación en materia"
+    ]
   ]
 };

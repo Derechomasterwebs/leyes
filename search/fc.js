@@ -631,6 +631,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title1",
       "art-8",
       "Artículo 8. Percepción de las dotaciones de los Fondos "
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias del Consejo de Gobierno."
     ]
   ]
 };

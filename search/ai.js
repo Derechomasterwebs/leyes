@@ -3025,6 +3025,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-11",
       "Artículo 11. Concurrencia de ayudas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "aislada": [
@@ -4541,6 +4547,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title5",
+      "art-33",
+      "Artículo 33. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-155",
+      "Artículo 155. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title1",
+      "art-5",
+      "Artículo 5. Cumplimiento de la función social."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-177",
+      "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
     ]
   ],
   "aislando": [
@@ -5267,6 +5297,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-226",
       "Artículo 226. Tala y derribo de árboles."
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "aires": [
@@ -5845,6 +5881,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title31",
       "art-34-7",
       "Artículo 34. Ruptura de la continuidad del cauce."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-14",
+      "Artículo 14. Fomento y apoyo a las relaciones intergene"
     ]
   ],
   "aislarlos": [

@@ -865,6 +865,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-181",
+      "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title7",
+      "art-22",
+      "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-35",
+      "Artículo 35. Adición de un capítulo XIV al título IV de"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del capítulo I del título XII"
     ]
   ],
   "hecha": [
@@ -5497,6 +5521,84 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-338",
       "Artículo 338. Exenciones."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title4",
+      "art-37",
+      "Artículo 37. Fuentes y principios de financiación en ma"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title5",
+      "art-78",
+      "Artículo 78. Fuentes y principios de financiación en ma"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-45",
+      "Artículo 221-45. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-27",
+      "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-151",
+      "Artículo 151. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-161",
+      "Artículo 161. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-185",
+      "Artículo 185. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-75",
+      "Artículo 75. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-83",
+      "Artículo 83. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-187",
+      "Artículo 187. Financiación del Consejo Catalán de la Pr"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-198",
+      "Artículo 198. Financiación del Consejo Catalán de la Pr"
     ]
   ],
   "helipuertos": [
@@ -5973,6 +6075,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-78",
       "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-151",
+      "Artículo 151. Modificación de la Ley 14/2009 (Aeropuert"
     ]
   ],
   "hemerotecas": [
@@ -6071,6 +6179,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
     ]
   ],
   "herederos": [
@@ -7065,6 +7179,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Asesora de Destinos en el Exterior"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231",
+      "Artículo 231-1. La heterogeneidad del hecho familiar."
     ]
   ],
   "hechas": [
@@ -8539,6 +8659,72 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-19",
+      "Artículo 19. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-24",
+      "Artículo 24. Participación democrática a través de cauc"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-27",
+      "Artículo 27. Parlamento Joven de Navarra."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-28",
+      "Artículo 28. Mesas jóvenes."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-48",
+      "Artículo 48. Red de Profesionales de Juventud."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-63",
+      "Artículo 63. Jóvenes, ocio educativo y tiempo libre."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-66",
+      "Artículo 66. Jóvenes, medio ambiente y ecología."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-104",
+      "Artículo 104. La función docente."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title11",
+      "art-165",
+      "Artículo 165. Uso social de los centros educativos públ"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la Ley 6/2012 (estabilida"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-25",
+      "Artículo 25. Sistema de información y gestión en infanc"
     ]
   ],
   "herencia": [
@@ -9771,6 +9957,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "herbicidas": [
@@ -10563,6 +10761,120 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-63",
       "Artículo 63. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-14",
+      "Artículo 221-14. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-15",
+      "Artículo 221-15. Tutela de hermanos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-10",
+      "Artículo 222-10. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-11",
+      "Artículo 222-11. Tutela de hermanos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233",
+      "Artículo 233-1. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-2",
+      "Artículo 233-2. Medidas definitivas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-4",
+      "Artículo 233-4. Medidas definitivas acordadas por la au"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-12",
+      "Artículo 233-12. Relaciones personales con los abuelos "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-13",
+      "Artículo 233-13. supervisión de las relaciones personal"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-31",
+      "Artículo 235-31. Prohibiciones para adoptar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-236-4",
+      "Artículo 236-4. Relaciones personales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-2",
+      "Artículo 237-2. Personas obligadas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-6",
+      "Artículo 237-6. Orden de reclamación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios de prioridad en el acceso."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-114",
+      "Artículo 114. Acumulación procesal."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-129",
+      "Artículo 129. Formalización del acogimiento."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-131",
+      "Artículo 131. Acogimiento convivencial de acción educat"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-132",
+      "Artículo 132. Adopción de la medida de acogimiento en c"
     ]
   ],
   "hepatitis": [
@@ -10997,6 +11309,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios de prioridad en el acceso."
     ]
   ],
   "heligoland": [
@@ -12509,6 +12827,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-68",
       "Artículo 68. Pactos con transmisión actual."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-631-6",
+      "Artículo 631-6. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-4",
+      "Artículo 633-4. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-8",
+      "Artículo 682-8. Autoliquidaciones parciales a cuenta."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 19/2010."
     ]
   ],
   "hereditario": [
@@ -12799,6 +13141,90 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-12",
       "Artículo 12. Sujetos."
+    ],
+    [
+      "BOE-A-2002-917",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la extinción por muerte o decla"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho del cónyuge supérstite al mantenim"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho de predetracción del ajuar familia"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-48",
+      "Artículo 221-48. Actos realizados sin autorización judi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-51",
+      "Artículo 221-51. Rendición final de cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-52",
+      "Artículo 221-52. Rendición de cuentas por cese en el ca"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-55",
+      "Artículo 221-55. Desaprobación de las cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-55",
+      "Artículo 222-55. Régimen."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-6",
+      "Artículo 224-6. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-7",
+      "Artículo 224-7. Extinción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-8",
+      "Artículo 224-8. Remanente."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-226-5",
+      "Artículo 226-5. Ineficacia de actos de la persona asist"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-30",
+      "Artículo 231-30. Derecho al ajuar de la vivienda."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-19",
+      "Artículo 233-19. Extinción del derecho a prestación com"
     ]
   ],
   "heredera": [
@@ -13029,6 +13455,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "helados": [
@@ -13359,6 +13791,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-11",
+      "Artículo 233-11. Criterios para determinar el régimen y"
     ]
   ],
   "heterogenea": [
@@ -14595,6 +15033,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-93",
+      "Artículo 93. Modificación del Capítulo V del Título XXI"
     ]
   ],
   "hemoterapia": [
@@ -15395,6 +15839,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-187",
       "Artículo 187. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-64",
+      "Artículo 64. Adición de un capítulo XIX al título XII d"
     ]
   ],
   "hertzianas": [
@@ -16703,6 +17153,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-16",
+      "Artículo 231-16. Incompatibilidad con el heredamiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-25",
+      "Artículo 232-25. Régimen."
     ]
   ],
   "heredamientos": [
@@ -16723,6 +17185,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-62",
       "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-67",
+      "Artículo 67. Ineficacia por nulidad, separación legal y"
     ]
   ],
   "heredades": [
@@ -17467,6 +17935,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios de prioridad en el acceso."
     ]
   ],
   "heterogeneas": [
@@ -17757,6 +18231,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "henos": [
@@ -17861,6 +18341,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-19",
       "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-80",
+      "Artículo 80. Archivos y bibliotecas."
     ]
   ],
   "hematologicos": [
@@ -18103,6 +18589,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-66",
       "Artículo 66. Adaptación al cambio climático en materia "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 71.4 del texto r"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del artículo 72.9 del texto r"
     ]
   ],
   "hepatologos": [
@@ -18139,6 +18637,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ]
+  ],
+  "hemerograficas": [
+    [
+      "BOE-A-1998-17524",
+      "title5",
+      "art-77",
+      "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ]
+  ],
+  "heredante": [
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-231-16",
+      "Artículo 231-16. Incompatibilidad con el heredamiento."
     ]
   ]
 };

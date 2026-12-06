@@ -847,6 +847,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
     ]
   ],
   "turismo": [
@@ -3133,6 +3157,258 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-45",
       "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación en otras entidades."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-6",
+      "Artículo 6. Relaciones entre cámaras y con otras entida"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-9",
+      "Artículo 9. Delegaciones, oficinas y puntos de servicio"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones del ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación de nuevas cámaras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-12",
+      "Artículo 12. Fusión de cámaras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-13",
+      "Artículo 13. Integración voluntaria y forzosa."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-14",
+      "Artículo 14. Disposiciones comunes a la modificación te"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-22",
+      "Artículo 22. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-26",
+      "Artículo 26. Constitución del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-27",
+      "Artículo 27. Funciones del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-28",
+      "Artículo 28. Funcionamiento del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-30",
+      "Artículo 30. Funcionamiento del comité ejecutivo de la "
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-34",
+      "Artículo 34. Cese o remoción del presidente o president"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-35",
+      "Artículo 35. Secretaría general."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-44",
+      "Artículo 44. Constitución del Pleno del Consejo General"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-45",
+      "Artículo 45. Funciones del Pleno del Consejo General de"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-46",
+      "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-48",
+      "Artículo 48. Funcionamiento del Comité Ejecutivo del Co"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-56",
+      "Artículo 56. Tutela administrativa."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-57",
+      "Artículo 57. Autorizaciones."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-58",
+      "Artículo 58. Recursos."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-59",
+      "Artículo 59. Intervención temporal."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-60",
+      "Artículo 60. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-61",
+      "Artículo 61. Disolución o extinción por inviabilidad ec"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-62",
+      "Artículo 62. Aprobación y modificación del reglamento d"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-71",
+      "Artículo 71. Adquisición y disposición de bienes."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-24",
+      "Artículo 221-24. Caución."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-25",
+      "Artículo 221-25. Inventario."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-27",
+      "Artículo 221-27. Depósito de valores y objetos precioso"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-30",
+      "Artículo 221-30. Tutela conjunta."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-37",
+      "Artículo 221-37. Nombramiento del nuevo cargo tutelar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-4",
+      "Artículo 222-4. Delaciones hechas por uno mismo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-20",
+      "Artículo 222-20. Caución."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-34",
+      "Artículo 222-34. Nombramiento de nuevo cargo tutelar."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-31",
+      "Artículo 235-31. Prohibiciones para adoptar."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-311-4",
+      "Artículo 311-4. Coordinación entre órganos administrati"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-37",
+      "Artículo 37. Responsabilidad en la crianza y la formaci"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-106",
+      "Artículo 106. Procedimiento de desamparo."
     ]
   ],
   "tuviere": [
@@ -6045,6 +6321,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección de tesis."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-54",
+      "Artículo 54. Jóvenes y educación."
     ]
   ],
   "tutorizado": [
@@ -6559,6 +6841,84 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Prácticas externas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-25",
+      "Artículo 25. Participación de las familias en el proces"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-79",
+      "Artículo 79. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-104",
+      "Artículo 104. La función docente."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-122",
+      "Artículo 122. Selección del personal interino docente."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-133",
+      "Artículo 133. Otros reconocimientos de la carrera profe"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-141",
+      "Artículo 141. Órganos de coordinación didáctica y tutor"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-149",
+      "Artículo 149. Órganos de gobierno y de coordinación doc"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-151",
+      "Artículo 151. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-153",
+      "Artículo 153. Órganos de gobierno y de coordinación doc"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-155",
+      "Artículo 155. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-55",
+      "Artículo 55. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title6",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14405",
+      "title3",
+      "art-22",
+      "Artículo 22. Permisos de flexibilidad horaria recuperab"
     ]
   ],
   "tutora": [
@@ -6927,6 +7287,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-15-bis",
       "Artículo 15 bis. Mención Industrial en el título de Doc"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-17",
+      "Artículo 221-17. Remuneración."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-49",
+      "Artículo 221-49. Representación legal."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios de prioridad en el acceso."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-79",
+      "Artículo 79. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-80",
+      "Artículo 80. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-134",
+      "Artículo 134. Derechos de los niños y los adolescentes "
     ]
   ],
   "tutor": [
@@ -13999,6 +14395,48 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-23",
+      "Artículo 23. Acción de revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-59",
+      "Artículo 59. Ejercicio de la facultad de revocación."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641",
+      "Artículo 641-1. Tipo de gravamen en negocios sobre bien"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-2",
+      "Artículo 641-2. Tipo de gravamen en la adquisición de l"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-3",
+      "Artículo 641-3. Tipo de gravamen en la adquisición de l"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title5",
+      "art-641-4",
+      "Artículo 641-4. Tipo de gravamen en la adquisición de l"
     ]
   ],
   "tuviesen": [
@@ -14883,6 +15321,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-38",
       "Artículo 38. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-334",
+      "Artículo 334-1. Sujetos responsables."
     ]
   ],
   "tutelado": [
@@ -15149,6 +15593,204 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-12",
+      "Artículo 222-12. Separación de la administración patrim"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-13",
+      "Artículo 222-13. Remuneración."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-16",
+      "Artículo 222-16. Tutela por personas jurídicas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-21",
+      "Artículo 222-21. Inventario."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-23",
+      "Artículo 222-23. Depósito de valores y objetos precioso"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-24",
+      "Artículo 222-24. Gastos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-29",
+      "Artículo 222-29. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-30",
+      "Artículo 222-30. Cese de un tutor o de un administrador"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-31",
+      "Artículo 222-31. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-33",
+      "Artículo 222-33. Causas de remoción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-35",
+      "Artículo 222-35. Deber de cuidado y de procurar aliment"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-36",
+      "Artículo 222-36. Relaciones entre tutores y tutelados."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-37",
+      "Artículo 222-37. Deber de educación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-38",
+      "Artículo 222-38. Deberes respecto a la persona incapaci"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-39",
+      "Artículo 222-39. Lugar de residencia y domicilio."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-40",
+      "Artículo 222-40. Administración de los bienes."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-41",
+      "Artículo 222-41. Bienes sujetos a administración especi"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-42",
+      "Artículo 222-42. Administración por la persona tutelada"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-43",
+      "Artículo 222-43. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-46",
+      "Artículo 222-46. Actos hechos sin autorización judicial"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-47",
+      "Artículo 222-47. Representación legal."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-48",
+      "Artículo 222-48. Causas de extinción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-49",
+      "Artículo 222-49. Rendición final de cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-51",
+      "Artículo 222-51. Aprobación de las cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-52",
+      "Artículo 222-52. Devengo de interés."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-53",
+      "Artículo 222-53. Desaprobación de las cuentas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-223-3",
+      "Artículo 223-3. Preexistencia de tutela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224",
+      "Artículo 224-1. Defensor judicial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-4",
+      "Artículo 227-4. Administración del patrimonio protegido"
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-22",
+      "Artículo 22. Prestación por el acogimiento de menores d"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-107",
+      "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-104",
+      "Artículo 104. Medidas de atención social y educativa an"
     ]
   ],
   "tudela": [
@@ -15471,6 +16113,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y obligaciones de los viajeros."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title4",
+      "art-23",
+      "Artículo 23. Protección de los consumidores en materia "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-36",
+      "Artículo 222-36. Relaciones entre tutores y tutelados."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-19",
+      "Artículo 19. Prestación para jóvenes extutelados."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-22",
+      "Artículo 22. Prestación por el acogimiento de menores d"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-109",
+      "Artículo 109. Adición de un capítulo XXV al título XXV "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title8",
+      "art-206",
+      "Artículo 206. Modificación de la Ley 13/2006 (prestacio"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-118",
+      "Artículo 118. El procurador o procuradora de los niños "
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica sometida al nivel de "
     ]
   ],
   "turistico": [
@@ -16301,6 +17003,78 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-362",
       "Artículo 362. Tarifa."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97-bis",
+      "Artículo 97 bis. Oficina de Defensa de las Personas Arr"
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-39",
+      "Artículo 39. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbito material, requisitos y limitaciones"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias regionales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Proyectos de interés turístico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Promoción de los recursos turísticos."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones."
     ]
   ],
   "tumultuosos": [
@@ -16737,6 +17511,54 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas generales de circulación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-13",
+      "Artículo 13. Delimitación."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title6",
+      "art-40",
+      "Artículo 40. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title8",
+      "art-50",
+      "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-108",
+      "Artículo 108. Adición de un capítulo XXIV al título XXV"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-26",
+      "Artículo 26. Anteproyecto de construcción y explotación"
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-34",
+      "Artículo 34. Zona de dominio público."
     ]
   ],
   "turisticas": [
@@ -17165,6 +17987,168 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias regionales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Proyectos de interés turístico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-14",
+      "Artículo 14. Planificación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-18",
+      "Artículo 18. Empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos turísticos."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-20",
+      "Artículo 20. Clasificaciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de precios."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-23",
+      "Artículo 23. Registro de Empresas y Actividades Turísti"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-24",
+      "Artículo 24. Prestadores de servicios turísticos de fue"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-35",
+      "Artículo 35. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-37",
+      "Artículo 37. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-39",
+      "Artículo 39. Otras empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-41",
+      "Artículo 41. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title5",
+      "art-43",
+      "Artículo 43. Acción inspectora."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title5",
+      "art-44",
+      "Artículo 44. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-45",
+      "Artículo 45. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-50",
+      "Artículo 50. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-153",
+      "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "tumbas": [
@@ -17615,6 +18599,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title5",
+      "art-34",
+      "Artículo 34. Zona de dominio público."
     ]
   ],
   "turquesa": [
@@ -17893,6 +18883,174 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-11",
+      "Artículo 221-11. Sustitución."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-12",
+      "Artículo 221-12. Inscripción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-19",
+      "Artículo 221-19. Aptitud para el ejercicio de cargos tu"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-21",
+      "Artículo 221-21. Exclusión por conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-22",
+      "Artículo 221-22. Excusas para no ejercer cargos tutelar"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-54",
+      "Artículo 221-54. Devengo de interés."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-56",
+      "Artículo 221-56. El consejo de tutela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-59",
+      "Artículo 221-59. Funciones de la persona que ejerce la "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-64",
+      "Artículo 221-64. Efectos de la declaración de desamparo"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-65",
+      "Artículo 221-65. Datos biogenéticos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-70",
+      "Artículo 221-70. El acogimiento familiar como medida de"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-4",
+      "Artículo 222-4. Delaciones hechas por uno mismo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-7",
+      "Artículo 222-7. Sustitutos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-8",
+      "Artículo 222-8. Inscripción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-15",
+      "Artículo 222-15. Aptitud para ejercer cargos tutelares."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-17",
+      "Artículo 222-17. Exclusión por conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-18",
+      "Artículo 222-18. Excusas para no ejercer cargos tutelar"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-52",
+      "Artículo 222-52. Devengo de interés."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-54",
+      "Artículo 222-54. Consejo de tutela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-5",
+      "Artículo 224-5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-225-3",
+      "Artículo 225-3. Funciones del guardador de hecho."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-3",
+      "Artículo 228-3. Efectos de la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-4",
+      "Artículo 228-4. Datos biogenéticos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-228-9",
+      "Artículo 228-9. El acogimiento familiar como medida de "
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233",
+      "Artículo 233-1. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-10",
+      "Artículo 233-10. Eercicio de la guarda."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-109",
+      "Artículo 109. Efectos de la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-129",
+      "Artículo 129. Formalización del acogimiento."
     ]
   ],
   "tuteladas": [
@@ -18039,6 +19197,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-tercero-adaptacion-transitoria-del-curso-teorico-pr",
       "Artículo tercero. Adaptación transitoria del curso teór"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-32",
+      "Artículo 235-32. Adopción de menores de edad."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title9",
+      "art-119",
+      "Artículo 119. Sistema de ingreso a la función pública d"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal y territorial de aplicación"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-47",
+      "Artículo 47. Derecho a decidir sobre la maternidad."
     ]
   ],
   "tutelando": [
@@ -18739,6 +19921,246 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias regionales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias locales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-7",
+      "Artículo 7. Fomento."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Proyectos de interés turístico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Promoción de los recursos turísticos."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-13",
+      "Artículo 13. Fiestas de interés turístico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-14",
+      "Artículo 14. Planificación."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-15",
+      "Artículo 15. Información."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad Turística."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-17",
+      "Artículo 17. Innovación Turística."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-18",
+      "Artículo 18. Empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-20",
+      "Artículo 20. Clasificaciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-23",
+      "Artículo 23. Registro de Empresas y Actividades Turísti"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-37",
+      "Artículo 37. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-41",
+      "Artículo 41. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title5",
+      "art-43",
+      "Artículo 43. Acción inspectora."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title5",
+      "art-44",
+      "Artículo 44. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-45",
+      "Artículo 45. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-46",
+      "Artículo 46. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-51",
+      "Artículo 51. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-57",
+      "Artículo 57. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de visitas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-159",
+      "Artículo 159. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-153",
+      "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-170",
+      "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-208",
+      "Artículo 208. Modificación de la Ley 13/2002 (turismo)."
     ]
   ],
   "tuberia": [
@@ -19421,6 +20843,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Prácticas externas."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del título IX del texto refund"
     ]
   ],
   "turbinado": [
@@ -19659,6 +21087,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones, símbolos o inscripciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-162",
+      "Artículo 162. Cuota."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del título XVI del texto refu"
     ]
   ],
   "turba": [
@@ -20003,6 +21443,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-153",
       "Artículo 153. Régimen y alcance de las licencias urbaní"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-13",
+      "Artículo 221-13. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-9",
+      "Artículo 222-9. Nombramiento."
     ]
   ],
   "tutelante": [
@@ -20605,6 +22057,48 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-14",
       "Artículo 14. Tutoría."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-57",
+      "Artículo 57. Educación básica."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-59",
+      "Artículo 59. Educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-61",
+      "Artículo 61. Bachillerato."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title8",
+      "art-97",
+      "Artículo 97. Ámbito de la autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-146",
+      "Artículo 146. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-31",
+      "Artículo 31. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación."
     ]
   ],
   "tutoras": [
@@ -20805,6 +22299,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-14",
       "Artículo 14. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-20",
+      "Artículo 221-20. Tutela por personas jurídicas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-39",
+      "Artículo 221-39. Relaciones personales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-16",
+      "Artículo 222-16. Tutela por personas jurídicas."
     ]
   ],
   "turbinacion": [
@@ -21791,6 +23303,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-70",
       "Artículo 70. Adaptación en materia de turismo."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Promoción de los recursos turísticos."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-38",
+      "Artículo 38. Guías de turismo."
     ]
   ],
   "tundido": [
@@ -22007,6 +23531,90 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Formación del enfermero especialista."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-27",
+      "Artículo 221-27. Depósito de valores y objetos precioso"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-49",
+      "Artículo 221-49. Representación legal."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-50",
+      "Artículo 221-50. Causas de extinción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-15",
+      "Artículo 222-15. Aptitud para ejercer cargos tutelares."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-17",
+      "Artículo 222-17. Exclusión por conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-22",
+      "Artículo 222-22. Contenido del inventario."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-28",
+      "Artículo 222-28. Desacuerdos."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-31",
+      "Artículo 222-31. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-32",
+      "Artículo 222-32. Informe sobre la situación personal."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-39",
+      "Artículo 222-39. Lugar de residencia y domicilio."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-42",
+      "Artículo 222-42. Administración por la persona tutelada"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-44",
+      "Artículo 222-44. Autorización judicial."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-54",
+      "Artículo 222-54. Consejo de tutela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224",
+      "Artículo 224-1. Defensor judicial."
     ]
   ],
   "turnada": [
@@ -22467,6 +24075,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-1998-1685",
+      "title1",
+      "art-10",
+      "Artículo 10. De los registros."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-12",
+      "Artículo 221-12. Inscripción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-56",
+      "Artículo 221-56. El consejo de tutela."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-8",
+      "Artículo 222-8. Inscripción."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-54",
+      "Artículo 222-54. Consejo de tutela."
     ]
   ],
   "tubulares": [
@@ -22545,6 +24183,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-17",
       "Artículo 17. Derechos y deberes del personal docente."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-142",
+      "Artículo 142. El director o directora."
     ]
   ],
   "tutorizados": [
@@ -23193,6 +24837,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "turbidimetria": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ]
 };

@@ -2423,6 +2423,84 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-15",
       "Artículo 15. Facultades dispositivas del donante."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-20",
+      "Artículo 232-20. Determinación del patrimonio inicial."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-172",
+      "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-174",
+      "Artículo 174. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-175",
+      "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-177",
+      "Artículo 177. Devengo."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-50",
+      "Artículo 50. Garantías de gratuidad."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title6",
+      "art-59",
+      "Artículo 59. Modalidades de participación juvenil."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-187",
+      "Artículo 187. Financiación del Consejo Catalán de la Pr"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-198",
+      "Artículo 198. Financiación del Consejo Catalán de la Pr"
+    ],
+    [
+      "BOE-A-2026-19429",
+      "title3",
+      "art-6",
+      "Artículo 6. Determinaciones de ordenación de los Proyec"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "lugares": [
@@ -5519,6 +5597,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-69",
       "Artículo 69. Adaptación en materia de salud y sectores "
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-40",
+      "Artículo 40. Traslados y retenciones ilícitos."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos y principios."
     ]
   ],
   "lugano": [
@@ -5913,6 +6009,42 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-224-8",
+      "Artículo 224-8. Remanente."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-8",
+      "Artículo 227-8. Remanente."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-22",
+      "Artículo 632-22. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-324-3",
+      "Artículo 324-3. Fusión, escisión y transformación."
     ]
   ],
   "lubricantes": [
@@ -7007,6 +7139,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "lucrativas": [
@@ -7213,6 +7351,48 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-35",
       "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632",
+      "Artículo 632-1. Base liquidable."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-19",
+      "Artículo 632-19. Regla de mantenimiento de los bienes o"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-23",
+      "Artículo 632-23. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-2",
+      "Artículo 633-2. Tarifa reducida."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-682-3",
+      "Artículo 682-3. Obligación de presentar otros documento"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del título XXV del texto refu"
     ]
   ],
   "luminica": [
@@ -7245,6 +7425,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "lucrativamente": [
@@ -7687,6 +7873,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "lucernarios": [
@@ -7695,6 +7887,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "luminoso": [
@@ -7829,6 +8027,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title5",
+      "art-39",
+      "Artículo 39. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "luminiscencia": [
@@ -7927,6 +8137,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title4",
+      "art-43",
+      "Artículo 43. Actividades juveniles."
     ]
   ],
   "ludicas": [
@@ -7947,6 +8163,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-81",
       "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title5",
+      "art-66",
+      "Artículo 66. Clasificación."
     ]
   ],
   "lujo": [
@@ -8089,6 +8311,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen económico."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-28",
+      "Artículo 232-28. Régimen."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-45",
+      "Artículo 235-45. Tramitación de la adopción por la enti"
     ]
   ],
   "lubina": [
@@ -8165,6 +8399,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-39",
+      "Artículo 39. Planes Especiales de protección."
     ]
   ],
   "ludicos": [
@@ -8179,6 +8419,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-30",
       "Artículo 30. Gestión eficaz de las aguas para abastecim"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-14",
+      "Artículo 14. Políticas específicas de juventud."
     ]
   ],
   "lusitania": [
@@ -8211,6 +8457,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-119",
+      "Artículo 119. Tráfico y explotación sexual."
     ]
   ],
   "lucena": [
@@ -8517,6 +8769,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title5",
+      "art-46",
+      "Artículo 46. Definición."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-137",
+      "Artículo 137. Medidas educativas."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-139",
+      "Artículo 139. Medidas educativas en caso de incumplimie"
     ]
   ],
   "lumbreras": [
@@ -8733,6 +9003,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "luminosamente": [
@@ -9109,6 +9385,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "luminiscente": [
@@ -9357,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title6",
+      "art-169",
+      "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
     ]
   ],
   "luminaria": [
@@ -9507,6 +9795,28 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones responsables, autorizaciones "
+    ]
+  ],
+  "luminicas": [
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-103",
+      "Artículo 103."
+    ]
+  ],
+  "luchan": [
+    [
+      "BOE-A-2021-1663",
+      "title4",
+      "art-37",
+      "Artículo 37. Centro de Memoria Histórica y Documentació"
     ]
   ]
 };

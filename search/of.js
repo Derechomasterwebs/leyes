@@ -3951,6 +3951,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-67",
       "Artículo 67. Reasignación forzosa."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servicios."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-93",
+      "Artículo 93. Organización de espacios y horarios y crea"
     ]
   ],
   "ofrecer": [
@@ -6365,6 +6389,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-89-bis",
       "Artículo 89 bis. Obligación de ofrecimiento de alquiler"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-18",
+      "Artículo 18. Proporcionalidad y graduación de las medid"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-23",
+      "Artículo 23. Recursos y servicios."
     ]
   ],
   "oficiales": [
@@ -10515,6 +10551,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos del usuario."
+    ],
+    [
+      "BOE-A-2026-14659",
+      "title4",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-3",
+      "Artículo 652-3. Base imponible y tipo de gravamen de la"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title6",
+      "art-652-4",
+      "Artículo 652-4. Base imponible y tipos de gravamen de l"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 21/2005."
     ]
   ],
   "oficina": [
@@ -12653,6 +12713,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-87",
       "Artículo 87. Servicio de mediación en materia de vivien"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-15",
+      "Artículo 211-15. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2003-15896",
+      "title6",
+      "art-45",
+      "Artículo 45. Programas y servicios de atención a las fa"
     ]
   ],
   "ofertadas": [
@@ -13877,6 +13949,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos laborales."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "ofrecido": [
@@ -14665,6 +14743,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-89-bis",
       "Artículo 89 bis. Obligación de ofrecimiento de alquiler"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title4",
+      "art-211-10",
+      "Artículo 211-10. Requisitos en materia de consumo para "
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-261",
+      "Artículo 261-1. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-4",
+      "Artículo 262-4. Información previa al contrato de crédi"
     ]
   ],
   "ofensas": [
@@ -14793,6 +14889,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-66",
       "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-37",
+      "Artículo 37. Faltas y sanciones relacionadas con la con"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-14",
+      "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2026-24504",
+      "title3",
+      "art-18",
+      "Artículo 18. Proporcionalidad y graduación de las medid"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-138",
+      "Artículo 138. Incumplimientos de deberes gravemente per"
     ]
   ],
   "ofrezca": [
@@ -16375,6 +16495,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-33",
       "Artículo 33. Procedimiento de adjudicación por cambio d"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title6",
+      "art-96",
+      "Artículo 96. Pago con bienes culturales."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-59",
+      "Artículo 59. Menciones obligatorias."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-331-2",
+      "Artículo 331-2. Infracciones por alteración, adulteraci"
     ]
   ],
   "ofrecen": [
@@ -17223,6 +17367,60 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-10",
       "Artículo 10. Importación de los materiales de reproducc"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title4",
+      "art-25",
+      "Artículo 25. Participación de las familias en el proces"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-45",
+      "Artículo 45. Incorporación de centros y plazas escolare"
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-64",
+      "Artículo 64. Enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title7",
+      "art-86",
+      "Artículo 86. Servicios educativos."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-123",
+      "Artículo 123. Medidas para promover el deporte femenino"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title6",
+      "art-20",
+      "Artículo 20. Administración agraria de servicios."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-8",
+      "Artículo 123-8. Requisitos de los bienes y servicios."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-223",
+      "Artículo 223-1. Concepto."
     ]
   ],
   "oferentes": [
@@ -18031,6 +18229,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-84-bis",
       "Artículo 84 bis. Oficinas de asistencia a la ciudadanía"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación no universitaria."
     ]
   ],
   "ofertado": [
@@ -18417,6 +18627,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto y régimen jurídico."
     ]
   ],
   "ofreceran": [
@@ -18857,6 +19073,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-70",
+      "Artículo 70. Registro público de demandantes de viviend"
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-18",
+      "Artículo 18. Jóvenes y relaciones interpersonales."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-77",
+      "Artículo 77. Promoción de la igualdad en la Negociación"
     ]
   ],
   "ofreciera": [
@@ -18939,6 +19173,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho de participación."
     ]
   ],
   "ofrecidas": [
@@ -19625,6 +19865,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligaciones informativas y de publicidad."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-70",
+      "Artículo 70. Registro público de demandantes de viviend"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-28",
+      "Artículo 28. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-69",
+      "Artículo 69. Mediación social en el alquiler de viviend"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-70",
+      "Artículo 70. Viviendas de inserción."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-123-7",
+      "Artículo 123-7. Integración contractual de la oferta, l"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-262-3",
+      "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-62",
+      "Artículo 62. Publicaciones."
     ]
   ],
   "oficinales": [
@@ -20123,6 +20405,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-60",
       "Artículo 60. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-143",
+      "Artículo 143. Petición de excusas y reparación de los d"
     ]
   ],
   "ofertaran": [
@@ -20299,6 +20587,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-44",
       "Artículo 44. Convocatoria de concursos para puestos gen"
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-26",
+      "Artículo 26. Modalidades de alojamiento turístico."
     ]
   ],
   "ofendido": [
@@ -20559,6 +20853,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title2",
+      "art-22",
+      "Artículo 22. Ineficacia y revocación."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-58",
+      "Artículo 58. Caducidad y revocación."
     ]
   ],
   "ofensivas": [
@@ -21867,6 +22173,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-28",
       "Artículo 28. Información posterior a la celebración del"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-222-2",
+      "Artículo 222-2. Información a las personas consumidoras"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-223",
+      "Artículo 223-1. Concepto."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-223-3",
+      "Artículo 223-3. Información a la persona consumidora."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title5",
+      "art-224-2",
+      "Artículo 224-2. Información obligatoria."
     ]
   ],
   "ofreciese": [
@@ -22227,6 +22557,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Constitución."
+    ],
+    [
+      "BOE-A-2014-750",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación y definiciones."
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-14",
+      "Artículo 14. Las directrices de ordenación del litoral."
     ]
   ],
   "ofrecerla": [
@@ -22241,6 +22583,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-10",
+      "Artículo 10. Proyectos y construcción."
+    ],
+    [
+      "BOE-A-2009-17315",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación y efectos."
     ]
   ],
   "offs": [
@@ -22399,6 +22753,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestaciones en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-44",
+      "Artículo 44. Igualdad de trato y de oportunidades en la"
     ]
   ],
   "ofrecerles": [
@@ -22479,6 +22839,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-33",
       "Artículo 33. Beneficios de la liquidación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-60",
+      "Artículo 60. Programas de cualificación profesional ini"
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-41",
+      "Artículo 41. Derecho a un nivel básico de bienestar."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-110",
+      "Artículo 110. Medidas cautelares."
     ]
   ],
   "ofenda": [
@@ -22583,6 +22961,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-28",
       "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title6",
+      "art-147",
+      "Artículo 147. Tipología de las Infracciones."
+    ],
+    [
+      "BOE-A-1999-2943",
+      "title4",
+      "art-44",
+      "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "off": [
@@ -23207,6 +23603,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-16",
       "Artículo 16. Donación de alimentos."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title2",
+      "art-63",
+      "Artículo 63. Material audiovisual."
     ]
   ],
   "ofimatica": [
@@ -23499,6 +23901,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2014-12975",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos y obligaciones de los viajeros."
     ]
   ],
   "ofreciesen": [
@@ -24073,6 +24481,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-51-bis",
       "Artículo 51 bis. Ejercicio de los derechos de adquisici"
+    ]
+  ],
+  "ofrecerlo": [
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ]
 };

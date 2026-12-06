@@ -89,6 +89,12 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "title4",
       "art-16",
       "Artículo 16. Procedimientos."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title1",
+      "art-111-2",
+      "Artículo 111-2. Definiciones."
     ]
   ],
   "tco2e": [

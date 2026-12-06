@@ -8575,6 +8575,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-42",
       "Artículo 42. Supuestos de notificaciones con dos intent"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-227-4",
+      "Artículo 227-4. Administración del patrimonio protegido"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-32",
+      "Artículo 235-32. Adopción de menores de edad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-45",
+      "Artículo 235-45. Tramitación de la adopción por la enti"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-237-10",
+      "Artículo 237-10. Cumplimiento de la obligación."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-90",
+      "Artículo 90. Ejercicio del derecho de opción."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title10",
+      "art-322-4",
+      "Artículo 322-4. Las actas de inspección."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-143",
+      "Artículo 143. Petición de excusas y reparación de los d"
     ]
   ],
   "quality": [
@@ -8771,6 +8813,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-272",
       "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-2006-15051",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Prestación única para atender necesida"
     ]
   ],
   "quinientos": [
@@ -9067,6 +9115,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-16",
+      "Artículo 16. Vías de acceso."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación del artículo 75, apartados 4 "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del artículo 76 bis del texto"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-179",
+      "Artículo 179. Modificación de la Ley 5/2003 (prevención"
     ]
   ],
   "quorum": [
@@ -9933,6 +10011,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-193",
       "Artículo 193. Ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-324",
+      "Artículo 324-1. Adopción de los acuerdos de modificació"
     ]
   ],
   "quejas": [
@@ -13609,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "quintas": [
@@ -13851,6 +13947,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-27",
+      "Artículo 27. Cese del Presidente."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title10",
+      "art-148",
+      "Artículo 148. El consejo escolar."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title7",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "queja": [
@@ -15899,6 +16037,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Presupuestos de carbono."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title3",
+      "art-14",
+      "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title9",
+      "art-52",
+      "Artículo 52. Devengo."
     ]
   ],
   "quintos": [
@@ -16899,6 +17049,120 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-55",
       "Artículo 55. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-139-bis",
+      "Artículo 139 bis."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-62",
+      "Artículo 62. Viviendas protegidas."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos de protección."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-40",
+      "Artículo 40. Licencias."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades de las cámaras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-10",
+      "Artículo 222-10. Orden de la delación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios de prioridad en el acceso."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-49",
+      "Artículo 49. Proceso de admisión de alumnos"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title9",
+      "art-683-3",
+      "Artículo 683-3. Identificación de suscriptores de accio"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-108",
+      "Artículo 108. Inspección."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-125",
+      "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de aplicación en las zonas de domin"
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-34",
+      "Artículo 34. Obtención de la autorización de empresa fe"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del artículo 31 de la Ley 26/"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-127-3",
+      "Artículo 127-3. Registro de organizaciones de personas "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-209",
+      "Artículo 209. Modificación de la Ley 15/1984 (juego)."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-334",
+      "Artículo 334-1. Naturaleza."
     ]
   ],
   "quebrantos": [
@@ -16997,6 +17261,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-14",
       "Artículo 14. Ejecución de la cobertura."
+    ],
+    [
+      "BOE-A-1989-3082",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias del Consejero de Hacienda y Pl"
     ]
   ],
   "quebrados": [
@@ -18609,6 +18879,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-177",
+      "Artículo 177. Devengo."
     ]
   ],
   "quirofano": [
@@ -21627,6 +21903,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-31",
       "Artículo 31. Admisión de solicitudes, escritos y comuni"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-37",
+      "Artículo 37. Autorización de obras."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la participación juvenil."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title5",
+      "art-34",
+      "Artículo 34. Obtención de la autorización de empresa fe"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "quisiera": [
@@ -25353,6 +25659,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones y obligaciones exigidas a los "
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title2",
+      "art-24",
+      "Artículo 24. Causas de extinción de los contratos."
     ]
   ],
   "quieres": [
@@ -25725,6 +26037,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333",
+      "Artículo 333-1. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-190",
+      "Artículo 190. Sanciones en materia de producción agroal"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title7",
+      "art-201",
+      "Artículo 201. Sanciones en materia de producción integr"
     ]
   ],
   "quincena": [
@@ -25889,6 +26219,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-43",
       "Artículo 43. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-178",
+      "Artículo 178. Gestión."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title4",
+      "art-147",
+      "Artículo 147. Modificación de la Ley 7/2007 (Agencia Tr"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title9",
+      "art-216",
+      "Artículo 216. Modificación de la Ley 7/2011."
     ]
   ],
   "quirurgicos": [
@@ -26125,6 +26473,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "quirurgicas": [
@@ -26307,6 +26661,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras ayudas."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-99",
+      "Artículo 99. Prevalencia del derecho a la salud."
     ]
   ],
   "queriendo": [
@@ -26533,6 +26893,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-vigesimo-septimo-creacion-de-una-base-de-datos-de-d",
       "Artículo vigésimo séptimo. Creación de una base de dato"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-135",
+      "Artículo 135. Tipo de gravamen."
     ]
   ],
   "querosenos": [
@@ -26887,6 +27253,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-62",
       "Artículo 62. Ocupación de cargos vacantes durante un ma"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-20",
+      "Artículo 20. Prohibición de derribo."
     ]
   ],
   "quita": [
@@ -27045,6 +27417,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2002-14080",
+      "title2",
+      "art-24",
+      "Artículo 24. Causas de extinción de los contratos."
     ]
   ],
   "quebrantare": [
@@ -27253,6 +27631,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-67",
       "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de aplicación en las zonas de domin"
     ]
   ],
   "quieren": [
@@ -27357,6 +27741,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-221-14",
+      "Artículo 221-14. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-10",
+      "Artículo 222-10. Orden de la delación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-32",
+      "Artículo 235-32. Adopción de menores de edad."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-235-38",
+      "Artículo 235-38. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios de prioridad en el acceso."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title7",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-127",
+      "Artículo 127. Acogimiento en familia extensa y acogimie"
     ]
   ],
   "quemador": [
@@ -28067,6 +28493,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-71",
       "Artículo 71. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-76",
+      "Artículo 76. El Fondo de solidaridad urbana."
     ]
   ],
   "quinquenio": [
@@ -28657,6 +29089,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-93",
       "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-73",
+      "Artículo 73. Objetivo de solidaridad urbana."
     ]
   ],
   "quedasen": [
@@ -30813,6 +31251,66 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-514",
       "Artículo 514. Tarifas."
+    ]
+  ],
+  "quarta": [
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-46",
+      "Artículo 46. Levantamiento directo de las cargas famili"
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-81",
+      "Artículo 81. Concepto."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-82",
+      "Artículo 82. Forma."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-83",
+      "Artículo 83. Modalidades de acolliment."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-85",
+      "Artículo 85. Vigencia del régimen."
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-86",
+      "Artículo 86. Extinción del régimen."
+    ]
+  ],
+  "querimonia": [
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-232-29",
+      "Artículo 232-29. Régimen."
+    ]
+  ],
+  "qufe": [
+    [
+      "BOE-A-2026-19429",
+      "title4",
+      "art-10",
+      "Artículo 10. Fomento de la construcción de viviendas su"
     ]
   ]
 };

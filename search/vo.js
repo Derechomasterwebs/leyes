@@ -11985,6 +11985,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title12",
+      "art-105",
+      "Artículo 105. Responsabilidad."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "volviendo": [
@@ -12335,6 +12347,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-52",
       "Artículo 52. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title3",
+      "art-69",
+      "Artículo 69. Sanciones correspondientes a las infraccio"
     ]
   ],
   "votado": [
@@ -13009,6 +13027,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-205",
       "Artículo 205. Personas responsables."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "vote": [
@@ -13301,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-47",
       "Artículo 47. Sistema de escrutinio."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-12",
+      "Artículo 322-12. Elección y nombramiento."
     ]
   ],
   "voluntariado": [
@@ -14167,6 +14197,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-23",
       "Artículo 23. Educación sobre cambio climático y transic"
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-19",
+      "Artículo 19. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-28",
+      "Artículo 28. Jóvenes y medio ambiente."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-32",
+      "Artículo 32. Jóvenes y voluntariado."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-15",
+      "Artículo 15. Cauces de participación juvenil."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-17",
+      "Artículo 17. Voluntariado juvenil."
     ]
   ],
   "vocalias": [
@@ -15367,6 +15433,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-251",
       "Artículo 251. Planes de ordenación de los recursos fore"
+    ],
+    [
+      "BOE-A-2002-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la política de desarrollo ru"
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-632-3",
+      "Artículo 632-3. Requisitos."
     ]
   ],
   "volcanicas": [
@@ -15887,6 +15965,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-6",
       "Artículo 6. Voluntariedad de incorporación."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title4",
+      "art-233-6",
+      "Artículo 233-6. Mediación."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title5",
+      "art-50",
+      "Artículo 50. Garantías de gratuidad."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132-2",
+      "Artículo 132-2. Principios."
     ]
   ],
   "volado": [
@@ -16511,6 +16607,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-57",
       "Artículo 57. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2026-25364",
+      "title3",
+      "art-60",
+      "Artículo 60. Efectos de la revocación."
     ]
   ],
   "voluntarios": [
@@ -18107,6 +18209,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-313",
       "Artículo 313. Cronograma del procedimiento electoral."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title3",
+      "art-322-8",
+      "Artículo 322-8. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title4",
+      "art-332-13",
+      "Artículo 332-13. Declaración responsable."
     ]
   ],
   "votarse": [
@@ -20153,6 +20273,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-19",
+      "Artículo 19. Jóvenes y educación."
     ]
   ],
   "voladizas": [
@@ -20161,6 +20287,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "volumetrico": [
@@ -21053,6 +21185,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-20",
       "Artículo 20. Vicepresidencia del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-24",
+      "Artículo 24. El pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-25",
+      "Artículo 25. Composición del pleno de la cámara."
     ]
   ],
   "voluminosos": [
@@ -21185,6 +21329,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-25",
       "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-34",
+      "Artículo 34. Orientación educativa y profesional."
     ]
   ],
   "volatiles": [
@@ -21571,6 +21721,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212",
+      "Artículo 212-1. Derecho a la información sobre la salud"
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title2",
+      "art-212-3",
+      "Artículo 212-3. Documento de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2010-13312",
+      "title3",
+      "art-222-2",
+      "Artículo 222-2. Poder en previsión de pérdida sobreveni"
     ]
   ],
   "volviesen": [
@@ -21983,6 +22151,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios básicos del procedimiento de con"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title9",
+      "art-263-2",
+      "Artículo 263-2. Evaluación de la solvencia de la person"
     ]
   ],
   "volframio": [
@@ -22275,6 +22449,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-155",
       "Artículo 155. Actos sometidos a declaración responsable"
+    ],
+    [
+      "BOE-A-2025-11647",
+      "title3",
+      "art-17",
+      "Artículo 17. Los planes especiales de núcleos urbanos d"
     ]
   ],
   "voladizos": [
@@ -23075,6 +23255,22 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "volumetricas": [
+    [
+      "BOE-A-1998-17524",
+      "title2",
+      "art-38",
+      "Artículo 38. Criterios de intervención en Monumentos y "
+    ]
+  ],
+  "volumetrias": [
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ]
 };

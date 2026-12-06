@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["hm"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-17",
+      "Artículo 17. Adición de un apartado 12 al artículo 71 d"
     ]
   ]
 };

@@ -6899,6 +6899,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de la Comisión Interministerial d"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-33",
+      "Artículo 33. Información y régimen del silencio adminis"
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title6",
+      "art-66",
+      "Artículo 66. El Gobierno en funciones."
     ]
   ],
   "elaboracion": [
@@ -25995,6 +26007,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-79",
       "Artículo 79. Obligaciones de los operadores en inspecci"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title3",
+      "art-132-2",
+      "Artículo 132-2. Principios."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title3",
+      "art-30",
+      "Artículo 30. Estadísticas y estudios."
     ]
   ],
   "elegir": [
@@ -27427,6 +27457,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title4",
+      "art-34",
+      "Artículo 34. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title5",
+      "art-66-quinquies",
+      "Artículo 66 quinquies. Renta y negocios jurídicos para "
     ]
   ],
   "elegiran": [
@@ -27957,6 +27999,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "electorales": [
@@ -29305,6 +29353,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-74",
       "Artículo 74. Inventario navarro de emisiones y de sumid"
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title2",
+      "art-5",
+      "Artículo 5. Planes estratégicos."
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición, ámbito y mapa del sistema educa"
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-101",
+      "Artículo 101. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la Ley 6/2012 (estabilida"
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title4",
+      "art-31",
+      "Artículo 31. Planificación conjunta."
+    ],
+    [
+      "BOE-A-2008-9293",
+      "title2",
+      "art-314",
+      "Artículo 314-1. Fusión."
     ]
   ],
   "electoral": [
@@ -33599,6 +33683,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos electorales."
     ]
   ],
   "elige": [
@@ -34581,6 +34671,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-239",
       "Artículo 239. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-24",
+      "Artículo 24. Instrucción."
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "electronicamente": [
@@ -35827,6 +35929,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2026-15579",
+      "title4",
+      "art-18",
+      "Artículo 18. Actuaciones de la UAPE y la CAPE."
     ]
   ],
   "eluda": [
@@ -36019,6 +36127,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 67 del texto ref"
     ]
   ],
   "elabora": [
@@ -36297,6 +36411,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2020-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-6",
+      "Artículo 612-6. Deducción por donaciones a entidades qu"
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title2",
+      "art-126-11",
+      "Artículo 126-11. Directorio de servicios públicos de co"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title9",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title1",
+      "art-19",
+      "Artículo 19. Conocimiento riguroso y divulgación de la "
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Seguridad de Cataluña."
     ]
   ],
   "elevada": [
@@ -38081,6 +38231,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2011-7411",
+      "title3",
+      "art-26",
+      "Artículo 26. Jóvenes y medio rural."
     ]
   ],
   "eligen": [
@@ -38131,6 +38287,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-72",
       "Artículo 72"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-25",
+      "Artículo 25. Composición del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-26",
+      "Artículo 26. Constitución del pleno de la cámara."
     ]
   ],
   "electricidad": [
@@ -40117,6 +40285,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-79",
       "Artículo 79. Del procedimiento."
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title4",
+      "art-633-2",
+      "Artículo 633-2. Tarifa reducida."
     ]
   ],
   "elegible": [
@@ -40743,6 +40917,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-40",
       "Artículo 40. Derecho de los colegiados a participar en "
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos electorales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-31",
+      "Artículo 31. La presidencia de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-49",
+      "Artículo 49. La Presidencia del Consejo General de las "
     ]
   ],
   "elevaran": [
@@ -42453,6 +42651,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-32",
+      "Artículo 32. Pérdida de la condición de miembro del ple"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-50",
+      "Artículo 50. Pérdida de la condición de miembro del Ple"
     ]
   ],
   "elija": [
@@ -43397,6 +43607,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-51",
       "Artículo 51. Criterios aplicables."
+    ],
+    [
+      "BOE-A-1999-2945",
+      "title3",
+      "art-41",
+      "Artículo 41. Criterios de intervención."
     ]
   ],
   "elementales": [
@@ -43579,6 +43795,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Técnicas y procedimientos de trabajo."
+    ],
+    [
+      "BOE-A-2026-25031",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la participación juvenil."
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-22",
+      "Artículo 22. Reparación jurídica de las víctimas de la "
+    ],
+    [
+      "BOE-A-2009-13038",
+      "title6",
+      "art-56",
+      "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2010-13115",
+      "title11",
+      "art-333-2",
+      "Artículo 333-2. Graduación de las sanciones."
     ]
   ],
   "electrica": [
@@ -45577,6 +45817,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-1998-17524",
+      "title3",
+      "art-59",
+      "Artículo 59. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "eludan": [
@@ -45941,6 +46187,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-1999-2518",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2003-9620",
+      "title2",
+      "art-4",
+      "Artículo 4. Autoridades en materia de seguridad."
     ]
   ],
   "elegidas": [
@@ -46369,6 +46627,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de las personas el"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos electorales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-25",
+      "Artículo 25. Composición del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-26",
+      "Artículo 26. Constitución del pleno de la cámara."
     ]
   ],
   "elevados": [
@@ -46989,6 +47271,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Estipulación sobre los límites."
+    ],
+    [
+      "BOE-A-2018-9774",
+      "title8",
+      "art-65",
+      "Artículo 65. Visado."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title4",
+      "art-22",
+      "Artículo 22. Calidad del parque inmobiliario."
+    ],
+    [
+      "BOE-A-2021-1663",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación."
     ]
   ],
   "elevando": [
@@ -47377,6 +47677,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-26",
+      "Artículo 26. Constitución del pleno de la cámara."
     ]
   ],
   "electo": [
@@ -47703,6 +48009,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. De la elección y nombramiento."
+    ],
+    [
+      "BOE-A-2005-1576",
+      "title3",
+      "art-25",
+      "Artículo 25. Toma de posesión."
     ]
   ],
   "eliminatorias": [
@@ -47965,6 +48277,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-45",
       "Artículo 45. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-2006-8213",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "electrico": [
@@ -50141,6 +50459,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas relativas a la eliminación de los P"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-37",
+      "Artículo 37. Introducción de objetivos coeducativos en "
     ]
   ],
   "eliminando": [
@@ -50377,6 +50701,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. La rehabilitación de viviendas y edificios"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-38",
+      "Artículo 38. Materiales curriculares."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-58",
+      "Artículo 58. La discriminación salarial."
+    ],
+    [
+      "BOE-A-2025-14604",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación no universitaria."
     ]
   ],
   "elegibilidad": [
@@ -51057,6 +51399,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-68",
       "Artículo 68. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2008-3657",
+      "title6",
+      "art-72",
+      "Artículo 72. Sistema de prestaciones para el pago del a"
     ]
   ],
   "elusion": [
@@ -51655,6 +52003,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-22",
       "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-143",
+      "Artículo 143. Gestión del impuesto"
     ]
   ],
   "eliminarse": [
@@ -52137,6 +52491,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-33",
+      "Artículo 33. Adición de un capítulo XII al título IV de"
     ]
   ],
   "electroliticos": [
@@ -52681,6 +53041,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2010-10213",
+      "title5",
+      "art-103",
+      "Artículo 103. Intervención de los servicios sociales."
     ]
   ],
   "elevarla": [
@@ -53165,6 +53531,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-8",
       "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-24",
+      "Artículo 24. Censo de símbolos, leyendas y menciones fr"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-73",
+      "Artículo 73. Acceso al empleo público en la Administrac"
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-74",
+      "Artículo 74. Fomento de la composición equilibrada del "
     ]
   ],
   "eliminado": [
@@ -53619,6 +54003,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-80",
+      "Artículo 80. Modificación del capítulo I del título XVI"
     ]
   ],
   "electromecanicos": [
@@ -54499,6 +54889,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Elevación de los límites aplicables a los "
+    ],
+    [
+      "BOE-A-2024-6951",
+      "title2",
+      "art-612-11",
+      "Artículo 612-11. Deducción por alquiler de la vivienda "
     ]
   ],
   "electromagneticas": [
@@ -54755,6 +55151,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-reglamentacion-tecnico-sanit",
       "Artículo único. Aprobación de la Reglamentación técnico"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-33",
+      "Artículo 33. Adición de un capítulo XII al título IV de"
     ]
   ],
   "elprimer": [
@@ -55845,6 +56247,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-1995-16401",
+      "title3",
+      "art-150",
+      "Artículo 150. Exenciones."
     ]
   ],
   "elaboradoras": [
@@ -56363,6 +56771,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2015-4101",
+      "title1",
+      "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
+      "Artículo segundo. Impuesto sobre los Gases Fluorados de"
     ]
   ],
   "eliminable": [
@@ -56477,6 +56891,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones del ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de las personas el"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-19",
+      "Artículo 19. Censo electoral."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos electorales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-24",
+      "Artículo 24. El pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-25",
+      "Artículo 25. Composición del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title3",
+      "art-55",
+      "Artículo 55. Comisión rectora."
+    ],
+    [
+      "BOE-A-2019-4565",
+      "title4",
+      "art-128",
+      "Artículo 128. Representación paritaria de mujeres y hom"
     ]
   ],
   "elisa": [
@@ -56503,6 +56977,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos sanitarios para el traslado de "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación del capítulo XV del título XX"
     ]
   ],
   "electroforesis": [
@@ -56549,6 +57035,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura y convocatoria del proceso electo"
     ]
   ],
   "elimina": [
@@ -56809,6 +57301,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-2018-6405",
+      "title4",
+      "art-25",
+      "Artículo 25. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "eludirlo": [
@@ -57287,6 +57785,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-66",
       "Artículo 66. Tipo de gravamen en los ejercicios 2012 y "
+    ],
+    [
+      "BOE-A-2023-12919",
+      "title3",
+      "art-33",
+      "Artículo 33. Información y régimen del silencio adminis"
     ]
   ],
   "elevador": [
@@ -57319,6 +57823,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-5",
       "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 67 del texto ref"
     ]
   ],
   "eligiendose": [
@@ -57823,6 +58333,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-26",
       "Artículo 26. Derechos académicos del alumnado."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos electorales."
+    ],
+    [
+      "BOE-A-2026-25030",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura y convocatoria del proceso electo"
     ]
   ],
   "elaboraren": [
@@ -58439,6 +58961,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-272",
       "Artículo 272. Tarifa."
+    ]
+  ],
+  "elitizacion": [
+    [
+      "BOE-A-2018-9774",
+      "title3",
+      "art-18",
+      "Artículo 18. Fomento de la conservación y la rehabilita"
     ]
   ]
 };

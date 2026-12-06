@@ -217,6 +217,48 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-13896",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del título XVII del texto ref"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-62",
+      "Artículo 62. Adición de un capítulo XVII al título XII "
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-75",
+      "Artículo 75. Modificación del capítulo I del título XVI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-77",
+      "Artículo 77. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-78",
+      "Artículo 78. Modificación del capítulo IV del título XV"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-79",
+      "Artículo 79. Adición de un capítulo V al título XVII de"
     ]
   ],
   "xvi": [
@@ -459,6 +501,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del título XVI del texto refu"
     ]
   ],
   "xviii": [
@@ -623,6 +671,36 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2007-1896",
+      "title8",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-63",
+      "Artículo 63. Adición de un capítulo XVIII al título XII"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-80",
+      "Artículo 80. Modificación del capítulo I del título XVI"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-81",
+      "Artículo 81. Adición de un capítulo III al título XVIII"
+    ],
+    [
+      "BOE-A-2014-2999",
+      "title1",
+      "art-82",
+      "Artículo 82. Adición de un capítulo IV al título XVIII "
     ]
   ]
 };
