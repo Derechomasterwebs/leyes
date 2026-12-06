@@ -6113,6 +6113,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinatarios, prestación y procedimiento."
     ]
   ],
   "guardador": [
@@ -10015,6 +10021,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-49",
       "Artículo 49. Composición, organización y régimen de fun"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-25",
+      "Artículo 25. Incorporación de criterios de carácter soc"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad cooperativizada."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-139",
+      "Artículo 139. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-35",
+      "Artículo 35. Dedicación exclusiva al cargo."
     ]
   ],
   "guie": [
@@ -12581,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-44",
       "Artículo 44. Derechos y obligaciones de las personas ej"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-2",
+      "Artículo 2. El Presidente."
     ]
   ],
   "guarderia": [
@@ -15255,6 +15297,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-27",
       "Artículo 27. Parámetros de cálculo de la compensación."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad investigadora e in"
     ]
   ],
   "guiada": [
@@ -15715,6 +15763,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-16",
+      "Artículo 16. Plan de Movilidad Sostenible del Área Metr"
     ]
   ],
   "guardas": [
@@ -16645,6 +16705,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-59",
       "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "guardadas": [
@@ -17795,6 +17861,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-82",
       "Artículo 82. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
     ]
   ],
   "guadalajara": [
@@ -17937,6 +18009,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Enumeración de competencias."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-185",
+      "Artículo 185. Infracciones."
     ]
   ],
   "guardacostas": [
@@ -18383,6 +18461,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la localización de las personas d"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "guardiamarina": [
@@ -18639,6 +18723,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-32",
       "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso y uso de publicaciones de las Admin"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-89",
+      "Artículo 89. Colaboración y coordinación administrativa"
     ]
   ],
   "guardados": [
@@ -19807,6 +19903,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal del Guarderío Forestal. Incremento"
     ]
   ],
   "gules": [
@@ -20527,6 +20629,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "guenes": [

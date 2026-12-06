@@ -7407,6 +7407,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-23",
       "Artículo 23. Salud en todas las políticas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title7",
+      "art-78",
+      "Artículo 78. Los transportes sanitarios."
     ]
   ],
   "epitome": [
@@ -8285,6 +8291,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "epsar": [

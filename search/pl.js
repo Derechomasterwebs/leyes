@@ -20615,6 +20615,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-62",
       "Artículo 62. Prohibición de construcción de nuevos puer"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-26",
+      "Artículo 26. Mecanismos de garantía de la autonomía mun"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-41",
+      "Artículo 41. Conciliación prejudicial."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-46",
+      "Artículo 46. Internacionalización del Sistema Aragonés "
     ]
   ],
   "planteara": [
@@ -21031,6 +21049,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-87",
       "Artículo 87. Consejo de la Xunta de Galicia y consejera"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de acuerdos."
     ]
   ],
   "planteados": [
@@ -21537,6 +21561,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-39",
       "Artículo 39. Colaboración y coordinación con otras Admi"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
     ]
   ],
   "plantearse": [
@@ -22385,6 +22415,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Uso de la denominación de academias."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title7",
+      "art-41",
+      "Artículo 41. Apoyo a los órganos de contratación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title10",
+      "art-125",
+      "Artículo 125. Mediación y arbitraje."
     ]
   ],
   "planteamiento": [
@@ -24033,6 +24075,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "pluralidad": [
@@ -26063,6 +26111,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-81",
       "Artículo 81. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2019-464",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-64",
+      "Artículo 64. Comité de igualdad."
     ]
   ],
   "plenipotenciario": [
@@ -26977,6 +27037,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-59",
       "Artículo 59. Derechos específicos de grupos especiales "
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la cultura."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-150",
+      "Artículo 150. Suspensión y excedencia."
     ]
   ],
   "plenaria": [
@@ -28247,6 +28319,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-30",
       "Artículo 30. Inventario de activos de información."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "pluralismo": [
@@ -28939,6 +29029,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Fundamentos."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación necesaria para el acceso."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de dirección política y"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title3",
+      "art-25",
+      "Artículo 25. Competencias de las administraciones públi"
     ]
   ],
   "plen": [
@@ -35025,6 +35139,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio de la autonomía financiera en los"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
     ]
   ],
   "plasmaticas": [
@@ -40909,6 +41029,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-72",
       "Artículo 72. Ayudas económicas."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad y cómputo de rentas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-80",
+      "Artículo 80. Determinación de resultados."
     ]
   ],
   "planchas": [
@@ -42333,6 +42465,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "pluripatologias": [
@@ -45899,6 +46037,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. Declaración de lugar de la memoria democrá"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-23",
+      "Artículo 23. Encomienda de gestión o delegación de comp"
     ]
   ],
   "plural": [
@@ -46615,6 +46759,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios y valores de la acción voluntari"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-45",
+      "Artículo 45. Derecho de voto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-173",
+      "Artículo 173. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-197",
+      "Artículo 197. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title3",
+      "art-7",
+      "Artículo 7. Seguimiento del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "plenarias": [
@@ -46965,6 +47151,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-50",
       "Artículo 50. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-63",
+      "Artículo 63. Participación política."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho de participación a distancia."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title3",
+      "art-25",
+      "Artículo 25. Difusión."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-6",
+      "Artículo 6. Información institucional, organizativa y d"
     ]
   ],
   "plenarios": [
@@ -47159,6 +47369,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-61",
       "Artículo 61. Valoración de la solicitud."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-26",
+      "Artículo 26. Impugnación de actos de naturaleza adminis"
     ]
   ],
   "plurianualidad": [
@@ -48377,6 +48593,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-38",
       "Artículo 38. Proceso participativo."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-35",
+      "Artículo 35. Contabilidad en los contratos de gestión d"
     ]
   ],
   "planificadas": [
@@ -49527,6 +49749,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-76",
       "Artículo 76. Preferencia en la tramitación."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-3",
+      "Artículo 3. Convenio regulador entre ayuntamiento y Com"
     ]
   ],
   "planificaciones": [
@@ -52227,6 +52461,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-58",
+      "Artículo 58. Funciones de la inspección de consumo."
     ]
   ],
   "plurinacionales": [
@@ -53669,6 +53909,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-54",
       "Artículo 54. Promoción de la innovación."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-32",
+      "Artículo 32. Consejo Asesor de Investigación y Desarrol"
     ]
   ],
   "planificados": [
@@ -54081,6 +54327,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-94",
       "Artículo 94. Resolución de las cuestiones que se vayan "
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "pliegue": [
@@ -55619,6 +55871,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-21",
+      "Artículo 21. Entidades socialmente responsables de la C"
     ]
   ],
   "planificado": [
@@ -56689,6 +56947,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios de inclusión en las unidades de "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "placards": [
@@ -59215,6 +59479,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plazamiento": [
@@ -60231,6 +60501,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen jurídico aplicable a los órganos de"
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-14",
+      "Artículo 14. Participación de terceros en las reuniones"
     ]
   ],
   "plasman": [

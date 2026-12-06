@@ -7141,6 +7141,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-6",
+      "Artículo 6. Vacante del cargo y presidencia interina."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-18",
+      "Artículo 18. Escritura pública de constitución."
     ]
   ],
   "otorgue": [
@@ -10667,6 +10679,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-63",
       "Artículo 63. Procedimiento para la autorización de expl"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-42",
+      "Artículo 42. Transmisión de las licencias de taxis."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "otorgaron": [
@@ -10777,6 +10801,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento y efectos de aprobación de l"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
     ]
   ],
   "otorgante": [
@@ -11457,6 +11487,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-53",
       "Artículo 53. Instrucciones previas."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-7",
+      "Artículo 7. Efectos generales de la Calificación de Gra"
     ]
   ],
   "otorgandole": [
@@ -11705,6 +11747,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title13",
       "art-89",
       "Artículo 89. Requerimientos entre Administraciones públ"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ],
   "otorgantes": [
@@ -12403,6 +12451,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-68",
       "Artículo 68. Acta fundacional."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-18",
+      "Artículo 18. Escritura pública de constitución."
     ]
   ],
   "otorgaran": [
@@ -15349,6 +15403,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-23",
+      "Artículo 23. Competiciones deportivas no oficiales."
     ]
   ],
   "otorgaren": [
@@ -15611,6 +15671,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-61",
       "Artículo 61. Redes cerradas en los espacios productivos"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-24",
+      "Artículo 24. Calificación de entidad valenciana socialm"
     ]
   ],
   "otorgandose": [
@@ -15823,6 +15889,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de declaración e inscripción."
     ]
   ],
   "otc": [
@@ -16045,6 +16117,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-59",
       "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-58",
+      "Artículo 58. La dirección general."
     ]
   ],
   "otorgarlas": [
@@ -16391,6 +16469,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-128",
       "Artículo 128. Pérdida automática y revocación de la ido"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la comunidad de gestión del"
     ]
   ],
   "otorgaba": [

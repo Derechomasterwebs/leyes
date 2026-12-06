@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title2",
       "art-7",
       "Artículo 7. Guía técnica para la adecuación y la rehabi"
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-6",
+      "Artículo 6. Guía técnica para la mejora de la eficienci"
     ]
   ],
   "cts": [

@@ -1497,6 +1497,30 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de calificación de los proyec"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente de Inversiones."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión técnica de inversiones."
     ]
   ]
 };

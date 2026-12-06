@@ -19747,6 +19747,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-75",
       "Artículo 75. Requisitos generales para la prestación de"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
     ]
   ],
   "autonomo": [
@@ -22363,6 +22369,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Organización administrativa."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-57",
+      "Artículo 57. Entidades deportivas."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de dirección política y"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title2",
+      "art-9",
+      "Artículo 9. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-23",
+      "Artículo 23. Encomienda de gestión o delegación de comp"
     ]
   ],
   "autoempleo": [
@@ -23103,6 +23133,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Eliminación de la brecha salarial de géner"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-8",
+      "Artículo 8. La responsabilidad social en el empleo."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-15",
+      "Artículo 15. Otros recursos para la prevención y la inc"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title5",
+      "art-37",
+      "Artículo 37. Iniciativas innovadoras de carácter socioe"
     ]
   ],
   "autonomicos": [
@@ -34507,6 +34561,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-69",
       "Artículo 69. Obligaciones y derechos de las personas y "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-28",
+      "Artículo 28. Contratos de tracto continuado."
     ]
   ],
   "audiovisual": [
@@ -36119,6 +36179,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-11",
+      "Artículo 11. Autenticación de las firmas."
     ]
   ],
   "aulas": [
@@ -36691,6 +36757,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-25",
       "Artículo 25. Centros y aulas de educación de personas a"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-17",
+      "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes y programas de tecnificación deport"
     ]
   ],
   "audiovisuales": [
@@ -38153,6 +38231,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libros de texto y material esco"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-21",
+      "Artículo 21. Acciones de formación, divulgación, inform"
     ]
   ],
   "automaticas": [
@@ -40109,6 +40193,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Farmacéuticos de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-7",
+      "Artículo 7. Ausencias temporales y suplencia en la Pres"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-20",
+      "Artículo 20. Indemnizaciones por gastos y sanciones por"
     ]
   ],
   "ausentarse": [
@@ -42669,6 +42765,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-25",
       "Artículo 25. Constitución del órgano colegiado."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento del Pleno."
     ]
   ],
   "autenticidad": [
@@ -44287,6 +44389,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-80",
       "Artículo 80. Registro de Funcionarios Habilitados."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-20",
+      "Artículo 20. Conducción automatizada."
     ]
   ],
   "auditadas": [
@@ -47837,6 +47945,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejercicio del derecho de acceso en los tra"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-15",
+      "Artículo 15. Calidad y sostenibilidad ambiental."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-38",
+      "Artículo 38. Trenes y autobuses turísticos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-48",
+      "Artículo 48. Contratación previa y supuestos especiales"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-52",
+      "Artículo 52. Vehículos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-136",
+      "Artículo 136. Estacionamiento de bicicletas."
     ]
   ],
   "autentico": [
@@ -48157,6 +48319,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Justificación de las cesiones de uso o con"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-52",
+      "Artículo 52. Publicidad de las normas."
     ]
   ],
   "autentican": [
@@ -51245,6 +51413,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-15",
       "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "auditados": [
@@ -53971,6 +54145,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-79",
+      "Artículo 79. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-95",
+      "Artículo 95. Información sobre la fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-185",
+      "Artículo 185. Infracciones."
     ]
   ],
   "automoviles": [
@@ -55541,6 +55733,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificaciones en los créditos del capítul"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-51",
+      "Artículo 51. Calendario, expediciones y horarios."
     ]
   ],
   "auditores": [
@@ -56823,6 +57021,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Registros locales."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-27",
+      "Artículo 27. Graduación de las sanciones."
     ]
   ],
   "autores": [
@@ -60083,6 +60293,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-39",
+      "Artículo 39. Otorgamiento de licencias de taxi."
     ]
   ],
   "audio": [
@@ -60319,6 +60535,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-44",
       "Artículo 44. Espacio Participativo Propio."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-15",
+      "Artículo 15. Grabación de Plenos."
     ]
   ],
   "autoliquidaciones": [
@@ -61679,6 +61901,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso físico a la cultura."
     ]
   ],
   "aumenten": [
@@ -62155,6 +62389,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-53",
       "Artículo 53. Relaciones camerales."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-62",
+      "Artículo 62. Otras actividades de control. Estudios y p"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-20",
+      "Artículo 20. Conducción automatizada."
     ]
   ],
   "autorizarla": [
@@ -64639,6 +64885,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-9",
+      "Artículo 9. Servicios e infraestructuras de transporte "
     ]
   ],
   "autotutela": [
@@ -66269,6 +66527,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aumentandose": [
@@ -66983,6 +67247,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "autorizare": [
@@ -67419,6 +67689,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-137",
       "Artículo 137. Deberes. Código de conducta."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios de actuación."
     ]
   ],
   "autoctona": [
@@ -68021,6 +68297,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-2",
+      "Artículo 2. Grandes instalaciones de ocio."
     ]
   ],
   "autorizan": [
@@ -68857,6 +69139,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-66",
       "Artículo 66. Autorización de actividades arqueológicas "
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen jurídico especial en materia de Ju"
+    ],
+    [
+      "BOE-A-2018-11930",
+      "title1",
+      "art-4",
+      "Artículo 4. Costes de personal de la Universidad de Ovi"
     ]
   ],
   "auditada": [
@@ -71079,6 +71373,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-31",
       "Artículo 31. Tramitación digital."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
     ]
   ],
   "autofinanciacion": [
@@ -71275,6 +71575,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la traducción e interpretación."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-51",
+      "Artículo 51. Accesibilidad en el transporte."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-52",
+      "Artículo 52. Accesibilidad en la comunicación, sociedad"
     ]
   ],
   "auditora": [
@@ -71523,6 +71841,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-23",
+      "Artículo 23. Verificación de la responsabilidad social."
     ]
   ],
   "autorizando": [
@@ -72317,6 +72641,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-43",
       "Artículo 43. Formación profesional."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-16",
+      "Artículo 16. Subrogación en el derecho a la percepción "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-76",
+      "Artículo 76. Formación de los técnicos deportivos."
     ]
   ],
   "autocartera": [
@@ -73053,6 +73389,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
     ]
   ],
   "auna": [
@@ -73427,6 +73769,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "autoliquidar": [
@@ -73995,6 +74343,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-93",
       "Artículo 93. Recursos económicos."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la cuantía de la Renta Ext"
     ]
   ],
   "automaticidad": [
@@ -75017,6 +75371,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-49",
       "Artículo 49. Sistemas de firma."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de viabilidad."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-87",
+      "Artículo 87. Requisitos de la transformación."
     ]
   ],
   "autoconsumidos": [
@@ -75837,6 +76203,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de autor."
     ]
   ],
   "autoliquidada": [
@@ -76671,6 +77049,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-29",
       "Artículo 29. Disponibilidad y confección de papeletas y"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-14",
+      "Artículo 14. Secciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-39",
+      "Artículo 39. Concepto y competencias."
     ]
   ],
   "autoproductores": [
@@ -76905,6 +77295,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Descripción del sistema."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación de la responsabilidad social. L"
     ]
   ],
   "autogenerada": [
@@ -77167,6 +77563,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-36",
       "Artículo 36. Suspensión, plan de viabilidad y disolució"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de viabilidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
     ]
   ],
   "autoseguimiento": [
@@ -77503,6 +77911,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-29",
       "Artículo 29. Gestión circular de los residuos municipal"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-36",
+      "Artículo 36. Financiación pública."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-11",
+      "Artículo 11. Agilización y simplificación en el procedi"
     ]
   ],
   "autenticos": [
@@ -78729,6 +79149,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-34",
+      "Artículo 34. Los municipios."
     ]
   ],
   "autoproteccion": [
@@ -79903,6 +80329,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de jóvenes LGTBI."
     ]
   ],
   "autoaprendizaje": [
@@ -81323,6 +81755,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-44",
       "Artículo 44. Acuerdos y sensibilización sobre la inform"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-36",
+      "Artículo 36. Códigos de buenas prácticas."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autoctonos": [
@@ -81661,6 +82111,84 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de los municipios y resto de "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias comunes de las administracione"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-21",
+      "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-41",
+      "Artículo 41. Difusión de los deportes autóctonos y trad"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-58",
+      "Artículo 58. Clasificación de las entidades deportivas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-75",
+      "Artículo 75. Las federaciones canarias de deportes y ju"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-56",
+      "Artículo 56. Federación Aragonesa de Deportes Tradicion"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-6",
+      "Artículo 6. Del fomento del consumo de productos y serv"
     ]
   ],
   "automocion": [
@@ -82181,6 +82709,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-53",
+      "Artículo 53. Apoyos a la comunicación y comprensión de "
     ]
   ],
   "autosuficiente": [
@@ -82207,6 +82741,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libros de texto y material esco"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
     ]
   ],
   "auditarse": [
@@ -83083,6 +83629,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-63",
       "Artículo 63. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title1",
+      "art-2",
+      "Artículo 2. Requerimientos."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-11",
+      "Artículo 11. Autenticación de las firmas."
     ]
   ],
   "autoliquidado": [
@@ -83535,6 +84093,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-40",
       "Artículo 40. Ámbito subjetivo de aplicación de la norma"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-18",
+      "Artículo 18. Equipamientos culturales."
     ]
   ],
   "autogestionadas": [
@@ -83955,6 +84519,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
     ]
   ],
   "auditables": [
@@ -84811,6 +85381,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-28",
       "Artículo 28. Modificación de la Ley 13/2008, de 3 de di"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "aumentados": [
@@ -86181,6 +86763,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-21",
+      "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-56",
+      "Artículo 56. Federación Aragonesa de Deportes Tradicion"
     ]
   ],
   "auricular": [
@@ -86997,6 +87597,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-5",
+      "Artículo 5. Diversidad sexual e inclusión en el deporte"
     ]
   ],
   "autocuidado": [
@@ -87113,6 +87725,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Actuaciones de salud mental."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las familias y personas cuidadoras"
     ]
   ],
   "autoocupacion": [
@@ -87691,6 +88309,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-53",
+      "Artículo 53. Apoyos a la comunicación y comprensión de "
     ]
   ],
   "automovilistas": [
@@ -88839,6 +89463,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. La zona de conservación y custodia de cadá"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Anexo de estamentos y esp"
     ]
   ],
   "autolectura": [
@@ -88915,6 +89545,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-211",
       "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades de ejecución que conserva la Adm"
     ]
   ],
   "autoverificacion": [
@@ -91221,6 +91857,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-63",
       "Artículo 63. Responsables."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
     ]
   ],
   "autosostenida": [
@@ -91323,6 +91965,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-155",
       "Artículo 155. Cooperativas mixtas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-175",
+      "Artículo 175. Concepto y régimen jurídico."
     ]
   ],
   "autorreactivas": [
@@ -92085,6 +92733,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-108",
+      "Artículo 108. Derechos y obligaciones de los usuarios."
     ]
   ],
   "audiologico": [
@@ -94371,6 +95025,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-101",
       "Artículo 101. Plan Integral de la Juventud del Principa"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de jóvenes LGTBI."
     ]
   ],
   "autografo": [
@@ -94585,6 +95245,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "autogestionado": [
@@ -95093,6 +95759,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. No discriminación en el trabajo."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas que afectan a las entidades deport"
     ]
   ],
   "aunando": [
@@ -95113,6 +95791,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-22",
       "Artículo 22. Directrices de eficiencia energética."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-55",
+      "Artículo 55. Inspección general."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "autobomba": [
@@ -95665,6 +96355,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Organizaciones del Tercer Sector Social de "
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades del Tercer Sector Social en Extre"
     ]
   ],
   "autoconsulta": [
@@ -95911,6 +96607,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-31",
       "Artículo 31. Tramitación digital."
+    ]
+  ],
+  "autodeterminado": [
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

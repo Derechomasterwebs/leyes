@@ -15051,6 +15051,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
     ]
   ],
   "nido": [

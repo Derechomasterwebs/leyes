@@ -15975,6 +15975,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
     ]
   ],
   "migratoria": [
@@ -30461,6 +30467,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-13",
+      "Artículo 13. Términos en los que se ejercerá la gestión"
     ]
   ],
   "minusvalias": [
@@ -34793,6 +34805,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "microfilmes": [
@@ -38157,6 +38175,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mic": [
@@ -38201,6 +38225,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-65",
       "Artículo 65. Colaboración con las instituciones estatut"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "misiones": [
@@ -40951,6 +40981,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-7",
+      "Artículo 7. Participación en la gestión social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-78",
+      "Artículo 78. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-197",
+      "Artículo 197. Normas comunes a las uniones, federacione"
     ]
   ],
   "miras": [
@@ -42915,6 +42963,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-45",
       "Artículo 45. Registro de autónomos y microempresas cons"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-15",
+      "Artículo 15. Empresas y agrupaciones empresariales inno"
     ]
   ],
   "miento": [
@@ -46481,6 +46535,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-74",
       "Artículo 74. Liquidación de los presupuestos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-84",
+      "Artículo 84. Contenido mínimo de la normativa disciplin"
     ]
   ],
   "milla": [
@@ -46609,6 +46669,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-83",
+      "Artículo 83. Microplataformas de logística."
     ]
   ],
   "minore": [
@@ -50785,6 +50863,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "minimice": [
@@ -51009,6 +51099,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "minuto": [
@@ -51317,6 +51413,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-33",
       "Artículo 33. Servicios de atención al consumidor."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicio de atención a la persona consumid"
     ]
   ],
   "minimicen": [
@@ -51697,6 +51799,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el establecimiento de ser"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-66",
+      "Artículo 66. Relación de las estaciones de transporte d"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "minimizados": [
@@ -52449,6 +52575,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-25",
       "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title6",
+      "art-39",
+      "Artículo 39. Fondos a los emprendimientos culturales y "
     ]
   ],
   "minoritarias": [
@@ -53049,6 +53181,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "mimeticas": [
@@ -53493,6 +53637,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-34",
       "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
     ]
   ],
   "migrantes": [
@@ -54053,6 +54203,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "mitos": [
@@ -55565,6 +55721,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title5",
+      "art-37",
+      "Artículo 37. Iniciativas innovadoras de carácter socioe"
     ]
   ],
   "midan": [
@@ -62999,6 +63161,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title6",
+      "art-38",
+      "Artículo 38. Mecenazgo."
     ]
   ],
   "misoginos": [
@@ -63053,6 +63221,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-58",
       "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-23",
+      "Artículo 23. Verificación de la responsabilidad social."
     ]
   ],
   "microrreservas": [
@@ -64471,6 +64645,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-103",
       "Artículo 103. Objeto y finalidades."
+    ]
+  ],
+  "miren": [
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "microplataformas": [
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-83",
+      "Artículo 83. Microplataformas de logística."
     ]
   ]
 };

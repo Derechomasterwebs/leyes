@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2019-364 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2019-364"] = {
+  "idBoe": "BOE-A-2019-364",
+  "titulo": "Ley 11/2018, de 15 de noviembre, por la que se establecen Medidas Adicionales de Protección de la Salud Pública y del Medio Ambiente para la Exploración, Investigación o Explotación de Hidrocarburos utilizando la Técnica de la Fractura Hidráulica en la Comunidad Autónoma de la Región de Murcia.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20181115",
+  "fechaPublicacion": "20190114",
+  "fechaVigencia": "20181122",
+  "fechaActualizacionBoe": "20251220T112001Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-mc/l/2018/11/15/11",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-364/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definición de fractura hidráulica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-364/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Plan estratégico de la utilización de la fractura hidráulica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-364/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Requisitos y obligaciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-364/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Responsabilidad medioambiental y garantía financiera.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-364/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Causas de suspensión, revocación o extinción.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-364/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

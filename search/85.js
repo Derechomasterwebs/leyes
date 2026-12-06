@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["85"] = {
       "art-19",
       "Artículo 19. Selección y priorización de solicitudes."
     ]
+  ],
+  "85x70x35": [
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

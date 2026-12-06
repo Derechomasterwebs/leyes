@@ -5713,6 +5713,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-10",
+      "Artículo 10. Alojamiento provisional."
     ]
   ],
   "utiles": [
@@ -16031,6 +16043,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-62",
       "Artículo 62. Actuaciones en el patrimonio edificado exi"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
     ]
   ],
   "utensilios": [
@@ -17165,6 +17195,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-50",
       "Artículo 50. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-69",
+      "Artículo 69. Código de buen gobierno."
     ]
   ],
   "utiliza": [
@@ -18933,6 +18969,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-16",
       "Artículo 16. Red de conocimiento de la naturaleza de Eu"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "utilizaciones": [

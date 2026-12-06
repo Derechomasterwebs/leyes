@@ -22545,6 +22545,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-51",
       "Artículo 51. Divulgación y sensibilización sobre sosten"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-16",
+      "Artículo 16. Oferta, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-21",
+      "Artículo 21. Prácticas comerciales agresivas y desleale"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-13",
+      "Artículo 13. Informe y evaluación anual de publicidad y"
     ]
   ],
   "publicara": [
@@ -26289,6 +26337,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-19",
       "Artículo 19. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-17",
+      "Artículo 17. Planes de Movilidad Urbana Sostenible."
     ]
   ],
   "publicado": [
@@ -29729,6 +29783,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-44",
       "Artículo 44. Acuerdos y sensibilización sobre la inform"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-16",
+      "Artículo 16. Oferta, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-21",
+      "Artículo 21. Prácticas comerciales agresivas y desleale"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-75",
+      "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-13",
+      "Artículo 13. Informe y evaluación anual de publicidad y"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title5",
+      "art-15",
+      "Artículo 15. Procedimiento de la solicitud de cesación "
     ]
   ],
   "pura": [
@@ -32371,6 +32473,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
     ]
   ],
   "publicandose": [
@@ -33931,6 +34039,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-150",
       "Artículo 150. Contenido y alcance del control financier"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-49",
+      "Artículo 49. Naturaleza y competencias."
     ]
   ],
   "publicarlos": [
@@ -33975,6 +34089,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-98",
       "Artículo 98. Coste efectivo de los servicios públicos l"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de la Presidencia."
     ]
   ],
   "publicados": [
@@ -37779,6 +37899,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-26",
       "Artículo 26. Medición directa de la carga contaminante."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-51",
+      "Artículo 51. Calendario, expediciones y horarios."
     ]
   ],
   "pubica": [
@@ -37805,6 +37931,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-42",
       "Artículo 42. Notificación de situaciones de desprotecci"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "pudiese": [
@@ -39163,6 +39295,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-69",
       "Artículo 69. Obligaciones y derechos de las personas y "
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-25",
+      "Artículo 25. Adquisición de la condición de socio."
     ]
   ],
   "publicitado": [
@@ -39267,6 +39405,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-22",
       "Artículo 22. Información de los contratos."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de los contratos públicos de la"
     ]
   ],
   "puja": [
@@ -41451,6 +41595,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación del transporte urbano e inter"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinación de competencias y cooperación"
     ]
   ],
   "puentes": [
@@ -48355,6 +48511,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-73",
       "Artículo 73. Instrumentos de cooperación para el impuls"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-49",
+      "Artículo 49. Difusión de los resultados de la I+D+i ara"
     ]
   ],
   "pudo": [
@@ -48777,6 +48945,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-116",
       "Artículo 116. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-147",
+      "Artículo 147. Personas trabajadoras de la sociedad coop"
     ]
   ],
   "puso": [
@@ -48881,6 +49055,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-121",
       "Artículo 121. Régimen del socio."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-162",
+      "Artículo 162. Transmisión de derechos."
     ]
   ],
   "publicitados": [
@@ -48997,6 +49177,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-94",
       "Artículo 94. Formas de gestión."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "puerta": [
@@ -49581,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-111",
       "Artículo 111. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-89",
+      "Artículo 89. Sanciones."
     ]
   ],
   "publicitadas": [
@@ -49661,6 +49853,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-145",
       "Artículo 145. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de los contratos públicos de la"
     ]
   ],
   "puerperio": [
@@ -50033,6 +50231,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-28",
       "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-31",
+      "Articulo 31. Fomento de la participación de las pymes e"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-189",
+      "Artículo 189. Descalificación."
     ]
   ],
   "purificado": [
@@ -51071,6 +51281,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Compatibilidad y prioridades con otras acti"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-26",
+      "Artículo 26. Beneficios del otorgamiento de la declarac"
     ]
   ],
   "publicandolas": [
@@ -52069,6 +52285,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-42",
+      "Artículo 42. Principios de actuación de las haciendas l"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-41",
+      "Artículo 41. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-51",
+      "Artículo 51. Calendario, expediciones y horarios."
     ]
   ],
   "puntuaciones": [
@@ -53891,6 +54125,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-140",
       "Artículo 140. Infracciones en materia de garantía y ser"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title2",
+      "art-7",
+      "Artículo 7. Colaboradores con la Red."
     ]
   ],
   "pulica": [
@@ -55795,6 +56035,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "pulsacion": [
@@ -56935,6 +57181,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Sobre auditorios y teatros donde se realiza"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title6",
+      "art-64",
+      "Artículo 64. Gobierno abierto."
     ]
   ],
   "pulseras": [
@@ -57765,6 +58017,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ]
+  ],
+  "pulseo": [
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ]
 };

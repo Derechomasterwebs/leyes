@@ -4275,6 +4275,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-66",
+      "Artículo 66. Relación de las estaciones de transporte d"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-85",
+      "Artículo 85. Definición y ubicación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
     ]
   ],
   "ubicaciones": [
@@ -4715,6 +4733,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-25",
       "Artículo 25. Centros y aulas de educación de personas a"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-84",
+      "Artículo 84. Establecimiento de estaciones de transport"
     ]
   ],
   "ubiquen": [
@@ -6411,6 +6435,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-8",
+      "Artículo 8. Edificios e instalaciones de titularidad mu"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-9",
+      "Artículo 9. Otras instalaciones y equipamientos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-67",
+      "Artículo 67. Obligatoriedad de utilización de las estac"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ubicada": [
@@ -8815,6 +8863,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-136",
+      "Artículo 136. Estacionamiento de bicicletas."
     ]
   ],
   "ubicar": [
@@ -9309,6 +9363,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-12",
       "Artículo 12. Gestión, Participación y Autorización."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-2",
+      "Artículo 2. Grandes instalaciones de ocio."
     ]
   ],
   "ubicara": [

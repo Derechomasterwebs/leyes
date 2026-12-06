@@ -4839,6 +4839,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las entidades de iniciativa"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-17",
+      "Artículo 17. De la provisión de alimentación."
     ]
   ],
   "frontera": [
@@ -9569,6 +9575,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title6",
+      "art-66",
+      "Artículo 66. Reglas de conducta."
     ]
   ],
   "fraudes": [
@@ -18009,6 +18021,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-72",
       "Artículo 72. Cultura gallega en el exterior."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-10",
+      "Artículo 10. La responsabilidad social y la cooperación"
     ]
   ],
   "fronterizo": [
@@ -18613,6 +18631,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
     ]
   ],
   "fronterizas": [
@@ -19637,6 +19661,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-79",
+      "Artículo 79. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "fraccionados": [
@@ -21455,6 +21491,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-15",
       "Artículo 15. Precios públicos y tasas municipales."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación económica frente a situaciones "
     ]
   ],
   "franjas": [
@@ -22135,6 +22183,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas en el ámbito de la cultura."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "frustrar": [
@@ -22245,6 +22305,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-61",
       "Artículo 61. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-58",
+      "Artículo 58. Funciones de la inspección de consumo."
     ]
   ],
   "fraccionamiento": [
@@ -23871,6 +23937,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Exención de garantías en aplazamientos y fr"
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "fraudulento": [
@@ -26339,6 +26411,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-19",
       "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad medioambiental y garantía f"
     ]
   ],
   "frer": [
@@ -28999,6 +29077,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-44",
       "Artículo 44. Protección ante el consumo."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-9",
+      "Artículo 9. Otras informaciones."
     ]
   ],
   "fraccionandose": [
@@ -30279,6 +30363,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-59",
       "Artículo 59. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
     ]
   ],
   "franquistas": [
@@ -30643,6 +30733,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-57",
       "Artículo 57. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
     ]
   ],
   "fragiles": [
@@ -31345,6 +31441,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "frigorifica": [
@@ -32107,6 +32209,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35",
       "Artículo 35. Juego de las apuestas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "francobordo": [
@@ -32565,6 +32673,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "fraganti": [
@@ -32693,6 +32825,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de recuperación en materia de turi"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "franquiciador": [
@@ -33429,6 +33567,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-19",
       "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "frustrada": [
@@ -33901,6 +34045,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5. Del ejercicio de acciones judiciales."
+    ]
+  ],
+  "fracturarse": [
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ]
 };

@@ -6021,6 +6021,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-18",
       "Artículo 18. El Consejo Asesor Dental."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones en materia de publicidad activ"
     ]
   ],
   "ayude": [
@@ -6257,6 +6263,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-48",
       "Artículo 48. Cooperación Internacional."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la educación."
     ]
   ],
   "ayudara": [
@@ -6485,6 +6503,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-22",
       "Artículo 22. Fines."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-17",
+      "Artículo 17. Deporte de alto rendimiento."
     ]
   ],
   "ayamonte": [

@@ -3489,6 +3489,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-53",
+      "Artículo 53. Los espacios deportivos para el deporte en"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-54",
+      "Artículo 54. Los espacios deportivos para el deporte en"
     ]
   ],
   "optimizacion": [
@@ -12035,6 +12047,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Resolución extrajudicial de conflictos de t"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-55",
+      "Artículo 55. Tarifas."
     ]
   ],
   "operadores": [
@@ -18769,6 +18787,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-4",
+      "Artículo 4. Encargos a medios propios personificados de"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-68",
+      "Artículo 68. Aportaciones voluntarias."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title4",
+      "art-24",
+      "Artículo 24. Atención en red."
     ]
   ],
   "optara": [
@@ -19167,6 +19203,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-158",
       "Artículo 158. Transferencia y reutilización de sistemas"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-35",
+      "Artículo 35. Subcontratación."
     ]
   ],
   "optar": [
@@ -22727,6 +22769,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-47",
       "Artículo 47. Destino de los objetos o productos inmovil"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-29",
+      "Artículo 29. Baja voluntaria."
     ]
   ],
   "opte": [
@@ -28177,6 +28225,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-120",
       "Artículo 120. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-7",
+      "Artículo 7. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-31",
+      "Artículo 31. Expulsión."
     ]
   ],
   "opere": [
@@ -31973,6 +32033,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-51",
+      "Artículo 51. El Censo de Instalaciones Deportivas de Ca"
     ]
   ],
   "optarse": [
@@ -32185,6 +32251,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "opera": [
@@ -33327,6 +33399,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-36",
       "Artículo 36. Los sistemas de selección."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
     ]
   ],
   "oponer": [
@@ -34579,6 +34657,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-24",
       "Artículo 24. Resolución de concesión demanial."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-41",
+      "Artículo 41. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-79",
+      "Artículo 79. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-24",
+      "Artículo 24. Calificación de entidad valenciana socialm"
     ]
   ],
   "optase": [
@@ -37737,6 +37833,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-38",
+      "Artículo 38. Asociados."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
     ]
   ],
   "optativo": [
@@ -38121,6 +38229,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-359",
       "Artículo 359."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-61",
+      "Artículo 61. Acciones de responsabilidad."
     ]
   ],
   "optimizar": [
@@ -42429,6 +42543,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el establecimiento de ser"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "oponible": [
@@ -42797,6 +42923,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-49",
+      "Artículo 49. Naturaleza y competencias."
     ]
   ],
   "opis": [
@@ -43739,6 +43871,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen jurídico aplicable a los órganos de"
     ]
   ],
   "optasen": [
@@ -43977,6 +44115,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-166",
       "Artículo 166. Causas de oposición frente a las actuacio"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-18",
+      "Artículo 18. Escritura pública de constitución."
     ]
   ],
   "opusiera": [
@@ -44189,6 +44333,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-75",
       "Artículo 75. Tramitación electrónica del procedimiento."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-98",
+      "Artículo 98. Derecho de oposición de los acreedores."
     ]
   ],
   "opuesto": [
@@ -44683,6 +44833,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-16",
       "Artículo 16. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-99",
+      "Artículo 99. Escritura e inscripción de la fusión."
     ]
   ],
   "opuestas": [
@@ -46263,6 +46419,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-27",
       "Artículo 27. Horario laboral."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-58",
+      "Artículo 58. Aprendizaje en la enseñanza reglada."
     ]
   ],
   "operados": [
@@ -46675,6 +46837,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title4",
+      "art-12",
+      "Artículo 12. Mesa del Diálogo Civil del Tercer Sector S"
     ]
   ],
   "optando": [
@@ -47301,6 +47469,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-41",
       "Artículo 41. Responsabilidad, régimen económico y separ"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-51",
+      "Artículo 51. Nombramiento y cese."
     ]
   ],
   "opi": [
@@ -47339,6 +47513,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-15",
       "Artículo 15. Agentes de ejecución del ECTIB."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-10",
+      "Artículo 10. Organismos Públicos de Investigación de la"
     ]
   ],
   "operculos": [
@@ -47617,6 +47797,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13",
       "Artículo 13. Auditorías energéticas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-28",
+      "Artículo 28. La asistencia sanitaria de las personas de"
     ]
   ],
   "opiaceos": [

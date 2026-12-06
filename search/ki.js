@@ -3441,6 +3441,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-16",
       "Artículo 16. Criterios de cálculo de la compensación fi"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-35",
+      "Artículo 35. Subcontratación."
     ]
   ],
   "kilotoneladas": [

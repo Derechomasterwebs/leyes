@@ -2531,6 +2531,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "zoologia": [
@@ -2781,6 +2787,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-13",
       "Artículo 13. Determinaciones prohibidas a los instrumen"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación de los servicios integrados z"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización de tráficos coincidentes."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-65",
+      "Artículo 65. Incorporación de servicios, adjudicación y"
     ]
   ],
   "zonificacion": [
@@ -4065,6 +4095,66 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-26",
+      "Artículo 26. Servicios integrados zonales."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-27",
+      "Artículo 27. Objetivos de los servicios integrados zona"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el establecimiento de ser"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-29",
+      "Artículo 29. Explotación de los servicios integrados zo"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación de los servicios integrados z"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización de tráficos coincidentes."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-52",
+      "Artículo 52. Vehículos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-63",
+      "Artículo 63. Contratos zonales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-64",
+      "Artículo 64. Plan de explotación de los contratos zonal"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-65",
+      "Artículo 65. Incorporación de servicios, adjudicación y"
     ]
   ],
   "zoonosis": [
@@ -6399,6 +6489,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades de adiestramiento de perros de as"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title4",
+      "art-21",
+      "Artículo 21. Entidades de adiestramiento."
     ]
   ],
   "zoo": [
@@ -7213,6 +7309,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-39",
       "Artículo 39. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
     ]
   ],
   "zoosafaris": [

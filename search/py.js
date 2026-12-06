@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-37",
+      "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
     ]
   ],
   "pymes": [

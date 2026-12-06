@@ -214,5 +214,13 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "art-14",
       "Artículo 14. Criterios generales para la ordenación pai"
     ]
+  ],
+  "dpotsi": [
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ]
   ]
 };

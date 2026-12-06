@@ -3175,6 +3175,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-9",
       "Artículo 9. Generación de créditos."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "icolegio": [

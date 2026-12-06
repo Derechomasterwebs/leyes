@@ -24403,6 +24403,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-25",
       "Artículo 25. Cuotas fijas de la tasa fiscal sobre los j"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones leves."
     ]
   ],
   "jugada": [
@@ -32303,6 +32315,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-32",
+      "Artículo 32. Información de traspaso."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-10",
+      "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
     ]
   ],
   "juntas": [
@@ -36203,6 +36227,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-51",
       "Artículo 51. Retribuciones."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "justificando": [
@@ -38789,6 +38819,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-71",
       "Artículo 71. Convenios."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuaciones administrativas en materia de "
     ]
   ],
   "jueces": [
@@ -48357,6 +48393,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-43",
+      "Artículo 43. Financiación incondicionada y excepciones."
     ]
   ],
   "jurada": [
@@ -54933,6 +54975,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-86",
       "Artículo 86. Control de la actuación del Gobierno."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-23",
+      "Artículo 23. Control de los actos del Gobierno."
     ]
   ],
   "juveniles": [
@@ -55891,6 +55939,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-65",
       "Artículo 65. Colaboración con las instituciones estatut"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "justifico": [
@@ -56621,6 +56675,84 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias comunes de las administracione"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-68",
+      "Artículo 68. Organización interna y territorial."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen electoral."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-83",
+      "Artículo 83. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-92",
+      "Artículo 92. Condiciones mínimas del procedimiento."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title7",
+      "art-101",
+      "Artículo 101. El voluntariado deportivo."
     ]
   ],
   "juzgando": [
@@ -59427,6 +59559,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-71",
       "Artículo 71. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos prioritarios de inversión."
     ]
   ],
   "jurisprudencial": [
@@ -60531,6 +60669,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-132",
       "Artículo 132. Procedimiento de elaboración de anteproye"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-18",
+      "Artículo 18. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-19",
+      "Artículo 19. Contenido de los estatutos sociales."
     ]
   ],
   "jurados": [
@@ -62401,6 +62551,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ],
   "justos": [
@@ -64375,6 +64531,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-49",
       "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones leves."
     ]
   ],
   "judo": [
@@ -65069,6 +65231,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-32",
+      "Artículo 32. Medidas de actuación desarrolladas con las"
     ]
   ],
   "juegas": [

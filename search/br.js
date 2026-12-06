@@ -8103,6 +8103,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-53",
+      "Artículo 53. Apoyos a la comunicación y comprensión de "
     ]
   ],
   "brea": [
@@ -9037,6 +9049,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "brucella": [

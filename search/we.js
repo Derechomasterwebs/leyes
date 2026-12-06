@@ -1131,6 +1131,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-96",
+      "Artículo 96. El acuerdo de fusión."
     ]
   ],
   "western": [

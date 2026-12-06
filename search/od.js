@@ -1083,6 +1083,42 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title13",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-37",
+      "Artículo 37. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-42",
+      "Artículo 42. Criterio de actuación de la Administración"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "odontologo": [
@@ -1587,6 +1623,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-19",
+      "Artículo 19. Contenido de la memoria."
     ]
   ],
   "odorizacion": [

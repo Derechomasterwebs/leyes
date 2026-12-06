@@ -4631,6 +4631,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-12",
       "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-10",
+      "Artículo 10. La responsabilidad social y la cooperación"
     ]
   ],
   "numeracion": [
@@ -16005,6 +16011,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-9",
+      "Artículo 9. Pliegos de recogida de firmas."
     ]
   ],
   "numismatico": [
@@ -20569,6 +20581,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen comunitario de las ayudas."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades de ejecución que conserva la Adm"
     ]
   ],
   "nutren": [
@@ -21221,6 +21239,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-11",
       "Artículo 11. Fondo para la sostenibilidad."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-83",
+      "Artículo 83. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-14",
+      "Artículo 14. Promoción de la sostenibilidad económica."
     ]
   ],
   "nuda": [
@@ -23599,6 +23629,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nube": [
@@ -24839,6 +24887,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-87",
+      "Artículo 87. Requisitos de la transformación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-100",
+      "Artículo 100. Fusión de sociedades cooperativas con otr"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-108",
+      "Artículo 108. Escisión de sociedades cooperativas en ot"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-126",
+      "Artículo 126. Extinción."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-128",
+      "Artículo 128. Disolución y liquidación simultánea."
     ]
   ],
   "numerarse": [
@@ -26845,6 +26923,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2018-11929",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "nutrir": [
@@ -27179,6 +27263,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-decimotercero-modificacion-de-la-ley-58-2003-de-17-",
       "Artículo decimotercero. Modificación de la Ley 58/2003,"
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-9",
+      "Artículo 9. Pliegos de recogida de firmas."
     ]
   ],
   "nupcialidad": [

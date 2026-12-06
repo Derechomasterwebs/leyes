@@ -487,6 +487,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-14",
       "Artículo 14. Actualización de las cuantías de la ayuda "
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-10",
+      "Artículo 10. Planificación y financiación."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-14",
+      "Artículo 14. Promoción de la sostenibilidad económica."
     ]
   ],
   "iprem": [
@@ -1311,6 +1335,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación económica frente a situaciones "
     ]
   ],
   "ipeem": [

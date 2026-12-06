@@ -13241,6 +13241,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-24",
+      "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos responsables."
     ]
   ],
   "salido": [
@@ -38779,6 +38797,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-48",
+      "Artículo 48. Concurrencia con el orden jurisdiccional p"
     ]
   ],
   "satisfactoria": [
@@ -39441,6 +39465,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-73",
       "Artículo 73. Mediación familiar e intergeneracional."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-39",
+      "Artículo 39. Derecho a la información."
     ]
   ],
   "sancionaran": [
@@ -42879,6 +42909,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Destino de la subvención."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-82",
+      "Artículo 82. Imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -43963,6 +43999,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de actuación."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía de los derechos de las personas co"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-67",
+      "Artículo 67. Garantías de uso para todas las personas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-72",
+      "Artículo 72. Uso de instalaciones deportivas de titular"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-19",
+      "Artículo 19. Declaraciones."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-42",
+      "Artículo 42. Acceso a los Registros."
     ]
   ],
   "satisfacerla": [
@@ -46745,6 +46817,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto del contrato."
     ]
   ],
   "satisfactoriamente": [
@@ -47179,6 +47257,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Formación y capacitación en igualdad."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-15",
+      "Artículo 15. Agilización y simplificación en el procedi"
     ]
   ],
   "satisface": [
@@ -47709,6 +47793,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "satisfagan": [
@@ -55327,6 +55423,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-61",
       "Artículo 61. Vacaciones."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
     ]
   ],
   "sancione": [
@@ -55967,6 +56069,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-26",
       "Artículo 26. Distribución de espacios de propaganda ele"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-60",
+      "Artículo 60. Extinción de los contratos de gestión de s"
     ]
   ],
   "salientes": [
@@ -58521,6 +58629,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "salvado": [
@@ -62601,6 +62715,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Políticas públicas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
     ]
   ],
   "saca": [
@@ -64167,6 +64287,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-136",
       "Artículo 136. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-66",
+      "Artículo 66. Actuaciones u omisiones infractoras."
     ]
   ],
   "sabe": [
@@ -66413,6 +66539,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-76",
       "Artículo 76. Requisitos y procedimiento para la autoriz"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-18",
+      "Artículo 18. Titularidad y ejercicio de las competencia"
     ]
   ],
   "salvando": [
@@ -69127,6 +69259,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-36",
       "Artículo 36. Venta forzosa."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
     ]
   ],
   "sabadell": [
@@ -71183,6 +71321,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "sahagun": [
@@ -72809,6 +72953,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "salarlo": [
@@ -73383,6 +73533,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
     ]
   ],
   "sangonera": [
@@ -74837,6 +74993,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sacrifico": [
@@ -76425,6 +76587,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
     ]
   ],
   "salda": [
@@ -80125,6 +80293,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-73",
       "Artículo 73. Laboratorios e infraestructuras sanitarias"
+    ]
+  ],
+  "satisfaciendolo": [
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de excedentes y beneficios."
     ]
   ]
 };

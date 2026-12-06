@@ -3133,6 +3133,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-95",
+      "Artículo 95. Generalidades."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-97",
+      "Artículo 97. Generalidades."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-121",
+      "Artículo 121. Resoluciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-122",
+      "Artículo 122. Otros órganos especializados de disciplin"
     ]
   ],
   "agrupar": [
@@ -3753,6 +3777,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-23",
       "Artículo 23. Plataforma del emprendimiento y del trabaj"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-64",
+      "Artículo 64. Plan de explotación de los contratos zonal"
     ]
   ],
   "agente": [
@@ -10599,6 +10629,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas en materia de bienestar animal en "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividad física y deporte en el ámbito la"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades del Tercer Sector Social en Extre"
     ]
   ],
   "agroalimentaria": [
@@ -17433,6 +17475,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-19",
       "Artículo 19. Marco normativo común. Libre competencia."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-195",
+      "Artículo 195. Confederaciones de sociedades cooperativa"
     ]
   ],
   "agilidad": [
@@ -19201,6 +19249,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-35",
       "Artículo 35. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-58",
+      "Artículo 58. Audiencia e información pública."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-178",
+      "Artículo 178. Medidas especiales de promoción cooperati"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-195",
+      "Artículo 195. Confederaciones de sociedades cooperativa"
     ]
   ],
   "agoten": [
@@ -20923,6 +20989,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-89",
       "Artículo 89. Movilidad por razón del servicio."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipología de los recursos."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-18",
+      "Artículo 18. Resolución de conflictos."
     ]
   ],
   "agrupacion": [
@@ -24129,6 +24207,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-52",
       "Artículo 52. Derecho a participar."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-62",
+      "Artículo 62. Los clubes o grupos de recreación físico-d"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-29",
+      "Artículo 29. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-130",
+      "Artículo 130. Objeto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-135",
+      "Artículo 135. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-143",
+      "Artículo 143. Sociedades cooperativas de servicios empr"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-6",
+      "Artículo 6. Información institucional, organizativa y d"
     ]
   ],
   "agregada": [
@@ -26078,6 +26198,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2019-7785",
+      "title3",
+      "art-12",
+      "Artículo 12. Protección del derecho a la salud."
+    ],
+    [
+      "BOE-A-2019-1630",
       "title3",
       "art-12",
       "Artículo 12. Protección del derecho a la salud."
@@ -28189,6 +28315,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-30",
       "Artículo 30. Inventario de activos de información."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-8",
+      "Artículo 8. Agilización y simplificación en el procedim"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-9",
+      "Artículo 9. Agilización y simplificación en el procedim"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-10",
+      "Artículo 10. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-11",
+      "Artículo 11. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-12",
+      "Artículo 12. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-13",
+      "Artículo 13. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-14",
+      "Artículo 14. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-15",
+      "Artículo 15. Agilización y simplificación en el procedi"
     ]
   ],
   "agrupa": [
@@ -33473,6 +33653,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-125",
+      "Artículo 125. Balance final de la liquidación."
     ]
   ],
   "agresor": [
@@ -34431,6 +34617,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-33",
+      "Artículo 33. Medidas sobre el deporte como espectáculo "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-37",
+      "Artículo 37. Protocolo de atención policial ante delito"
     ]
   ],
   "agotaren": [
@@ -34855,6 +35059,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-50",
       "Artículo 50. Tramitación."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-14",
+      "Artículo 14. Presentación, comprobación y recuento de f"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-84",
+      "Artículo 84. Fondo de Educación y Promoción."
     ]
   ],
   "agresion": [
@@ -36907,6 +37123,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso restringido a determinados espacios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinación de competencias y cooperación"
     ]
   ],
   "agregar": [
@@ -37403,6 +37625,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-25",
       "Artículo 25. Medidas cautelares o provisionales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-108",
+      "Artículo 108. Disciplina deportiva y estatutos y reglam"
     ]
   ],
   "agilizar": [
@@ -39317,6 +39545,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos para la anticipación a los ri"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-46",
+      "Artículo 46. Programas de Colaboración Económica Munici"
     ]
   ],
   "agotamiento": [
@@ -41765,6 +41999,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-122",
       "Artículo 122. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-26",
+      "Artículo 26. Impugnación de actos de naturaleza adminis"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipología de los recursos."
+    ],
+    [
+      "BOE-A-2019-397",
+      "title4",
+      "art-15",
+      "Artículo 15. Recursos."
     ]
   ],
   "agruparan": [
@@ -42173,6 +42425,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-69",
       "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-84",
+      "Artículo 84. Contenido mínimo de la normativa disciplin"
     ]
   ],
   "agravado": [
@@ -42501,6 +42759,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-65",
       "Artículo 65. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-114",
+      "Artículo 114. Circunstancias modificativas o extintivas"
     ]
   ],
   "agotar": [
@@ -42977,6 +43241,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización del crédito fiscal."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-191",
+      "Artículo 191. Mediación, conciliación y arbitraje."
     ]
   ],
   "agricultora": [
@@ -46347,6 +46617,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos vinculados a la declaración de proy"
     ]
   ],
   "agregadurias": [
@@ -48583,6 +48859,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-69",
       "Artículo 69. Obligaciones y derechos de las personas y "
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-6",
+      "Artículo 6. Información institucional, organizativa y d"
     ]
   ],
   "agregando": [
@@ -49727,6 +50009,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-90",
+      "Artículo 90. Causas modificativas o extintivas de la re"
     ]
   ],
   "agonistas": [
@@ -51305,6 +51599,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-231",
       "Artículo 231. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "aguilas": [
@@ -52305,6 +52605,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "agresividad": [
@@ -53417,6 +53723,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-21",
+      "Artículo 21. Prácticas comerciales agresivas y desleale"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "aglutine": [
@@ -53449,6 +53767,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "ago": [
@@ -55219,6 +55543,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-133",
       "Artículo 133. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2018-11930",
+      "title1",
+      "art-2",
+      "Artículo 2. Complemento de carrera profesional."
     ]
   ],
   "agravaran": [
@@ -57293,6 +57623,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "agredan": [
@@ -58309,6 +58645,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ]
+  ],
+  "agenero": [
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

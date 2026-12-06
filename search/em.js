@@ -16335,6 +16335,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-26",
+      "Artículo 26. Impugnación de actos de naturaleza adminis"
     ]
   ],
   "emanadas": [
@@ -18897,6 +18903,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-23",
       "Artículo 23. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-135",
+      "Artículo 135. Grupo cooperativo."
     ]
   ],
   "empleados": [
@@ -24569,6 +24581,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Colaboración de las empresas, de los agent"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-48",
+      "Artículo 48. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-49",
+      "Artículo 49. Difusión de los resultados de la I+D+i ara"
     ]
   ],
   "emprendedoras": [
@@ -25231,6 +25255,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas de apoyo a la internacionalización"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Departamento competente en I+D+i."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-46",
+      "Artículo 46. Internacionalización del Sistema Aragonés "
     ]
   ],
   "emprendimiento": [
@@ -28807,6 +28843,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Evaluación de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-35",
+      "Artículo 35. Tratamiento igualitario de la información "
     ]
   ],
   "empleen": [
@@ -31135,6 +31177,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-171",
       "Artículo 171. Bonificaciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-15",
+      "Artículo 15. Calidad y sostenibilidad ambiental."
     ]
   ],
   "emitidas": [
@@ -42391,6 +42439,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina Dental Comunitaria en el Servicio "
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-17",
+      "Artículo 17. De la provisión de alimentación."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-18",
+      "Artículo 18. Servicio de provisión inmediata de aliment"
     ]
   ],
   "embriaguez": [
@@ -46979,6 +47051,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-53",
       "Artículo 53. Principios generales."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
     ]
   ],
   "emitan": [
@@ -56915,6 +56993,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-40",
       "Artículo 40. Acceso a publicaciones y contenidos audiov"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
     ]
   ],
   "emisor": [
@@ -60391,6 +60475,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Derechos de retención, prórroga forzosa, c"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-29",
+      "Artículo 29. Información sobre las condiciones de subro"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "empatado": [
@@ -61579,6 +61675,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-139",
       "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho de participación a distancia."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-25",
+      "Artículo 25. Adquisición de la condición de socio."
     ]
   ],
   "emano": [
@@ -62183,6 +62291,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-48",
       "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-10",
+      "Artículo 10. Asamblea General."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-40",
+      "Artículo 40. Funciones de las agrupaciones de voluntari"
     ]
   ],
   "eminentemente": [
@@ -63871,6 +63997,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-58",
       "Artículo 58. Duración."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
     ]
   ],
   "emocional": [
@@ -65975,6 +66107,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-26",
+      "Artículo 26. Órganos de asesoramiento y comisiones de t"
     ]
   ],
   "empezada": [
@@ -66615,6 +66759,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
     ]
   ],
   "empezando": [
@@ -67003,6 +67153,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-59",
+      "Artículo 59. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "empadronamiento": [
@@ -68033,6 +68195,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-40",
       "Artículo 40. Registro Único de Participación Ciudadana."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación económica frente a situaciones "
     ]
   ],
   "empadronados": [
@@ -72851,6 +73031,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-9",
+      "Artículo 9. Reparación de los daños."
     ]
   ],
   "embotellado": [
@@ -75307,6 +75493,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title7",
+      "art-101",
+      "Artículo 101. El voluntariado deportivo."
     ]
   ],
   "emplazando": [
@@ -75681,6 +75873,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-59",
+      "Artículo 59. Aprendizaje en la formación no reglada."
     ]
   ],
   "empoderamiento": [
@@ -77113,6 +77311,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-42",
       "Artículo 42. Tramitación."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio integral de apoyo a familias y pe"
     ]
   ],
   "emprendidas": [
@@ -77519,6 +77735,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-44",
       "Artículo 44. Prescripción."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Promotora e inicio del procedimien"
     ]
   ],
   "embarazos": [
@@ -78805,6 +79027,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-62",
       "Artículo 62. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
     ]
   ],
   "emocionalmente": [
@@ -82967,6 +83195,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
     ]
   ],
   "emprenderse": [
@@ -87003,6 +87237,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-80",
       "Artículo 80. Empoderamiento de las mujeres rurales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title6",
+      "art-39",
+      "Artículo 39. Fondos a los emprendimientos culturales y "
     ]
   ],
   "empodere": [
@@ -87093,6 +87333,22 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ]
+  ],
+  "empujan": [
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "embalarlas": [
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-56",
+      "Artículo 56. Equipaje de mano."
     ]
   ]
 };

@@ -12027,6 +12027,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-26",
       "Artículo 26. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento del Pleno."
     ]
   ],
   "volviendo": [
@@ -12809,6 +12815,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-31",
       "Artículo 31. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-71",
+      "Artículo 71. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-91",
+      "Artículo 91. Prescripción."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-30",
+      "Artículo 30. Prescripción de infracciones y sanciones."
     ]
   ],
   "votado": [
@@ -17579,6 +17603,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Voluntariedad de la colegiación."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title3",
+      "art-6",
+      "Artículo 6. Voluntariedad e incompatibilidad del sistem"
     ]
   ],
   "volado": [
@@ -18425,6 +18455,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-105",
+      "Artículo 105. Prescripción de las infracciones y sancio"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-116",
+      "Artículo 116. Prescripción."
     ]
   ],
   "voluntarios": [
@@ -20315,6 +20357,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-117",
       "Artículo 117. Votación de los proyectos y las propuesta"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-45",
+      "Artículo 45. Derecho de voto."
     ]
   ],
   "votarse": [
@@ -20693,6 +20741,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-26",
       "Artículo 26. Distribución de espacios de propaganda ele"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-44",
+      "Artículo 44. Funcionamiento de la asamblea."
     ]
   ],
   "votaron": [
@@ -20719,6 +20773,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-50",
       "Artículo 50. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-60",
+      "Artículo 60. Responsabilidad."
     ]
   ],
   "volveran": [
@@ -23939,6 +23999,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-14",
       "Artículo 14. Consejo Asesor de la Ciencia, la Tecnologí"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-50",
+      "Artículo 50. Composición."
     ]
   ],
   "voluminosos": [
@@ -24403,6 +24469,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "voltio": [
@@ -26479,6 +26551,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-132-3",
       "Artículo 132 nonies."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-29",
+      "Artículo 29. Baja voluntaria."
     ]
   ],
   "vocablos": [

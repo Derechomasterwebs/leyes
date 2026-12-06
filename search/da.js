@@ -217,6 +217,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-63",
+      "Artículo 63. Requisitos de las estaciones de transporte"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "dara": [
@@ -11621,6 +11633,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-53",
       "Artículo 53. Personas legitimadas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-60",
+      "Artículo 60. Extinción de los contratos de gestión de s"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-17",
+      "Artículo 17. De la provisión de alimentación."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-18",
+      "Artículo 18. Servicio de provisión inmediata de aliment"
     ]
   ],
   "dada": [
@@ -13041,6 +13071,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de fomento y promoción del volunta"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-33",
+      "Artículo 33. Denuncias."
     ]
   ],
   "danoso": [
@@ -16379,6 +16415,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-78",
       "Artículo 78. Dación en pago de bienes del patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
     ]
   ],
   "danosa": [

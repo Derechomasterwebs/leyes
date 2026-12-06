@@ -3675,6 +3675,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-109",
       "Artículo 109. Perdida del nivel de desarrollo profesion"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-11",
+      "Artículo 11. Cambio de vivienda."
     ]
   ],
   "pierdan": [
@@ -4115,6 +4121,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de la autorización administrativa."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja obligatoria."
     ]
   ],
   "piden": [
@@ -5369,6 +5381,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
     ]
   ],
   "pignoraticios": [
@@ -5673,6 +5691,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-83",
       "Artículo 83. Adjudicación de contratos basados en un ac"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-24",
+      "Artículo 24. Adjudicación de contratos basados en un ac"
     ]
   ],
   "pierde": [
@@ -6413,6 +6437,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-20",
       "Artículo 20. Pérdida de la condición de entidad de volu"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-5",
+      "Artículo 5. Cese."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "pignoracion": [
@@ -7219,6 +7255,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "pintados": [
@@ -8945,6 +8987,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-decimoseptimo-determinacion-de-la-ley-aplicable",
       "Artículo decimoséptimo. Determinación de la ley aplicab"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-2",
+      "Artículo 2. Grandes instalaciones de ocio."
     ]
   ],
   "piensa": [
@@ -9811,6 +9859,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-8",
+      "Artículo 8. Departamento de Desarrollo Rural, Medio Amb"
     ]
   ],
   "piedra": [
@@ -9981,6 +10035,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "piezometros": [
@@ -10375,6 +10435,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
     ]
   ],
   "piscinas": [
@@ -10911,6 +10977,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "pivat": [
@@ -13915,6 +13999,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones y derechos."
     ]
   ],
   "pide": [
@@ -14599,6 +14689,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-62",
       "Artículo 62. El fondo de educación y promoción del coop"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-84",
+      "Artículo 84. Fondo de Educación y Promoción."
     ]
   ],
   "pidiere": [
@@ -16731,6 +16827,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "pignorado": [
@@ -20795,6 +20897,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "piezometrica": [

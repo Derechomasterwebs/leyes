@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title5",
       "art-36",
       "Artículo 36. Delegación de tareas de control."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación de la actividad."
     ]
   ],
   "iet": [

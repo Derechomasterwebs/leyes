@@ -17735,6 +17735,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-49",
       "Artículo 49. Inclusión social."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title1",
+      "art-4",
+      "Artículo 4. Naturaleza."
     ]
   ],
   "alejado": [
@@ -23135,6 +23141,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2018-11930",
+      "title1",
+      "art-2",
+      "Artículo 2. Complemento de carrera profesional."
     ]
   ],
   "altas": [
@@ -31781,6 +31793,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-74",
       "Artículo 74. Actuaciones en materia de protección de la"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "alteren": [
@@ -34445,6 +34463,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-76",
       "Artículo 76. Presidente del Consejo de Transparencia y "
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la comunidad de gestión del"
     ]
   ],
   "alterara": [
@@ -47555,6 +47579,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Valoración de la solicitud de referéndum."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-14",
+      "Artículo 14. Cláusula general de competencias municipal"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho de participación a distancia."
     ]
   ],
   "alcalde": [
@@ -49829,6 +49865,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-79",
       "Artículo 79. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimientos de imposición de penalidade"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-14",
+      "Artículo 14. Secciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de otras sociedades en soci"
     ]
   ],
   "alterado": [
@@ -51609,6 +51663,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-39",
       "Artículo 39. Gestión."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-71",
+      "Artículo 71. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen económico y patrimonial."
     ]
   ],
   "alternativamente": [
@@ -53211,6 +53277,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-10",
       "Artículo 10. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-51",
+      "Artículo 51. Calendario, expediciones y horarios."
     ]
   ],
   "alusiones": [
@@ -56415,6 +56487,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title3",
+      "art-9",
+      "Artículo 9. Principios de la acción concertada."
     ]
   ],
   "alzando": [
@@ -57815,6 +57899,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "alimentario": [
@@ -67659,6 +67749,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
     ]
   ],
   "aliviar": [
@@ -73699,6 +73795,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-26",
       "Artículo 26. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-24",
+      "Artículo 24. Salud y seguridad en el trabajo."
     ]
   ],
   "alcanzando": [
@@ -75587,6 +75689,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-75",
       "Artículo 75. Acceso a los documentos conservados en arc"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones y derechos."
     ]
   ],
   "alcanzarla": [
@@ -75697,6 +75805,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-81",
       "Artículo 81. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-46",
+      "Artículo 46. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-50",
+      "Artículo 50. Composición."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-56",
+      "Artículo 56. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-62",
+      "Artículo 62. Administradores únicos, solidarios y manco"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-63",
+      "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-64",
+      "Artículo 64. Comité de igualdad."
     ]
   ],
   "alarde": [
@@ -76867,6 +77011,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "alterados": [
@@ -77447,6 +77597,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title1",
+      "art-1",
+      "Artículo 1. Conferencia de titulares de Alcaldías y Pre"
     ]
   ],
   "aldeas": [
@@ -78555,6 +78711,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-99",
       "Artículo 99. Convocatoria de audiencia pública ciudadan"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Permanente."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-9",
+      "Artículo 9. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso."
     ]
   ],
   "aldea": [
@@ -84435,6 +84609,60 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-28",
       "Artículo 28. La formación continua para las personas vo"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-15",
+      "Artículo 15. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-45",
+      "Artículo 45. Relación del Sistema Aragonés de I+D+i con"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-47",
+      "Artículo 47. Relación con el Espacio Europeo del Conoci"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-48",
+      "Artículo 48. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-17",
+      "Artículo 17. Apoyo y colaboración con otros agentes."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-18",
+      "Artículo 18. Impulso del reconocimiento del Tercer Sect"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-10",
+      "Artículo 10. La responsabilidad social y la cooperación"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-19",
+      "Artículo 19. Contenido de la memoria."
     ]
   ],
   "alveo": [
@@ -85739,6 +85967,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-74",
+      "Artículo 74. Aportaciones no integradas en el capital s"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-123",
+      "Artículo 123. Funciones de los liquidadores."
     ]
   ],
   "aludidos": [
@@ -86823,6 +87063,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicaciones en la página web corporativa"
     ]
   ],
   "algas": [
@@ -87535,6 +87781,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "aljibes": [
@@ -90189,6 +90441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
     ]
   ],
   "allanase": [
@@ -91793,6 +92051,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-52",
+      "Artículo 52. Vehículos."
     ]
   ],
   "alimentarias": [
@@ -94059,6 +94323,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
     ]
   ],
   "alzarse": [
@@ -95379,6 +95655,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
     ]
   ],
   "alumnas": [
@@ -99151,6 +99433,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-43",
       "Artículo 43. Espacio digital de participación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "alinear": [
@@ -103121,6 +103409,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-66",
       "Artículo 66. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-50",
+      "Artículo 50. Composición."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-56",
+      "Artículo 56. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-62",
+      "Artículo 62. Administradores únicos, solidarios y manco"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-63",
+      "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-64",
+      "Artículo 64. Comité de igualdad."
     ]
   ],
   "alfabeticamente": [
@@ -103759,6 +104077,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-8",
+      "Artículo 8. Edificios e instalaciones de titularidad mu"
     ]
   ],
   "alaro": [
@@ -104227,6 +104551,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "alba": [
@@ -107659,6 +107989,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-27",
+      "Artículo 27. Principios del procedimiento y derechos de"
     ]
   ],
   "alfanumericos": [
@@ -109765,6 +110101,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-61",
       "Artículo 61. Naturaleza."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-39",
+      "Artículo 39. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-4",
+      "Artículo 4. Igualdad efectiva de mujeres y de hombres."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-14",
+      "Artículo 14. Parques científico-tecnológicos."
     ]
   ],
   "alternan": [
@@ -110087,6 +110441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-134",
+      "Artículo 134. Paneles informativos e iluminación de tún"
     ]
   ],
   "alguicidas": [
@@ -110185,6 +110545,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-5",
+      "Artículo 5. Supuestos de especial protección."
     ]
   ],
   "alojan": [
@@ -110635,6 +111001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de las víctimas y sus familiares."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title6",
+      "art-39",
+      "Artículo 39. Fondos a los emprendimientos culturales y "
     ]
   ],
   "alcazar": [
@@ -113859,6 +114231,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Voluntariado."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title7",
+      "art-101",
+      "Artículo 101. El voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-170",
+      "Artículo 170. Calificación como sociedades cooperativas"
     ]
   ],
   "altruistas": [
@@ -114623,6 +115007,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-22",
       "Artículo 22. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
     ]
   ],
   "alumbrada": [
@@ -116199,6 +116589,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-34",
       "Artículo 34. Estrategias en I+D+i."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Estrategias en I+D+i."
     ]
   ],
   "alimentarius": [
@@ -117412,6 +117808,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
     ],
     [
       "BOE-A-2020-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-28",
+      "Artículo 28. Contratos de tracto continuado."
+    ],
+    [
+      "BOE-A-2018-15241",
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
@@ -119761,6 +120169,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "altipuertos": [
@@ -120153,6 +120567,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-134",
       "Artículo 134. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-109",
+      "Artículo 109. Procedimiento disciplinario."
     ]
   ],
   "albergandolos": [
@@ -120505,6 +120925,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "alberguismo": [

@@ -607,6 +607,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-35",
       "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas en relación co"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-88",
+      "Artículo 88. Concepto y finalidad."
     ]
   ],
   "razon": [
@@ -10285,6 +10303,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Cese y suspensión de funciones."
+    ],
+    [
+      "BOE-A-2019-464",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones."
     ]
   ],
   "razonables": [
@@ -13913,6 +13937,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-98",
       "Artículo 98. Sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-34",
+      "Artículo 34. Hojas de reclamaciones."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-34",
+      "Artículo 34. Liquidación y fiscalización de cuentas anu"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo."
     ]
   ],
   "racionalizacion": [
@@ -19939,6 +19981,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
     ]
   ],
   "ratificar": [
@@ -25825,6 +25873,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimientos negociados."
     ]
   ],
   "rapida": [
@@ -27077,6 +27131,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-65",
       "Artículo 65. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisiones de Trabajo."
     ]
   ],
   "ratificase": [
@@ -28279,6 +28339,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-166",
+      "Artículo 166. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title2",
+      "art-6",
+      "Artículo 6. Agentes de la Red."
     ]
   ],
   "razonadamente": [
@@ -31981,6 +32053,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-129",
       "Artículo 129. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimientos de contratación centralizad"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-62",
+      "Artículo 62. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "ramos": [
@@ -32757,6 +32853,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-112",
       "Artículo 112. Cooperativas financieras: de crédito y de"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-171",
+      "Artículo 171. Objeto y régimen jurídico."
     ]
   ],
   "radiologicas": [
@@ -35187,6 +35289,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
     ]
   ],
   "rapido": [
@@ -37975,6 +38095,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-60",
       "Artículo 60. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-42",
+      "Artículo 42. Principios de actuación de las haciendas l"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-16",
+      "Artículo 16. Ejemplaridad energética de la Administraci"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "radica": [
@@ -38831,6 +38975,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-41",
+      "Artículo 41. Difusión de los deportes autóctonos y trad"
     ]
   ],
   "radicado": [
@@ -42509,6 +42659,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-16",
+      "Artículo 16. Plan de Movilidad Sostenible del Área Metr"
     ]
   ],
   "ratificando": [
@@ -43621,6 +43789,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-67",
+      "Artículo 67. Reconocimiento."
     ]
   ],
   "razone": [
@@ -47213,6 +47387,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-38",
       "Artículo 38. Zonas de protección de la carretera y líne"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "railes": [
@@ -48765,6 +48945,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-49",
+      "Artículo 49. Planificación y diseño de las instalacione"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "radicalizacion": [
@@ -56051,6 +56243,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicio de atención a la persona consumid"
     ]
   ],
   "radiofonicas": [
@@ -58951,6 +59149,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Controles de salud pública."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "radiooperador": [
@@ -60295,6 +60499,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-42",
       "Artículo 42. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
     ]
   ],
   "ramillas": [
@@ -62437,6 +62647,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-40",
       "Artículo 40. Sistemas especiales de identificación."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "rabino": [
@@ -63515,6 +63731,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Concertación mediante la utilización de me"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-48",
+      "Artículo 48. Contratación previa y supuestos especiales"
     ]
   ],
   "rametas": [
@@ -63987,6 +64209,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ]
+  ],
+  "raminp": [
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ]
 };

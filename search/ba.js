@@ -8313,6 +8313,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "balizadas": [
@@ -19685,6 +19691,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Toma de conciencia."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "bajas": [
@@ -23069,6 +23081,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "bancaria": [
@@ -29261,6 +29279,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-17",
       "Artículo 17. Fusión de Fundaciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-87",
+      "Artículo 87. Requisitos de la transformación."
     ]
   ],
   "bancarias": [
@@ -41843,6 +41867,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-5",
+      "Artículo 5. Diversidad sexual e inclusión en el deporte"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "basicamente": [
@@ -42241,6 +42277,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-24",
       "Artículo 24. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-60",
+      "Artículo 60. Extinción de los contratos de gestión de s"
     ]
   ],
   "baile": [
@@ -42917,6 +42959,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-10",
+      "Artículo 10. Asamblea General."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimientos negociados."
     ]
   ],
   "bateas": [
@@ -43365,6 +43419,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "barracas": [
@@ -43923,6 +43983,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del presidente."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-186",
+      "Artículo 186. Sanciones."
     ]
   ],
   "baterias": [
@@ -44623,6 +44689,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-63",
+      "Artículo 63. Requisitos de las estaciones de transporte"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "bajados": [
@@ -45445,6 +45523,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-44",
       "Artículo 44. Bolsas de plástico y productos de plástico"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "balas": [
@@ -45709,6 +45793,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-51",
       "Artículo 51. Sistema de financiación."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "basando": [
@@ -47753,6 +47843,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "bahia": [
@@ -48349,6 +48445,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-55",
       "Artículo 55. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-3",
+      "Artículo 3. Convenio regulador entre ayuntamiento y Com"
     ]
   ],
   "bastare": [
@@ -48531,6 +48633,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-6",
       "Artículo 6. Denominación de venta."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
     ]
   ],
   "barajas": [
@@ -49033,6 +49141,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-11",
+      "Artículo 11. Principio de diferenciación en la concreci"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-30",
+      "Artículo 30. Composición del Consejo de Política Local."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-34",
+      "Artículo 34. Composición de la Comisión de Garantías de"
     ]
   ],
   "ballesteros": [
@@ -49573,6 +49699,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-13",
       "Artículo 13. Selecciones de Castilla y León."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-76",
+      "Artículo 76. Selecciones canarias."
     ]
   ],
   "balancin": [
@@ -54479,6 +54611,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "banderillero": [
@@ -55927,6 +56065,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
     ]
   ],
   "baserca": [
@@ -56915,6 +57059,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ]
+  ],
+  "baluarte": [
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ]
 };

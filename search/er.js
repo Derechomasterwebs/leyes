@@ -5255,6 +5255,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-96",
       "Artículo 96. Adopción."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "erronea": [
@@ -6227,6 +6233,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-89",
+      "Artículo 89. Requisitos de aplicación."
     ]
   ],
   "erasmus": [
@@ -6381,6 +6393,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-36",
       "Artículo 36. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de acuerdos."
     ]
   ],
   "ertms": [
@@ -6561,6 +6579,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-22",
       "Artículo 22. Deberes."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-5",
+      "Artículo 5. Diversidad sexual e inclusión en el deporte"
     ]
   ],
   "erige": [
@@ -7333,6 +7357,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "erigidos": [
@@ -9571,6 +9601,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-5",
       "Artículo 5. Suelo turístico."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
     ]
   ],
   "eroticos": [

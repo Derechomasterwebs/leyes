@@ -28279,6 +28279,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-34",
       "Artículo 34. Error de imputación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-71",
+      "Artículo 71. Transmisión de aportaciones."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-15",
+      "Artículo 15. Otros recursos para la prevención y la inc"
     ]
   ],
   "elegiran": [
@@ -28995,6 +29013,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Comisión de Eje."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen electoral."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-117",
+      "Artículo 117. Composición."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-63",
+      "Artículo 63. Funciones y composición."
     ]
   ],
   "electorales": [
@@ -37927,6 +37963,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-88",
       "Artículo 88. Suspensión provisional de funciones."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimientos negociados."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-118",
+      "Artículo 118. Eficacia de la disolución."
     ]
   ],
   "eluda": [
@@ -38817,6 +38865,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-60",
+      "Artículo 60. Memoria del análisis de impacto normativo."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title6",
+      "art-66",
+      "Artículo 66. Información sobre discapacidad."
     ]
   ],
   "elevada": [
@@ -40913,6 +40973,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-21",
+      "Artículo 21. Libertad de creación artística y literaria"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-22",
+      "Artículo 22. Libertad de investigación científica."
     ]
   ],
   "eligen": [
@@ -43075,6 +43147,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-21",
       "Artículo 21. Conflictos de atribuciones."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-26",
+      "Artículo 26. Mecanismos de garantía de la autonomía mun"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-10",
+      "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
     ]
   ],
   "elegible": [
@@ -43821,6 +43905,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Derechos y deberes electorales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-26",
+      "Artículo 26. Derechos de los socios."
     ]
   ],
   "elevaran": [
@@ -44687,6 +44777,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-91",
       "Artículo 91. Control de eficacia y supervisión continua"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
     ]
   ],
   "elevado": [
@@ -45747,6 +45843,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14. Provisión de las vacantes del Pleno, del C"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-22",
+      "Artículo 22. Presidencia y vicepresidencia o vicepresid"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-45",
+      "Artículo 45. La vicepresidencia o vicepresidencias del "
     ]
   ],
   "elija": [
@@ -46981,6 +47089,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-68",
+      "Artículo 68. Organización interna y territorial."
     ]
   ],
   "elaborarlo": [
@@ -47443,6 +47557,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Huertos familiares."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-39",
+      "Artículo 39. Titularidad de la Administración y prestac"
     ]
   ],
   "electrica": [
@@ -50033,6 +50159,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-50",
       "Artículo 50. Régimen de adjudicación de los contratos d"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-135",
+      "Artículo 135. Grupo cooperativo."
     ]
   ],
   "elegidas": [
@@ -51759,6 +51891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen estatutario."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la ley."
     ]
   ],
   "elevando": [
@@ -52127,6 +52265,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-48",
+      "Artículo 48. Oficinas de información y atención a las p"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-62",
+      "Artículo 62. Administradores únicos, solidarios y manco"
     ]
   ],
   "electas": [
@@ -53155,6 +53305,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-56",
       "Artículo 56. Digitalización para la descarbonización de"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "electrico": [
@@ -55305,6 +55461,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "eliminen": [
@@ -56035,6 +56197,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-19",
+      "Artículo 19. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "elegibilidad": [
@@ -56787,6 +56961,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperación interadministrativa con las ent"
     ]
   ],
   "elusion": [
@@ -57571,6 +57751,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-128",
       "Artículo 128. Planificación normativa."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-124",
+      "Artículo 124. Procedimiento de inspección."
     ]
   ],
   "eliminarse": [
@@ -58131,6 +58317,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos responsables."
     ]
   ],
   "electroliticos": [
@@ -58959,6 +59151,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Comisión interdepartamental de políticas d"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de la Secretaría."
     ]
   ],
   "elevarlas": [
@@ -59093,6 +59291,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-23",
       "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente de Inversiones."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión técnica de inversiones."
     ]
   ],
   "electrificado": [
@@ -60087,6 +60297,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
     ]
   ],
   "electromecanicos": [
@@ -63541,6 +63757,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la ley."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-3",
+      "Artículo 3. Título competencial."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-14",
+      "Artículo 14. Cláusula general de competencias municipal"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-16",
+      "Artículo 16. Régimen jurídico de las competencias propi"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-17",
+      "Artículo 17. Exigencias derivadas de la atribución por "
     ]
   ],
   "electa": [
@@ -64379,6 +64625,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-49",
       "Artículo 49. Recursos y quejas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen electoral."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Promotora e inicio del procedimien"
     ]
   ],
   "elisa": [
@@ -65669,6 +65927,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Comisión de Seguimiento del Consejo del Diá"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantificación del coste de la delegación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
     ]
   ],
   "elevador": [
@@ -66475,6 +66745,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-35",
       "Artículo 35. Derecho de sufragio activo y pasivo."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-11",
+      "Artículo 11. Autenticación de las firmas."
     ]
   ],
   "elaboraren": [
@@ -66577,6 +66853,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-197",
+      "Artículo 197. Normas comunes a las uniones, federacione"
     ]
   ],
   "electrovalvulas": [
@@ -66863,6 +67145,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de concurso-oposición."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-113",
+      "Artículo 113. Sanciones."
     ]
   ],
   "electrificada": [

@@ -13977,6 +13977,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "normalidad": [
@@ -14759,6 +14765,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-45",
       "Artículo 45. Colaboración, cooperación y coordinación c"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-32",
+      "Artículo 32. Medidas de actuación desarrolladas con las"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
     ]
   ],
   "notificado": [
@@ -26157,6 +26175,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-49",
       "Artículo 49. Sistemas de firma."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
     ]
   ],
   "notificar": [
@@ -28245,6 +28269,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-116",
       "Artículo 116. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
     ]
   ],
   "noventa": [
@@ -30429,6 +30459,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines de semana."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-14",
+      "Artículo 14. Recursos de atención con acceso prioritari"
     ]
   ],
   "normalmente": [
@@ -42429,6 +42465,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-10",
+      "Artículo 10. Asamblea General."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "nota": [
@@ -45479,6 +45527,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Adaptaciones técnicas del Presupuesto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "notablemente": [
@@ -46371,6 +46425,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-125",
       "Artículo 125. El ejercicio del derecho de tanteo."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "normalizados": [
@@ -47825,6 +47891,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-34",
       "Artículo 34. Bienes no solicitados por sus ocupantes no"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-17",
+      "Artículo 17. Suspensión de la condición de perro de asi"
     ]
   ],
   "nombraron": [
@@ -50715,6 +50787,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-58",
       "Artículo 58. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-11",
+      "Artículo 11. Página web corporativa de la sociedad coop"
     ]
   ],
   "norte": [
@@ -52709,6 +52787,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-46",
       "Artículo 46. De las líneas que garantizan la prestación"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "noniesdecies": [
@@ -54183,6 +54267,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-51",
       "Artículo 51. De la actuación del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-37",
+      "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
     ]
   ],
   "notorias": [
@@ -54457,6 +54547,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura y funcionamiento de la Comisión"
     ]
   ],
   "notoria": [
@@ -55353,6 +55449,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Portadores del patrimonio cultural inmateri"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades de tutela de la Administración."
     ]
   ],
   "nombrarse": [
@@ -58463,6 +58565,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Organización y Áreas de Apoyo."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión técnica de inversiones."
     ]
   ],
   "notorios": [
@@ -58693,6 +58801,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -58963,6 +59077,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-99",
       "Artículo 99. Régimen electoral."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-30",
+      "Artículo 30. Idoneidad del alto cargo."
     ]
   ],
   "nominas": [
@@ -59397,6 +59517,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los funcionarios de la Ge"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-39",
+      "Artículo 39. Sociedades anónimas deportivas."
     ]
   ],
   "notificandolo": [
@@ -62367,6 +62493,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-18",
       "Artículo 18. Obras de interés de la comunidad autónoma."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-32",
+      "Artículo 32. Normas de disciplina social."
     ]
   ],
   "notificante": [
@@ -63501,6 +63633,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-122",
       "Artículo 122. Competencia."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-35",
+      "Artículo 35. Disposición de bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
     ]
   ],
   "notoriedad": [
@@ -64727,6 +64871,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-23",
       "Artículo 23. Suspensión temporal de la amortización de "
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios personales asociados a la delegació"
     ]
   ],
   "notifico": [
@@ -65899,6 +66049,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-43",
+      "Artículo 43. Medidas en materia de formación."
     ]
   ],
   "novedoso": [
@@ -66771,6 +66927,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-86",
       "Artículo 86. Requisitos básicos de calidad a los que se"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de acceso a las competiciones,"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "novedad": [
@@ -67067,6 +67247,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-54",
       "Artículo 54. Promoción de la innovación."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "novedosas": [
@@ -69337,6 +69523,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-66",
+      "Artículo 66. Aportaciones obligatorias."
     ]
   ],
   "no2": [
@@ -71121,6 +71313,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-18",
       "Artículo 18. Non bis in idem."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-67",
+      "Artículo 67. Non bis in idem."
     ]
   ],
   "notificandolas": [
@@ -72327,6 +72525,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-37",
       "Artículo 37. Efectos."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades de ejecución que conserva la Adm"
     ]
   ],
   "noe": [
@@ -72371,6 +72575,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-132",
       "Artículo 132. No sujeción a la fiscalización previa."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-38",
+      "Artículo 38. Las subvenciones y becas."
     ]
   ],
   "nodales": [
@@ -72569,6 +72779,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ]
+  ],
+  "nombrandose": [
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura y funcionamiento de la Comisión"
     ]
   ]
 };

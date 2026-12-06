@@ -296,5 +296,13 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
     ]
+  ],
+  "000euros": [
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-186",
+      "Artículo 186. Sanciones."
+    ]
   ]
 };

@@ -1497,6 +1497,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria y psicológica."
     ]
   ],
   "psicologica": [
@@ -3623,6 +3629,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Gestión, Participación y Autorización."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria y psicológica."
     ]
   ],
   "psicologico": [
@@ -5157,6 +5169,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-60",
       "Artículo 60. Segunda actividad por disminución de las a"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso físico a la cultura."
     ]
   ],
   "psiquicamente": [
@@ -5665,6 +5683,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria y psicológica."
     ]
   ],
   "psiquicas": [
@@ -6465,6 +6489,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title12",
+      "art-32",
+      "Artículo 32. Comisionado del Gobierno de la Comunidad d"
     ]
   ],
   "psiquicos": [
@@ -7049,6 +7085,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de ayudas, medidas y reconocimientos"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-30",
+      "Artículo 30. Tramitación."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-31",
+      "Artículo 31. Resolución y pago."
     ]
   ],
   "psicotecnicas": [
@@ -7661,6 +7721,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Modalidades de intervención."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de ayudas, medidas y reconocimientos"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-17",
+      "Artículo 17. Asistencia psicopedagógica."
     ]
   ],
   "psicofisica": [
@@ -8365,6 +8449,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-60",
       "Artículo 60. Segunda actividad por disminución de las a"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "psicofisicas": [
@@ -10769,6 +10859,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas de prevención de infecciones de tr"
     ]
   ],
   "psicotropicos": [
@@ -11379,6 +11475,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-31",
       "Artículo 31. Empleo público."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-85",
+      "Artículo 85. Políticas de prevención, control y sanción"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinatarios, prestación y procedimiento."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
     ]
   ],
   "psicopedagogia": [
@@ -12655,6 +12781,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "psics": [
@@ -13437,6 +13569,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
     ]
   ],
   "psico": [
@@ -14267,6 +14405,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-34",
       "Artículo 34. Participación y colaboración de las famili"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
     ]
   ],
   "psicomedicas": [
@@ -14291,6 +14435,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. Prestación psicológica."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria y psicológica."
     ]
   ],
   "psicopedagogos": [

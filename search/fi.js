@@ -41239,6 +41239,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-18",
       "Artículo 18. Resolución de las subvenciones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes."
     ]
   ],
   "firmeza": [
@@ -60759,6 +60765,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-30",
       "Artículo 30. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-71",
+      "Artículo 71. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-30",
+      "Artículo 30. Prescripción de infracciones y sanciones."
     ]
   ],
   "firmas": [
@@ -63755,6 +63773,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Delegación de firma."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title2",
+      "art-6",
+      "Artículo 6. Agentes de la Red."
     ]
   ],
   "ficheros": [
@@ -66215,6 +66239,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-27",
       "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-66",
+      "Artículo 66. Las funciones de las federaciones deportiv"
     ]
   ],
   "financieramente": [
@@ -66547,6 +66577,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-143",
+      "Artículo 143. Sociedades cooperativas de servicios empr"
+    ],
+    [
+      "BOE-A-2018-15143",
+      "title1",
+      "art-1",
+      "Artículo 1. Inversiones financieramente sostenibles."
+    ],
+    [
+      "BOE-A-2018-15143",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibición de riesgo y realización de dete"
+    ],
+    [
+      "BOE-A-2018-15143",
+      "title1",
+      "art-6",
+      "Artículo 6. No consideración como gasto computable."
     ]
   ],
   "firmante": [
@@ -67299,6 +67353,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-62",
       "Artículo 62. Formato de los pliegos de recogida de firm"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-80",
+      "Artículo 80. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-137",
+      "Artículo 137. Acuerdos intercooperativos."
     ]
   ],
   "fiscalizacion": [
@@ -71445,6 +71511,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-25",
       "Artículo 25. Colaboración de las administraciones públi"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo."
     ]
   ],
   "figuras": [
@@ -76867,6 +76939,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones en materia de publicidad activ"
     ]
   ],
   "finalizados": [
@@ -77571,6 +77649,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-76",
       "Artículo 76. Archivo electrónico."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones relativas a los bienes objeto d"
     ]
   ],
   "fiabilidad": [
@@ -81583,6 +81667,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-23",
       "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-52",
+      "Artículo 52. Vehículos."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 11/2006, de 22 de d"
     ]
   ],
   "fidelizacion": [
@@ -83185,6 +83281,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title4",
+      "art-53",
+      "Artículo 53. Código de conducta."
     ]
   ],
   "fisicamente": [
@@ -85063,6 +85165,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-223",
       "Artículo 223. Denuncia y premio en el procedimiento de "
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-44",
+      "Artículo 44. Funcionamiento de la asamblea."
     ]
   ],
   "filial": [
@@ -92783,6 +92891,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Auditorías energéticas."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
     ]
   ],
   "finalizada": [
@@ -96497,6 +96611,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura y funcionamiento de la Comisión"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-33",
+      "Artículo 33. Elaboración y aprobación de presupuestos d"
     ]
   ],
   "fiador": [
@@ -100665,6 +100791,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-47",
       "Artículo 47. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-37",
+      "Artículo 37. Sistema de alerta temprana en garantía de "
     ]
   ],
   "fibras": [
@@ -104415,6 +104547,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Normativa presupuestaria aplicable."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-24",
+      "Artículo 24. Marco Europeo para las Categorías de Inves"
     ]
   ],
   "fine": [
@@ -104561,6 +104699,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-23",
+      "Artículo 23. Encomienda de gestión o delegación de comp"
     ]
   ],
   "fiscalizado": [
@@ -108803,6 +108947,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-48",
       "Artículo 48. De las actas."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-31",
+      "Artículo 31. Declaración responsable del alto cargo."
     ]
   ],
   "fijarlas": [
@@ -108835,6 +108985,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-58",
       "Artículo 58. Retribución."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-53",
+      "Artículo 53. Remuneración."
     ]
   ],
   "firmandola": [
@@ -108979,6 +109135,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-41",
       "Artículo 41. Illes Balears Film Commission."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "filmoteca": [
@@ -109149,6 +109311,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Bienes muebles de interés cultural."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "filetes": [
@@ -109993,6 +110161,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-28",
       "Artículo 28. Clases de asambleas."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-13",
+      "Artículo 13. Consulta."
     ]
   ],
   "figuradas": [
@@ -110239,6 +110413,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-171",
       "Artículo 171. Infracciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-185",
+      "Artículo 185. Infracciones."
     ]
   ],
   "financiandose": [
@@ -110301,6 +110481,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-55",
       "Artículo 55. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2018-15143",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazo."
     ]
   ],
   "financiadora": [
@@ -110683,6 +110869,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Protección general, deberes y garantías."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-121",
+      "Artículo 121. Intervención de la liquidación."
     ]
   ],
   "fisiologico": [
@@ -111487,6 +111679,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Festivales y filmotecas."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "fisicoquimico": [
@@ -113711,6 +113909,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "fijaciones": [
@@ -113885,6 +114089,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "filmografia": [
@@ -113893,6 +114103,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "fis": [
@@ -114189,6 +114405,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-147",
       "Artículo 147. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-39",
+      "Artículo 39. Concepto y competencias."
     ]
   ],
   "financiare": [

@@ -4905,6 +4905,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-60",
       "Artículo 60. Sensibilización."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title9",
+      "art-25",
+      "Artículo 25. Actuaciones en memoria de las víctimas."
     ]
   ],
   "chabolistas": [
@@ -5035,6 +5041,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "charteres": [

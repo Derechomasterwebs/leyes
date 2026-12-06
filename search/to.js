@@ -3115,6 +3115,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de ampliación de los grandes es"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-186",
+      "Artículo 186. Sanciones."
     ]
   ],
   "toxicas": [
@@ -9213,6 +9219,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-61",
       "Artículo 61. Valoración de la solicitud."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title3",
+      "art-18",
+      "Artículo 18. Debate parlamentario."
     ]
   ],
   "tomo": [
@@ -15179,6 +15191,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title4",
+      "art-15",
+      "Artículo 15. Señalización de los lugares de la memoria "
     ]
   ],
   "tomarse": [
@@ -16335,6 +16353,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-94",
       "Artículo 94. Resolución de las cuestiones que se vayan "
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title4",
+      "art-36",
+      "Artículo 36. Nombramiento."
     ]
   ],
   "tomadora": [
@@ -21815,6 +21839,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "torres": [
@@ -24619,6 +24649,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-71",
       "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "totalizacion": [
@@ -28069,6 +28105,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-39",
+      "Artículo 39. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-4",
+      "Artículo 4. Igualdad efectiva de mujeres y de hombres."
     ]
   ],
   "torre": [
@@ -29775,6 +29829,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria y psicológica."
     ]
   ],
   "tortugas": [
@@ -33191,6 +33251,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-9",
+      "Artículo 9. Otras instalaciones y equipamientos."
     ]
   ],
   "torrecilla": [
@@ -35963,6 +36035,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "tourist": [

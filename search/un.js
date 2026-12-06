@@ -2381,6 +2381,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-19",
       "Artículo 19. Cláusula de precariedad."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de retención y formación."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "uniformes": [
@@ -14891,6 +14903,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-47",
       "Artículo 47. Transparencia."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-32",
+      "Artículo 32. Transparencia de las Cámaras provinciales "
     ]
   ],
   "unilateral": [
@@ -18737,6 +18755,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "unanimidad": [
@@ -19525,6 +19549,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-110",
       "Artículo 110. Fase de debate y valoración de las propue"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-43",
+      "Artículo 43. Asamblea general universal."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-52",
+      "Artículo 52. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-95",
+      "Artículo 95. Información sobre la fusión."
     ]
   ],
   "unidas": [
@@ -22039,6 +22081,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "unificacion": [
@@ -22887,6 +22935,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-43",
       "Artículo 43. Formación profesional."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-14",
+      "Artículo 14. Estrategia de Movilidad Sostenible del Pri"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-58",
+      "Artículo 58. Unificación o segregación de los contratos"
     ]
   ],
   "unitario": [
@@ -24211,6 +24271,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-31",
       "Artículo 31. Propuestas e iniciativas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-75",
+      "Artículo 75. Las federaciones canarias de deportes y ju"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-11",
+      "Artículo 11. Patrimonio inmaterial."
     ]
   ],
   "univocamente": [
@@ -26643,6 +26721,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-15",
       "Artículo 15. Titularidad compartida de las explotacione"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-46",
+      "Artículo 46. Representación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-71",
+      "Artículo 71. Transmisión de aportaciones."
     ]
   ],
   "unido": [
@@ -32363,6 +32459,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-69",
       "Artículo 69. El Portal Web del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-51",
+      "Artículo 51. Calendario, expediciones y horarios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-58",
+      "Artículo 58. Unificación o segregación de los contratos"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 11/2006, de 22 de d"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "unit": [
@@ -33973,6 +34093,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-62",
       "Artículo 62. Instrucción."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-9",
+      "Artículo 9. Pliegos de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento del Pleno."
     ]
   ],
   "uniforme": [
@@ -36345,6 +36477,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Decreto 15/2010, de 4 de "
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-24",
+      "Artículo 24. Marco Europeo para las Categorías de Inves"
     ]
   ],
   "unira": [
@@ -37693,6 +37831,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "unificadas": [
@@ -39073,6 +39217,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Colegiación."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "unirse": [
@@ -39423,6 +39573,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-46",
       "Artículo 46. Inscripción en el Registro Único de Partic"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "unitarias": [
@@ -40247,6 +40403,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "unicliente": [
@@ -40805,6 +40967,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-62",
+      "Artículo 62. Plan Director de Instalaciones Deportivas "
     ]
   ],
   "uns": [
@@ -40997,6 +41165,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-40",
       "Artículo 40. Servicios jurídicos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-58",
+      "Artículo 58. Unificación o segregación de los contratos"
     ]
   ],
   "unidireccionales": [
@@ -41079,6 +41253,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-34",
+      "Artículo 34. Medidas de formación."
     ]
   ],
   "undimotriz": [
@@ -41193,6 +41373,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-25",
       "Artículo 25. Actuaciones de la administración educativa"
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "unitivos": [
@@ -42235,6 +42421,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-98",
       "Artículo 98. Acreditación de competencias."
+    ]
+  ],
+  "unai": [
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
     ]
   ]
 };

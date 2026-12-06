@@ -4305,6 +4305,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-15",
+      "Artículo 15. Precio."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-21",
+      "Artículo 21. Prácticas comerciales agresivas y desleale"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-56",
+      "Artículo 56. Información en las instalaciones y equipam"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-55",
+      "Artículo 55. Tarifas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title7",
+      "art-77",
+      "Artículo 77. Los transportes turísticos."
     ]
   ],
   "ofrecer": [
@@ -13533,6 +13563,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-70",
       "Artículo 70. Contenido del Portal Web del Gobierno de N"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-22",
+      "Artículo 22. Presupuesto."
     ]
   ],
   "ofrecerse": [
@@ -15989,6 +16025,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de los municipios y resto de "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias municipales y prestación de se"
     ]
   ],
   "ofrecido": [
@@ -17121,6 +17175,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -21513,6 +21573,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-76",
       "Artículo 76. Precio."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title7",
+      "art-77",
+      "Artículo 77. Los transportes turísticos."
     ]
   ],
   "ofreceran": [
@@ -22265,6 +22337,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-6",
       "Artículo 6. Acceso a redes electrónicas."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso físico a la cultura."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso virtual a la cultura. El Portal Digi"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-10",
+      "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
     ]
   ],
   "ofreciera": [
@@ -24481,6 +24571,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-22",
       "Artículo 22. Asesoramiento."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-58",
+      "Artículo 58. Aprendizaje en la enseñanza reglada."
     ]
   ],
   "ofendido": [
@@ -24863,6 +24959,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Buen uso de las instalaciones docentes, med"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "ofertarse": [
@@ -25081,6 +25183,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-8",
       "Artículo 8. Libre iniciativa económica."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title3",
+      "art-31",
+      "Artículo 31. Del derecho a la inclusión social de las p"
     ]
   ],
   "oficios": [
@@ -25871,6 +25979,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-18",
       "Artículo 18. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-20",
+      "Artículo 20. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "oficialia": [
@@ -27303,6 +27417,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-29",
       "Artículo 29. Mediador de emprendimiento."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de dirección política y"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio integral de apoyo a familias y pe"
     ]
   ],
   "ofrecerla": [
@@ -27417,6 +27555,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-127",
       "Artículo 127. Seguimiento posterior a la mayoría de eda"
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title2",
+      "art-28",
+      "Artículo 28. Los Consejos Territoriales de la Juventud."
     ]
   ],
   "ofrecerseles": [
@@ -28169,6 +28313,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-111",
+      "Artículo 111. Infracciones graves."
     ]
   ],
   "off": [
@@ -29581,6 +29749,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-77-bis",
       "Artículo 77 bis. Comercialización de inmuebles destinad"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
     ]
   ],
   "ofensor": [
@@ -30049,6 +30223,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "oficioal": [

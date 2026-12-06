@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-86",
+      "Artículo 86. Listado de sustancias, grupos farmacológic"
     ]
   ],
   "artificiales": [
@@ -13579,6 +13585,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Valores y finalidades."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios generales de actuación por la P"
     ]
   ],
   "articule": [
@@ -15621,6 +15633,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones exteriores y en el entorno de l"
     ]
   ],
   "area": [
@@ -18443,6 +18461,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones ad intra y ad extra."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
     ]
   ],
   "arbitral": [
@@ -26349,6 +26373,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-29",
       "Artículo 29. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title7",
+      "art-101",
+      "Artículo 101. El voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-17",
+      "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-27",
+      "Artículo 27. Árbitros y jueces en la actividad deportiv"
     ]
   ],
   "articularse": [
@@ -37655,6 +37703,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-76",
       "Artículo 76. Toma de conciencia social."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-67",
+      "Artículo 67. Aportaciones de socios de nuevo ingreso."
     ]
   ],
   "armonizadas": [
@@ -38961,6 +39021,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title3",
+      "art-25",
+      "Artículo 25. Difusión."
     ]
   ],
   "armonizada": [
@@ -41313,6 +41379,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-125",
       "Artículo 125. Revocación de actos administrativos y rec"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 11/2006, de 22 de d"
     ]
   ],
   "armamento": [
@@ -42843,6 +42915,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-18",
       "Artículo 18. Conservación, consolidación y mejora."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-16",
+      "Articulo 16. Gestión responsable en la transparencia de"
     ]
   ],
   "arquitectura": [
@@ -45363,6 +45441,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Selección de entidades."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios y prestaciones objeto de concerta"
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de concertación, procedimientos y c"
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-10",
+      "Artículo 10. Planificación y financiación."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title3",
+      "art-9",
+      "Artículo 9. Principios de la acción concertada."
     ]
   ],
   "arte": [
@@ -50343,6 +50451,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-126-quater",
       "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "arrendados": [
@@ -50825,6 +50939,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "arquitectonicas": [
@@ -57457,6 +57577,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-61",
       "Artículo 61. Competiciones adaptadas."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-32",
+      "Artículo 32. Medidas de actuación desarrolladas con las"
     ]
   ],
   "articulo138": [
@@ -57851,6 +57977,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-128",
       "Artículo 128. Servicio de prevención para la Ertzaintza"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de la Secretaría."
     ]
   ],
   "archivarse": [
@@ -59311,6 +59443,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-54",
       "Artículo 54. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios de actuación."
     ]
   ],
   "armonizandolas": [
@@ -60011,6 +60149,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
     ]
   ],
   "artesanas": [
@@ -62017,6 +62161,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-23",
       "Artículo 23. Procedimiento de otorgamiento de la conces"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-62",
+      "Artículo 62. Procedimiento simplificado de elaboración "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización de tráficos coincidentes."
     ]
   ],
   "aragones": [
@@ -64093,6 +64249,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Fuentes de los criterios de distribución."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-38",
+      "Artículo 38. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-39",
+      "Artículo 39. Sociedades anónimas deportivas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-62",
+      "Artículo 62. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-73",
+      "Artículo 73. Colaboración en la gestión de instalacione"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title10",
+      "art-127",
+      "Artículo 127. Sistema de Mediación y Arbitraje Deportiv"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title4",
+      "art-39",
+      "Artículo 39. Fines."
     ]
   ],
   "aragonesas": [
@@ -64569,6 +64773,432 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-30",
       "Artículo 30. Infraestructuras públicas para el desarrol"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-5",
+      "Artículo 5. Observatorio aragonés contra la discriminac"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas de prevención de infecciones de tr"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-18",
+      "Artículo 18. La realidad LGTBI en el ámbito de la respo"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-28",
+      "Artículo 28. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas que afectan a las entidades deport"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-34",
+      "Artículo 34. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la práctica de la actividad físic"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-5",
+      "Artículo 5. Cooperación y colaboración interinstitucion"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo Aragonés de la Actividad Física y e"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-11",
+      "Artículo 11. Promoción de la actividad física y el depo"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-12",
+      "Artículo 12. Actividad física, deporte y cohesión socia"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividad física, deporte y tiempo libre."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividad física y deporte en el ámbito la"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-16",
+      "Artículo 16. Actividad física y deporte en el ámbito un"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-17",
+      "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-19",
+      "Artículo 19. Igualdad de género y de identidad sexual e"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-21",
+      "Artículo 21. Competiciones y actividades deportivas ofi"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-22",
+      "Artículo 22. Calificación de las competiciones y activi"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de acceso a las competiciones,"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-27",
+      "Artículo 27. Árbitros y jueces en la actividad deportiv"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia deportiva."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-29",
+      "Artículo 29. Condiciones de expedición de licencias dep"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de formación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes y programas de tecnificación deport"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-33",
+      "Artículo 33. Selecciones deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-34",
+      "Artículo 34. Entidades deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-35",
+      "Artículo 35. Registro de Entidades Deportivas de Aragón"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-40",
+      "Artículo 40. Secciones deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-41",
+      "Artículo 41. Federaciones deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-43",
+      "Artículo 43. Constitución."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-44",
+      "Artículo 44. Inscripción."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-46",
+      "Artículo 46. Organización."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatutos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-48",
+      "Artículo 48. Reglamentos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-50",
+      "Artículo 50. Comisiones electorales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-52",
+      "Artículo 52. Comités específicos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas extraordinarias de supervisión y c"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-54",
+      "Artículo 54. Confederación Aragonesa de Federaciones De"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-55",
+      "Artículo 55. Extinción de las federaciones deportivas a"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-56",
+      "Artículo 56. Federación Aragonesa de Deportes Tradicion"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-57",
+      "Artículo 57. Federaciones deportivas aragonesas para pe"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-73",
+      "Artículo 73. Colaboración en la gestión de instalacione"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-74",
+      "Artículo 74. Utilización de las instalaciones deportiva"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-78",
+      "Artículo 78. Titulaciones deportivas y competiciones de"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-83",
+      "Artículo 83. Voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-85",
+      "Artículo 85. Políticas de prevención, control y sanción"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-87",
+      "Artículo 87. Obligatoriedad del control del dopaje."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-106",
+      "Artículo 106. Ámbito objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-107",
+      "Artículo 107. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-108",
+      "Artículo 108. Disciplina deportiva y estatutos y reglam"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-111",
+      "Artículo 111. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-112",
+      "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-120",
+      "Artículo 120. Competencias."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title10",
+      "art-125",
+      "Artículo 125. Mediación y arbitraje."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-46",
+      "Artículo 46. Internacionalización del Sistema Aragonés "
     ]
   ],
   "aragonesa": [
@@ -65189,6 +65819,282 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-5",
+      "Artículo 5. Observatorio aragonés contra la discriminac"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas de prevención de infecciones de tr"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-9",
+      "Artículo 9. Observatorio Aragonés de la Actividad Físic"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividad física y deporte en el ámbito la"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-19",
+      "Artículo 19. Igualdad de género y de identidad sexual e"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia deportiva."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-34",
+      "Artículo 34. Entidades deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-40",
+      "Artículo 40. Secciones deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-41",
+      "Artículo 41. Federaciones deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-42",
+      "Artículo 42. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-43",
+      "Artículo 43. Constitución."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-46",
+      "Artículo 46. Organización."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-50",
+      "Artículo 50. Comisiones electorales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-51",
+      "Artículo 51. Órganos de disciplina deportiva."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-54",
+      "Artículo 54. Confederación Aragonesa de Federaciones De"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-56",
+      "Artículo 56. Federación Aragonesa de Deportes Tradicion"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-57",
+      "Artículo 57. Federaciones deportivas aragonesas para pe"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-58",
+      "Artículo 58. Asociación aragonesa de deporte laboral."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-73",
+      "Artículo 73. Colaboración en la gestión de instalacione"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-76",
+      "Artículo 76. Formación de los técnicos deportivos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-77",
+      "Artículo 77. Escuela Aragonesa del Deporte."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-79",
+      "Artículo 79. Investigación e innovación en el ámbito de"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-83",
+      "Artículo 83. Voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-90",
+      "Artículo 90. Comisión Aragonesa para la Protección de l"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-91",
+      "Artículo 91. Funciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-93",
+      "Artículo 93. Comisión Aragonesa contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-104",
+      "Artículo 104. Sanciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-107",
+      "Artículo 107. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-121",
+      "Artículo 121. Resoluciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-122",
+      "Artículo 122. Otros órganos especializados de disciplin"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-12",
+      "Artículo 12. Archivos, museos y bibliotecas."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Departamento competente en I+D+i."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-31",
+      "Artículo 31. Consejo de la Ciencia, la Tecnología y la "
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Estrategias en I+D+i."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title4",
+      "art-39",
+      "Artículo 39. Fines."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-43",
+      "Artículo 43. Impulso y apoyo público a la I+D+i aragone"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-49",
+      "Artículo 49. Difusión de los resultados de la I+D+i ara"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title3",
+      "art-26",
+      "Artículo 26. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title3",
+      "art-27",
+      "Artículo 27. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-28",
+      "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-37",
+      "Artículo 37. Promoción de la acción voluntaria corporat"
     ]
   ],
   "articu": [
@@ -66245,6 +67151,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-106",
       "Artículo 106. Coordinación y colaboración."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-39",
+      "Artículo 39. Participación de la Comisión de Garantías "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "armonico": [
@@ -66685,6 +67615,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinación de competencias y cooperación"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title6",
+      "art-75",
+      "Artículo 75. Transportes públicos discrecionales de via"
     ]
   ],
   "arroje": [
@@ -71159,6 +72119,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso a lugares y espacios priv"
     ]
   ],
   "arena": [
@@ -71787,6 +72753,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "arboladas": [
@@ -74557,6 +75529,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Definición."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "articulo134": [
@@ -76615,6 +77593,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-48",
       "Artículo 48. Funciones de las oficinas de información a"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-123",
+      "Artículo 123. Funciones de los liquidadores."
     ]
   ],
   "aridas": [
@@ -76955,6 +77939,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-78",
       "Artículo 78. Lengua de los expedientes."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-59",
+      "Artículo 59. Obligaciones de los inspeccionados."
     ]
   ],
   "aristas": [
@@ -78447,6 +79437,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantía del principio de autonomía municip"
     ]
   ],
   "archivandose": [
@@ -80029,6 +81025,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-66",
       "Artículo 66. Autorización de actividades arqueológicas "
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicaciones promovidas por el departamen"
     ]
   ],
   "armonicos": [
@@ -80231,6 +81233,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-67",
+      "Artículo 67. Reconocimiento."
     ]
   ],
   "articuladas": [
@@ -81603,6 +82611,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-94",
       "Artículo 94. Resolución de las cuestiones que se vayan "
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-44",
+      "Artículo 44. Funcionamiento de la asamblea."
     ]
   ],
   "artis": [
@@ -81859,6 +82873,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-24",
       "Artículo 24. Expediente y memoria."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-29",
+      "Artículo 29. Intervención del Consejo de Política Local"
     ]
   ],
   "articulandose": [
@@ -81927,6 +82947,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-46",
       "Artículo 46. Conservación del patrimonio bibliográfico "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-42",
+      "Artículo 42. Principios de actuación de las haciendas l"
     ]
   ],
   "arriba": [
@@ -82595,6 +83621,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-58",
       "Artículo 58. Jefatura del Cuerpo."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-9",
+      "Artículo 9. Agilización y simplificación en el procedim"
     ]
   ],
   "arrendar": [
@@ -83095,6 +84127,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-126-quater",
       "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-158",
+      "Artículo 158. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones relativas a los bienes objeto d"
     ]
   ],
   "arrendando": [
@@ -83367,6 +84411,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-74",
       "Artículo 74. Liquidación y documentación justificativa "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "arables": [
@@ -84355,6 +85405,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-25",
       "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-11",
+      "Artículo 11. Patrimonio inmaterial."
     ]
   ],
   "ariany": [
@@ -87333,6 +88389,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-85",
       "Artículo 85. Apoyo al patrimonio cultural."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-12",
+      "Artículo 12. Archivos y Patrimonio Documental."
     ]
   ],
   "arrecife": [
@@ -90127,6 +91189,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. Identificación de las unidades de vinculac"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "articulo102": [
@@ -90231,6 +91305,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title4",
+      "art-24",
+      "Artículo 24. Atención en red."
     ]
   ],
   "arqueta": [
@@ -91019,6 +92099,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "archivisticas": [
@@ -95713,6 +96799,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-104",
+      "Artículo 104. Ámbito de aplicación."
     ]
   ],
   "arrancadas": [
@@ -98425,6 +99517,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. Identificación de las unidades de vinculac"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación de los perros de asistencia"
     ]
   ],
   "articulo26": [
@@ -100393,6 +101491,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-97",
       "Artículo 97. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-90",
+      "Artículo 90. Causas modificativas o extintivas de la re"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-114",
+      "Artículo 114. Circunstancias modificativas o extintivas"
     ]
   ],
   "aramidica": [
@@ -102601,6 +103711,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Creación del Consejo Asesor de la Música d"
+    ]
+  ],
+  "archiveras": [
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-32",
+      "Artículo 32. Profesionalización de los sectores cultura"
     ]
   ]
 };

@@ -3295,6 +3295,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-28",
       "Artículo 28. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-64",
+      "Artículo 64. Comité de igualdad."
     ]
   ],
   "flexibilidad": [
@@ -9433,6 +9445,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "fletamiento": [
@@ -10729,6 +10753,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito del empleo públic"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios personales asociados a la delegació"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-21",
+      "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la educación."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes y programas de tecnificación deport"
     ]
   ],
   "flexibles": [
@@ -11301,6 +11355,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-22",
       "Artículo 22. Fines."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
     ]
   ],
   "fluye": [
@@ -12069,6 +12129,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-28",
       "Artículo 28. Régimen concertado."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "flexibilizarse": [
@@ -14135,6 +14201,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-46",
       "Artículo 46. Requisitos a flotas de transporte privado."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-16",
+      "Artículo 16. Ejemplaridad energética de la Administraci"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-20",
+      "Artículo 20. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "flojamente": [
@@ -16243,6 +16333,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-37",
       "Artículo 37. Concepto de venta directa."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-29",
+      "Artículo 29. Explotación de los servicios integrados zo"
     ]
   ],
   "fletadoras": [

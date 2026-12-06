@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "title1",
       "art-7",
       "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-63",
+      "Artículo 63. Requisitos de las estaciones de transporte"
     ]
   ],
   "windsurfing": [

@@ -4619,6 +4619,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-35",
       "Artículo 35. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias municipales. Principios gener"
     ]
   ],
   "ejecucion": [
@@ -9701,6 +9707,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-31",
       "Artículo 31. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-71",
+      "Artículo 71. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-53",
+      "Artículo 53. Prescripción."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-91",
+      "Artículo 91. Prescripción."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-30",
+      "Artículo 30. Prescripción de infracciones y sanciones."
     ]
   ],
   "ejercitar": [
@@ -14249,6 +14279,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-146",
       "Artículo 146. Cumplimiento de la sanción."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-16",
+      "Artículo 16. Subrogación en el derecho a la percepción "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-78",
+      "Artículo 78. Ejecutividad de la sanción."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-93",
+      "Artículo 93. Ejecutividad de las sanciones."
     ]
   ],
   "ejes": [
@@ -25303,6 +25351,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-135",
+      "Artículo 135. Grupo cooperativo."
     ]
   ],
   "ejercerlos": [
@@ -25563,6 +25617,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-43",
       "Artículo 43. Derechos de las personas solicitantes."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-40",
+      "Artículo 40. Derecho a la educación."
     ]
   ],
   "ejercerla": [
@@ -25997,6 +26057,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Irrenunciabilidad y atribución de la compe"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-64",
+      "Artículo 64. Iniciativa para el establecimiento de esta"
     ]
   ],
   "ejecutarse": [
@@ -40965,6 +41031,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Abogacía General de la Junta de Extre"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias municipales. Principios gener"
     ]
   ],
   "ejercio": [
@@ -41611,6 +41683,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-58",
+      "Artículo 58. La dirección general."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-61",
+      "Artículo 61. Acciones de responsabilidad."
     ]
   ],
   "ejerciten": [
@@ -42375,6 +42459,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Acciones de fomento de la conciliación per"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-29",
+      "Artículo 29. Los Servicios de Inspección."
     ]
   ],
   "ejercerlo": [
@@ -43715,6 +43811,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-135",
       "Artículo 135. Condecoraciones honoríficas."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title6",
+      "art-65",
+      "Artículo 65. Principios éticos."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-16",
+      "Artículo 16. Ejemplaridad energética de la Administraci"
     ]
   ],
   "ejercientes": [
@@ -45347,6 +45455,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de prevención de riesgos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-87",
+      "Artículo 87. Medidas accesorias."
     ]
   ],
   "ejercitasen": [
@@ -46107,6 +46221,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-17",
       "Artículo 17. Sanción accesoria."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "ejecutante": [
@@ -47229,6 +47349,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Organización y ejercicio de los derechos de"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-26",
+      "Artículo 26. Derechos de los socios."
     ]
   ],
   "ejercitandose": [
@@ -47871,6 +47997,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-44",
       "Artículo 44. Derechos y obligaciones de las personas ej"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-33",
+      "Artículo 33. La Administración de la Comunidad Foral de"
     ]
   ],
   "ejecutorio": [
@@ -48995,6 +49127,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-147",
+      "Artículo 147. Personas trabajadoras de la sociedad coop"
     ]
   ],
   "ejecutoras": [

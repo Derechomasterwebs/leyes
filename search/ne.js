@@ -11359,6 +11359,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "negarse": [
@@ -16051,6 +16057,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos y deberes en el ejercicio de la pa"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimientos negociados."
     ]
   ],
   "negociadoras": [
@@ -24779,6 +24791,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-4",
+      "Artículo 4. Encargos a medios propios personificados de"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title5",
+      "art-34",
+      "Artículo 34. Autorizaciones del Consejo de Gobierno de "
     ]
   ],
   "negociadores": [
@@ -25223,6 +25247,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-165",
       "Artículo 165. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-61",
+      "Artículo 61. Documentación de inspecciones."
     ]
   ],
   "necesitados": [
@@ -25531,6 +25561,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Derecho a la autodeterminación de género."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "negociara": [
@@ -25745,6 +25781,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las entidades de iniciativa"
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen jurídico aplicable a los órganos de"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatutos."
     ]
   ],
   "neutral": [
@@ -25981,6 +26029,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. De las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación de la responsabilidad social. L"
     ]
   ],
   "negocian": [
@@ -33643,6 +33697,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-43",
       "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -34001,6 +34067,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-22",
       "Artículo 22. Cláusulas contractuales."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
     ]
   ],
   "neutralizacion": [
@@ -35053,6 +35125,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "negros": [
@@ -35189,6 +35267,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "negociando": [
@@ -35591,6 +35675,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-15",
+      "Artículo 15. Resolución."
     ]
   ],
   "negrita": [
@@ -35789,6 +35879,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-76",
       "Artículo 76. Inspección."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "negados": [
@@ -35917,6 +36013,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-63",
       "Artículo 63. Actuaciones del personal funcionario en fu"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-34",
+      "Artículo 34. Cooperación internacional al desarrollo."
     ]
   ],
   "negociada": [
@@ -36557,6 +36659,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "neonatal": [
@@ -36661,6 +36775,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "neurodegenerativos": [
@@ -37953,6 +38073,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-174",
       "Artículo 174. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas en relación co"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-41",
+      "Artículo 41. Evaluación de impacto sobre orientación se"
     ]
   ],
   "negandoles": [
@@ -38961,6 +39093,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-20",
+      "Artículo 20. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "network": [
@@ -39911,6 +40049,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-20",
       "Artículo 20. Comisión Superior de Retribuciones Militar"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaración de servicio público."
     ]
   ],
   "neutrones": [
@@ -42581,6 +42725,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ]
+  ],
+  "neuromotoras": [
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-53",
+      "Artículo 53. Apoyos a la comunicación y comprensión de "
     ]
   ]
 };

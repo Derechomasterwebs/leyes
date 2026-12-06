@@ -2479,6 +2479,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-22",
       "Artículo 22. Resolución y notificación."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitudes y documentación."
     ]
   ],
   "omitir": [
@@ -3087,6 +3093,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-96",
       "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title5",
+      "art-60",
+      "Artículo 60. Estatuto del denunciante."
     ]
   ],
   "omitido": [
@@ -5271,6 +5283,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title11",
       "art-86",
       "Artículo 86. Registro de Expedientes Sancionadores en m"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-19",
+      "Artículo 19. Declaraciones."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-42",
+      "Artículo 42. Acceso a los Registros."
     ]
   ],
   "omitiese": [

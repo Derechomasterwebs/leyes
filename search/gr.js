@@ -6277,6 +6277,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigaciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-20",
+      "Artículo 20. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-15",
+      "Artículo 15. Grabación de Plenos."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de información y grabación."
     ]
   ],
   "gravemente": [
@@ -12039,6 +12063,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la ley."
     ]
   ],
   "grafica": [
@@ -13299,6 +13329,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-10",
       "Artículo 10. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-20",
+      "Artículo 20. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de información y grabación."
     ]
   ],
   "grabacion": [
@@ -19351,6 +19393,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-78",
       "Artículo 78. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-98",
+      "Artículo 98. Composición."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-117",
+      "Artículo 117. Composición."
     ]
   ],
   "grabarse": [
@@ -21021,6 +21075,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-65",
       "Artículo 65. Instrumentos de planificación para regular"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-68",
+      "Artículo 68. Concurrencia de procedimientos."
     ]
   ],
   "graduaran": [
@@ -21701,6 +21761,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-60",
       "Artículo 60. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-27",
+      "Artículo 27. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-150",
+      "Artículo 150. Sanciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-186",
+      "Artículo 186. Sanciones."
     ]
   ],
   "grandes": [
@@ -23487,6 +23571,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-96",
       "Artículo 96. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "gravamen": [
@@ -24771,6 +24861,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones edificatorias."
     ]
   ],
   "granel": [
@@ -26655,6 +26751,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-3",
+      "Artículo 3. Previsiones en materia tributaria. Escritur"
     ]
   ],
   "gratuitas": [
@@ -28905,6 +29007,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-73",
       "Artículo 73. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-21",
+      "Artículo 21. Prácticas comerciales agresivas y desleale"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicio de atención a la persona consumid"
     ]
   ],
   "gramos": [
@@ -34479,6 +34593,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-41",
       "Artículo 41. Información de la oferta, promoción y publ"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-95",
+      "Artículo 95. Acceso a las infraestructuras ferroviarias"
     ]
   ],
   "granalla": [
@@ -36581,6 +36701,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-68",
       "Artículo 68. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-86",
+      "Artículo 86. Determinación de la cuantía de las sancion"
     ]
   ],
   "grabado": [
@@ -37547,6 +37673,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-39",
       "Artículo 39. Gestión."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-71",
+      "Artículo 71. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen económico y patrimonial."
     ]
   ],
   "gravimetrica": [
@@ -39469,6 +39607,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-44",
       "Artículo 44. Acceso a la información."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio integral de apoyo a familias y pe"
     ]
   ],
   "gravosas": [
@@ -41003,6 +41147,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de información y grabación."
     ]
   ],
   "granada": [
@@ -45015,6 +45165,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-185",
       "Artículo 185."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-82",
+      "Artículo 82. Condiciones de los centros de transporte y"
     ]
   ],
   "gruesos": [
@@ -45715,6 +45871,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-97",
       "Artículo 97. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-96",
+      "Artículo 96. Composición."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-98",
+      "Artículo 98. Composición."
     ]
   ],
   "gravasen": [
@@ -45891,6 +46059,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-143",
       "Artículo 143. Contenido mínimo de las disposiciones dis"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-84",
+      "Artículo 84. Contenido mínimo de la normativa disciplin"
     ]
   ],
   "gri": [
@@ -46299,6 +46473,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-15",
       "Artículo 15. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuaciones administrativas en materia de "
     ]
   ],
   "gruista": [
@@ -50767,6 +50947,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-23",
       "Artículo 23. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-20",
+      "Artículo 20. Constancia de las condiciones de las ofert"
     ]
   ],
   "gritemos": [

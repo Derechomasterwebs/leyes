@@ -24971,6 +24971,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ciclica": [
@@ -29623,6 +29629,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas en el ámbito de la cultura."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "cigarritos": [
@@ -32087,6 +32105,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-6",
+      "Artículo 6. Del fomento del consumo de productos y serv"
     ]
   ],
   "civica": [
@@ -34013,6 +34037,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros y enseñanzas de la Universidad de l"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "circo": [
@@ -34625,6 +34655,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-40",
       "Artículo 40. Investigación de conductas individuales."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos prioritarios de inversión."
     ]
   ],
   "circular": [
@@ -40921,6 +40957,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title3",
+      "art-25",
+      "Artículo 25. Difusión."
     ]
   ],
   "cigarrillos": [
@@ -46993,6 +47047,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación de la acción voluntari"
     ]
   ],
   "circuito": [
@@ -48405,6 +48477,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-82",
       "Artículo 82. Otros órganos sociales. Letrado asesor o l"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-30",
+      "Artículo 30. Principio general."
     ]
   ],
   "cia": [
@@ -49073,6 +49151,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-85",
       "Artículo 85. Relación de Puestos de Trabajo y Plantilla"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-73",
+      "Artículo 73. Liquidación y reembolso de las aportacione"
     ]
   ],
   "circulo": [
@@ -50121,6 +50205,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "circunscriban": [
@@ -50383,6 +50473,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Planeamiento urbanístico y movilidad soste"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
     ]
   ],
   "ciberneticos": [
@@ -51765,6 +51861,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Parques móviles oficiales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "circenses": [
@@ -52077,6 +52179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-69",
       "Artículo 69. Creación cultural y artística."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "cisternas": [
@@ -56365,6 +56473,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias municipales. Principios gener"
     ]
   ],
   "circulados": [
@@ -57338,6 +57452,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
     ],
     [
       "BOE-A-2019-4295",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2018-15141",
       "title1",
       "art-3",
       "Artículo 3. Titulación académica habilitante para la co"
@@ -58315,6 +58435,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-54",
       "Artículo 54. Ámbito de la consulta ciudadana."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la comunidad de gestión del"
     ]
   ],
   "cierres": [
@@ -60005,6 +60131,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-168",
+      "Artículo 168. Sociedades cooperativas de iniciativa soc"
     ]
   ],
   "ciclistas": [
@@ -60475,6 +60625,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-133",
+      "Artículo 133. Protocolos de convivencia."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-134",
+      "Artículo 134. Paneles informativos e iluminación de tún"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-135",
+      "Artículo 135. Vías específicas para ciclistas."
     ]
   ],
   "circunstanciales": [
@@ -61659,6 +61827,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Redes terciarias de fajas de gestión d"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "cinematograficos": [
@@ -61895,6 +62069,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-68",
       "Artículo 68. Promoción y dinamización cultural."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "circunscritos": [
@@ -62019,6 +62199,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Economía circular y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-15",
+      "Artículo 15. Constitución."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-47",
+      "Artículo 47. Adopción de acuerdos."
     ]
   ],
   "circunferencia": [
@@ -64807,6 +64999,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-87",
+      "Artículo 87. Medidas accesorias."
     ]
   ],
   "ciclologistica": [
@@ -64967,6 +65165,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "ciberespacio": [
@@ -65555,6 +65759,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-60",
       "Artículo 60. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las personas usuarias."
     ]
   ],
   "cianogeno": [
@@ -66757,6 +66967,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación de las infracciones."
     ]
   ],
   "ciertamente": [
@@ -66807,6 +67023,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-60",
       "Artículo 60. Competiciones experimentales."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-43",
+      "Artículo 43. Deberes de las personas voluntarias."
     ]
   ],
   "cirios": [
@@ -67535,6 +67757,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-73",
       "Artículo 73. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto del contrato."
     ]
   ],
   "cicera": [
@@ -68635,6 +68863,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "ciberamenaza": [
@@ -68821,6 +69055,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
     ]
   ],
   "ciberamenazas": [

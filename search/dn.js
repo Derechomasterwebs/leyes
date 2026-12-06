@@ -829,6 +829,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-40",
       "Artículo 40. Inicio."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "dnsh": [

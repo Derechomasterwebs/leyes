@@ -4669,6 +4669,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Avocación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas extraordinarias de supervisión y c"
     ]
   ],
   "avalada": [
@@ -5061,6 +5067,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-61",
       "Artículo 61. Información a la Asamblea Regional."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "avalados": [
@@ -5465,6 +5477,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-36",
+      "Artículo 36. Códigos de buenas prácticas."
     ]
   ],
   "avanza": [
@@ -10983,6 +11001,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
     ]
   ],
   "avanzar": [
@@ -12625,6 +12649,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas extraordinarias de supervisión y c"
     ]
   ],
   "avenidas": [
@@ -13041,6 +13071,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Fomento de la movilidad activa."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-137",
+      "Artículo 137. Fomento de los desplazamientos peatonales"
     ]
   ],
   "avance": [
@@ -14479,6 +14515,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento de reintegro."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-43",
+      "Artículo 43. Medidas en materia de formación."
     ]
   ],
   "avisar": [
@@ -14703,6 +14745,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -15869,6 +15917,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-16",
       "Artículo 16. Concepto de viviendas colaborativas de int"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio integral de apoyo a familias y pe"
     ]
   ],
   "averiguados": [
@@ -19557,6 +19611,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-6",
       "Artículo 6. Suspensión de la tramitación de procedimien"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección del derecho al trabajo."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades de intervención del Tercer Sect"
     ]
   ],
   "avituallarse": [
@@ -20349,6 +20421,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-33",
       "Artículo 33. Iniciación."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-29",
+      "Artículo 29. Iniciación."
     ]
   ],
   "averiado": [
@@ -21263,6 +21341,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-87",
       "Artículo 87. Formación profesional."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-15",
+      "Artículo 15. De la administración socialmente responsab"
     ]
   ],
   "aventura": [
@@ -22119,6 +22203,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "avestruces": [
@@ -22471,6 +22567,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección del derecho a la salud física, "
     ]
   ],
   "avalador": [

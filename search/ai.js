@@ -7069,6 +7069,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-123",
+      "Artículo 123. Clasificación."
     ]
   ],
   "aiv": [
@@ -7391,6 +7397,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "aigua": [

@@ -6627,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-172",
+      "Artículo 172. Objeto y régimen jurídico."
     ]
   ],
   "tutorizado": [
@@ -7417,6 +7423,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-38",
       "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-172",
+      "Artículo 172. Objeto y régimen jurídico."
     ]
   ],
   "tutora": [
@@ -17325,6 +17337,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-61",
       "Artículo 61. Apoyo en el proceso de toma de decisiones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "turistico": [
@@ -18909,6 +18939,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-134",
+      "Artículo 134. Paneles informativos e iluminación de tún"
     ]
   ],
   "turisticas": [
@@ -23511,6 +23547,60 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejercicio del derecho de acceso en los tra"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de los concejos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-34",
+      "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-70",
+      "Artículo 70. Autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-72",
+      "Artículo 72. Áreas Territoriales de Prestación Conjunta"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title6",
+      "art-75",
+      "Artículo 75. Transportes públicos discrecionales de via"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-138",
+      "Artículo 138. Régimen sancionador en el transporte por "
     ]
   ],
   "turba": [
@@ -23981,6 +24071,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-57",
       "Artículo 57. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación de los servicios integrados z"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-49",
+      "Artículo 49. Modificación de las condiciones de prestac"
     ]
   ],
   "tutelante": [
@@ -24385,6 +24487,126 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-37",
       "Artículo 37. Presupuestos, cuentas anuales y transparen"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-8",
+      "Artículo 8. Tutela."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento de fusión e integración de la"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-10",
+      "Artículo 10. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de viabilidad."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-12",
+      "Artículo 12. Extinción de una Cámara provincial o local"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-13",
+      "Artículo 13. Liquidación de una Cámara provincial o loc"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de participación y colaboración."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title4",
+      "art-16",
+      "Artículo 16. Seguimiento del régimen de participación y"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-20",
+      "Artículo 20. Pleno de la Cámara provincial y local."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-23",
+      "Artículo 23. Secretaría general y dirección gerente de "
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-25",
+      "Artículo 25. Reglamentos de régimen interior y Código d"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title6",
+      "art-29",
+      "Artículo 29. Proceso electoral."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-33",
+      "Artículo 33. Elaboración y aprobación de presupuestos d"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-34",
+      "Artículo 34. Liquidación y fiscalización de cuentas anu"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-35",
+      "Artículo 35. Disposición de bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-40",
+      "Artículo 40. El pleno del Consejo de Cámaras Oficiales "
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-42",
+      "Artículo 42. El comité ejecutivo del Consejo de Cámaras"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-48",
+      "Artículo 48. Reglamento de régimen interior y código de"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-50",
+      "Artículo 50. Presupuestos y liquidaciones del Consejo d"
     ]
   ],
   "tutelantes": [
@@ -25737,6 +25959,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "turbinacion": [
@@ -26097,6 +26325,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "tur": [
@@ -26261,6 +26495,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-72",
       "Artículo 72. Investigación en materia de actividad físi"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-21",
+      "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
     ]
   ],
   "turones": [
@@ -29589,6 +29835,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
     ]
   ],
   "tumultuosas": [

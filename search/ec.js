@@ -3663,6 +3663,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-65",
       "Artículo 65. Colaboración con las instituciones estatut"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "economicas": [
@@ -8375,6 +8381,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-10",
+      "Artículo 10. La responsabilidad social y la cooperación"
     ]
   ],
   "eco": [
@@ -10533,6 +10545,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-54",
+      "Artículo 54. Consejo de Consumo de Extremadura."
     ]
   ],
   "eclesiasticas": [
@@ -12197,6 +12215,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-17",
+      "Artículo 17. Planes de Movilidad Urbana Sostenible."
     ]
   ],
   "ecodiseno": [
@@ -12759,6 +12783,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "ecosistemicos": [
@@ -18459,6 +18513,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de simplificación administrativa."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de autor."
     ]
   ],
   "ecoeficientes": [

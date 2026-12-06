@@ -4471,6 +4471,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-47",
       "Artículo 47. Atención a las comunidades asturianas en e"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-21",
+      "Artículo 21. Deportistas de alto rendimiento y practica"
     ]
   ],
   "oiran": [

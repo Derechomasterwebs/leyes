@@ -12543,6 +12543,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistema alternativo de financiación y ejec"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
     ]
   ],
   "efectuara": [
@@ -26181,6 +26187,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-12",
       "Artículo 12. Inventario de productos alimentarios tradi"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-29",
+      "Artículo 29. Información sobre las condiciones de subro"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-22",
+      "Artículo 22. Exclusividad de tráficos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-42",
+      "Artículo 42. Exclusividad de tráficos."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "efectuarlas": [
@@ -27985,6 +28015,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios aplicables a la creación y trans"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-11",
+      "Artículo 11. Principio de diferenciación en la concreci"
     ]
   ],
   "efe": [
@@ -28581,6 +28617,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
     ]
   ],
   "efg": [

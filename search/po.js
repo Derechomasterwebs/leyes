@@ -16327,6 +16327,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-64",
       "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-39",
+      "Artículo 39. Titularidad de la Administración y prestac"
     ]
   ],
   "posterior": [
@@ -22795,6 +22807,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-20",
       "Artículo 20. Identificación de las unidades de vinculac"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-29",
+      "Artículo 29. Los Servicios de Inspección."
     ]
   ],
   "posibilidades": [
@@ -30153,6 +30177,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-130",
       "Artículo 130. Estabilidad y simplificación del marco no"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de formación para el empleo."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "potenciales": [
@@ -41563,6 +41599,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-30",
       "Artículo 30. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura y funcionamiento de la Comisión"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-35",
+      "Artículo 35. Dedicación exclusiva al cargo."
     ]
   ],
   "posibilitan": [
@@ -46733,6 +46781,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-60",
       "Artículo 60. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-49",
+      "Artículo 49. Planificación y diseño de las instalacione"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "posiciones": [
@@ -48713,6 +48779,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-28",
       "Artículo 28. Órganos colegiados de composición mixta."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-7",
+      "Artículo 7. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de Portavoces."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-15",
+      "Artículo 15. Presidente."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-25",
+      "Artículo 25. Representación del Gobierno ante el Parlam"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-9",
+      "Artículo 9. Junta de Portavoces."
     ]
   ],
   "ponderandose": [
@@ -48793,6 +48895,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Medición directa de la carga contaminante."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de Portavoces."
     ]
   ],
   "posibilitando": [
@@ -49263,6 +49371,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-27",
       "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-49",
+      "Artículo 49. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-40",
+      "Artículo 40. Medidas de defensa y protección jurídica."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title6",
+      "art-38",
+      "Artículo 38. Comisionado de la Red."
     ]
   ],
   "polizas": [
@@ -56269,6 +56401,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad política."
     ]
   ],
   "policias": [
@@ -67623,6 +67761,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinación de puntos de parada y utiliz"
     ]
   ],
   "posee": [
@@ -80405,6 +80549,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Carrera profesional horizontal."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title7",
+      "art-101",
+      "Artículo 101. El voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-66",
+      "Artículo 66. Transportes a la demanda."
     ]
   ],
   "postor": [
@@ -83611,6 +83767,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "potencia": [
@@ -88143,6 +88311,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-64",
       "Artículo 64. Colaboración entre administraciones en mat"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-49",
+      "Artículo 49. Planificación y diseño de las instalacione"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-60",
+      "Artículo 60. Instalaciones deportivas en centros docent"
     ]
   ],
   "policial": [
@@ -91029,6 +91209,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Población infantil cubierta por el PADI-Com"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-30",
+      "Artículo 30. Participación de los usuarios e informació"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-15",
+      "Artículo 15. De la promoción y formación del empleo."
     ]
   ],
   "potencialmente": [
@@ -96407,6 +96605,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-30",
+      "Artículo 30. Incentivos del personal docente en investi"
     ]
   ],
   "polos": [
@@ -96451,6 +96655,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Oficinas locales de espacios productivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "potenciacion": [
@@ -98545,6 +98755,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-47",
       "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-40",
+      "Artículo 40. Participación en la tramitación parlamenta"
     ]
   ],
   "posicionamiento": [
@@ -98925,6 +99141,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-196",
+      "Artículo 196. Fines."
     ]
   ],
   "potencien": [
@@ -99697,6 +99919,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección del derecho a la educación."
     ]
   ],
   "poseidos": [
@@ -100167,6 +100395,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-88",
       "Artículo 88. Aprobación y ejecución del Plan Director d"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-65",
+      "Artículo 65. Las federaciones deportivas canarias."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-43",
+      "Artículo 43. Constitución."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-57",
+      "Artículo 57. Federaciones deportivas aragonesas para pe"
     ]
   ],
   "ponderando": [
@@ -100625,6 +100871,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-44",
       "Artículo 44. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-68",
+      "Artículo 68. Tarifas de las estaciones de transporte de"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinación de puntos de parada y utiliz"
     ]
   ],
   "potenciados": [
@@ -102063,6 +102321,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-61",
       "Artículo 61. Valoración de la solicitud."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "portamerica": [
@@ -102535,6 +102799,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación y funciones."
     ]
   ],
   "poblados": [
@@ -103375,6 +103645,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-34",
       "Artículo 34. Superficie construida ponderada de las áre"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-58",
+      "Artículo 58. Unificación o segregación de los contratos"
     ]
   ],
   "porosas": [
@@ -104381,6 +104657,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Portadores del patrimonio cultural inmateri"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-10",
+      "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-12",
+      "Artículo 12. Archivos y Patrimonio Documental."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-13",
+      "Artículo 13. Museos y colecciones museográficas permane"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones y derechos."
     ]
   ],
   "poseedora": [
@@ -105299,6 +105599,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-27",
       "Artículo 27. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-162",
+      "Artículo 162. Transmisión de derechos."
     ]
   ],
   "pormenorizada": [
@@ -106709,6 +107015,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-53",
       "Artículo 53. Recompensas y honores."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitaciones patrimoniales en participacio"
     ]
   ],
   "poseedores": [
@@ -109563,6 +109875,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación."
     ]
   ],
   "poliuretano": [
@@ -110829,6 +111147,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-52",
       "Artículo 52. Prórroga de plazo por causa de fuerza mayo"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-22",
+      "Artículo 22. El Portavoz del Gobierno."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-8",
+      "Artículo 8. Grupos políticos y grupo mixto local."
     ]
   ],
   "potencialidad": [
@@ -112117,6 +112447,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-131",
       "Artículo 131. Instrumentos para la mejora de la calidad"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen jurídico especial en materia de Ju"
     ]
   ],
   "poderdantes": [
@@ -113503,6 +113839,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "poniendolas": [
@@ -115285,6 +115627,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-57",
       "Artículo 57. Derecho al acompañamiento de los pacientes"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "postergara": [
@@ -116085,6 +116433,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-124",
       "Artículo 124. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-96",
+      "Artículo 96. El acuerdo de fusión."
     ]
   ],
   "pollen": [
@@ -117865,6 +118219,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-33",
+      "Artículo 33. La Administración de la Comunidad Foral de"
     ]
   ],
   "porteros": [
@@ -118401,6 +118761,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-75",
+      "Artículo 75. Las federaciones canarias de deportes y ju"
     ]
   ],
   "pocos": [
@@ -120929,6 +121295,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-20",
       "Artículo 20. Zona de espacios comunes."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-35",
+      "Artículo 35. Tratamiento igualitario de la información "
     ]
   ],
   "postre": [
@@ -121223,6 +121595,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-3",
       "Artículo 3. Medidas relativas a la convocatoria y celeb"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-77",
+      "Artículo 77. Responsabilidad por infracciones."
     ]
   ],
   "poseyendolos": [
@@ -123365,6 +123743,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-56",
       "Artículo 56. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación de los perros de asistencia"
     ]
   ],
   "potasico": [
@@ -124389,6 +124773,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-68",
       "Artículo 68. Igualdad de trato y de oportunidades de la"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title6",
+      "art-69",
+      "Artículo 69. Oficina de Buen Gobierno y Lucha contra la"
     ]
   ],
   "porches": [
@@ -124793,6 +125183,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "porto": [
@@ -126147,6 +126543,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ponedoras": [
@@ -126265,6 +126667,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "poseyeran": [
@@ -130469,6 +130877,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-14",
       "Artículo 14. Educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-6",
+      "Artículo 6. Guía técnica para la mejora de la eficienci"
     ]
   ],
   "potenciandolas": [
@@ -130689,6 +131103,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Derecho a las garantías de no repetición."
+    ]
+  ],
+  "pollentia": [
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ]
+  ],
+  "postdesmantelamiento": [
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
+    ]
+  ],
+  "postcierre": [
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ]
 };

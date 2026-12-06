@@ -877,6 +877,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-24",
       "Artículo 24. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-61",
+      "Artículo 61. Coordinación de paradas."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-36",
+      "Artículo 36. Acceso y disfrute de la naturaleza y de la"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-122",
+      "Artículo 122. Ámbito de aplicación."
     ]
   ],
   "rural": [
@@ -3279,6 +3297,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones de las y los miembros."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades y funciones de los miembros del"
     ]
   ],
   "rubrica": [
@@ -7369,6 +7393,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-10",
       "Artículo 10. División sexual del trabajo y oportunidade"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de retención y formación."
     ]
   ],
   "ruinosas": [
@@ -9235,6 +9271,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "ruedas": [
@@ -13367,6 +13409,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-6",
       "Artículo 6. Sensibilización y atracción del medio rural"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-29",
+      "Artículo 29. Explotación de los servicios integrados zo"
     ]
   ],
   "russvi": [
@@ -15415,6 +15463,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ruidosas": [

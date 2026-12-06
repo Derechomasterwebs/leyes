@@ -8401,6 +8401,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. Acciones de fomento de la conciliación per"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad y cómputo de rentas."
     ]
   ],
   "historica": [
@@ -11047,6 +11053,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "hidraulicos": [
@@ -22043,6 +22055,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-53",
       "Artículo 53. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-60",
+      "Artículo 60. Responsabilidad."
     ]
   ],
   "hipotecaria": [
@@ -27389,6 +27407,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-36",
       "Artículo 36. Plazo, forma de presentación y subsanación"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-16",
+      "Artículo 16. Asamblea constituyente."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-51",
+      "Artículo 51. Nombramiento y cese."
     ]
   ],
   "hipotecarias": [
@@ -28545,6 +28575,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-18",
       "Artículo 18. De la planificación autonómica."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
     ]
   ],
   "hicieren": [
@@ -31429,6 +31471,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-62",
       "Artículo 62. Derechos y garantías de las personas con d"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-65",
+      "Artículo 65. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
     ]
   ],
   "hipocarbonicos": [
@@ -32607,6 +32667,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hidrologico": [
@@ -36841,6 +36925,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-122",
       "Artículo 122. Medidas y procedimientos de intermediació"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-124",
+      "Artículo 124. Adjudicación del haber social."
     ]
   ],
   "hibridadas": [
@@ -40961,6 +41051,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-177",
+      "Artículo 177. Acción administrativa e interés público."
     ]
   ],
   "hito": [
@@ -46019,6 +46115,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-103",
       "Artículo 103. Declaración de puesta en riego."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "hispanohablante": [
@@ -47117,6 +47219,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-13",
       "Artículo 13. Selecciones de Castilla y León."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-76",
+      "Artículo 76. Selecciones canarias."
     ]
   ],
   "historiae": [
@@ -48161,6 +48269,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ]
+  ],
+  "higrotermico": [
+    [
+      "BOE-A-2019-3490",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ]
+  ],
+  "hipoalergenicas": [
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones exteriores y en el entorno de l"
     ]
   ]
 };

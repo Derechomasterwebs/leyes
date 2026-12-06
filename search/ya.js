@@ -1251,6 +1251,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-7",
       "Artículo 7. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-24",
+      "Artículo 24. Personas que pueden ser socios."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-36",
+      "Artículo 36. Socios colaboradores."
     ]
   ],
   "yacente": [
@@ -1849,6 +1861,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title9",
       "art-71",
       "Artículo 71. Memoria de las actividades arqueológicas y"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "yacijas": [

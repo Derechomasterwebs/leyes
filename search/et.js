@@ -5859,6 +5859,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "etnologico": [
@@ -11663,6 +11669,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-85",
       "Artículo 85. Control de la comercialización."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos responsables."
     ]
   ],
   "etnica": [
@@ -11875,6 +11887,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "etnicidad": [
@@ -12239,6 +12257,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-11",
       "Artículo 11. Participación por sorteo."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-3",
+      "Artículo 3. Convenio regulador entre ayuntamiento y Com"
     ]
   ],
   "etanol": [
@@ -13051,6 +13081,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Provisión de los servicios de atención dent"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la cultura."
     ]
   ],
   "etnicos": [
@@ -15297,6 +15339,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title12",
       "art-98",
       "Artículo 98. Comisiones Andaluzas de Bienes Culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicaciones promovidas por el departamen"
     ]
   ],
   "eticamente": [
@@ -15637,6 +15685,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos asesores e consultivos."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicaciones promovidas por el departamen"
     ]
   ],
   "etnologica": [
@@ -15657,6 +15711,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19",
       "Artículo 19. Iniciativas ligadas al territorio."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "etereo": [

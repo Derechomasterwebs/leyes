@@ -1397,6 +1397,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-4",
       "Artículo 4. Techo de vehículos en circulación."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-5",
+      "Artículo 5. Potestades que, como administración delegan"
     ]
   ],
   "ibc": [

@@ -7843,6 +7843,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "laudos": [
@@ -10017,6 +10023,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-22",
       "Artículo 22. Duración, horario y calendario."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-28",
+      "Artículo 28. Contratos de tracto continuado."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-24",
+      "Artículo 24. Salud y seguridad en el trabajo."
     ]
   ],
   "laborable": [
@@ -11793,6 +11811,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "lagunas": [
@@ -13733,6 +13763,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina Dental Comunitaria en el Servicio "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-17",
+      "Artículo 17. De la provisión de alimentación."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-18",
+      "Artículo 18. Servicio de provisión inmediata de aliment"
     ]
   ],
   "laser": [
@@ -18143,6 +18185,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-71",
       "Artículo 71. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-79-bis",
+      "Artículo 79 bis. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -19573,6 +19621,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "lacteo": [
@@ -26791,6 +26845,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesto de trabajo de Conductor, número de p"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-6",
+      "Artículo 6. Titulados de Grado Medio del Servicio Navar"
     ]
   ],
   "lanzadas": [

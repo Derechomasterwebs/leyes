@@ -583,6 +583,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización de tráficos coincidentes."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-109",
+      "Artículo 109. Cesión global de activo y pasivo."
     ]
   ],
   "globales": [
@@ -2743,6 +2755,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-14",
       "Artículo 14. Atención temprana."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitudes y documentación."
     ]
   ],
   "glp": [
@@ -4035,6 +4053,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones de la Oficina de Interpretación d"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones en materia de publicidad activ"
     ]
   ],
   "globodera": [

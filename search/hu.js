@@ -13533,6 +13533,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
     ]
   ],
   "huevos": [
@@ -21937,6 +21943,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-29",
       "Artículo 29. Del reconocimiento a las víctimas y a la m"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title9",
+      "art-25-bis",
+      "Artículo 25 bis. Acción popular."
     ]
   ],
   "huerfana": [

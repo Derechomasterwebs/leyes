@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["sk"] = {
       "art-119",
       "Artículo 119. Hecho imponible."
     ]
+  ],
+  "skateparks": [
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
+    ]
   ]
 };

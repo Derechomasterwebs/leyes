@@ -2019,6 +2019,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-77",
       "Artículo 77. Evaluación de tecnologías sanitarias."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-16",
+      "Artículo 16. Ejemplaridad energética de la Administraci"
     ]
   ],
   "ahorradoras": [

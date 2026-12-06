@@ -5567,6 +5567,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "eventualmente": [
@@ -8237,6 +8243,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title6",
+      "art-39",
+      "Artículo 39. Reconocimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
     ]
   ],
   "evaluara": [
@@ -14135,6 +14153,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-26",
       "Artículo 26. Deportistas, técnicos, jueces, árbitros y "
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-17",
+      "Artículo 17. Deporte de alto rendimiento."
     ]
   ],
   "evidencia": [
@@ -15933,6 +15963,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Programa de actuaciones de sostenibilidad."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title6",
+      "art-67",
+      "Artículo 67. Evaluación de las políticas públicas de at"
     ]
   ],
   "evaluaciones": [
@@ -18661,6 +18697,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "evaluen": [
@@ -19295,6 +19337,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-6",
+      "Artículo 6. Información institucional, organizativa y d"
     ]
   ],
   "evacuar": [
@@ -20607,6 +20655,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Evaluación del sistema de I+D+i de Castill"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-44",
+      "Artículo 44. Creación de nuevos servicios públicos."
     ]
   ],
   "evaluables": [
@@ -21041,6 +21095,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-73",
       "Artículo 73. Intervenciones directas de las diputacione"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas que afectan a las entidades deport"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title7",
+      "art-22",
+      "Artículo 22. Situaciones excepcionales de necesidad."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente de Inversiones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-30",
+      "Artículo 30. Plan Estratégico de Voluntariado."
     ]
   ],
   "evacuados": [
@@ -21439,6 +21535,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "evacuara": [
@@ -26817,6 +26919,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de aprendizaje a lo largo de la "
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
     ]
   ],
   "evidencien": [
@@ -27833,6 +27941,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la acción pública en materia"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de acceso a las competiciones,"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-39",
+      "Artículo 39. Titularidad de la Administración y prestac"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuen": [
@@ -29051,6 +29177,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas de prevención de infecciones de tr"
     ]
   ],
   "evaluando": [
@@ -29473,6 +29605,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Niveles de alerta."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "evacue": [
@@ -30205,6 +30349,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-37",
+      "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
     ]
   ],
   "evaluadoras": [
@@ -30559,6 +30709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de acción positiva en beneficio de "
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción del derecho a la igualdad de opo"
     ]
   ],
   "evitaran": [
@@ -31053,6 +31209,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-24",
       "Artículo 24. Neutralidad, imparcialidad e integridad."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios generales."
     ]
   ],
   "eventualidad": [
@@ -31193,6 +31355,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16. Promoción de la desinstitucionalización y "
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-8",
+      "Artículo 8. Agilización y simplificación en el procedim"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-9",
+      "Artículo 9. Agilización y simplificación en el procedim"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-10",
+      "Artículo 10. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-11",
+      "Artículo 11. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-15",
+      "Artículo 15. Agilización y simplificación en el procedi"
     ]
   ],
   "evacuarse": [
@@ -31609,6 +31801,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-18",
       "Artículo 18. Atribución de competencias municipales pro"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "evidenciar": [
@@ -33035,6 +33233,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-41",
       "Artículo 41. Cultura y estrategia para una educación in"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
     ]
   ],
   "evidenciales": [
@@ -33561,6 +33765,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-5",
+      "Artículo 5. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "evaluarlas": [
@@ -34419,6 +34635,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-84",
       "Artículo 84. Capital social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "evidenciando": [
@@ -34531,6 +34753,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-72",
       "Artículo 72. Normas complementarias."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-15",
+      "Artículo 15. Otros recursos para la prevención y la inc"
     ]
   ],
   "eventulaes": [
@@ -34805,6 +35033,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-45",
+      "Artículo 45. Fondo de financiación incondicionado para "
     ]
   ],
   "evoluciona": [

@@ -453,6 +453,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title3",
       "art-86",
       "Artículo 86. Voluntariado en el ámbito de protección ci"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-39",
+      "Artículo 39. Voluntariado en el ámbito de protección ci"
     ]
   ],
   "spvss": [

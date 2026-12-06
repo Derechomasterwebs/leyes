@@ -200,5 +200,27 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-87",
       "Artículo 87. Programas de desarrollo socioeconómico."
     ]
+  ],
+  "pdidcan": [
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-43",
+      "Artículo 43. El Plan Director de Instalaciones Deportiv"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-44",
+      "Artículo 44. Los planes insulares de instalaciones depo"
+    ]
+  ],
+  "pdi": [
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-30",
+      "Artículo 30. Incentivos del personal docente en investi"
+    ]
   ]
 };

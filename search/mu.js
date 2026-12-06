@@ -553,6 +553,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-82",
+      "Artículo 82. Condiciones de los centros de transporte y"
     ]
   ],
   "municipal": [
@@ -11621,6 +11627,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-27",
+      "Artículo 27. Derecho de información."
     ]
   ],
   "multidisciplinar": [
@@ -13037,6 +13055,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-13",
       "Artículo 13. De las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-19",
+      "Artículo 19. Contenido de la memoria."
     ]
   ],
   "multidisciplinares": [
@@ -15221,6 +15251,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-23",
       "Artículo 23. De la financiación de las enseñanzas music"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
     ]
   ],
   "mutuo": [
@@ -23497,6 +23533,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-31",
       "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-95",
+      "Artículo 95. Acceso a las infraestructuras ferroviarias"
     ]
   ],
   "museos": [
@@ -40307,6 +40349,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Mutualidad de deportistas profesionales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-7",
+      "Artículo 7. Participación en la gestión social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-80",
+      "Artículo 80. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-189",
+      "Artículo 189. Descalificación."
     ]
   ],
   "mugeju": [
@@ -43105,6 +43171,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-47",
       "Artículo 47. Información sobre precios."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-87",
+      "Artículo 87. Requisitos de la transformación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-100",
+      "Artículo 100. Fusión de sociedades cooperativas con otr"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-108",
+      "Artículo 108. Escisión de sociedades cooperativas en ot"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-126",
+      "Artículo 126. Extinción."
     ]
   ],
   "mutualizacion": [
@@ -43485,6 +43575,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-38",
       "Artículo 38. Conservación de los márgenes y paredes de "
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "muelle": [
@@ -47135,6 +47231,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-56",
       "Artículo 56. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-5",
+      "Artículo 5. Potestades que, como administración delegan"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos."
     ]
   ],
   "museistico": [
@@ -50013,6 +50121,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14-octies",
       "Artículo 14 octies. Deducción para contribuyentes que t"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
     ]
   ],
   "multimodales": [
@@ -50111,6 +50225,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-16",
       "Artículo 16. Financiación."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-14",
+      "Artículo 14. Títulos de transporte y coordinación tarif"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-9",
+      "Artículo 9. Servicios e infraestructuras de transporte "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de los concejos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-80",
+      "Artículo 80. Definición y clasificación de las estacion"
     ]
   ],
   "multiviaje": [
@@ -50347,6 +50485,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Sistema tarifario integrado."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-29",
+      "Artículo 29. Los Servicios de Inspección."
     ]
   ],
   "multinacional": [
@@ -50909,6 +51053,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-74",
+      "Artículo 74. Aportaciones no integradas en el capital s"
     ]
   ],
   "muchas": [
@@ -53315,6 +53465,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "murcianos": [
@@ -56289,6 +56445,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Instrumentos para el tratamiento de los fo"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantía y promoción de los derechos cultur"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-13",
+      "Artículo 13. Museos y colecciones museográficas permane"
     ]
   ],
   "muera": [
@@ -56627,6 +56795,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Intermodalidad entre el transporte público"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "murallas": [
@@ -57015,6 +57189,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-75",
       "Artículo 75. Sistema multicanal de interacción con la c"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones en materia de publicidad activ"
     ]
   ],
   "museografica": [
@@ -58103,6 +58283,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones en materia de publicidad activ"
     ]
   ],
   "mulas": [
@@ -58111,6 +58297,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "multiespecie": [

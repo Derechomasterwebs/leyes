@@ -1403,6 +1403,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-26",
+      "Artículo 26. Red de Investigación de Aragón."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-126",
+      "Artículo 126. Objeto."
     ]
   ],
   "rios": [
@@ -3287,6 +3299,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "rigiendose": [
@@ -4102,6 +4120,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     ],
     [
       "BOE-A-2019-4296",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-26",
+      "Artículo 26. Mecanismos de garantía de la autonomía mun"
+    ],
+    [
+      "BOE-A-2018-15141",
       "title1",
       "art-1",
       "Artículo 1. Creación, naturaleza y régimen jurídico."
@@ -5605,6 +5635,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-22",
       "Artículo 22. Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-6",
+      "Artículo 6. Mejora de la calidad y la comprensibilidad "
     ]
   ],
   "ritmo": [
@@ -6135,6 +6171,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-50",
       "Artículo 50. Organización."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-45",
+      "Artículo 45. Fondo de financiación incondicionado para "
     ]
   ],
   "rigen": [
@@ -10823,6 +10865,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivo de las actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-6",
+      "Artículo 6. Guía técnica para la mejora de la eficienci"
     ]
   ],
   "riegos": [
@@ -11227,6 +11275,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-40",
+      "Artículo 40. Funciones de las agrupaciones de voluntari"
     ]
   ],
   "rigiendo": [
@@ -12647,6 +12701,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-86",
       "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "rigurosas": [
@@ -14331,6 +14391,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "rieles": [
@@ -15187,6 +15253,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-25",
       "Artículo 25. Registro de expedientes."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "ritmos": [
@@ -16587,6 +16659,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-41",
       "Artículo 41. Informe anual sobre la Cuenta general de l"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-68",
+      "Artículo 68. Tarifas de las estaciones de transporte de"
     ]
   ],
   "rigurosamente": [

@@ -9019,6 +9019,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-43",
       "Artículo 43. Sección de las entidades ciudadanas."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "quality": [
@@ -9943,6 +9949,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para el sostenimiento del empleo y "
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-4",
+      "Artículo 4. Miembros de pleno derecho."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-42",
+      "Artículo 42. Forma y contenido de la convocatoria."
     ]
   ],
   "quorum": [
@@ -15063,6 +15081,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-15",
       "Artículo 15. Cese y suspensión de funciones."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-5",
+      "Artículo 5. Cese."
     ]
   ],
   "queja": [
@@ -24149,6 +24173,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-162",
+      "Artículo 162. Transmisión de derechos."
     ]
   ],
   "querella": [
@@ -25479,6 +25509,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-111",
+      "Artículo 111. Infracciones graves."
     ]
   ],
   "quebrantado": [
@@ -28791,6 +28857,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-152",
       "Artículo 152. Sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-75",
+      "Artículo 75. Sanciones."
     ]
   ],
   "quincena": [
@@ -30223,6 +30295,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-141",
       "Artículo 141. Principios generales sobre la adopción na"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "quisiere": [
@@ -30763,6 +30841,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "qualifications": [
@@ -31485,6 +31569,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-145",
       "Artículo 145. Ejecutividad."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-93",
+      "Artículo 93. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-42",
+      "Artículo 42. El comité ejecutivo del Consejo de Cámaras"
     ]
   ],
   "quirurgico": [
@@ -31643,6 +31739,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-17",
+      "Artículo 17. Políticas de fomento de la igualdad de opo"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "quedaria": [
@@ -31777,6 +31885,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title6",
+      "art-38",
+      "Artículo 38. De los recursos especiales y reclamaciones"
     ]
   ],
   "quemar": [
@@ -31937,6 +32051,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-130",
       "Artículo 130. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-116",
+      "Artículo 116. Prescripción."
     ]
   ],
   "quisieren": [
@@ -33123,6 +33243,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-59",
       "Artículo 59. La imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-82",
+      "Artículo 82. Imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -33841,6 +33967,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
     ]
   ],
   "quebrantaren": [
@@ -36173,6 +36305,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "queridas": [

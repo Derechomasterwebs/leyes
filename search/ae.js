@@ -5797,6 +5797,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-20",
       "Artículo 20. La Unidad de Enfermedades Profesionales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-122",
+      "Artículo 122. Ámbito de aplicación."
     ]
   ],
   "aeroportuarias": [
@@ -12173,6 +12179,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-116",
+      "Artículo 116. Helipuertos permanentes y eventuales."
     ]
   ],
   "aerodromos": [
@@ -14003,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-24",
       "Artículo 24. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-124",
+      "Artículo 124. Autorización administrativa para el estab"
     ]
   ],
   "aeroespaciales": [
@@ -21271,6 +21289,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-117",
+      "Artículo 117. Clasificación de los helipuertos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-123",
+      "Artículo 123. Clasificación."
     ]
   ],
   "aegh": [

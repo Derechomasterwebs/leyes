@@ -999,6 +999,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-41",
       "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "rojo": [
@@ -2203,6 +2209,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen de prestación de servicios."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-8",
+      "Artículo 8. Grupos políticos y grupo mixto local."
     ]
   ],
   "roles": [
@@ -2889,6 +2901,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-51",
       "Artículo 51. Divulgación y sensibilización sobre sosten"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rodeado": [
@@ -4037,6 +4055,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "rodio": [
@@ -5133,6 +5157,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-89",
       "Artículo 89. Movilidad por razón del servicio."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura y funcionamiento de la Comisión"
     ]
   ],
   "rotulacion": [
@@ -5973,6 +6003,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones graves."
     ]
   ],
   "rodaje": [
@@ -7111,6 +7147,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-14",
       "Artículo 14. Productos no conformes."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-76",
+      "Artículo 76. Documentos de control del transporte."
     ]
   ],
   "rodadura": [
@@ -7281,6 +7323,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Redes terciarias de fajas de gestión d"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación."
     ]
   ],
   "rodante": [
@@ -7817,6 +7871,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "rodado": [
@@ -8769,6 +8829,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-106",
+      "Artículo 106. Seguridad de las instalaciones y de los u"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
     ]
   ],
   "rotaciones": [
@@ -9511,6 +9583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "roj": [
@@ -10565,6 +10643,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "rosarios": [
@@ -14535,6 +14619,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la ley."
+    ]
+  ],
+  "roncesvalles": [
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
     ]
   ]
 };

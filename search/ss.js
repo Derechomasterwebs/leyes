@@ -308,5 +308,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-30",
       "Artículo 30. Sistema de Información de Atención Tempran"
     ]
+  ],
+  "ssc6103": [
+    [
+      "BOE-A-2019-1695",
+      "title4",
+      "art-22",
+      "Artículo 22. Capacitación profesional del adiestrador o"
+    ]
   ]
 };

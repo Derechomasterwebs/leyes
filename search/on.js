@@ -4011,6 +4011,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-57",
+      "Artículo 57. Medidas provisionales."
     ]
   ],
   "onda": [
@@ -6129,6 +6135,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "onceava": [

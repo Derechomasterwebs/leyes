@@ -16019,6 +16019,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-31",
+      "Artículo 31. Expulsión."
     ]
   ],
   "afiliado": [
@@ -16769,6 +16775,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-31",
       "Artículo 31. Miembros del Consejo de la Juventud del Pr"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-61",
+      "Artículo 61. Los grupos de recreación físico-deportiva."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen electoral."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-80",
+      "Artículo 80. Ámbito de la disciplina deportiva."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
     ]
   ],
   "afirmativo": [
@@ -17281,6 +17317,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-27",
       "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-37",
+      "Artículo 37. Sistema de alerta temprana en garantía de "
     ]
   ],
   "afectarse": [
@@ -18269,6 +18311,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-107",
+      "Artículo 107. Potestad disciplinaria."
     ]
   ],
   "afectarles": [
@@ -20915,6 +20963,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-38",
+      "Artículo 38. Documentación."
     ]
   ],
   "afloren": [
@@ -21279,6 +21333,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-41",
       "Artículo 41. Información de la oferta, promoción y publ"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-26",
+      "Artículo 26. Mecanismos de garantía de la autonomía mun"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-37",
+      "Artículo 37. Sistema de alerta temprana en garantía de "
+    ],
+    [
+      "BOE-A-2019-751",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones y derechos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrumentos de planificación."
     ]
   ],
   "afectarlo": [
@@ -23377,6 +23461,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-24",
       "Artículo 24. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-47",
+      "Artículo 47. Aparcamientos reservados."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinación de competencias y cooperación"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes de movilidad sostenible a los centr"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-133",
+      "Artículo 133. Protocolos de convivencia."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-134",
+      "Artículo 134. Paneles informativos e iluminación de tún"
     ]
   ],
   "afirmada": [
@@ -25537,6 +25669,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-86",
       "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "aficionadas": [
@@ -25611,6 +25749,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-17",
       "Artículo 17. Comunidades andaluzas en el exterior."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas que afectan a las entidades deport"
     ]
   ],
   "aficionados": [
@@ -27891,6 +28035,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-43",
       "Artículo 43. Requisitos previos a la venta de viviendas"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "afirmativas": [
@@ -27947,6 +28097,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
     ]
   ],
   "afianzamiento": [
@@ -30649,6 +30811,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-45",
       "Artículo 45. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
     ]
   ],
   "afianzando": [
@@ -31797,6 +31983,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-92",
       "Artículo 92. El título de transporte."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen jurídico especial en materia de Ju"
     ]
   ],
   "afirmado": [
@@ -32925,6 +33117,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades de intervención del Tercer Sect"
     ]
   ],
   "afd614": [

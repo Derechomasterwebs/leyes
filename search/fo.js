@@ -14049,6 +14049,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, naturaleza y contenido."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
     ]
   ],
   "formulados": [
@@ -46789,6 +46801,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-114",
       "Artículo 114. Funciones."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title6",
+      "art-39",
+      "Artículo 39. Reconocimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-75",
+      "Artículo 75. Competencia inspectora."
     ]
   ],
   "formadas": [
@@ -51343,6 +51367,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-98",
       "Artículo 98. Reutilización y transferencia de sistemas "
+    ],
+    [
+      "BOE-A-2019-751",
+      "title4",
+      "art-17",
+      "Artículo 17. Actividades de divulgación."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "formalizados": [
@@ -55379,6 +55415,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-108",
       "Artículo 108. Contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-58",
+      "Artículo 58. Aprendizaje en la enseñanza reglada."
     ]
   ],
   "forense": [
@@ -63665,6 +63707,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-9",
+      "Artículo 9. Institutos de investigación."
     ]
   ],
   "fortuitas": [
@@ -65371,6 +65419,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-13",
+      "Artículo 13. Consulta."
     ]
   ],
   "formaba": [
@@ -66121,6 +66175,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-14",
       "Artículo 14. Plazo y forma de presentación de las solic"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-61",
+      "Artículo 61. Documentación de inspecciones."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
     ]
   ],
   "forzoso": [
@@ -73471,6 +73537,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-48",
       "Artículo 48. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitudes y documentación."
     ]
   ],
   "fotocopia": [
@@ -76449,6 +76521,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Naturaleza jurídica y competencia."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-63",
+      "Artículo 63. Plan Director de Instalaciones Deportivas "
     ]
   ],
   "fotovoltaicas": [
@@ -78143,6 +78221,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-43",
       "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicaciones en la página web corporativa"
     ]
   ],
   "forjado": [
@@ -79285,6 +79369,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones y derechos."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "fomentandose": [
@@ -80299,6 +80401,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Utilización de energía procedente de fuent"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "formador": [
@@ -80855,6 +80963,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de jóvenes LGTBI."
     ]
   ],
   "focos": [
@@ -81825,6 +81939,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Las bibliotecas de los centros de enseñanz"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "fortaleciendo": [
@@ -83073,6 +83193,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Economía circular y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-14",
+      "Artículo 14. Parques científico-tecnológicos."
     ]
   ],
   "forestadas": [
@@ -85351,6 +85477,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-18",
       "Artículo 18. Adaptación de la legislación sobre infracc"
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de concertación, procedimientos y c"
     ]
   ],
   "fortalecera": [
@@ -85599,6 +85731,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-21",
       "Artículo 21. Coparticipación en las medidas de reparaci"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
     ]
   ],
   "fotografica": [
@@ -86101,6 +86239,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-20",
       "Artículo 20. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
     ]
   ],
   "forrajeros": [
@@ -86855,6 +86999,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-93",
       "Artículo 93. Guarda provisional."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-29",
+      "Artículo 29. Baja voluntaria."
     ]
   ],
   "fotogramas": [
@@ -89751,6 +89901,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos y diversidad en la actividad físi"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
     ]
   ],
   "forestal2": [
@@ -90359,6 +90515,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "foniatria": [
@@ -90429,6 +90591,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ]
+  ],
+  "fontes": [
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicaciones promovidas por el departamen"
     ]
   ]
 };

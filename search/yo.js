@@ -372,5 +372,13 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "art-4",
       "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
     ]
+  ],
+  "yogyakarta": [
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-13",
+      "Artículo 13. Formación de profesionales sanitarios."
+    ]
   ]
 };

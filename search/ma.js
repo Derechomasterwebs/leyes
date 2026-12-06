@@ -19541,6 +19541,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes de emergencia ante situaciones de se"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-62",
+      "Artículo 62. Administradores únicos, solidarios y manco"
     ]
   ],
   "maniobras": [
@@ -21315,6 +21321,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-69-bis",
       "Artículo 69 bis. Modificación no sustancial de instalac"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-82",
+      "Artículo 82. Condiciones de los centros de transporte y"
     ]
   ],
   "maquinas": [
@@ -25917,6 +25929,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title4",
+      "art-9",
+      "Artículo 9. Financiación y aplicación de las posibles d"
     ]
   ],
   "marcadas": [
@@ -26501,6 +26519,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-22",
       "Artículo 22. Deberes."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-21",
+      "Artículo 21. Régimen presupuestario y de gestión económ"
     ]
   ],
   "matricula": [
@@ -45309,6 +45333,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-122",
       "Artículo 122. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
     ]
   ],
   "mantendran": [
@@ -46503,6 +46533,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros y enseñanzas de la Universidad de l"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-19",
+      "Artículo 19. Promoción por las Administraciones pública"
     ]
   ],
   "manifestar": [
@@ -51159,6 +51195,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura y organización académica."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-58",
+      "Artículo 58. Aprendizaje en la enseñanza reglada."
     ]
   ],
   "maximos": [
@@ -54901,6 +54943,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantía."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-66",
+      "Artículo 66. Transportes a la demanda."
     ]
   ],
   "marcados": [
@@ -61269,6 +61329,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-26",
       "Artículo 26. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-10",
+      "Artículo 10. Miembros no adscritos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-175",
+      "Artículo 175. Concepto y régimen jurídico."
     ]
   ],
   "mandatarios": [
@@ -61517,6 +61589,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-33",
       "Artículo 33. Abstención."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-21",
+      "Artículo 21. La sociedad cooperativa en formación."
     ]
   ],
   "mayorias": [
@@ -72669,6 +72753,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Formato de los pliegos de recogida de firm"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
     ]
   ],
   "manifestadas": [
@@ -81937,6 +82027,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-159",
+      "Artículo 159. Régimen de los socios."
     ]
   ],
   "mantenidos": [
@@ -84205,6 +84307,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-47",
       "Artículo 47. No discriminación y adopción de ajustes y "
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "marginal": [
@@ -85547,6 +85655,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title2",
+      "art-6",
+      "Artículo 6. Fianzas."
     ]
   ],
   "materializado": [
@@ -85855,6 +85969,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-32",
       "Artículo 32. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-124",
+      "Artículo 124. Adjudicación del haber social."
     ]
   ],
   "malversacion": [
@@ -89751,6 +89871,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-76",
       "Artículo 76. Cooperación con otros organismos y entidad"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-84",
+      "Artículo 84. Fondo de Educación y Promoción."
     ]
   ],
   "marcan": [
@@ -92349,6 +92475,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Planes de actuación energética."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-41",
+      "Artículo 41. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-62",
+      "Artículo 62. Administradores únicos, solidarios y manco"
     ]
   ],
   "manifestados": [
@@ -92627,6 +92765,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-47",
       "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-61",
+      "Artículo 61. Documentación de inspecciones."
     ]
   ],
   "mandamientos": [
@@ -99147,6 +99291,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-10",
       "Artículo 10. Suspensión de facturas de electricidad, ga"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-26",
+      "Artículo 26. Obsolescencia programada."
     ]
   ],
   "magneticas": [
@@ -101419,6 +101569,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-28",
       "Artículo 28. Consejo de la Juventud del Principado de A"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades de intervención del Tercer Sect"
     ]
   ],
   "maltratadas": [
@@ -104739,6 +104895,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "materialicen": [
@@ -110687,6 +110849,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-11",
+      "Artículo 11. Disposiciones generales."
     ]
   ],
   "mayoritarios": [
@@ -112467,6 +112635,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-28",
       "Artículo 28. Aseos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "machismo": [
@@ -112523,6 +112697,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-34",
       "Artículo 34. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-93",
+      "Artículo 93. Comisión Aragonesa contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "materializadas": [
@@ -113873,6 +114065,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos prioritarios de inversión."
     ]
   ],
   "mayoracion": [
@@ -117711,6 +117909,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-159",
       "Artículo 159. Actuaciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-52",
+      "Artículo 52. Vehículos."
     ]
   ],
   "marquesinas": [
@@ -117797,6 +118007,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación y funciones."
     ]
   ],
   "madera": [
@@ -119109,6 +119325,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-55",
       "Artículo 55. Libro de registro de transacciones de bien"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-41",
+      "Artículo 41. Conciliación prejudicial."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones relativas a los bienes objeto d"
     ]
   ],
   "marcadores": [
@@ -120449,6 +120677,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-91",
       "Artículo 91. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-29",
+      "Artículo 29. Baja voluntaria."
     ]
   ],
   "mandando": [
@@ -126273,6 +126507,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Registros de los productos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
     ]
   ],
   "manipular": [
@@ -126887,6 +127127,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-16",
       "Artículo 16. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
     ]
   ],
   "marquista": [
@@ -128845,6 +129109,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-193",
+      "Artículo 193. Uniones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title6",
+      "art-39",
+      "Artículo 39. Seguimiento de la Red."
     ]
   ],
   "mantenerlas": [
@@ -133057,6 +133333,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho de información."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-77",
+      "Artículo 77. Reducción de las sanciones."
     ]
   ],
   "matroneria": [
@@ -133713,6 +133995,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-98",
       "Artículo 98. Ley de régimen local."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-39",
+      "Artículo 39. Voluntariado en el ámbito de protección ci"
     ]
   ],
   "magreb": [
@@ -134593,6 +134881,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones del Consejo de Política Local."
     ]
   ],
   "masivos": [
@@ -136029,6 +136323,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-55",
       "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-46",
+      "Artículo 46. Instrumentos de ordenación."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-30",
+      "Artículo 30. Fomento de la contratación de trabajadores"
     ]
   ],
   "manipulables": [
@@ -136501,6 +136807,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-68",
       "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "manipuladas": [
@@ -137807,6 +138119,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos de productores y establecimiento"
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantías."
     ]
   ],
   "marea": [
@@ -138507,6 +138825,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-135",
       "Artículo 135. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-21",
+      "Artículo 21. Acciones de formación, divulgación, inform"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
     ]
   ],
   "marroqui": [
@@ -141745,6 +142075,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-8",
+      "Artículo 8. Planificación de la política deportiva."
     ]
   ],
   "masculino": [
@@ -141861,6 +142197,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "manteniendolos": [
@@ -142563,6 +142911,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-15",
       "Artículo 15. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-29",
+      "Artículo 29. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-31",
+      "Artículo 31. Expulsión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-32",
+      "Artículo 32. Normas de disciplina social."
     ]
   ],
   "maltratarlos": [
@@ -147381,6 +147753,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-59",
       "Artículo 59. Modificación de una instalación sometida a"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "may": [
@@ -151303,6 +151681,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-120",
       "Artículo 120. Criterios para la intervención en el patr"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-21",
+      "Artículo 21. Entidades socialmente responsables de la C"
     ]
   ],
   "mantenimientos": [
@@ -154453,6 +154837,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "maderable": [
@@ -155623,6 +156013,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "marchamalo": [
@@ -156843,6 +157239,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria y psicológica."
     ]
   ],
   "masculinizadas": [
@@ -158043,6 +158445,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-54",
       "Artículo 54. Asuntos excluidos de la participación y co"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title9",
+      "art-25",
+      "Artículo 25. Actuaciones en memoria de las víctimas."
     ]
   ],
   "madrilena": [
@@ -159375,6 +159783,28 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Apropiación indebida."
+    ]
+  ],
+  "mapeos": [
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-17",
+      "Artículo 17. Ecosistema cultural y creativo."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-18",
+      "Artículo 18. Equipamientos culturales."
+    ]
+  ],
+  "mancomunal": [
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-41",
+      "Artículo 41. Convenios de colaboración."
     ]
   ]
 };

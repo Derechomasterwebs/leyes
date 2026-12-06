@@ -4567,6 +4567,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-106",
       "Artículo 106. Derecho al acceso a los servicios público"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title6",
+      "art-66",
+      "Artículo 66. Reglas de conducta."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-35",
+      "Artículo 35. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y régimen jurídico."
     ]
   ],
   "iglesia": [
@@ -5283,6 +5307,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-10",
+      "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
     ]
   ],
   "ignorancia": [
@@ -5971,6 +6001,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-112",
       "Artículo 112. Asistencia en el uso de medios electrónic"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades de intervención del Tercer Sect"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "igc": [
@@ -6991,6 +7039,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-39",
+      "Artículo 39. Contratación administrativa y subvenciones"
     ]
   ],
   "igualen": [

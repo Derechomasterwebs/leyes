@@ -6369,6 +6369,66 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-122",
       "Artículo 122. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-7",
+      "Artículo 7. Clasificación de otros modos de transporte "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-114",
+      "Artículo 114. Objeto."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-115",
+      "Artículo 115. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-116",
+      "Artículo 116. Helipuertos permanentes y eventuales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-117",
+      "Artículo 117. Clasificación de los helipuertos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-118",
+      "Artículo 118. Autorización administrativa de helipuerto"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-119",
+      "Artículo 119. Autorización administrativa de helipuerto"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-120",
+      "Artículo 120. Registro de helipuertos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-147",
+      "Artículo 147. Infracciones en los helipuertos."
     ]
   ],
   "hemerotecas": [
@@ -7659,6 +7719,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de intervención."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-17",
+      "Artículo 17. Políticas de fomento de la igualdad de opo"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-38",
+      "Artículo 38. Documentación."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-59",
+      "Artículo 59. Aprendizaje en la formación no reglada."
     ]
   ],
   "hechas": [
@@ -10821,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-82",
       "Artículo 82. Taxidermia."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
     ]
   ],
   "herbicidas": [
@@ -11933,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hemofilia": [
@@ -14291,6 +14399,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-16",
       "Artículo 16. Declaración responsable de incompatibilida"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-42",
+      "Artículo 42. Transmisión de las licencias de taxis."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitaciones patrimoniales en participacio"
     ]
   ],
   "hereditario": [
@@ -17173,6 +17293,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-116",
+      "Artículo 116. Helipuertos permanentes y eventuales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-118",
+      "Artículo 118. Autorización administrativa de helipuerto"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-119",
+      "Artículo 119. Autorización administrativa de helipuerto"
     ]
   ],
   "helicopteros": [
@@ -17331,6 +17469,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-114",
+      "Artículo 114. Objeto."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-116",
+      "Artículo 116. Helipuertos permanentes y eventuales."
     ]
   ],
   "hemoterapia": [
@@ -17761,6 +17911,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "heladas": [
@@ -20813,6 +20969,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-34",
+      "Artículo 34. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "herbemont": [
@@ -21445,6 +21613,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas en materia de protección fiscal."
     ]
   ],
   "heterogeneas": [
@@ -22645,6 +22819,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-39",
       "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-19",
+      "Artículo 19. Plan integral sobre educación y diversidad"
     ]
   ],
   "heroina": [

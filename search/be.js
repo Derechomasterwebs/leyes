@@ -7151,6 +7151,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-57",
       "Artículo 57. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-167",
+      "Artículo 167. Socios de naturaleza o de utilidad públic"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-35",
+      "Artículo 35. Dedicación exclusiva al cargo."
     ]
   ],
   "benefico": [
@@ -13621,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "benefician": [
@@ -14003,6 +14021,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-126",
       "Artículo 126. Cooperativas integrales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-173",
+      "Artículo 173. Objeto y régimen jurídico."
     ]
   ],
   "beber": [
@@ -14913,6 +14937,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-54",
       "Artículo 54. Exenciones."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-21",
+      "Artículo 21. Entidades socialmente responsables de la C"
     ]
   ],
   "beca": [
@@ -16003,6 +16033,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-69",
       "Artículo 69. Los becarios de investigación."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-38",
+      "Artículo 38. Promoción de la acción voluntaria desde la"
     ]
   ],
   "benefica": [
@@ -16749,6 +16785,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-55",
       "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -17051,6 +17099,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-75",
       "Artículo 75. Excepciones."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "belleza": [
@@ -18835,6 +18889,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-24",
       "Artículo 24. Autorización de nombramientos."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-38",
+      "Artículo 38. Promoción de la acción voluntaria desde la"
     ]
   ],
   "beneficiaban": [
@@ -19121,6 +19181,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "benissanet": [
@@ -19687,6 +19753,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "beps": [

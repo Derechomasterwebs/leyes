@@ -5533,6 +5533,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-59",
       "Artículo 59. Objetivo y modalidades."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "usados": [
@@ -9389,6 +9395,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-32",
       "Artículo 32. Uso obligatorio de medios electrónicos."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios generales."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratación pública socialmente responsab"
     ]
   ],
   "usuaria": [
@@ -12601,6 +12619,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-103",
       "Artículo 103. Pago del precio por parte de los adquiren"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-156",
+      "Artículo 156. Régimen económico."
     ]
   ],
   "usura": [
@@ -14739,6 +14763,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "usurpados": [

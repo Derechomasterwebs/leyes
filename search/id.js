@@ -15099,6 +15099,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-58",
       "Artículo 58. Derecho a la libertad de expresión."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "identificarse": [
@@ -19525,6 +19537,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-16",
+      "Artículo 16. Deberes."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-19",
+      "Artículo 19. Acreditación identificativa y reconocimien"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-43",
+      "Artículo 43. Deberes de las personas voluntarias."
     ]
   ],
   "idoneo": [
@@ -20651,6 +20693,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "idae": [
@@ -23707,6 +23755,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-15",
+      "Artículo 15. Precio."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección del derecho al trabajo."
     ]
   ],
   "idiomas": [
@@ -24881,6 +24941,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identidades": [
@@ -25767,6 +25833,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-94",
+      "Artículo 94. Proyecto común de fusión."
     ]
   ],
   "identificador": [
@@ -26387,6 +26459,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "identificables": [
@@ -26977,6 +27055,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos electorales, consultas y referéndu"
     ]
   ],
   "ida": [
@@ -29181,6 +29271,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identificandose": [
@@ -30757,6 +30853,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18. Centros de documentación."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-7",
+      "Artículo 7. Edificios e instalaciones de titularidad es"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-8",
+      "Artículo 8. Edificios e instalaciones de titularidad mu"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-38",
+      "Artículo 38. Documentación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "identification": [
@@ -31015,6 +31135,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, naturaleza y contenido."
     ]
   ],
   "idi": [
@@ -31875,6 +32001,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. De los derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-6",
+      "Artículo 6. Acceso a la cultura."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "identificarlas": [
@@ -32523,6 +32673,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18. Non bis in idem."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-67",
+      "Artículo 67. Non bis in idem."
     ]
   ],
   "ido": [
@@ -33297,6 +33453,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-24",
       "Artículo 24. Manifestaciones culturales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-67",
+      "Artículo 67. Garantías de uso para todas las personas."
     ]
   ],
   "identifi": [
@@ -33441,6 +33603,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-12",
       "Artículo 12. Información a las familias."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
     ]
   ],
   "identificabilidad": [
@@ -33529,6 +33703,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "idearios": [
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ]
 };

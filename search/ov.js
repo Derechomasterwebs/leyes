@@ -897,6 +897,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de limitación a la densidad ganader"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ovalos": [
@@ -1475,6 +1481,24 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-53",
       "Artículo 53. Naturaleza y composición del Consejo de la"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title6",
+      "art-67",
+      "Artículo 67. Pleno."
+    ],
+    [
+      "BOE-A-2018-11930",
+      "title1",
+      "art-4",
+      "Artículo 4. Costes de personal de la Universidad de Ovi"
     ]
   ],
   "overa": [
@@ -1719,6 +1743,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ovulos": [

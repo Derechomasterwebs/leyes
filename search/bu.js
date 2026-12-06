@@ -6659,6 +6659,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-50",
       "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen de contratación y responsabilidad "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-56",
+      "Artículo 56. Equipaje de mano."
     ]
   ],
   "buceo": [
@@ -11205,6 +11223,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "buscando": [
@@ -11807,6 +11831,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividad deportiva popular."
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Estrategias en I+D+i."
     ]
   ],
   "buscaran": [
@@ -12389,6 +12425,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "burgos": [
@@ -13177,6 +13225,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-17",
       "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-46",
+      "Artículo 46. Programas de Colaboración Económica Munici"
     ]
   ],
   "burocraticas": [
@@ -13281,6 +13335,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title4",
+      "art-27",
+      "Artículo 27. Modificación de la disposición adicional o"
     ]
   ],
   "bujias": [
@@ -13729,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-70",
       "Artículo 70. Contenido del Portal Web del Gobierno de N"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-21",
+      "Artículo 21. Buzones."
     ]
   ],
   "buscadores": [
@@ -14113,6 +14179,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "burla": [
@@ -14925,6 +14997,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-15",
       "Artículo 15. De los derechos de las personas beneficiar"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-21",
+      "Artículo 21. Prácticas comerciales agresivas y desleale"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-21",
+      "Artículo 21. Buzones."
     ]
   ],
   "bubalus": [
@@ -15485,6 +15569,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-83",
       "Artículo 83. La Junta de Compensación."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones de representación."
     ]
   ],
   "butanodiol": [
@@ -15601,6 +15691,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "bufes": [
@@ -15815,6 +15911,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ]
+  ],
+  "burlarian": [
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-77",
+      "Artículo 77. El Registro de Entidades Deportivas de Can"
     ]
   ]
 };

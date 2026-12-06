@@ -2493,6 +2493,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-183",
+      "Artículo 183. Procedimientos registrales."
     ]
   ]
 };

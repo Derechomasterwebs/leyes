@@ -21629,6 +21629,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Incentivos económicos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "paisajisticos": [
@@ -33351,6 +33357,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos específicos en la identificación"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
     ]
   ],
   "paulatina": [
@@ -36521,6 +36533,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-36",
       "Artículo 36. Difusión en acceso abierto."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección del derecho a la salud física, "
     ]
   ],
   "parlamento": [
@@ -40191,6 +40209,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 6/2011, de 23 de ma"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "pautas": [
@@ -43819,6 +43843,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
     ]
   ],
   "pasara": [
@@ -50893,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal laboral."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad cooperativizada."
     ]
   ],
   "pactada": [
@@ -51711,6 +51747,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-15",
+      "Artículo 15. Control de la ejecución de los contratos."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen de control, inspección y sanción."
     ]
   ],
   "padres": [
@@ -63555,6 +63603,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Gastos generales y de servicios individuale"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad cooperativizada."
     ]
   ],
   "paliativos": [
@@ -68151,6 +68205,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-44",
       "Artículo 44. Pagos anticipados del precio de compravent"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-38",
+      "Artículo 38. Asociados."
     ]
   ],
   "papeletas": [
@@ -72539,6 +72599,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "patrocinio": [
@@ -84849,6 +84921,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "participa": [
@@ -90513,6 +90591,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-63",
       "Artículo 63. Comparecencias a instancia de la persona t"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-42",
+      "Artículo 42. Acceso a los Registros."
     ]
   ],
   "paliativo": [
@@ -98931,6 +99015,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones de reutilización de la informa"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-9",
+      "Artículo 9. Denominación social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-21",
+      "Artículo 21. La sociedad cooperativa en formación."
     ]
   ],
   "pasado": [
@@ -100195,6 +100291,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-54",
       "Artículo 54. Infracciones en materia de incompatibilida"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "paritarios": [
@@ -100281,6 +100389,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-60",
       "Artículo 60. Sistemas y criterios de valoración."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-10",
+      "Artículo 10. Asamblea General."
     ]
   ],
   "parametro": [
@@ -101123,6 +101237,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "paralice": [
@@ -103553,6 +103673,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-24",
       "Artículo 24. Derecho de información."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-27",
+      "Artículo 27. Derecho de información."
     ]
   ],
   "participada": [
@@ -108105,6 +108231,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en el ámbito del deporte."
     ]
   ],
   "paralizadas": [
@@ -108499,6 +108631,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Adecuación del entorno exterior de los cent"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "pandemia": [
@@ -109303,6 +109441,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-62",
       "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "papeles": [
@@ -113879,6 +114023,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-63",
+      "Artículo 63. Contratos zonales."
     ]
   ],
   "parroquia": [
@@ -113983,6 +114133,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-63",
+      "Artículo 63. Contratos zonales."
     ]
   ],
   "pasos": [
@@ -115537,6 +115693,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "parada": [
@@ -117547,6 +117715,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pair": [
@@ -118149,6 +118323,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades del Tercer Sector Social en Extre"
     ]
   ],
   "paternofiliales": [
@@ -119069,6 +119249,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-21",
       "Artículo 21. Objeto, contenido, carácter y ámbito de ap"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "paternidad": [
@@ -125475,6 +125667,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-15",
       "Artículo 15. Titularidad compartida de las explotacione"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-26",
+      "Artículo 26. Violencia en el ámbito familiar."
     ]
   ],
   "padezcan": [
@@ -125819,6 +126035,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-16",
       "Artículo 16. Adopción de animales."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho de participación a distancia."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-17",
+      "Artículo 17. Asistencia psicopedagógica."
     ]
   ],
   "padecido": [
@@ -126393,6 +126627,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "particularidad": [
@@ -127941,6 +128181,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimiento de inclusión de inversiones "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
     ]
   ],
   "pasando": [
@@ -133539,6 +133785,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31. Protección de la salud."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "pandemias": [
@@ -134803,6 +135055,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitudes y documentación."
     ]
   ],
   "pagada": [
@@ -139741,6 +139999,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "pala": [
@@ -142301,6 +142565,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Centros de Desarrollo Infantil y Atención "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-44",
+      "Artículo 44. Creación de nuevos servicios públicos."
     ]
   ],
   "parecen": [
@@ -142701,6 +142971,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-76",
       "Artículo 76. Inspección."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "pactaren": [
@@ -144585,6 +144861,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-63",
       "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones exteriores y en el entorno de l"
     ]
   ],
   "pasta": [
@@ -147319,6 +147601,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-23",
       "Artículo 23. Modalidades."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación y funciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-51",
+      "Artículo 51. Calendario, expediciones y horarios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-134",
+      "Artículo 134. Paneles informativos e iluminación de tún"
     ]
   ],
   "patines": [
@@ -147369,6 +147675,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-143",
       "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "pantografos": [
@@ -147673,6 +147991,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "paisajistica": [
@@ -150703,6 +151027,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Diseño."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pacificamente": [
@@ -151267,6 +151597,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, naturaleza y contenido."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-129",
+      "Artículo 129. Clasificación en cuanto a su finalidad."
     ]
   ],
   "parcelaciones": [
@@ -153325,6 +153667,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-19",
+      "Artículo 19. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-16",
+      "Artículo 16. Plan de Movilidad Sostenible del Área Metr"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-73",
+      "Artículo 73. Liquidación y reembolso de las aportacione"
     ]
   ],
   "palancas": [
@@ -153949,6 +154309,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Atención temprana."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
     ]
   ],
   "pacificos": [
@@ -157123,6 +157495,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "parece": [
@@ -157819,6 +158197,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-90",
       "Artículo 90. Prescripción."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-105",
+      "Artículo 105. Prescripción de las infracciones y sancio"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-116",
+      "Artículo 116. Prescripción."
     ]
   ],
   "patinetes": [
@@ -160055,6 +160445,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "patentados": [
@@ -163043,6 +163439,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-51",
       "Artículo 51. Perros de caza."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "patronas": [
@@ -164359,6 +164761,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "parametricos": [
@@ -164909,6 +165317,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "paraestatal": [
@@ -165053,6 +165467,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-63",
       "Artículo 63. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-77",
+      "Artículo 77. Responsabilidad por infracciones."
     ]
   ],
   "paqueteria": [
@@ -166295,6 +166715,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-86",
       "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "particula": [
@@ -167175,6 +167601,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-81",
       "Artículo 81. Patrocinio deportivo."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-8",
+      "Artículo 8. Limitación de la publicidad mediante patroc"
     ]
   ],
   "pagarlo": [
@@ -167877,6 +168309,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "pavimentadas": [
@@ -169117,6 +169555,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de los derechos económicos de la h"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-12",
+      "Artículo 12. Extinción de una Cámara provincial o local"
     ]
   ],
   "pallets": [
@@ -169807,6 +170251,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-119",
       "Artículo 119. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-93",
+      "Artículo 93. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-109",
+      "Artículo 109. Procedimiento disciplinario."
     ]
   ],
   "pals": [
@@ -170101,6 +170557,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "paratuberculosa": [
@@ -170235,6 +170697,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de la entidad titular de las vivie"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-158",
+      "Artículo 158. Objeto, actividades y ámbito."
     ]
   ],
   "pandeo": [
@@ -170847,6 +171321,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-21",
       "Artículo 21. Variaciones del presupuesto."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-8",
+      "Artículo 8. Limitación de la publicidad mediante patroc"
     ]
   ],
   "pasarlos": [
@@ -171335,6 +171815,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "paseillo": [
@@ -171743,6 +172229,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "parfait": [
@@ -171903,6 +172395,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-143",
       "Artículo 143. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-111",
+      "Artículo 111. Infracciones graves."
     ]
   ],
   "parafernales": [
@@ -172189,6 +172687,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-13",
+      "Artículo 13. Formación de profesionales sanitarios."
     ]
   ],
   "parasitoides": [
@@ -172327,6 +172831,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
     ]
   ],
   "parliament": [
@@ -172921,6 +173437,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-34",
       "Artículo 34. Usos permitidos en el área de protección a"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "pagarsele": [
@@ -173015,6 +173537,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-8",
+      "Artículo 8. Limitación de la publicidad mediante patroc"
     ]
   ],
   "pajaro": [
@@ -175073,6 +175601,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "paralizantes": [
@@ -175285,6 +175819,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria y psicológica."
     ]
   ],
   "paralimpica": [

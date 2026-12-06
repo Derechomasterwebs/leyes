@@ -13125,6 +13125,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-114",
       "Artículo 114. La supervisión de la contratación pública"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-83",
+      "Artículo 83. Microplataformas de logística."
     ]
   ],
   "ampliando": [
@@ -13391,6 +13397,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "amistad": [
@@ -13711,6 +13723,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-63",
+      "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-33",
+      "Artículo 33. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de acción voluntaria."
     ]
   ],
   "ampliables": [
@@ -16953,6 +16983,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ],
   "amarillo": [
@@ -17875,6 +17911,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de los contratos públicos de la"
     ]
   ],
   "ampliarse": [
@@ -21173,6 +21221,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-82",
+      "Artículo 82. Imputación de pérdidas."
     ]
   ],
   "ambulancia": [
@@ -27247,6 +27301,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-84",
+      "Artículo 84. Contenido mínimo de la normativa disciplin"
     ]
   ],
   "amparara": [
@@ -28911,6 +28971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-19",
       "Artículo 19. Creación de un Fondo para paliar gastos li"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-39",
+      "Artículo 39. Participación de la Comisión de Garantías "
     ]
   ],
   "amenazados": [
@@ -29303,6 +29369,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-65",
       "Artículo 65. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
     ]
   ],
   "amojonamiento": [
@@ -30773,6 +30845,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
     ]
   ],
   "amenazada": [
@@ -31105,6 +31183,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-37",
       "Artículo 37. Contenido de los planes de ordenación cine"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-19",
+      "Artículo 19. Declaraciones."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio integral de apoyo a familias y pe"
     ]
   ],
   "amplian": [
@@ -31645,6 +31735,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Sobre el registro de músicos y formaciones"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-32",
+      "Artículo 32. Medidas de actuación desarrolladas con las"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
     ]
   ],
   "amonestacion": [
@@ -33437,6 +33539,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-28",
       "Artículo 28. Expediente."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-14",
+      "Artículo 14. Copias."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-27",
+      "Artículo 27. Derecho de información."
     ]
   ],
   "amortizadas": [
@@ -33739,6 +33853,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-134",
       "Artículo 134. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-82",
+      "Artículo 82. Imputación de pérdidas."
     ]
   ],
   "amparadas": [
@@ -34967,6 +35087,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito del empleo públic"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas en relación co"
     ]
   ],
   "ambulatorio": [
@@ -39185,6 +39311,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "amperios": [
@@ -39721,6 +39853,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "amistosas": [
@@ -41301,6 +41439,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-146",
       "Artículo 146. Regulación específica de los derechos y d"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-113",
+      "Artículo 113. Sanciones."
     ]
   ],
   "ampliarlas": [
@@ -42555,6 +42699,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinación de competencias y cooperación"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-21",
+      "Artículo 21. Entidades socialmente responsables de la C"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "amplificacion": [
@@ -45047,6 +45209,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-26",
       "Artículo 26. Protección cautelar."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title9",
+      "art-24",
+      "Artículo 24. Distinciones honoríficas."
     ]
   ],
   "amenazan": [
@@ -45201,6 +45369,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
     ]
   ],
   "amc": [
@@ -45737,6 +45917,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "amueblamientos": [

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["lb"] = {
       "articulo-tres-vinculacion-de-los-creditos",
       "Artículo tres. Vinculación de los créditos."
     ]
+  ],
+  "lbrl": [
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-20",
+      "Artículo 20. Ámbito competencial de la intermunicipalid"
+    ]
   ]
 };

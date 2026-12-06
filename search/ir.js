@@ -3569,6 +3569,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencia."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-18",
+      "Artículo 18. Titularidad y ejercicio de las competencia"
     ]
   ],
   "irretroactividad": [
@@ -7435,6 +7441,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "irrelevante": [
@@ -7695,6 +7707,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen económico de las autorizaciones y "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "irroguen": [
@@ -7835,6 +7853,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-175",
       "Artículo 175. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-30",
+      "Artículo 30. Principio general."
     ]
   ],
   "irregularmente": [
@@ -8153,6 +8177,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-76",
       "Artículo 76. Responsabilidad."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-60",
+      "Artículo 60. Responsabilidad."
     ]
   ],
   "irrespetuosas": [
@@ -8179,6 +8209,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-11",
       "Artículo 11. Graduación de medidas correctoras."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "irreversible": [
@@ -8769,6 +8805,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-71",
+      "Artículo 71. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen económico y patrimonial."
     ]
   ],
   "irrogarian": [
@@ -8869,6 +8917,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Irrenunciabilidad y atribución de la compe"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-4",
+      "Artículo 4. Irrenunciabilidad de los derechos reconocid"
     ]
   ],
   "irreducibles": [
@@ -8935,6 +8989,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-109",
+      "Artículo 109. Normas aplicables a las instalaciones de "
     ]
   ],
   "irrecurribilidad": [
@@ -9287,6 +9347,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Irrenunciabilidad y atribución de la compe"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de autor."
     ]
   ],
   "irrelevantes": [
@@ -11439,6 +11517,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-17",
       "Artículo 17. Normas especiales para las cooperativas ti"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de excedentes y beneficios."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-83",
+      "Artículo 83. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-84",
+      "Artículo 84. Fondo de Educación y Promoción."
     ]
   ],
   "iris": [
@@ -11635,6 +11737,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-171",
       "Artículo 171. Infracciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-185",
+      "Artículo 185. Infracciones."
     ]
   ],
   "irreemplazable": [
@@ -12105,6 +12213,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "iridotomia": [
@@ -12177,6 +12291,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-62",
       "Artículo 62. Criterios para la intervención en el patri"
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-4",
+      "Artículo 4. Planes de mejora de la eficiencia energétic"
     ]
   ],
   "irreformable": [

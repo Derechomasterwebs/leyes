@@ -7739,6 +7739,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-15",
       "Artículo 15. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-10",
+      "Artículo 10. Miembros no adscritos."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal y subjetivo de aplicación."
     ]
   ],
   "abandono": [
@@ -9267,6 +9285,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de las entidades del tercer se"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "abusiva": [
@@ -10049,6 +10073,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-28",
+      "Artículo 28. Contratos de tracto continuado."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios aplicables a la contratación púb"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de acuerdos."
     ]
   ],
   "abono": [
@@ -20357,6 +20417,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-9",
+      "Artículo 9. Reparación de los daños."
     ]
   ],
   "abandonar": [
@@ -22535,6 +22601,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-69",
+      "Artículo 69. Libertad de contratación, servicios mínimo"
     ]
   ],
   "abarca": [
@@ -23413,6 +23491,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-4",
+      "Artículo 4. Alcance cronológico del término memoria his"
     ]
   ],
   "abstenerse": [
@@ -25393,6 +25477,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-26",
       "Artículo 26. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-34",
+      "Artículo 34. Sistema de alerta para la detección tempra"
     ]
   ],
   "abstendran": [
@@ -25875,6 +25971,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Jerarquía, autoridad y subordinación."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-31",
+      "Artículo 31. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title6",
+      "art-66",
+      "Artículo 66. Reglas de conducta."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-18",
+      "Artículo 18. Deberes de conducta."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos electorales, consultas y referéndu"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-94",
+      "Artículo 94. Proyecto común de fusión."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-34",
+      "Artículo 34. Sistema de alerta para la detección tempra"
     ]
   ],
   "abonada": [
@@ -28125,6 +28257,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-9",
+      "Artículo 9. Denominación social."
     ]
   ],
   "absorbido": [
@@ -28771,6 +28909,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-12",
+      "Artículo 12. Extinción de una Cámara provincial o local"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-93",
+      "Artículo 93. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-94",
+      "Artículo 94. Proyecto común de fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-97",
+      "Artículo 97. Derecho de baja del socio."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-99",
+      "Artículo 99. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-100",
+      "Artículo 100. Fusión de sociedades cooperativas con otr"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-105",
+      "Artículo 105. Régimen de la escisión."
     ]
   ],
   "abiertas": [
@@ -30245,6 +30425,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-60",
+      "Artículo 60. Memoria del análisis de impacto normativo."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-78",
+      "Artículo 78. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-197",
+      "Artículo 197. Normas comunes a las uniones, federacione"
     ]
   ],
   "abiotica": [
@@ -30957,6 +31161,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-69",
+      "Artículo 69. Código de buen gobierno."
     ]
   ],
   "absolutos": [
@@ -31957,6 +32179,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Implantación de los planes de protección c"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-18",
+      "Artículo 18. Salud y seguridad deportiva en la práctica"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "abonado": [
@@ -34555,6 +34789,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-66",
+      "Artículo 66. Transportes a la demanda."
     ]
   ],
   "absorbidas": [
@@ -34833,6 +35079,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-93",
+      "Artículo 93. Modalidades y efectos de la fusión."
     ]
   ],
   "abonos": [
@@ -35917,6 +36169,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Auditorías energéticas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
     ]
   ],
   "abarcara": [
@@ -37777,6 +38035,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-39",
+      "Artículo 39. Titularidad de la Administración y prestac"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-73",
+      "Artículo 73. Liquidación y reembolso de las aportacione"
     ]
   ],
   "abstractas": [
@@ -38171,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-33",
       "Artículo 33. Comunicación de apertura de cuentas electo"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-44",
+      "Artículo 44. Creación de nuevos servicios públicos."
     ]
   ],
   "abonarsele": [
@@ -39271,6 +39547,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Plan Integral de Atención Temprana."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-177",
+      "Artículo 177. Acción administrativa e interés público."
     ]
   ],
   "abstenciones": [
@@ -39453,6 +39741,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-47",
+      "Artículo 47. Adopción de acuerdos."
     ]
   ],
   "abandonados": [
@@ -41033,6 +41327,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Derechos y obligaciones de las personas ej"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
     ]
   ],
   "abreviado": [
@@ -43611,6 +43911,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
     ]
   ],
   "abstendra": [
@@ -46545,6 +46851,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
     ]
   ],
   "abona": [
@@ -47973,6 +48285,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de creación."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-17",
+      "Artículo 17. Los programas de acción voluntaria."
     ]
   ],
   "abreviados": [
@@ -48137,6 +48455,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-89",
       "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-78",
+      "Artículo 78. Contabilidad y cuentas anuales."
     ]
   ],
   "absorbida": [
@@ -48451,6 +48775,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-102",
+      "Artículo 102. Escisión total."
     ]
   ],
   "abreviaturas": [
@@ -49239,6 +49569,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-60",
+      "Artículo 60. Citaciones."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-9",
+      "Artículo 9. Reparación de los daños."
     ]
   ],
   "abastezca": [
@@ -51755,6 +52097,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "abusividad": [
@@ -51793,6 +52141,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-87",
       "Artículo 87. Servicios de tracto continuado."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-28",
+      "Artículo 28. Contratos de tracto continuado."
     ]
   ],
   "absorciones": [
@@ -52461,6 +52815,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-16",
       "Artículo 16. Definición."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-23",
+      "Artículo 23. La nulidad de la sociedad cooperativa."
     ]
   ],
   "abastecerse": [
@@ -52843,6 +53203,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-119",
       "Artículo 119. Efectos de la inclusión en el Catálogo Ri"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-108",
+      "Artículo 108. Disciplina deportiva y estatutos y reglam"
     ]
   ],
   "abrazaderas": [
@@ -57211,6 +57577,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-54",
+      "Artículo 54. Mapa de ordenación de transportes."
     ]
   ],
   "abrirlo": [
@@ -61801,6 +62173,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-91",
       "Artículo 91. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-38",
+      "Artículo 38. Excepciones al sistema de alerta temprana."
     ]
   ],
   "abres": [
@@ -63547,6 +63925,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abordarlos": [
@@ -63853,6 +64237,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ]
+  ],
+  "abusarse": [
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ]
 };

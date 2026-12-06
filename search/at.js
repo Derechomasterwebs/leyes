@@ -8247,6 +8247,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-44",
       "Artículo 44. Estructura y organización."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-123",
+      "Artículo 123. Funciones de los liquidadores."
     ]
   ],
   "atribuciones": [
@@ -12975,6 +12981,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en la prestación de servicios soci"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-41",
+      "Artículo 41. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad de la Red."
     ]
   ],
   "atiendan": [
@@ -16259,6 +16295,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-108",
+      "Artículo 108. Disciplina deportiva y estatutos y reglam"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atribuir": [
@@ -20411,6 +20459,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones de las y los miembros."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades y funciones de los miembros del"
     ]
   ],
   "atendera": [
@@ -24545,6 +24599,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-16",
+      "Artículo 16. Oferta, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-43",
+      "Artículo 43. Contratación, características y conducción"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "atmosferico": [
@@ -27361,6 +27439,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-18",
       "Artículo 18. Centro Coordinador de Emergencias 112 Extr"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios generales."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-58",
+      "Artículo 58. Aprendizaje en la enseñanza reglada."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title3",
+      "art-8",
+      "Artículo 8. Concepto de la acción concertada."
     ]
   ],
   "atribuibles": [
@@ -27987,6 +28083,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-29",
       "Artículo 29. Caracterización y delimitación de la compe"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title6",
+      "art-75",
+      "Artículo 75. Transportes públicos discrecionales de via"
     ]
   ],
   "atenuantes": [
@@ -28679,6 +28781,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-90",
+      "Artículo 90. Causas modificativas o extintivas de la re"
     ]
   ],
   "atribuible": [
@@ -31257,6 +31371,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen aplicable."
     ]
   ],
   "atribuyendola": [
@@ -33835,6 +33955,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen presupuestario, de contabilidad y d"
+    ],
+    [
+      "BOE-A-2019-397",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2019-397",
+      "title7",
+      "art-11-2",
+      "Artículo 11. Régimen presupuestario, económico-financie"
     ]
   ],
   "atravesar": [
@@ -34951,6 +35083,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-86",
       "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-54",
+      "Artículo 54. Consejo de Consumo de Extremadura."
     ]
   ],
   "atribuyendole": [
@@ -36541,6 +36679,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen jurídico general."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-3",
+      "Artículo 3. Convenio regulador entre ayuntamiento y Com"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
     ]
   ],
   "atenuando": [
@@ -37903,6 +38053,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Instalaciones eléctricas."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "atenerse": [
@@ -39479,6 +39635,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-39",
+      "Artículo 39. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "atane": [
@@ -40057,6 +40237,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina Dental Comunitaria en el Servicio "
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-177",
+      "Artículo 177. Acción administrativa e interés público."
     ]
   ],
   "atraviesen": [
@@ -40913,6 +41105,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-104",
+      "Artículo 104. Ámbito de aplicación."
     ]
   ],
   "atarjeas": [
@@ -42289,6 +42499,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "atenderlo": [
@@ -42327,6 +42549,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización de tráficos coincidentes."
     ]
   ],
   "atractivo": [
@@ -42653,6 +42881,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación profesional."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "atraer": [
@@ -43575,6 +43809,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-41",
       "Artículo 41. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-114",
+      "Artículo 114. Circunstancias modificativas o extintivas"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinatarios, prestación y procedimiento."
     ]
   ],
   "atenderlas": [
@@ -45259,6 +45505,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-114",
+      "Artículo 114. Objeto."
     ]
   ],
   "atacar": [
@@ -46835,6 +47087,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-42",
       "Artículo 42. Condiciones para el cómputo de gases renov"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-15",
+      "Artículo 15. Agilización y simplificación en el procedi"
     ]
   ],
   "atenga": [
@@ -48631,6 +48889,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-56",
       "Artículo 56. Personal inspector. Consideración de autor"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-58",
+      "Artículo 58. Funciones de la inspección de consumo."
     ]
   ],
   "atractivos": [
@@ -49249,6 +49513,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-8-5",
       "Artículo 8.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "atrapamiento": [
@@ -49745,6 +50015,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. La Comisión de Coordinación de las Policías"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-19",
+      "Artículo 19. Mercadotecnia."
     ]
   ],
   "atenido": [
@@ -50387,6 +50663,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "atomos": [
@@ -50729,6 +51017,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "atropello": [
@@ -51013,6 +51307,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la diversidad familiar."
     ]
   ],
   "atraidos": [
@@ -51157,6 +51457,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-111",
+      "Artículo 111. Infracciones graves."
     ]
   ],
   "atravesase": [
@@ -51571,6 +51883,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-9",
       "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "atunes": [
@@ -52165,6 +52483,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-69",
       "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-84",
+      "Artículo 84. Contenido mínimo de la normativa disciplin"
     ]
   ],
   "atribuyendosele": [
@@ -52531,6 +52855,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
     ]
   ],
   "atravesarlos": [
@@ -53285,6 +53615,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title14",
       "art-135",
       "Artículo 135. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "atestiguando": [
@@ -53631,6 +53967,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "atestiguen": [

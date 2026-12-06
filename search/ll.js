@@ -14221,6 +14221,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-115",
       "Artículo 115. Presentación y contenido de las propuesta"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "llegasen": [
@@ -16667,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-71",
       "Artículo 71. Memoria de las actividades arqueológicas y"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos prioritarios de inversión."
     ]
   ],
   "lleguen": [
@@ -18091,6 +18103,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "llevarlo": [
@@ -18429,6 +18447,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-26",
       "Artículo 26. De los programas de voluntariado."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-65",
+      "Artículo 65. Las federaciones deportivas canarias."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-17",
+      "Artículo 17. Los programas de acción voluntaria."
     ]
   ],
   "llamada": [
@@ -23285,6 +23315,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -24169,6 +24205,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-13",
+      "Artículo 13. Liquidación de una Cámara provincial o loc"
     ]
   ],
   "llenadores": [
@@ -26677,6 +26719,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación y funciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-63",
+      "Artículo 63. Requisitos de las estaciones de transporte"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-80",
+      "Artículo 80. Definición y clasificación de las estacion"
     ]
   ],
   "lleida": [

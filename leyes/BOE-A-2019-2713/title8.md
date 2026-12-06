@@ -1,0 +1,6 @@
+<!-- ART:art-102 -->
+# Artículo 102. Uso de medios electrónicos, informáticos y telemáticos.
+
+En el marco de lo establecido en materia de política de firma electrónica y de certificados por la Administración pública de la Comunidad Autónoma de Canarias, la consejería competente en materia de deporte establecerá el uso de los medios electrónicos, informáticos y telemáticos por parte de todo el sector deportivo, conforme a lo establecido por la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y con pleno respeto al derecho a la protección de datos de carácter personal en los términos establecidos por la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de los Datos de Carácter Personal, y demás leyes específicas que regulan el tratamiento de la información y en sus normas de desarrollo.
+
+La consejería competente en materia de deporte, en el marco de las políticas estratégicas de aplicación de las tecnologías de la información y de las comunicaciones en la Administración pública de la Comunidad Autónoma de Canarias, establecerá el uso de los medios electrónicos, informáticos y telemáticos tanto en los procedimientos tramitados por los órganos de la propia consejería, como por los organismos y entidades dependientes de la misma.

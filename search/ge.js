@@ -11275,6 +11275,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-150",
       "Artículo 150. Autorización y firma."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 8/2007, de 23 de ab"
+    ],
+    [
+      "BOE-A-2019-464",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-27",
+      "Artículo 27. Altos cargos del Principado de Asturias."
     ]
   ],
   "geograficos": [
@@ -20845,6 +20863,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "genetica": [
@@ -25161,6 +25185,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-44",
       "Artículo 44. Selección de personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-23",
+      "Artículo 23. Resguardo de depósito."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-14",
+      "Artículo 14. Copias."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-42",
+      "Artículo 42. El comité ejecutivo del Consejo de Cámaras"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "gestionado": [
@@ -29725,6 +29773,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimiento de niveles de alerta."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-185",
+      "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-189",
+      "Artículo 189. Descalificación."
     ]
   ],
   "generalizado": [
@@ -31939,6 +31999,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "geotermicos": [
@@ -37497,6 +37563,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-14",
+      "Artículo 14. Parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-15",
+      "Artículo 15. Agilización y simplificación en el procedi"
     ]
   ],
   "generadora": [
@@ -37847,6 +37925,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-15",
+      "Artículo 15. Agilización y simplificación en el procedi"
     ]
   ],
   "gestiones": [
@@ -47967,6 +48051,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Digitalización."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title4",
+      "art-16",
+      "Artículo 16. Mapa de lugares de la memoria histórica de"
     ]
   ],
   "genital": [
@@ -50605,6 +50695,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-61-quater",
       "Artículo 61 quater. Gestión del Fondo de Garantía de Ad"
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación de Gran Instalación de Ocio."
     ]
   ],
   "gestoria": [
@@ -50661,6 +50763,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-15",
       "Artículo 15. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes de movilidad sostenible a los centr"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
     ]
   ],
   "generando": [
@@ -53601,6 +53715,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "geologicos": [
@@ -54395,6 +54515,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "geologico": [
@@ -56117,6 +56243,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes en materia de protección civil."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
     ]
   ],
   "generaron": [
@@ -58627,6 +58759,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención sanitaria y reproductiva."
     ]
   ],
   "generalistas": [
@@ -59105,6 +59243,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "generalizaran": [
@@ -62307,6 +62451,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "gestcuotas": [
@@ -62645,6 +62801,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-37",
       "Artículo 37. Presupuesto/generalidades."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-95",
+      "Artículo 95. Generalidades."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-97",
+      "Artículo 97. Generalidades."
     ]
   ],
   "gerona": [
@@ -63305,6 +63473,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-30",
       "Artículo 30. Obligaciones de las empresas beneficiarias"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-76",
+      "Artículo 76. Documentos de control del transporte."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-34",
+      "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-35",
+      "Artículo 35. Contabilidad en los contratos de gestión d"
     ]
   ],
   "gestionarlo": [
@@ -65191,6 +65377,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-86",
       "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "gel": [
@@ -65613,6 +65805,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las empresas del sector de "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
     ]
   ],
   "geode": [
@@ -66457,6 +66655,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-53",
+      "Artículo 53. Apoyos a la comunicación y comprensión de "
     ]
   ],
   "genotipo": [

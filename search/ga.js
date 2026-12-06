@@ -26877,6 +26877,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title4",
+      "art-10",
+      "Artículo 10. Derecho de participación."
     ]
   ],
   "garantes": [
@@ -27231,6 +27237,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-79",
       "Artículo 79. Concurso de proyectos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "ganadores": [
@@ -28865,6 +28877,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones del sector residencial en edi"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "galvanicos": [
@@ -30247,6 +30265,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-29",
       "Artículo 29. Régimen de protección."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-80",
+      "Artículo 80. Definición y clasificación de las estacion"
     ]
   ],
   "gaseosas": [
@@ -34669,6 +34693,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-20",
+      "Artículo 20. Gabinetes."
     ]
   ],
   "garantista": [
@@ -38383,6 +38413,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-34",
+      "Artículo 34. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-41",
+      "Artículo 41. Evaluación de impacto sobre orientación se"
     ]
   ],
   "garantizaba": [
@@ -40083,6 +40143,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-26",
       "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "gastados": [
@@ -40689,6 +40755,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-21",
       "Artículo 21. Medio rural."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-105",
+      "Artículo 105. Clasificación."
     ]
   ],
   "gastar": [
@@ -43935,6 +44007,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ganen": [
@@ -45121,6 +45199,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-29",
       "Artículo 29. Incentivos de calidad."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas en el ámbito del turismo."
     ]
   ],
   "gargantillo": [
@@ -46339,6 +46423,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ],
   "gabriel": [
@@ -46457,6 +46547,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-26",
       "Artículo 26. Cooperación territorial y transfronteriza "
+    ]
+  ],
+  "garrote": [
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ]
 };

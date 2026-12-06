@@ -8743,6 +8743,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejercicio del derecho de acceso en los tra"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen de contratación y responsabilidad "
     ]
   ],
   "billetes": [
@@ -10373,6 +10385,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Techo de vehículos en circulación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-177",
+      "Artículo 177. Acción administrativa e interés público."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-190",
+      "Artículo 190. Consejo Superior del Cooperativismo de Ex"
     ]
   ],
   "biblioteca": [
@@ -13709,6 +13739,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-60",
       "Artículo 60. Órganos competentes."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title9",
+      "art-25",
+      "Artículo 25. Actuaciones en memoria de las víctimas."
     ]
   ],
   "bibliografico": [
@@ -15135,6 +15177,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "biometricos": [
@@ -17101,6 +17149,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-50",
       "Artículo 50. Accesibilidad a la Administración de Justi"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title4",
+      "art-12",
+      "Artículo 12. Mesa del Diálogo Civil del Tercer Sector S"
     ]
   ],
   "biotecnologia": [
@@ -18783,6 +18837,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-32",
+      "Artículo 32. Profesionalización de los sectores cultura"
     ]
   ],
   "bibliograficas": [
@@ -21427,6 +21487,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-24",
       "Artículo 24. Medidas de prevención y atención, apoyo y "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención sanitaria y reproductiva."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-34",
+      "Artículo 34. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-41",
+      "Artículo 41. Evaluación de impacto sobre orientación se"
     ]
   ],
   "bilateralmente": [
@@ -23091,6 +23193,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "biomedica": [
@@ -23771,6 +23879,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-110",
       "Artículo 110. Coordinación y cooperación."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "bilingue": [
@@ -24001,6 +24115,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bilingues": [
@@ -24087,6 +24207,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-161",
       "Artículo 161. Incentivos económicos y profesionales."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-58",
+      "Artículo 58. Aprendizaje en la enseñanza reglada."
     ]
   ],
   "bienales": [
@@ -25153,6 +25279,114 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-13",
       "Artículo 13. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-15",
+      "Artículo 15. Calidad y sostenibilidad ambiental."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-19",
+      "Artículo 19. Mercadotecnia."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-7",
+      "Artículo 7. Clasificación de otros modos de transporte "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de los concejos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-14",
+      "Artículo 14. Estrategia de Movilidad Sostenible del Pri"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes Supramunicipales de Movilidad Soste"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-16",
+      "Artículo 16. Plan de Movilidad Sostenible del Área Metr"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes de movilidad sostenible a los centr"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-56",
+      "Artículo 56. Equipaje de mano."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-85",
+      "Artículo 85. Definición y ubicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-132",
+      "Artículo 132. Oficina de la bicicleta y movilidad activ"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-135",
+      "Artículo 135. Vías específicas para ciclistas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-136",
+      "Artículo 136. Estacionamiento de bicicletas."
     ]
   ],
   "bianualmente": [
@@ -26975,6 +27209,72 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-52",
+      "Artículo 52. Vehículos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-56",
+      "Artículo 56. Equipaje de mano."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-83",
+      "Artículo 83. Microplataformas de logística."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-85",
+      "Artículo 85. Definición y ubicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-108",
+      "Artículo 108. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-136",
+      "Artículo 136. Estacionamiento de bicicletas."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-19",
+      "Artículo 19. Calificación energética de edificios de la"
     ]
   ],
   "biosfera": [
@@ -28165,6 +28465,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de Prevención de la Corrupción."
     ]
   ],
   "bizkaia": [
@@ -28549,6 +28855,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-31",
       "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "bioacumule": [
@@ -29615,6 +29927,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-23",
       "Artículo 23. Restricciones a la circulación de vehículo"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-135",
+      "Artículo 135. Vías específicas para ciclistas."
     ]
   ],
   "biosimilar": [
@@ -30205,6 +30529,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title7",
+      "art-76",
+      "Artículo 76. Recaudación e informe de sanciones."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-16",
+      "Artículo 16. Plan de Impulso y Promoción de las Entidad"
     ]
   ],
   "bisabuelo": [
@@ -30663,6 +30999,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Límites de la financiación y dimensión econ"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de Prevención de la Corrupción."
     ]
   ],
   "bioclimaticas": [
@@ -30713,6 +31055,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Valoraciones y auditorías energéticas de ac"
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "bies": [
@@ -31085,6 +31433,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ],
   "bifobia": [
@@ -31177,6 +31531,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho de admisión."
     ]
   ],
   "bison": [
@@ -31419,6 +31797,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-87",
       "Artículo 87. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-6",
+      "Artículo 6. Guía técnica para la mejora de la eficienci"
     ]
   ],
   "bigote": [
@@ -32787,6 +33171,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "biunivoca": [
@@ -32837,6 +33227,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
     ]
   ],
   "bibliobus": [
@@ -33299,6 +33695,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas de información y formación del per"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-13",
+      "Artículo 13. Formación de profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
     ]
   ],
   "bifobica": [
@@ -33331,6 +33739,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-5",
+      "Artículo 5. Diversidad sexual e inclusión en el deporte"
     ]
   ],
   "bipolaridad": [

@@ -271,6 +271,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title4",
       "art-26",
       "Artículo 26. Transferencias de fondos."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos expropiatorios de la Calificación d"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "cceguci": [

@@ -21705,6 +21705,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-63",
+      "Artículo 63. Contratos zonales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-65",
+      "Artículo 65. Incorporación de servicios, adjudicación y"
     ]
   ],
   "liderazgo": [
@@ -30757,6 +30769,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-33",
       "Artículo 33. Abstención."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-33",
+      "Artículo 33. Conflicto de intereses."
     ]
   ],
   "licenciados": [
@@ -31299,6 +31317,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-78",
       "Artículo 78. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-117",
+      "Artículo 117. Composición."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "limiten": [
@@ -32665,6 +32695,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-61",
       "Artículo 61. Régimen de responsabilidad aplicable a las"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-12",
+      "Artículo 12. Extinción de una Cámara provincial o local"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-13",
+      "Artículo 13. Liquidación de una Cámara provincial o loc"
     ]
   ],
   "liquidables": [
@@ -35915,6 +35957,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-12",
       "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-138",
+      "Artículo 138. Libertad de objeto."
     ]
   ],
   "liquidar": [
@@ -38449,6 +38497,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-60",
+      "Artículo 60. Memoria del análisis de impacto normativo."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Departamento competente en I+D+i."
     ]
   ],
   "linguistica": [
@@ -40235,6 +40301,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Colaboración y cooperación en materia de pa"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "libres": [
@@ -41793,6 +41871,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-26",
       "Artículo 26. Formación e integración lingüística en idi"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "litoral": [
@@ -43093,6 +43177,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de autor."
     ]
   ],
   "licuados": [
@@ -51751,6 +51847,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios aplicables a la contratación púb"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazo de duración de los contratos."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-27",
+      "Artículo 27. Control de la ejecución de las cláusulas i"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-31",
+      "Articulo 31. Fomento de la participación de las pymes e"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title5",
+      "art-37",
+      "Artículo 37. Plataforma de licitación electrónica de la"
     ]
   ],
   "licitadores": [
@@ -53093,6 +53225,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-38",
       "Artículo 38. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-21",
+      "Artículo 21. Libertad de creación artística y literaria"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-25",
+      "Artículo 25. Las Administraciones Públicas y el fomento"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-35",
+      "Artículo 35. Dedicación exclusiva al cargo."
     ]
   ],
   "litigiosas": [
@@ -53377,6 +53539,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-121",
       "Artículo 121. El arbitraje, la conciliación y la mediac"
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-18",
+      "Artículo 18. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-152",
+      "Artículo 152. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-191",
+      "Artículo 191. Mediación, conciliación y arbitraje."
     ]
   ],
   "licitadoras": [
@@ -53739,6 +53919,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-74",
       "Artículo 74. Contratación pública."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-6",
+      "Artículo 6. Mejora de la calidad y la comprensibilidad "
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title7",
+      "art-42",
+      "Artículo 42. Medidas contra la corrupción en la contrat"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ],
   "licite": [
@@ -53837,6 +54047,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-57",
       "Artículo 57. Huella de carbono de productos, servicios "
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "liberara": [
@@ -54747,6 +54963,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-86",
+      "Artículo 86. Listado de sustancias, grupos farmacológic"
     ]
   ],
   "licitante": [
@@ -55409,6 +55637,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title4",
+      "art-30",
+      "Artículo 30. Fomento de la contratación de trabajadores"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-25",
+      "Artículo 25. Subrogación laboral."
     ]
   ],
   "liberada": [
@@ -56349,6 +56589,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-6",
+      "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-17",
+      "Artículo 17. Adscripción a las Cámaras."
     ]
   ],
   "libranzas": [
@@ -62403,6 +62655,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-31",
+      "Artículo 31. Resolución y pago."
     ]
   ],
   "literatura": [
@@ -62983,6 +63241,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-35",
       "Artículo 35. Obligaciones y responsabilidad de las pers"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-28",
+      "Artículo 28. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-72",
+      "Artículo 72. Aportaciones de los asociados."
     ]
   ],
   "liquidadoras": [
@@ -66209,6 +66479,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-39",
       "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-45",
+      "Artículo 45. Derecho de voto."
     ]
   ],
   "liberacion": [
@@ -71295,6 +71577,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-27",
+      "Artículo 27. El Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
     ]
   ],
   "limpias": [
@@ -71567,6 +71861,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Actividades sujetas a comunicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "limpio": [
@@ -72325,6 +72625,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes de los deportistas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
     ]
   ],
   "ligas": [
@@ -73699,6 +74029,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title6",
+      "art-67",
+      "Artículo 67. Pleno."
     ]
   ],
   "liquidan": [
@@ -74171,6 +74507,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-37",
       "Artículo 37. Obligaciones de reposición y de indemnizac"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-68",
+      "Artículo 68. Aportaciones voluntarias."
     ]
   ],
   "liquidable": [
@@ -75795,6 +76137,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Aplazamiento excepcional de deudas tributar"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-45",
+      "Artículo 45. Fondo de financiación incondicionado para "
     ]
   ],
   "litigiosos": [
@@ -78005,6 +78353,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-114",
       "Artículo 114. Operaciones finales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-128",
+      "Artículo 128. Disolución y liquidación simultánea."
     ]
   ],
   "liquidatorias": [
@@ -80803,6 +81157,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-88",
+      "Artículo 88. Concepto y finalidad."
     ]
   ],
   "licuado": [
@@ -82693,6 +83053,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title3",
+      "art-26",
+      "Artículo 26. Competencias de la Administración de la Co"
     ]
   ],
   "liberalizadas": [
@@ -83659,6 +84025,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title4",
+      "art-27",
+      "Artículo 27. Modificación de la disposición adicional o"
     ]
   ],
   "liberaliza": [
@@ -84751,6 +85123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "licenciatario": [
@@ -85575,6 +85953,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. Estatutos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatutos."
     ]
   ],
   "libranza": [
@@ -86015,6 +86405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
     ]
   ],
   "licitadas": [
@@ -86213,6 +86609,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-32",
       "Artículo 32. División preferente por lotes."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos electorales, consultas y referéndu"
     ]
   ],
   "liderados": [
@@ -86715,6 +87117,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-6",
+      "Artículo 6. Mejora de la calidad y la comprensibilidad "
     ]
   ],
   "li2i": [
@@ -87919,6 +88327,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Saldos y depósitos abandonados."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "listadas": [
@@ -95797,6 +96211,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-31",
       "Artículo 31. Principios del procedimiento y derechos de"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-27",
+      "Artículo 27. Principios del procedimiento y derechos de"
     ]
   ],
   "liebre": [
@@ -96201,6 +96621,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "liencres": [
@@ -96243,6 +96669,22 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ]
+  ],
+  "linguae": [
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicaciones promovidas por el departamen"
+    ]
+  ],
+  "licitaran": [
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-65",
+      "Artículo 65. Incorporación de servicios, adjudicación y"
     ]
   ]
 };

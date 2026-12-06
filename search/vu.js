@@ -1713,6 +1713,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-33",
+      "Artículo 33. Denuncias."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-48",
+      "Artículo 48. Jerarquía normativa."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-185",
+      "Artículo 185. Infracciones."
     ]
   ],
   "vulnerado": [
@@ -2575,6 +2593,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-39",
       "Artículo 39. Criterios de intervención en bienes cultur"
+    ],
+    [
+      "BOE-A-2019-398",
+      "title3",
+      "art-17",
+      "Artículo 17. No caducidad."
     ]
   ],
   "vulnera": [
@@ -2685,6 +2709,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Vulneración del derecho a la igualdad de op"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-37",
+      "Artículo 37. Limitaciones al ejercicio de actividades p"
     ]
   ],
   "vulneracion": [
@@ -9251,6 +9281,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-36",
+      "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-71",
+      "Artículo 71. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen económico y patrimonial."
     ]
   ],
   "vuelvan": [
@@ -9499,6 +9547,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title3",
+      "art-17",
+      "Artículo 17. No caducidad."
     ]
   ],
   "vuelen": [
@@ -11355,6 +11409,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title5",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-185",
+      "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación de las infracciones."
     ]
   ],
   "vuelto": [

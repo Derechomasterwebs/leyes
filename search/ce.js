@@ -451,6 +451,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
     ]
   ],
   "ceuta": [
@@ -14061,6 +14073,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "cerdo": [
@@ -14461,6 +14479,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "certificacion": [
@@ -16231,6 +16255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "censo": [
@@ -21601,6 +21631,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-74",
       "Artículo 74. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-6",
+      "Artículo 6. Información institucional, organizativa y d"
     ]
   ],
   "cedidas": [
@@ -22485,6 +22521,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de los municipios y resto de "
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-10",
+      "Artículo 10. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-11",
+      "Artículo 11. Agilización y simplificación en el procedi"
     ]
   ],
   "celebrar": [
@@ -29119,6 +29167,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-98",
       "Artículo 98. Reutilización y transferencia de sistemas "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-59",
+      "Artículo 59. Transmisión de los contratos de gestión de"
     ]
   ],
   "cedente": [
@@ -30197,6 +30251,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-155",
+      "Artículo 155. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesionario": [
@@ -31881,6 +31941,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicaciones en la página web corporativa"
     ]
   ],
   "cesar": [
@@ -33427,6 +33493,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Cese y suspensión de funciones."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios personales asociados a la delegació"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-6",
+      "Artículo 6. Información institucional, organizativa y d"
     ]
   ],
   "cerradas": [
@@ -34083,6 +34161,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-86",
       "Artículo 86. Información de los resultados provisionale"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-133",
+      "Artículo 133. Órganos sociales."
     ]
   ],
   "cerrado": [
@@ -36573,6 +36663,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-51",
       "Artículo 51. Órganos de dirección de los organismos púb"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-117",
+      "Artículo 117. Composición."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-22",
+      "Artículo 22. Presidencia y vicepresidencia o vicepresid"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-45",
+      "Artículo 45. La vicepresidencia o vicepresidencias del "
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-43",
+      "Artículo 43. Colaboración con la Oficina de Buen Gobier"
     ]
   ],
   "cesado": [
@@ -37903,6 +38017,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-38",
       "Artículo 38. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-154",
+      "Artículo 154. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-155",
+      "Artículo 155. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-156",
+      "Artículo 156. Régimen económico."
     ]
   ],
   "cesionarias": [
@@ -39017,6 +39149,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-111",
       "Artículo 111. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-89",
+      "Artículo 89. Sanciones."
     ]
   ],
   "celebra": [
@@ -39343,6 +39481,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Habilitación de reuniones de los órganos de"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a la propia imagen."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-44",
+      "Artículo 44. Funcionamiento de la asamblea."
     ]
   ],
   "celebrarlo": [
@@ -41873,6 +42023,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-24",
+      "Artículo 24. Control parlamentario del Gobierno en func"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-27",
+      "Artículo 27. El Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-30",
+      "Artículo 30. El Presidente en funciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-155",
+      "Artículo 155. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesa": [
@@ -42703,6 +42877,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-5",
+      "Artículo 5. Cese."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-26",
+      "Artículo 26. El cese del Gobierno."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-156",
+      "Artículo 156. Régimen económico."
     ]
   ],
   "cedido": [
@@ -50063,6 +50255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-17",
+      "Artículo 17. Registros de organizaciones prestadoras de"
     ]
   ],
   "celebro": [
@@ -50721,6 +50919,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-109",
+      "Artículo 109. Cesión global de activo y pasivo."
     ]
   ],
   "cedulas": [
@@ -55169,6 +55373,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
     ]
   ],
   "centralicen": [
@@ -56779,6 +56995,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-113",
       "Artículo 113. Aplicación efectiva del bien al fin y su "
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-109",
+      "Artículo 109. Cesión global de activo y pasivo."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-110",
+      "Artículo 110. Proyecto de cesión global."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-111",
+      "Artículo 111. Acuerdo de cesión global."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-112",
+      "Artículo 112. Derecho de baja."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-113",
+      "Artículo 113. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-114",
+      "Artículo 114. Escritura de la cesión global."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-116",
+      "Artículo 116. Responsabilidad solidaria por las obligac"
     ]
   ],
   "cedan": [
@@ -57171,6 +57435,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-154",
+      "Artículo 154. Régimen de los socios."
     ]
   ],
   "cero": [
@@ -59473,6 +59743,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2018-15143",
+      "title1",
+      "art-4",
+      "Artículo 4. Fiscalización de los expedientes."
     ]
   ],
   "celebraran": [
@@ -64931,6 +65207,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Censo público."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-18",
+      "Artículo 18. Censo público."
     ]
   ],
   "centrarse": [
@@ -65465,6 +65747,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Cese."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title4",
+      "art-37",
+      "Artículo 37. Cese."
     ]
   ],
   "centralizara": [
@@ -66431,6 +66719,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-9",
+      "Artículo 9. Servicios e infraestructuras de transporte "
     ]
   ],
   "cef": [
@@ -68265,6 +68559,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de dirección política y"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-74",
+      "Artículo 74. Utilización de las instalaciones deportiva"
     ]
   ],
   "centenario": [
@@ -71603,6 +71909,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-30",
       "Artículo 30. Itinerarios formativos."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
     ]
   ],
   "cerrarse": [
@@ -72075,6 +72393,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-29",
+      "Artículo 29. La calidad de los servicios."
     ]
   ],
   "cercanos": [
@@ -74019,6 +74343,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "certificable": [
@@ -74345,6 +74675,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de ampliación de los grandes es"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-84",
+      "Artículo 84. Establecimiento de estaciones de transport"
     ]
   ],
   "celebrandose": [
@@ -75655,6 +75991,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-128",
       "Artículo 128. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-158",
+      "Artículo 158. Objeto, actividades y ámbito."
     ]
   ],
   "cederlo": [
@@ -80187,6 +80529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-114",
       "Artículo 114. Operaciones finales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-126",
+      "Artículo 126. Extinción."
     ]
   ],
   "cenelec": [
@@ -81461,6 +81809,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades y prerrogativas de la Administra"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-8",
+      "Artículo 8. Tutela."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de participación y colaboración."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-34",
+      "Artículo 34. Liquidación y fiscalización de cuentas anu"
     ]
   ],
   "cevhc": [
@@ -82845,6 +83211,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Prescripción de las conductas contrarias a"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-156",
+      "Artículo 156. Régimen económico."
     ]
   ],
   "cereza": [
@@ -83853,6 +84225,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-67",
       "Artículo 67. Vigilancia de la salud de la población."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-13",
+      "Artículo 13. Recursos de protección y de atención a nec"
     ]
   ],
   "cehipar": [
@@ -84429,6 +84807,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "cepa": [
@@ -84899,6 +85283,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-18",
       "Artículo 18. Modificación de la Ley 9/1998, de 22 de ju"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-40",
+      "Artículo 40. El patrocinio deportivo."
     ]
   ],
   "certificarlos": [
@@ -85125,6 +85515,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-153",
+      "Artículo 153. Objeto, actividades y ámbito."
     ]
   ],
   "centrar": [
@@ -86645,6 +87041,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-38",
       "Artículo 38. Ventanilla única de violencia de género."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-8",
+      "Artículo 8. Domicilio social."
     ]
   ],
   "censurados": [
@@ -86671,6 +87073,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-114",
       "Artículo 114. Operaciones finales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-125",
+      "Artículo 125. Balance final de la liquidación."
     ]
   ],
   "cetareas": [
@@ -87037,6 +87445,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-93",
       "Artículo 93. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Anexo de estamentos y esp"
     ]
   ],
   "ceacog": [
@@ -88163,6 +88577,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Personal con puesto de trabajo de Servicios"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Anexo de estamentos y esp"
     ]
   ],
   "cervecero": [
@@ -88977,6 +89403,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad investigadora e in"
     ]
   ],
   "cehopu": [
@@ -90297,6 +90729,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación en el sistema de servicios so"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title4",
+      "art-26",
+      "Artículo 26. Valoración de caso."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title4",
+      "art-28",
+      "Artículo 28. Profesional de referencia."
     ]
   ],
   "cetotiolasa": [
@@ -90321,6 +90777,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ]
+  ],
+  "ceal": [
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de dirección política y"
     ]
   ]
 };

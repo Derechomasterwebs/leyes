@@ -15995,6 +15995,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-26",
+      "Artículo 26. Apoyo a la investigación científica."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "edictal": [
@@ -17655,6 +17667,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuaciones administrativas en materia de "
     ]
   ],
   "editaran": [
@@ -18397,6 +18415,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-63",
       "Artículo 63. Normas de aplicación directa que mejoran l"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
     ]
   ],
   "editando": [
@@ -19407,6 +19431,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libros de texto y material esco"
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
     ]
   ],
   "edafologicas": [
@@ -19887,6 +19917,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-73",
       "Artículo 73. Preparador Físico."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "educadores": [
@@ -20985,6 +21021,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-25",
       "Artículo 25. Deberes legales."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
     ]
   ],
   "editen": [
@@ -22577,6 +22619,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-52",
+      "Artículo 52. Funciones y derechos de las asociaciones d"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ],
   "edu": [
@@ -23157,6 +23211,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-25",
       "Artículo 25. Deberes legales."
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones edificatorias."
     ]
   ],
   "edafologia": [
@@ -24227,6 +24287,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-18",
       "Artículo 18. Identificación del perro en formación para"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de acceso al entorno de las person"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación de los perros de asistencia"
     ]
   ],
   "edic": [
@@ -24299,6 +24383,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edi": [
@@ -24649,6 +24739,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edulcorado": [
@@ -24883,6 +24979,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10. Sensibilización."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-177",
+      "Artículo 177. Acción administrativa e interés público."
     ]
   ],
   "educacionales": [
@@ -25215,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-37",
       "Artículo 37. Obligaciones de la persona adquirente."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
     ]
   ],
   "edafologico": [

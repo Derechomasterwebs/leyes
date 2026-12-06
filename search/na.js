@@ -13549,6 +13549,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-39",
       "Artículo 39. Elementos fundamentales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-130",
+      "Artículo 130. Comunicación previa."
     ]
   ],
   "navegabilidad": [
@@ -22405,6 +22411,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-18",
+      "Artículo 18. Equipamientos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-34",
+      "Artículo 34. Los municipios."
     ]
   ],
   "navarro": [
@@ -24815,6 +24845,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-3",
+      "Artículo 3. Convenio regulador entre ayuntamiento y Com"
     ]
   ],
   "navegado": [
@@ -25619,6 +25655,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-38",
       "Artículo 38. Cuotas."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "nacidos": [
@@ -28575,6 +28617,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-56",
       "Artículo 56. Para hacer efectivo el derecho a la partic"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
     ]
   ],
   "nafo": [
@@ -29565,6 +29613,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-35",
       "Artículo 35. Iniciativa y aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-82",
+      "Artículo 82. Condiciones de los centros de transporte y"
     ]
   ],
   "nazantini": [
@@ -31063,6 +31117,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "naufragada": [
@@ -32881,6 +32941,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesto de trabajo de Conductor, número de p"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-6",
+      "Artículo 6. Titulados de Grado Medio del Servicio Navar"
     ]
   ],
   "narren": [

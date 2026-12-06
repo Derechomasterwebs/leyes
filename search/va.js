@@ -14519,6 +14519,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-40",
       "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-11",
+      "Artículo 11. Agilización y simplificación en el procedi"
     ]
   ],
   "valorada": [
@@ -15391,6 +15397,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Libre elección del dentista personal."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento de fusión e integración de la"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-156",
+      "Artículo 156. Régimen económico."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación económica frente a situaciones "
     ]
   ],
   "validaciones": [
@@ -30925,6 +30955,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-11",
+      "Artículo 11. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-15",
+      "Artículo 15. Agilización y simplificación en el procedi"
     ]
   ],
   "valorado": [
@@ -32267,6 +32309,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Características del patrimonio cultural inm"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title6",
+      "art-75",
+      "Artículo 75. Transportes públicos discrecionales de via"
     ]
   ],
   "variar": [
@@ -33097,6 +33145,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-30",
+      "Artículo 30. El Presidente en funciones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "valorativas": [
@@ -36391,6 +36451,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-33",
       "Artículo 33. Sistemas de acceso."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-6",
+      "Artículo 6. Mejora de la calidad y la comprensibilidad "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimientos de adjudicación."
     ]
   ],
   "variaran": [
@@ -39781,6 +39853,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Criterios de cálculo de la compensación fi"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-64",
+      "Artículo 64. Plan de explotación de los contratos zonal"
     ]
   ],
   "valencia": [
@@ -42963,6 +43041,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-6",
+      "Artículo 6. Del fomento del consumo de productos y serv"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-9",
+      "Artículo 9. La responsabilidad social y el compromiso c"
     ]
   ],
   "valencianidad": [
@@ -44265,6 +44355,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-92",
       "Artículo 92. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-18",
+      "Artículo 18. Memoria anual de responsabilidad social."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de calificación de los proyec"
     ]
   ],
   "valldigna": [
@@ -44599,6 +44707,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Políticas públicas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
     ]
   ],
   "valorarlo": [
@@ -46159,6 +46273,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-49",
       "Artículo 49. Sistemas de firma."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-108",
+      "Artículo 108. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
     ]
   ],
   "variabilidad": [
@@ -46509,6 +46635,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-88",
       "Artículo 88. Requisitos específicos de calidad exigible"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "valuable": [
@@ -47273,6 +47405,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Composición del Punto de Encuentro Familiar"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-45",
+      "Artículo 45. Fondo de financiación incondicionado para "
     ]
   ],
   "vacios": [
@@ -55115,6 +55253,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Artículo 14. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "vacunacion": [
@@ -55711,6 +55855,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas de prevención de infecciones de tr"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "varsovia": [
@@ -57979,6 +58135,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-56",
       "Artículo 56. Asunción de la guarda."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
     ]
   ],
   "varilla": [
@@ -58197,6 +58359,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "vale": [
@@ -58369,6 +58537,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "varia": [
@@ -60815,6 +60989,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-22",
       "Artículo 22. Competencias y controles."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vaga": [
@@ -64189,6 +64369,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-41",
       "Artículo 41. Residuos y envases de productos fitosanita"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
     ]
   ],
   "vacuna": [
@@ -64397,6 +64583,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
     ]
   ],
   "vacunal": [
@@ -64669,6 +64861,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "vacunadas": [
@@ -65277,6 +65475,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-33",
       "Artículo 33. Instituciones consultivas."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-33",
+      "Artículo 33. Medidas sobre el deporte como espectáculo "
     ]
   ],
   "valorase": [
@@ -65285,6 +65489,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-66",
       "Artículo 66. Medidas relativas a la enseñanza de perfec"
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de concertación, procedimientos y c"
     ]
   ],
   "vaciara": [
@@ -66535,6 +66745,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-46",
       "Artículo 46. Red sísmica."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "valorizaran": [
@@ -67823,6 +68039,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-67",
       "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "vaselinas": [
@@ -67941,6 +68163,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ]
+  ],
+  "vasconum": [
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicaciones promovidas por el departamen"
     ]
   ]
 };

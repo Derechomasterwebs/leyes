@@ -10065,6 +10065,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
     ]
   ],
   "botanica": [
@@ -10945,6 +10951,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-81",
       "Artículo 81. Inicio."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-56",
+      "Artículo 56. Inicio."
     ]
   ],
   "borrara": [
@@ -12013,6 +12025,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Bonificación de la tasa fiscal sobre los ju"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-39",
+      "Artículo 39. Contratación administrativa y subvenciones"
     ]
   ],
   "bombeo": [
@@ -17739,6 +17757,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-50",
       "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen de contratación y responsabilidad "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-56",
+      "Artículo 56. Equipaje de mano."
     ]
   ],
   "boyas": [
@@ -20659,6 +20695,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-24",
       "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "boro": [
@@ -22889,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Personal con puesto de trabajo de Servicios"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
     ]
   ],
   "bompus": [
@@ -23121,6 +23169,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades."
     ]
   ],
   "borgona": [
@@ -24091,6 +24145,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-75",
       "Artículo 75. Identificación de instalaciones de residuo"
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios de contratación de la publicidad "
     ]
   ],
   "boligrafos": [

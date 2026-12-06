@@ -27965,6 +27965,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-28",
       "Artículo 28. Principios de la orientación dentro del ap"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "factores": [
@@ -35333,6 +35345,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias comunes de las administracione"
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen de control, inspección y sanción."
     ]
   ],
   "fabricacion": [
@@ -41063,6 +41087,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-30",
+      "Artículo 30. Principio general."
     ]
   ],
   "facilmente": [
@@ -45679,6 +45709,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Deportistas, técnicos, jueces, árbitros y "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-21",
+      "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Promotora e inicio del procedimien"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-27",
+      "Artículo 27. Principios del procedimiento y derechos de"
     ]
   ],
   "favoreceran": [
@@ -46533,6 +46581,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-4",
+      "Artículo 4. Igualdad efectiva de mujeres y de hombres."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-71",
+      "Artículo 71. Requisitos de las instalaciones auxiliares"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso virtual a la cultura. El Portal Digi"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-14",
+      "Artículo 14. De la gestión responsable de los recursos "
     ]
   ],
   "fabricas": [
@@ -48221,6 +48293,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-52",
       "Artículo 52. Resolución de conflictos de interés."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title7",
+      "art-42",
+      "Artículo 42. Medidas contra la corrupción en la contrat"
     ]
   ],
   "falsear": [
@@ -48895,6 +48973,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-16",
       "Artículo 16. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios aplicables a la contratación púb"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-7",
+      "Artículo 7. Consultas preliminares del mercado."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-149",
+      "Artículo 149. Infracciones en el transporte marítimo."
     ]
   ],
   "falsee": [
@@ -52939,6 +53035,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-27",
       "Artículo 27. Censo electoral."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-20",
+      "Artículo 20. Constancia de las condiciones de las ofert"
     ]
   ],
   "favorecera": [
@@ -59077,6 +59179,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Circunstancias modificativas de la responsa"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-59",
+      "Artículo 59. Transmisión de los contratos de gestión de"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-78",
+      "Artículo 78. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-155",
+      "Artículo 155. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "facture": [
@@ -59229,6 +59349,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-48",
       "Artículo 48. Base imponible y métodos de determinación "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-28",
+      "Artículo 28. Contratos de tracto continuado."
     ]
   ],
   "favorablemente": [
@@ -62887,6 +63013,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "factico": [
@@ -64017,6 +64155,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos responsables."
     ]
   ],
   "falsas": [
@@ -64889,6 +65033,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-85",
       "Artículo 85. Publicidad de los servicios físico-deporti"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-16",
+      "Artículo 16. Oferta, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-39",
+      "Artículo 39. Derecho a la información."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "farmaceuticas": [
@@ -69505,6 +69667,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-87",
       "Artículo 87. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito del empleo."
     ]
   ],
   "falsedades": [
@@ -70523,6 +70691,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-89",
       "Artículo 89. Exigencia de reparación de daños y perjuic"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-61",
+      "Artículo 61. Coordinación de paradas."
     ]
   ],
   "facilitan": [
@@ -70999,6 +71173,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "favorecen": [
@@ -72613,6 +72793,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-46",
       "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-66",
+      "Artículo 66. Las funciones de las federaciones deportiv"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-86",
+      "Artículo 86. Listado de sustancias, grupos farmacológic"
     ]
   ],
   "falseen": [
@@ -73385,6 +73577,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal y subjetivo de aplicación."
     ]
   ],
   "fair": [
@@ -76075,6 +76273,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-36",
       "Artículo 36. Adquisición de medicamentos."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
     ]
   ],
   "fabricarse": [
@@ -76203,6 +76413,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-25",
+      "Artículo 25. Servicio técnico y suministro de repuesto."
     ]
   ],
   "fabricados": [
@@ -78633,6 +78849,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-75",
       "Artículo 75. Contabilidad."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-78",
+      "Artículo 78. Contabilidad y cuentas anuales."
     ]
   ],
   "favorecidos": [
@@ -79489,6 +79711,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 9/2010, de 4 de novi"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen de contratación y responsabilidad "
     ]
   ],
   "facturando": [
@@ -80205,6 +80433,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-35",
       "Artículo 35. Liquidaciones periódicas del impuesto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-142",
+      "Artículo 142. Operaciones con terceros."
     ]
   ],
   "faltan": [
@@ -80375,6 +80609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-26",
       "Artículo 26. Quejas, reclamaciones y denuncias."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-33",
+      "Artículo 33. Denuncias."
     ]
   ],
   "facturara": [
@@ -80661,6 +80901,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "farmacopea": [
@@ -84435,6 +84681,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-10",
+      "Artículo 10. La responsabilidad social y la cooperación"
     ]
   ],
   "favorece": [
@@ -84823,6 +85075,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title11",
+      "art-27",
+      "Artículo 27. Principios del procedimiento y derechos de"
     ]
   ],
   "faltasen": [
@@ -86455,6 +86713,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-60",
+      "Artículo 60. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-45",
+      "Artículo 45. Derecho de voto."
     ]
   ],
   "facilitarlos": [
@@ -88275,6 +88545,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos responsables."
     ]
   ],
   "faiip": [
@@ -88471,6 +88747,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Principio de universalidad en el acceso al"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-18",
+      "Artículo 18. Titularidad y ejercicio de las competencia"
     ]
   ],
   "fardos": [
@@ -89143,6 +89425,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición de funciones o facultades."
     ]
   ],
   "fallecieran": [
@@ -90019,6 +90307,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-85",
       "Artículo 85. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-79",
+      "Artículo 79. Sanciones accesorias."
     ]
   ],
   "farolas": [
@@ -92695,6 +92989,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-34",
       "Artículo 34. Comercio."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-188",
+      "Artículo 188. Competencia sancionadora."
     ]
   ],
   "falange": [

@@ -3771,6 +3771,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-11",
+      "Artículo 11. Financiación de servicios adicionales."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
     ]
   ],
   "tarifario": [
@@ -4577,6 +4589,60 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el establecimiento de ser"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-59",
+      "Artículo 59. Prestación de transporte público intermuni"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title3",
+      "art-34",
+      "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación de la actividad."
     ]
   ],
   "tasa": [
@@ -7049,6 +7115,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-21",
       "Artículo 21. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización de tráficos coincidentes."
     ]
   ],
   "tareas": [
@@ -14355,6 +14427,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-41",
+      "Artículo 41. Número de licencias de taxis."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-42",
+      "Artículo 42. Transmisión de las licencias de taxis."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-43",
+      "Artículo 43. Contratación, características y conducción"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title6",
+      "art-75",
+      "Artículo 75. Transportes públicos discrecionales de via"
     ]
   ],
   "tabaquica": [
@@ -15513,6 +15615,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-14",
+      "Artículo 14. Títulos de transporte y coordinación tarif"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-75",
+      "Artículo 75. Competencia inspectora."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-14",
+      "Artículo 14. Estrategia de Movilidad Sostenible del Pri"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-50",
+      "Artículo 50. Tráficos e itinerarios."
     ]
   ],
   "tardar": [
@@ -17537,6 +17669,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo y banco de libros. Fina"
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo. Finalidad y principios"
     ]
   ],
   "tasadora": [
@@ -29841,6 +29979,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -31495,6 +31639,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-30",
+      "Artículo 30. Idoneidad del alto cargo."
     ]
   ],
   "taras": [
@@ -32701,6 +32851,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación del sistema de transporte púb"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-14",
+      "Artículo 14. Títulos de transporte y coordinación tarif"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "taurina": [
@@ -38239,6 +38413,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-58",
       "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "taludes": [
@@ -38957,6 +39137,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos humanos del sistema de I+D+i de C"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-17",
+      "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes y programas de tecnificación deport"
     ]
   ],
   "tacticas": [
@@ -41357,6 +41549,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-136",
       "Artículo 136. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-59",
+      "Artículo 59. Prestación de transporte público intermuni"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
     ]
   ],
   "taradas": [
@@ -42881,6 +43085,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ]
+  ],
+  "tablet": [
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
     ]
   ]
 };

@@ -12503,6 +12503,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-13",
+      "Artículo 13. Revocación por caducidad de la Calificació"
     ]
   ],
   "url": [
@@ -13383,6 +13389,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso a lugares y espacios priv"
     ]
   ],
   "urbanas": [
@@ -15417,6 +15429,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title7",
+      "art-78",
+      "Artículo 78. Los transportes sanitarios."
     ]
   ],
   "urbanizado": [
@@ -17227,6 +17251,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-12",
       "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
     ]
   ],
   "urbanizar": [
@@ -17619,6 +17649,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-68",
       "Artículo 68. Del suelo para urbanizar."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-158",
+      "Artículo 158. Objeto, actividades y ámbito."
     ]
   ],
   "urbanizador": [
@@ -18887,6 +18923,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Dispositivos de apoyo para el traslado de r"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "urda": [
@@ -20507,6 +20549,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title8",
       "art-145",
       "Artículo 145. Planes Generales Municipales de Ordenació"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
     ]
   ],
   "urcabustaiz": [

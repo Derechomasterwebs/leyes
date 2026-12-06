@@ -14715,6 +14715,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-67",
+      "Artículo 67. Obligatoriedad de utilización de las estac"
     ]
   ],
   "asimilables": [
@@ -15509,6 +15515,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-94",
+      "Artículo 94. Proyecto común de fusión."
     ]
   ],
   "asegurar": [
@@ -37543,6 +37561,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Coeducación."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-58",
+      "Artículo 58. Aprendizaje en la enseñanza reglada."
     ]
   ],
   "asignaturas": [
@@ -41599,6 +41623,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-107",
       "Artículo 107. Cooperativas de explotación comunitaria."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-71",
+      "Artículo 71. Servicios con licencia."
     ]
   ],
   "asumiendo": [
@@ -64533,6 +64563,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-104",
+      "Artículo 104. Ámbito de aplicación."
     ]
   ],
   "asesorara": [
@@ -64979,6 +65015,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-77",
       "Artículo 77. Comercio de proximidad."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-33",
+      "Artículo 33. La Administración de la Comunidad Foral de"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes de movilidad sostenible a los centr"
     ]
   ],
   "asesoria": [
@@ -72347,6 +72401,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-53",
       "Artículo 53. Asociaciones de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la práctica de la actividad físic"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-192",
+      "Artículo 192. Principio general."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-193",
+      "Artículo 193. Uniones de sociedades cooperativas."
     ]
   ],
   "asume": [
@@ -75855,6 +75927,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones de la Ertzaintza."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades de tutela de la Administración."
     ]
   ],
   "asamblearios": [
@@ -83283,6 +83361,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "asistidos": [
@@ -85195,6 +85279,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-104",
       "Artículo 104. Cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-5",
+      "Artículo 5. Supuestos de especial protección."
     ]
   ],
   "asimilara": [
@@ -89197,6 +89287,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-52",
       "Artículo 52. Cooperación internacional para el desarrol"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-34",
+      "Artículo 34. Cooperación internacional al desarrollo."
     ]
   ],
   "ascendiente": [
@@ -91801,6 +91903,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-13",
       "Artículo 13. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de asistencia de las Diputaci"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-41",
+      "Artículo 41. Conciliación prejudicial."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title5",
+      "art-20",
+      "Artículo 20. Pleno de la Cámara provincial y local."
     ]
   ],
   "asistieren": [
@@ -95183,6 +95303,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-14",
+      "Artículo 14. Cláusula general de competencias municipal"
     ]
   ],
   "asumiendolas": [
@@ -95595,6 +95721,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-109",
+      "Artículo 109. Procedimiento disciplinario."
     ]
   ],
   "asequible": [
@@ -98543,6 +98675,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-108",
       "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-55",
+      "Artículo 55. Cobertura de riesgos de instalaciones y eq"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-70",
+      "Artículo 70. Utilización de instalaciones deportivas co"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-14",
+      "Artículo 14. Recursos de atención con acceso prioritari"
     ]
   ],
   "asemejaran": [
@@ -100393,6 +100561,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-14",
       "Artículo 14. Entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto."
     ]
   ],
   "aseguraba": [
@@ -100835,6 +101009,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-33",
       "Artículo 33. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-60",
+      "Artículo 60. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "asignandoseles": [
@@ -101477,6 +101657,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-63",
+      "Artículo 63. Requisitos de las estaciones de transporte"
     ]
   ],
   "asesoras": [
@@ -102105,6 +102291,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-12",
+      "Artículo 12. Extinción de una Cámara provincial o local"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-13",
+      "Artículo 13. Liquidación de una Cámara provincial o loc"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la comunidad de gestión del"
     ]
   ],
   "asumieran": [
@@ -102771,6 +102975,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Devengo y pago."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-153",
+      "Artículo 153. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-193",
+      "Artículo 193. Uniones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-194",
+      "Artículo 194. Federaciones de sociedades cooperativas."
     ]
   ],
   "asociase": [
@@ -102877,6 +103099,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Fomento del transporte público."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "asincronamente": [
@@ -106221,6 +106449,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-64",
       "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-18",
+      "Artículo 18. Unidades de transparencia."
     ]
   ],
   "ascenderan": [
@@ -106697,6 +106931,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-44",
       "Artículo 44. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-41",
+      "Artículo 41. Obligaciones de servicio público."
     ]
   ],
   "asimetria": [
@@ -106793,6 +107039,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-24",
       "Artículo 24. Reservas de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2019-464",
+      "title3",
+      "art-8",
+      "Artículo 8. El Inspector General de Servicios."
     ]
   ],
   "aseguran": [
@@ -107075,6 +107327,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "astm": [
@@ -107491,6 +107749,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-82",
+      "Artículo 82. Condiciones de los centros de transporte y"
     ]
   ],
   "aspiradoras": [
@@ -108203,6 +108473,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
     ]
   ],
   "ascendiendo": [
@@ -108711,6 +108987,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-65",
+      "Artículo 65. Las federaciones deportivas canarias."
     ]
   ],
   "aspiracion": [
@@ -109401,6 +109683,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title4",
+      "art-196",
+      "Artículo 196. Fines."
     ]
   ],
   "asesoraran": [
@@ -109907,6 +110195,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-45",
       "Artículo 45. Unidad especializada en materia de partici"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio integral de apoyo a familias y pe"
     ]
   ],
   "asilada": [
@@ -110385,6 +110679,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title6",
+      "art-67",
+      "Artículo 67. Pleno."
     ]
   ],
   "asturianos": [
@@ -110627,6 +110927,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-17",
+      "Artículo 17. Planes de Movilidad Urbana Sostenible."
     ]
   ],
   "asturianas": [
@@ -111031,6 +111337,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-22",
+      "Artículo 22. Instrumentos de evaluación y seguimiento."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-83",
+      "Artículo 83. Microplataformas de logística."
     ]
   ],
   "asturiania": [
@@ -111719,6 +112037,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-37",
       "Artículo 37. Concepto de venta directa."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-88",
+      "Artículo 88. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-89",
+      "Artículo 89. Colaboración y coordinación administrativa"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title6",
+      "art-69",
+      "Artículo 69. Oficina de Buen Gobierno y Lucha contra la"
     ]
   ],
   "asumiere": [
@@ -112865,6 +113207,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-14",
+      "Artículo 14. Parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-153",
+      "Artículo 153. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-158",
+      "Artículo 158. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-172",
+      "Artículo 172. Objeto y régimen jurídico."
     ]
   ],
   "asesorias": [
@@ -113623,6 +113989,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-58",
       "Artículo 58. Ejercicio de la acción popular por la Junt"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
     ]
   ],
   "ascension": [
@@ -113883,6 +114255,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-50",
       "Artículo 50. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-60",
+      "Artículo 60. Responsabilidad."
     ]
   ],
   "asesoran": [
@@ -114295,6 +114673,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Relación de las personas voluntarias con l"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-80",
+      "Artículo 80. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-147",
+      "Artículo 147. Personas trabajadoras de la sociedad coop"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-149",
+      "Artículo 149. Régimen de trabajo."
     ]
   ],
   "asiente": [
@@ -114621,6 +115023,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos."
     ]
   ],
   "aseguraban": [
@@ -115109,6 +115517,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-59",
       "Artículo 59. Promoción de la actividad económica e impu"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "asideros": [
@@ -115311,6 +115725,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ask": [
@@ -115747,6 +116167,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title4",
+      "art-28",
+      "Artículo 28. Profesional de referencia."
     ]
   ],
   "asis": [
@@ -116499,6 +116925,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Especialidades en la acreditación de alguno"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del derecho."
     ]
   ],
   "asbestosis": [
@@ -117003,6 +117435,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-119",
       "Artículo 119. Régimen de las personas socias."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-159",
+      "Artículo 159. Régimen de los socios."
     ]
   ],
   "asexualidad": [
@@ -117169,6 +117607,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho de la ciudadanía."
+    ]
+  ],
+  "asemejen": [
+    [
+      "BOE-A-2019-1541",
+      "title6",
+      "art-36",
+      "Artículo 36. Financiación pública."
     ]
   ]
 };

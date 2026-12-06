@@ -17541,6 +17541,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-42",
       "Artículo 42. Modificación de la Ley 3/2012, de 2 de abr"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas que afectan a las entidades deport"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-60",
+      "Artículo 60. Los clubes deportivos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-62",
+      "Artículo 62. Los clubes o grupos de recreación físico-d"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-37",
+      "Artículo 37. Constitución de los clubes deportivos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-104",
+      "Artículo 104. Sanciones."
     ]
   ],
   "climatica": [
@@ -19899,6 +19929,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-55",
       "Artículo 55. Información juvenil."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title4",
+      "art-12",
+      "Artículo 12. Mesa del Diálogo Civil del Tercer Sector S"
     ]
   ],
   "clave": [
@@ -21025,6 +21061,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-24",
       "Artículo 24. Resolución de concesión demanial."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
     ]
   ],
   "claras": [
@@ -25577,6 +25619,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-45",
       "Artículo 45. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "claro": [
@@ -27899,6 +27959,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-18",
       "Artículo 18. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-20",
+      "Artículo 20. Renovación de instalaciones, equipos, flot"
     ]
   ],
   "clinicas": [
@@ -33395,6 +33461,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-45",
       "Artículo 45. Bonificaciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "clasifica": [
@@ -33913,6 +33991,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-22",
       "Artículo 22. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "clasifiquen": [
@@ -36051,6 +36135,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-92",
       "Artículo 92. Atención inmediata."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-21",
+      "Artículo 21. Personal de las entidades del Tercer Secto"
     ]
   ],
   "cluster": [
@@ -36825,6 +36915,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-26",
       "Artículo 26. Programas de fomento de la I+D+i."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-15",
+      "Artículo 15. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Departamento competente en I+D+i."
     ]
   ],
   "clinometrico": [
@@ -37141,6 +37243,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "clausurar": [
@@ -37197,6 +37305,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas en materia de "
     ]
   ],
   "clasicos": [
@@ -39179,6 +39293,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "cl2006m": [
@@ -39659,6 +39779,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-68",
       "Artículo 68. Regulación de los usos y actividades."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
     ]
   ],
   "cl2012m": [
@@ -39785,6 +39911,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-115",
       "Artículo 115. Retribuciones complementarias en la Ertza"
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "cl2008m": [

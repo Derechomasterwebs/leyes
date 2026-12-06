@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["jc"] = {
       "art-8",
       "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
+  ],
+  "jcyl": [
+    [
+      "BOE-A-2018-11415",
+      "title2",
+      "art-7",
+      "Artículo 7. Colaboradores con la Red."
+    ]
   ]
 };

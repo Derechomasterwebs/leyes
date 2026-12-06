@@ -181,6 +181,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37. Listas de espera."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el establecimiento de ser"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-33",
+      "Artículo 33. Prestación conjunta del transporte público"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "doce": [
@@ -15645,6 +15663,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-40",
       "Artículo 40. Financiación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-136",
+      "Artículo 136. Estacionamiento de bicicletas."
     ]
   ],
   "doctorado": [
@@ -16873,6 +16897,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "doctor": [
@@ -23739,6 +23769,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-61",
       "Artículo 61. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento del Pleno."
     ]
   ],
   "domingos": [
@@ -24481,6 +24517,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-64",
       "Artículo 64. Convocatoria de la consulta ciudadana."
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
     ]
   ],
   "domiciliario": [
@@ -32075,6 +32117,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-18",
+      "Artículo 18. Equipamientos culturales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de excedentes y beneficios."
     ]
   ],
   "documentar": [
@@ -33597,6 +33657,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuantía y pago."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title5",
+      "art-70",
+      "Artículo 70. Autorizaciones y licencias."
     ]
   ],
   "domiciliados": [
@@ -34271,6 +34337,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho de información."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-48",
+      "Artículo 48. Contratación previa y supuestos especiales"
     ]
   ],
   "dolencia": [
@@ -34989,6 +35061,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-22",
       "Artículo 22. Asistencia sociosanitaria."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "domiciliada": [
@@ -35819,6 +35897,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-33",
       "Artículo 33. Comunicación de apertura de cuentas electo"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-48",
+      "Artículo 48. Contratación previa y supuestos especiales"
     ]
   ],
   "documentaran": [
@@ -36559,6 +36643,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. El Sistema de Indicadores Público de Navar"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-61",
+      "Artículo 61. Documentación de inspecciones."
     ]
   ],
   "doloso": [
@@ -38871,6 +38961,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Impuesto sobre transmisiones patrimoniales "
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-48",
+      "Artículo 48. Contratación previa y supuestos especiales"
     ]
   ],
   "dotar": [
@@ -41319,6 +41415,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dolosa": [
@@ -43159,6 +43261,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title7",
+      "art-31",
+      "Artículo 31. Régimen económico de las Cámaras provincia"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title8",
+      "art-49",
+      "Artículo 49. Régimen Económico del Consejo de Cámaras O"
     ]
   ],
   "documenten": [
@@ -43641,6 +43755,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-29",
+      "Artículo 29. Los Servicios de Inspección."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "dominante": [
@@ -46275,6 +46401,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37. Listas de espera."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "domicilios": [
@@ -47283,6 +47415,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-59",
       "Artículo 59. Objetivo y modalidades."
+    ],
+    [
+      "BOE-A-2019-3490",
+      "title2",
+      "art-3",
+      "Artículo 3. Auditoría energética de los centros educati"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-15",
+      "Artículo 15. De la administración socialmente responsab"
     ]
   ],
   "dotado": [
@@ -49631,6 +49775,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Concepto y bienes que lo integran."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-2",
+      "Artículo 2. Grandes instalaciones de ocio."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitudes y documentación."
     ]
   ],
   "dominada": [
@@ -50499,6 +50661,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-21",
       "Artículo 21. De la titularidad de las escuelas de músic"
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen jurídico aplicable a los órganos de"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatutos."
     ]
   ],
   "domesticos": [
@@ -57055,6 +57229,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-22",
       "Artículo 22. Importe de los créditos fiscales."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicio de distribución coordinada de ali"
     ]
   ],
   "dote": [
@@ -57925,6 +58105,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos a cumplir para alcanzar la condi"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones específicas del titular de la"
     ]
   ],
   "dotacionales": [
@@ -58773,6 +58965,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-27",
       "Artículo 27. Colaboración y coordinación con las Entida"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
     ]
   ],
   "doctoradas": [
@@ -59703,6 +59901,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-124",
       "Artículo 124. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-2",
+      "Artículo 2. Grandes instalaciones de ocio."
     ]
   ],
   "dorado": [
@@ -62363,6 +62567,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "dorso": [
@@ -63585,6 +63795,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-44",
+      "Artículo 44. Otorgamiento de autorizaciones interurbana"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-45",
+      "Artículo 45. Autorizaciones interurbanas sin licencia u"
     ]
   ],
   "dobladas": [
@@ -64043,6 +64265,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-21",
       "Artículo 21. Deberes de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-16",
+      "Artículo 16. Deberes."
     ]
   ],
   "domiciliarla": [
@@ -66439,6 +66667,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2019-2710",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia financiera."
     ]
   ],
   "dolar": [
@@ -67825,6 +68059,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "doblamiento": [

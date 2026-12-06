@@ -3043,6 +3043,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-42",
       "Artículo 42. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "gozar": [
@@ -8335,6 +8341,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-33",
+      "Artículo 33. La Comisión de Garantías de la Autonomía L"
     ]
   ],
   "gocen": [
@@ -12681,6 +12693,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-48",
       "Artículo 48. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-4",
+      "Artículo 4. Alcance cronológico del término memoria his"
     ]
   ],
   "gomero": [
@@ -13115,6 +13139,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "gonzalo": [
@@ -14033,6 +14063,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "gobernarlos": [

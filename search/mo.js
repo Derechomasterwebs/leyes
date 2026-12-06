@@ -12081,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Decreto 15/2010, de 4 de "
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-59",
+      "Artículo 59. Informes y dictámenes preceptivos."
     ]
   ],
   "motivo": [
@@ -22567,6 +22573,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-18",
       "Artículo 18. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
     ]
   ],
   "modulos": [
@@ -33383,6 +33395,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. Subvenciones a inquilinos de viviendas pro"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-27",
+      "Artículo 27. Morosidad de las personas consumidoras."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-66",
+      "Artículo 66. Aportaciones obligatorias."
     ]
   ],
   "motivaran": [
@@ -36911,6 +36935,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-21",
       "Artículo 21. Funciones de la Presidenta o del President"
+    ],
+    [
+      "BOE-A-2019-397",
+      "title6",
+      "art-7-2",
+      "Artículo 7. La Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de la Presidencia."
     ]
   ],
   "motivar": [
@@ -39425,6 +39461,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Eficacia."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantía."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-147",
+      "Artículo 147. Infracciones en los helipuertos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-148",
+      "Artículo 148. Infracciones en los aeródromos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-149",
+      "Artículo 149. Infracciones en el transporte marítimo."
     ]
   ],
   "montante": [
@@ -42095,6 +42161,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-33",
       "Artículo 33. Interrupción de la intervención."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-11",
+      "Artículo 11. Periodo de percepción."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "motivarlo": [
@@ -44845,6 +44929,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-37",
       "Artículo 37. Funciones del Consejo de Salud de Área."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-57",
+      "Artículo 57. Entidades deportivas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipología de los recursos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-97",
+      "Artículo 97. Generalidades."
     ]
   ],
   "monumental": [
@@ -54339,6 +54441,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Documento Fundacional o d"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de los contratos públicos de la"
     ]
   ],
   "movilizarlo": [
@@ -56353,6 +56461,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Acreditación y actuación del personal de i"
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación de la responsabilidad social. L"
     ]
   ],
   "montadas": [
@@ -58177,6 +58297,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-20",
+      "Artículo 20. Contratos menores."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-75",
+      "Artículo 75. Competencia inspectora."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-65",
+      "Artículo 65. Incorporación de servicios, adjudicación y"
     ]
   ],
   "motivando": [
@@ -58527,6 +58665,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Acuerdos directos de acción concertada."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinación de puntos de parada y utiliz"
+    ],
+    [
+      "BOE-A-2019-399",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades y funciones de los miembros del"
     ]
   ],
   "monte": [
@@ -63595,6 +63745,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-24",
       "Artículo 24. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-66",
+      "Artículo 66. Relación de las estaciones de transporte d"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-7",
+      "Artículo 7. Clasificación de otros modos de transporte "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de los concejos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-22",
+      "Artículo 22. Instrumentos de evaluación y seguimiento."
     ]
   ],
   "moldes": [
@@ -66807,6 +67011,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-48",
       "Artículo 48. Protección de las personas jóvenes."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de jóvenes LGTBI."
     ]
   ],
   "monitora": [
@@ -68065,6 +68275,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de atención específica."
     ]
   ],
   "mojones": [
@@ -68809,6 +69025,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Modulación del autocontrol."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-26",
+      "Artículo 26. Obsolescencia programada."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de ayudas, medidas y reconocimientos"
     ]
   ],
   "motivaba": [
@@ -71183,6 +71411,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "modernizar": [
@@ -73033,6 +73267,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17. Acceso prioritario."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
     ]
   ],
   "morbilidad": [
@@ -74691,6 +74937,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de ayudas, medidas y reconocimientos"
     ]
   ],
   "mozos": [
@@ -75905,6 +76157,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-106",
       "Artículo 106. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-66",
+      "Artículo 66. Aportaciones obligatorias."
     ]
   ],
   "moderacion": [
@@ -76213,6 +76471,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-53",
+      "Artículo 53. Remuneración."
     ]
   ],
   "modificaran": [
@@ -76521,6 +76785,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-34",
       "Artículo 34. Estructura orgánica de las Direcciones Gen"
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-57",
+      "Artículo 57. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos."
     ]
   ],
   "mostrasen": [
@@ -79847,6 +80123,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-36",
       "Artículo 36. Suspensión, plan de viabilidad y disolució"
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan de viabilidad."
     ]
   ],
   "modal": [
@@ -79987,6 +80269,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-13",
       "Artículo 13. Adquisición condicional y modal."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-9",
+      "Artículo 9. Servicios e infraestructuras de transporte "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-85",
+      "Artículo 85. Definición y ubicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-132",
+      "Artículo 132. Oficina de la bicicleta y movilidad activ"
     ]
   ],
   "montera": [
@@ -80249,6 +80549,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "moleculas": [
@@ -80535,6 +80847,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicaciones promovidas por el departamen"
     ]
   ],
   "modulares": [
@@ -80761,6 +81079,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina Dental Comunitaria en el Servicio "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-25",
+      "Artículo 25. Consejo de la Movilidad del Principado de "
     ]
   ],
   "monitorizados": [
@@ -80981,6 +81305,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-70",
       "Artículo 70. Colaboración."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "modificativos": [
@@ -81215,6 +81545,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Excepciones y modulación de los criterios."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-17",
+      "Artículo 17. Porcentaje de ahorro de energía."
     ]
   ],
   "modem": [
@@ -82489,6 +82825,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "morales": [
@@ -82893,6 +83235,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
     ]
   ],
   "modifico": [
@@ -83189,6 +83549,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-18",
       "Artículo 18. Sanciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-90",
+      "Artículo 90. Causas modificativas o extintivas de la re"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-114",
+      "Artículo 114. Circunstancias modificativas o extintivas"
     ]
   ],
   "moluscos": [
@@ -84339,6 +84711,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "morro": [
@@ -84779,6 +85157,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas de apoyo al uso de infraestructura"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "modems": [
@@ -85035,6 +85419,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-32",
       "Artículo 32. Limitaciones al uso."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "montadores": [
@@ -85695,6 +86085,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-25",
       "Artículo 25. Medidas cautelares o provisionales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-146",
+      "Artículo 146. Infracciones en los transportes por cable"
     ]
   ],
   "motorizadas": [
@@ -87233,6 +87629,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de la diversidad familiar."
     ]
   ],
   "monomarental": [
@@ -87803,6 +88205,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title7",
+      "art-79",
+      "Artículo 79. Los transportes funerarios."
     ]
   ],
   "moderado": [
@@ -89275,6 +89683,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-6",
       "Artículo 6. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-28",
+      "Artículo 28. Funciones de las Oficinas de Movilidad Sos"
     ]
   ],
   "monitorizado": [
@@ -90831,6 +91257,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-56",
       "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
     ]
   ],
   "motivandoles": [
@@ -92419,6 +92851,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-53",
       "Artículo 53. Tipificación de las infracciones muy grave"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-104",
+      "Artículo 104. Ámbito de aplicación."
     ]
   ],
   "molibdeno": [
@@ -92683,6 +93121,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-68",
       "Artículo 68. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
     ]
   ],
   "motocultor": [
@@ -96463,6 +96907,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "morsas": [
@@ -97101,6 +97551,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-53",
       "Artículo 53. Funciones del Instituto Vasco de Salud Púb"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-19",
+      "Artículo 19. Promoción por las Administraciones pública"
     ]
   ],
   "motoras": [
@@ -97573,6 +98029,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "monetarizadas": [
@@ -98653,6 +99115,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-70",
       "Artículo 70. Papeletas y actas de una consulta ciudadan"
+    ]
+  ],
+  "modulen": [
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
+    ]
+  ],
+  "monedero": [
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-17",
+      "Artículo 17. De la provisión de alimentación."
     ]
   ]
 };

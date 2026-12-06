@@ -3727,6 +3727,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-12",
       "Artículo 12. Efectos de la integración en el Sistema ga"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title1",
+      "art-4",
+      "Artículo 4. Reuniones."
     ]
   ],
   "ites": [
@@ -4171,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-44",
       "Artículo 44. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación de la actividad."
     ]
   ],
   "items": [

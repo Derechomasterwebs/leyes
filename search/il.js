@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-13",
       "Artículo 13. Auditorías energéticas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title11",
+      "art-134",
+      "Artículo 134. Paneles informativos e iluminación de tún"
     ]
   ],
   "ilicitas": [
@@ -1449,6 +1455,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones para solicitar la cobertura."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-39",
+      "Artículo 39. Voluntariado en el ámbito de protección ci"
     ]
   ],
   "ilegal": [
@@ -4773,6 +4785,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-9",
       "Artículo 9. Inscripción en el registro de los canales c"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-91",
+      "Artículo 91. Continuidad de la sociedad transformada."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de otras sociedades en soci"
     ]
   ],
   "ilegalidades": [
@@ -5883,6 +5907,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-18",
       "Artículo 18. Sanciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-23",
+      "Artículo 23. La nulidad de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title5",
+      "art-59",
+      "Artículo 59. Denunciante."
     ]
   ],
   "ilustrisima": [
@@ -8421,6 +8457,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-22",
       "Artículo 22. Cláusulas contractuales."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
     ]
   ],
   "ilicitamente": [
@@ -8747,6 +8789,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-64",
       "Artículo 64. Efectos y posibilidad de suspensión de las"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-150",
+      "Artículo 150. Sanciones."
     ]
   ],
   "ilustrada": [
@@ -9457,6 +9505,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones de las entidades de gestión."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "ilmo": [
@@ -9745,6 +9799,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-93",
       "Artículo 93. Papel del profesorado en la transformación"
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
     ]
   ],
   "ilegitimidad": [

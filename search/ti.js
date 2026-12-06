@@ -15671,6 +15671,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-69",
       "Artículo 69. Profesiones reguladas de la actividad físi"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "tipificacion": [
@@ -17207,6 +17213,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-34",
       "Artículo 34. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-141",
+      "Artículo 141. Socios, actividad cooperativizada y objet"
     ]
   ],
   "tir": [
@@ -19057,6 +19069,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-28",
+      "Artículo 28. La asistencia sanitaria de las personas de"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-17",
+      "Artículo 17. De la provisión de alimentación."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-15",
+      "Artículo 15. De la promoción y formación del empleo."
     ]
   ],
   "ticu": [
@@ -22039,6 +22069,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimientos de imposición de penalidade"
     ]
   ],
   "titulizar": [
@@ -29377,6 +29413,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-17",
       "Artículo 17. Gestión cooperativa y sostenible del ciclo"
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-64",
+      "Artículo 64. Medios de comunicación social, comunicacio"
     ]
   ],
   "tireostatico": [
@@ -29859,6 +29907,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-91",
       "Artículo 91. Información al Parlamento sobre las opera­"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
     ]
   ],
   "tinglados": [
@@ -30361,6 +30415,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-52",
+      "Artículo 52. Tipología y clasificación."
     ]
   ],
   "titeres": [

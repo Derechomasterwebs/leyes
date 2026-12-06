@@ -589,6 +589,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Régimen jurídico y protección."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-58",
+      "Artículo 58. La dirección general."
     ]
   ],
   "lecho": [
@@ -14325,6 +14337,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-65",
+      "Artículo 65. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-44",
+      "Artículo 44. Funcionamiento de la asamblea."
     ]
   ],
   "lenguaje": [
@@ -15715,6 +15739,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-42",
+      "Artículo 42. Normativa en instalaciones deportivas."
     ]
   ],
   "lectiva": [
@@ -20615,6 +20645,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades y prerrogativas de la Administra"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title2",
+      "art-7",
+      "Artículo 7. El municipio."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones sociales."
     ]
   ],
   "legitimacion": [
@@ -25841,6 +25883,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones de representación."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-44",
+      "Artículo 44. Los decretos legislativos."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title5",
+      "art-61",
+      "Artículo 61. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones del Consejo de Política Local."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-39",
+      "Artículo 39. Participación de la Comisión de Garantías "
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-40",
+      "Artículo 40. Participación en la tramitación parlamenta"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title7",
+      "art-73",
+      "Artículo 73. Consejo de Transportes de Castilla y León."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-7",
+      "Artículo 7. Información de relevancia jurídica."
     ]
   ],
   "legislador": [
@@ -27527,6 +27623,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-124",
       "Artículo 124. Declaración de lesividad de actos anulabl"
+    ],
+    [
+      "BOE-A-2019-397",
+      "title4",
+      "art-14",
+      "Artículo 14. Revisión de oficio."
     ]
   ],
   "legados": [
@@ -30987,6 +31089,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-34",
       "Artículo 34. Inadmisibilidad."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-6",
+      "Artículo 6. Trámite de admisión de la iniciativa."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title3",
+      "art-17",
+      "Artículo 17. No caducidad."
+    ],
+    [
+      "BOE-A-2019-399",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-16",
+      "Artículo 16. Plan de Impulso y Promoción de las Entidad"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan Estratégico de Transparencia."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title6",
+      "art-67",
+      "Artículo 67. Pleno."
     ]
   ],
   "legitimos": [
@@ -32607,6 +32745,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-49",
       "Artículo 49. Modelos de memorandos de entendimiento."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "leve": [
@@ -34737,6 +34881,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Usos del suelo y transformaciones urbanísti"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación social."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-14",
+      "Artículo 14. Secciones."
     ]
   ],
   "lege": [
@@ -36693,6 +36849,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas de salvaguarda de los bienes cultu"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-120",
+      "Artículo 120. Los liquidadores."
     ]
   ],
   "leyendas": [
@@ -38249,6 +38417,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-64",
       "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-17",
+      "Artículo 17. Clausulado de los contratos."
     ]
   ],
   "lectora": [
@@ -38389,6 +38563,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-12",
       "Artículo 12. Valoración de discapacidad."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-5",
+      "Artículo 5. Supuestos de especial protección."
     ]
   ],
   "legalizadas": [
@@ -38819,6 +38999,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-61",
       "Artículo 61. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-464",
+      "title1",
+      "art-3",
+      "Artículo 3. Deber de colaboración."
     ]
   ],
   "letrada": [
@@ -43257,6 +43443,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-22",
+      "Artículo 22. Personal de investigación de la Universida"
     ]
   ],
   "lesionen": [
@@ -43733,6 +43925,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-42",
       "Artículo 42. Impugnación de los acuerdos del órgano de "
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-58",
+      "Artículo 58. La dirección general."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-61",
+      "Artículo 61. Acciones de responsabilidad."
     ]
   ],
   "legitime": [
@@ -45383,6 +45593,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-64",
       "Artículo 64. Colaboración entre administraciones en mat"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
     ]
   ],
   "lesionan": [
@@ -46287,6 +46509,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas en materia de bienestar animal en "
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-70",
+      "Artículo 70. Medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -47227,6 +47455,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimientos negociados."
     ]
   ],
   "legatarios": [
@@ -48529,6 +48763,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title3",
+      "art-8",
+      "Artículo 8. Gestión del sistema de préstamo."
     ]
   ],
   "lechos": [
@@ -51413,6 +51659,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-9",
+      "Artículo 9. Reparación de los daños."
     ]
   ],
   "legitiman": [
@@ -51849,6 +52107,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-24",
       "Artículo 24. Medidas de prevención y atención, apoyo y "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención sanitaria y reproductiva."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-34",
+      "Artículo 34. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-41",
+      "Artículo 41. Evaluación de impacto sobre orientación se"
     ]
   ],
   "legatario": [
@@ -54503,6 +54803,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-13",
+      "Artículo 13. Museos y colecciones museográficas permane"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-21",
+      "Artículo 21. Libertad de creación artística y literaria"
     ]
   ],
   "lecto": [
@@ -54741,6 +55059,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-60",
+      "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2018-14948",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación de las infracciones."
     ]
   ],
   "lecciones": [
@@ -55401,6 +55731,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-25",
+      "Artículo 25. Adquisición de la condición de socio."
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de Ordenación con Incidencia Territori"
     ]
   ],
   "lejano": [
@@ -60451,6 +60793,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Sustitución y/o traslado."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "legitimador": [
@@ -62271,6 +62619,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "leishmaniosis": [
@@ -62327,6 +62681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "leb": [
@@ -62785,6 +63145,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11930",
+      "title1",
+      "art-2",
+      "Artículo 2. Complemento de carrera profesional."
     ]
   ],
   "levadura": [
@@ -63947,6 +64313,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "legislen": [
@@ -64095,6 +64467,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho de admisión."
     ]
   ],
   "lesionarse": [
@@ -64149,6 +64545,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "lentos": [
@@ -64759,6 +65161,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-5",
+      "Artículo 5. Diversidad sexual e inclusión en el deporte"
     ]
   ],
   "lentejuela": [
@@ -65023,6 +65431,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-22",
+      "Artículo 22. Protocolo de prevención de comportamientos"
     ]
   ],
   "leonado": [
@@ -65039,6 +65453,20 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 7/2018, de 2 de agos"
+    ]
+  ],
+  "lesbica": [
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes y contenidos educativos."
     ]
   ]
 };

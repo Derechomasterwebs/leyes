@@ -4241,6 +4241,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-37",
       "Artículo 37. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-48",
+      "Artículo 48. Adjudicación e inauguración del servicio."
     ]
   ],
   "ajena": [
@@ -16915,6 +16921,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-139",
+      "Artículo 139. Régimen jurídico."
     ]
   ],
   "ajonjoli": [

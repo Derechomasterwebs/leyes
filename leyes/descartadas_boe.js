@@ -3487,5 +3487,13 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2019-3912": {
     "fechaAct": "20251220T112027Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2018-17063": {
+    "fechaAct": "20251220T105319Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2018-17064": {
+    "fechaAct": "20251220T105319Z",
+    "motivo": "sin fecha informada"
   }
 };

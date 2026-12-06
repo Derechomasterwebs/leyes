@@ -5965,6 +5965,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Emplazamientos con actividad de deposición "
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title3",
+      "art-9",
+      "Artículo 9. Principios de la acción concertada."
     ]
   ],
   "equidad": [
@@ -7275,6 +7287,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-46",
+      "Artículo 46. Representación."
     ]
   ],
   "eqar": [
@@ -10189,6 +10207,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-48",
       "Artículo 48. Enajenación, arrendamiento, segregación y "
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-34",
+      "Artículo 34. Sistema de alerta para la detección tempra"
     ]
   ],
   "equipajes": [
@@ -10965,6 +10989,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-34",
       "Artículo 34. Administración y cobro de los precios públ"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-129",
+      "Artículo 129. Clasificación en cuanto a su finalidad."
     ]
   ],
   "equipamiento": [
@@ -18147,6 +18195,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-20",
       "Artículo 20. Eliminación de la brecha salarial de géner"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "equitativos": [
@@ -18481,6 +18535,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito del empleo públic"
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-4",
+      "Artículo 4. Operaciones con terceros."
     ]
   ],
   "equiparados": [
@@ -18939,6 +19005,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-13",
       "Artículo 13. De las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-27",
+      "Artículo 27. Altos cargos del Principado de Asturias."
     ]
   ],
   "equiparadas": [
@@ -19649,6 +19721,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-56",
+      "Artículo 56. Equipaje de mano."
     ]
   ],
   "equipan": [
@@ -20019,6 +20109,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-105",
       "Artículo 105. Equipamientos deportivos y de actividad f"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-167",
+      "Artículo 167. Socios de naturaleza o de utilidad públic"
     ]
   ],
   "equipar": [
@@ -20099,6 +20195,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-43",
       "Artículo 43. Obligaciones del sector residencial en edi"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales."
     ]
   ],
   "equivaler": [
@@ -20659,6 +20761,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
     ]
   ],
   "equivaldria": [
@@ -20723,6 +20831,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-9",
+      "Artículo 9. Denominación social."
     ]
   ],
   "equivoco": [
@@ -21215,6 +21329,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de limitación a la densidad ganader"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "equilibrios": [
@@ -21415,6 +21535,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-67",
       "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias comunes de las administracione"
     ]
   ],
   "equivalga": [
@@ -21813,6 +21939,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-102",
       "Artículo 102. Escisión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-105",
+      "Artículo 105. Régimen de la escisión."
     ]
   ],
   "equinoccial": [
@@ -24093,6 +24225,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-104",
       "Artículo 104. Derecho a una buena administración."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
     ]
   ],
   "equitacion": [
@@ -24367,6 +24505,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "equinos": [
@@ -25213,6 +25363,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-52",
       "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de adjudicación del contrato."
     ]
   ],
   "equilibran": [

@@ -531,6 +531,42 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-36",
       "Artículo 36. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-5",
+      "Artículo 5. Observatorio aragonés contra la discriminac"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-9",
+      "Artículo 9. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-20",
+      "Artículo 20. Contratación de personal investigador de c"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title2",
+      "art-22",
+      "Artículo 22. Personal de investigación de la Universida"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-31",
+      "Artículo 31. Consejo de la Ciencia, la Tecnología y la "
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-32",
+      "Artículo 32. Consejo Asesor de Investigación y Desarrol"
     ]
   ],
   "zanjas": [

@@ -1209,6 +1209,30 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-23",
+      "Artículo 23. Universidad."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-30",
+      "Artículo 30. Promoción de la diversidad y la inclusión."
     ]
   ],
   "lgtbifobica": [
@@ -1259,6 +1283,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-29",
       "Artículo 29. Protección de la dignidad de las personas "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación de las sanciones."
     ]
   ],
   "lgp": [

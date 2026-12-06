@@ -4816,5 +4816,13 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
     ]
+  ],
+  "dramatizacion": [
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
+    ]
   ]
 };

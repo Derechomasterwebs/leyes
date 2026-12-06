@@ -12997,6 +12997,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios y valores de la acción voluntari"
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-40",
+      "Artículo 40. Derecho a la educación."
     ]
   ],
   "criticos": [
@@ -13707,6 +13713,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-18",
+      "Artículo 18. Sistema de seguimiento del transporte públ"
     ]
   ],
   "creadas": [
@@ -22269,6 +22281,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Sectores culturales, creativos y deportivos"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-20",
+      "Artículo 20. Participación en los procesos de decisione"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-33",
+      "Artículo 33. La Administración de la Comunidad Foral de"
     ]
   ],
   "crueldad": [
@@ -24195,6 +24225,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-17",
+      "Artículo 17. Ecosistema cultural y creativo."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-18",
+      "Artículo 18. Equipamientos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-34",
+      "Artículo 34. Los municipios."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "crimen": [
@@ -29117,6 +29183,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "crucen": [
@@ -30507,6 +30579,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones de las administraciones pública"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-21",
+      "Artículo 21. Libertad de creación artística y literaria"
     ]
   ],
   "creibles": [
@@ -31077,6 +31167,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-146",
       "Artículo 146. Cumplimiento de la sanción."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-4",
+      "Artículo 4. Alcance cronológico del término memoria his"
     ]
   ],
   "creciente": [
@@ -31869,6 +31965,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "critica": [
@@ -35141,6 +35243,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
     ]
   ],
   "crecimientoyalamejora": [
@@ -35679,6 +35787,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "creativa": [
@@ -35885,6 +36005,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-57",
       "Artículo 57. Objetivos prioritarios de la Red Asturiana"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
     ]
   ],
   "criticamente": [
@@ -36329,6 +36455,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-113",
       "Artículo 113. Tecnologías de la información y comunicac"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "crece": [
@@ -36651,6 +36783,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Sobre el fomento, promoción y difusión de l"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas en el ámbito de la cultura."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-17",
+      "Artículo 17. Ecosistema cultural y creativo."
     ]
   ],
   "cruzamientos": [
@@ -39649,6 +39793,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-113",
       "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias comunes de las administracione"
     ]
   ],
   "cronograma": [
@@ -40029,6 +40185,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-32",
       "Artículo 32. El Plan Estratégico del Trabajo Autónomo e"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación de Gran Instalación de Ocio."
     ]
   ],
   "creador": [
@@ -40231,6 +40393,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-129",
+      "Artículo 129. Clasificación en cuanto a su finalidad."
     ]
   ],
   "creativos": [
@@ -40347,6 +40515,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-55",
       "Artículo 55. Información juvenil."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-18",
+      "Artículo 18. Equipamientos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-21",
+      "Artículo 21. Libertad de creación artística y literaria"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "crien": [
@@ -40579,6 +40771,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-25",
       "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-37",
+      "Artículo 37. Financiación privada, mecenazgo y crowdfun"
     ]
   ],
   "crowdlending": [
@@ -40699,6 +40897,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title4",
+      "art-33",
+      "Artículo 33. La Administración de la Comunidad Foral de"
     ]
   ],
   "cristalizacion": [
@@ -41435,6 +41651,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-92",
       "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios Generales."
     ]
   ],
   "creencia": [
@@ -42055,6 +42277,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title6",
+      "art-65",
+      "Artículo 65. Principios éticos."
     ]
   ],
   "cromatografico": [
@@ -44599,6 +44827,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-104",
+      "Artículo 104. Ámbito de aplicación."
     ]
   ],
   "criptologia": [
@@ -45587,6 +45821,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "cromatica": [
@@ -46365,6 +46605,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Uso de la bandera de Navarra."
+    ]
+  ],
+  "crossdresses": [
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "creasen": [
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-67",
+      "Artículo 67. Reconocimiento."
     ]
   ]
 };

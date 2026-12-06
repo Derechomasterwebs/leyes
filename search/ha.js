@@ -33731,6 +33731,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-26",
       "Artículo 26. Clasificación de las viviendas por su grad"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-60",
+      "Artículo 60. Responsabilidad."
     ]
   ],
   "haberla": [
@@ -39755,6 +39761,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-108",
       "Artículo 108. Derecho a la presentación de escritos y d"
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes."
     ]
   ],
   "habidas": [
@@ -40201,6 +40213,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-64",
       "Artículo 64. Ejercicio social y cuentas anuales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-78",
+      "Artículo 78. Contabilidad y cuentas anuales."
     ]
   ],
   "haberle": [
@@ -45357,6 +45375,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-60",
       "Artículo 60. Derechos específicos en la atención sanita"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
     ]
   ],
   "haciendas": [
@@ -47137,6 +47161,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinación de competencias y cooperación"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja obligatoria."
     ]
   ],
   "hallarse": [
@@ -55339,6 +55375,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-120",
       "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-150",
+      "Artículo 150. Sanciones."
     ]
   ],
   "habiendolos": [
@@ -57375,6 +57417,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-8",
+      "Artículo 8. Información económica, presupuestaria y est"
     ]
   ],
   "hallada": [
@@ -58373,6 +58421,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-55",
       "Artículo 55. Vigencia y complementariedad de los planes"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
     ]
   ],
   "habitan": [
@@ -58717,6 +58771,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-56",
       "Artículo 56. Patronatos de parques naturales."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "habilitando": [
@@ -58995,6 +59061,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Calidad de vida."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-53",
+      "Artículo 53. Los espacios deportivos para el deporte en"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-54",
+      "Artículo 54. Los espacios deportivos para el deporte en"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "habilitaran": [
@@ -63291,6 +63375,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title4",
+      "art-24",
+      "Artículo 24. Objeto del presente título."
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "hablantes": [
@@ -65417,6 +65519,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-126-bis",
       "Artículo 126 bis. Principios generales."
+    ],
+    [
+      "BOE-A-2019-3491",
+      "title3",
+      "art-29",
+      "Artículo 29. Del derecho a la inclusión."
     ]
   ],
   "habilitare": [
@@ -66419,6 +66527,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Programa de Deporte en Edad Escolar."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-14",
+      "Artículo 14. Libro y bibliotecas."
     ]
   ],
   "hacerle": [
@@ -67143,6 +67257,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-57",
       "Artículo 57. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "hablen": [
@@ -68077,6 +68197,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-126-quater",
       "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades de intervención del Tercer Sect"
     ]
   ],
   "hacerlos": [
@@ -68433,6 +68559,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title3",
+      "art-15",
+      "Artículo 15. Funcionamiento del Consejo de Gobierno."
     ]
   ],
   "habilitarla": [
@@ -69801,6 +69933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-61",
       "Artículo 61. Actividades de tiempo libre."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "halar": [
@@ -70117,6 +70255,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Definición de competencia de las entidades"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición de competencia municipal."
     ]
   ],
   "hayase": [
@@ -70883,6 +71027,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-3488",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "habilitarian": [
@@ -72523,6 +72673,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-631-18",
       "Artículo 631-18. Requisitos."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de fractura hidráulica."
     ]
   ],
   "hacha": [

@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "giro": [
@@ -1385,6 +1391,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-15",
       "Artículo 15. Precios públicos y tasas municipales."
+    ],
+    [
+      "BOE-A-2019-464",
+      "title1",
+      "art-3",
+      "Artículo 3. Deber de colaboración."
     ]
   ],
   "girarse": [
@@ -4401,6 +4413,32 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-4",
       "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ]
+  ],
+  "gio": [
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones específicas del titular de la"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen jurídico especial en materia de Ju"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-13",
+      "Artículo 13. Revocación por caducidad de la Calificació"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-15",
+      "Artículo 15. De la promoción y formación del empleo."
     ]
   ]
 };

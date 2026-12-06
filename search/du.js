@@ -1709,6 +1709,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de formación para el empleo."
     ]
   ],
   "duelo": [
@@ -3733,6 +3739,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-83",
       "Artículo 83. Principios que deben regir el escrutinio."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-14",
+      "Artículo 14. Cláusula general de competencias municipal"
     ]
   ],
   "duplicidades": [
@@ -4545,6 +4557,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-14",
+      "Artículo 14. Cláusula general de competencias municipal"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-23",
+      "Artículo 23. Encomienda de gestión o delegación de comp"
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicio de distribución coordinada de ali"
     ]
   ],
   "duplo": [
@@ -4877,6 +4913,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title3",
+      "art-186",
+      "Artículo 186. Sanciones."
     ]
   ],
   "dudas": [
@@ -6033,6 +6075,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-120",
+      "Artículo 120. Los liquidadores."
     ]
   ],
   "duradero": [
@@ -8727,6 +8775,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-130",
+      "Artículo 130. Objeto."
     ]
   ],
   "duren": [
@@ -12767,6 +12821,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-25",
+      "Artículo 25. Servicio técnico y suministro de repuesto."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-26",
+      "Artículo 26. Obsolescencia programada."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "dudar": [
@@ -13945,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-125",
+      "Artículo 125. Balance final de la liquidación."
     ]
   ],
   "duplicaran": [
@@ -15291,6 +15369,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la economía circular."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title2",
+      "art-26",
+      "Artículo 26. Obsolescencia programada."
     ]
   ],
   "duraderos": [

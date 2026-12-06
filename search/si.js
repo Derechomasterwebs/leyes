@@ -17217,6 +17217,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Fomento, desarrollo tecnológico e innovació"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "significar": [
@@ -17363,6 +17369,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-24",
       "Artículo 24. Neutralidad, imparcialidad e integridad."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación del sistema de transporte púb"
     ]
   ],
   "simulacion": [
@@ -23513,6 +23525,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-95",
       "Artículo 95. Personal eventual."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title6",
+      "art-67",
+      "Artículo 67. Pleno."
     ]
   ],
   "silvestre": [
@@ -33425,6 +33443,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title3",
+      "art-37",
+      "Artículo 37. Financiación privada, mecenazgo y crowdfun"
+    ],
+    [
+      "BOE-A-2019-994",
+      "title5",
+      "art-48",
+      "Artículo 48. Valorización y transferencia del conocimie"
     ]
   ],
   "simultaneidad": [
@@ -36263,6 +36299,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sindicato": [
@@ -37051,6 +37093,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Información en materia de empleo en el sec"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-121",
+      "Artículo 121. Intervención de la liquidación."
     ]
   ],
   "sindicacion": [
@@ -41619,6 +41667,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-44",
       "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "significativas": [
@@ -44633,6 +44693,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-129",
       "Artículo 129. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-37",
+      "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
     ]
   ],
   "siendole": [
@@ -45091,6 +45157,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-71",
       "Artículo 71. Organización, funcionamiento y régimen est"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-4",
+      "Artículo 4. Operaciones con terceros."
     ]
   ],
   "similares": [
@@ -56087,6 +56159,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-96",
       "Artículo 96. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "sindica": [
@@ -63063,6 +63141,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-994",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación de la responsabilidad social. L"
     ]
   ],
   "significativamente": [
@@ -69239,6 +69329,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones ad intra y ad extra."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios y prestaciones objeto de concerta"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-82",
+      "Artículo 82. Registro Aragonés de Técnicos y Profesiona"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-30",
+      "Artículo 30. Incentivos del personal docente en investi"
     ]
   ],
   "signifiquen": [
@@ -69391,6 +69499,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-12",
       "Artículo 12. Ventas con pérdida."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-35",
+      "Artículo 35. Comisión para el Impulso de la Actividad E"
     ]
   ],
   "sistemicos": [
@@ -69701,6 +69815,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17221",
+      "title5",
+      "art-16",
+      "Artículo 16. Plan de Impulso y Promoción de las Entidad"
     ]
   ],
   "sintetizarse": [
@@ -70041,6 +70161,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-70",
       "Artículo 70. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title4",
+      "art-10",
+      "Artículo 10. Prohibiciones."
     ]
   ],
   "siembra": [
@@ -70897,6 +71023,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-47",
+      "Artículo 47. Inicio de los transportes interurbanos de "
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title4",
+      "art-48",
+      "Artículo 48. Contratación previa y supuestos especiales"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-7",
+      "Artículo 7. Clasificación de otros modos de transporte "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title2",
+      "art-18",
+      "Artículo 18. Objeto de los Planes de Movilidad."
     ]
   ],
   "silla": [
@@ -72171,6 +72321,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-31",
       "Artículo 31. Procedimiento para ordenar la retirada de "
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-366",
+      "title3",
+      "art-9",
+      "Artículo 9. Procesos electorales, consultas y referéndu"
     ]
   ],
   "signo": [
@@ -75633,6 +75795,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32. Gestión de las figuras de calidad."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-90",
+      "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-55",
+      "Artículo 55. Conflicto de intereses."
     ]
   ],
   "simplificada": [
@@ -76937,6 +77111,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-46",
       "Artículo 46. Red sísmica."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "sismicidad": [
@@ -76957,6 +77137,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "sismica": [
@@ -77049,6 +77241,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-46",
       "Artículo 46. Red sísmica."
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "sismorresistente": [
@@ -77785,6 +77983,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-38",
       "Artículo 38. Responsabilidad en la gestión de la contra"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-71",
+      "Artículo 71. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-91",
+      "Artículo 91. Régimen jurídico de las infraestructuras f"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-59",
+      "Artículo 59. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-63",
+      "Artículo 63. Funciones y composición."
     ]
   ],
   "significa": [
@@ -79737,6 +79959,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-17",
+      "Artículo 17. Los programas de acción voluntaria."
     ]
   ],
   "simplificara": [
@@ -80375,6 +80603,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
     ]
   ],
   "sitges": [
@@ -80711,6 +80945,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-120",
       "Artículo 120. Órganos competentes en materia sancionado"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-30",
+      "Artículo 30. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-70",
+      "Artículo 70. Actualización de aportaciones."
     ]
   ],
   "simulada": [
@@ -81143,6 +81389,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-42",
       "Artículo 42. Procedimiento para la revisión de la carga"
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title6",
+      "art-63",
+      "Artículo 63. Requisitos de las estaciones de transporte"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-81",
+      "Artículo 81. Condiciones de las estaciones de viajeros."
     ]
   ],
   "siguio": [
@@ -83505,6 +83763,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-63",
+      "Artículo 63. Funciones y composición."
     ]
   ],
   "sinteticos": [
@@ -84431,6 +84695,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-23",
       "Artículo 23. Registro del planeamiento de Canarias."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-51",
+      "Artículo 51. El Censo de Instalaciones Deportivas de Ca"
     ]
   ],
   "sirviendo": [
@@ -85645,6 +85915,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Categorías de protección del patrimonio cul"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-9",
+      "Artículo 9. Mediación cultural."
     ]
   ],
   "siglado": [
@@ -86099,6 +86375,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-29",
       "Artículo 29. Derecho a la protección social."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la protección social."
     ]
   ],
   "sida": [
@@ -89183,6 +89465,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-14",
       "Artículo 14. Servicios de interés general."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title8",
+      "art-85",
+      "Artículo 85. Definición y ubicación."
     ]
   ],
   "sistematizar": [
@@ -91907,6 +92195,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-18",
       "Artículo 18. Lugar de Memoria Histórica y Democrática d"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title8",
+      "art-92",
+      "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de declaración e inscripción."
     ]
   ],
   "siose": [
@@ -92107,6 +92407,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas para garantizar la comunicación en"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title5",
+      "art-64",
+      "Artículo 64. Medios de comunicación social, comunicacio"
     ]
   ],
   "sismorresistentes": [
@@ -92775,6 +93081,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-34",
       "Artículo 34. Fase de recuperación."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-11",
+      "Artículo 11. Cambio de vivienda."
     ]
   ],
   "sigchc": [
@@ -93235,6 +93547,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sirviendole": [
@@ -94553,6 +94871,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-125",
+      "Artículo 125. Balance final de la liquidación."
     ]
   ],
   "silenciadores": [
@@ -96551,6 +96875,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title4",
+      "art-34",
+      "Artículo 34. Medidas de formación."
     ]
   ],
   "simplificarse": [
@@ -96973,6 +97303,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-18",
+      "Artículo 18. Sistema de seguimiento del transporte públ"
     ]
   ],
   "simetrica": [
@@ -98817,6 +99153,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Sobre auditorios y teatros donde se realiza"
+    ]
+  ],
+  "sinopticos": [
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones en materia de publicidad activ"
     ]
   ]
 };

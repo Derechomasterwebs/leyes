@@ -24289,6 +24289,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-94",
       "Artículo 94. Resolución de las cuestiones que se vayan "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-37",
+      "Artículo 37. Protocolo de atención policial ante delito"
     ]
   ],
   "fundamento": [
@@ -26633,6 +26639,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-34",
       "Artículo 34. Recusación."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-109",
+      "Artículo 109. Procedimiento disciplinario."
     ]
   ],
   "funcionalmente": [
@@ -28703,6 +28715,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "fundacion": [
@@ -29901,6 +29919,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-61",
       "Artículo 61. Declaración de suelos contaminados."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-51",
+      "Artículo 51. Calendario, expediciones y horarios."
     ]
   ],
   "futura": [
@@ -30895,6 +30919,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2018-16531",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fusionarse": [
@@ -31095,6 +31125,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Fusión de cámaras."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-100",
+      "Artículo 100. Fusión de sociedades cooperativas con otr"
     ]
   ],
   "futuros": [
@@ -33213,6 +33249,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-134",
       "Artículo 134. Definición y actividades propias."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-60",
+      "Artículo 60. Los clubes deportivos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-61",
+      "Artículo 61. Los grupos de recreación físico-deportiva."
     ]
   ],
   "funcionalidades": [
@@ -33821,6 +33869,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-54",
       "Artículo 54. Derechos de las personas consumidoras."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title2",
+      "art-7",
+      "Artículo 7. Consultas preliminares del mercado."
     ]
   ],
   "funcionar": [
@@ -34711,6 +34771,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-39",
       "Artículo 39. Consejo del Trabajo Autónomo de Aragón."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-174",
+      "Artículo 174. Objeto y régimen jurídico."
     ]
   ],
   "fumando": [
@@ -35661,6 +35727,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-104",
+      "Artículo 104. Ámbito de aplicación."
     ]
   ],
   "fuero": [
@@ -38333,6 +38405,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos culturales."
     ]
   ],
   "funciona": [
@@ -39923,6 +40001,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-10",
       "Artículo 10. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-18",
+      "Artículo 18. Escritura pública de constitución."
     ]
   ],
   "funcionaria": [
@@ -41747,6 +41837,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-67",
       "Artículo 67. Vigilancia de la salud de la población."
+    ],
+    [
+      "BOE-A-2019-2862",
+      "title6",
+      "art-64",
+      "Artículo 64. Gobierno abierto."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "funde": [
@@ -42903,6 +43005,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-98",
       "Artículo 98. Funciones de la Junta de Contratación Públ"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title9",
+      "art-88",
+      "Artículo 88. Concepto y finalidad."
     ]
   ],
   "fundamente": [
@@ -43523,6 +43631,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-38",
       "Artículo 38. Ordenación de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-61",
+      "Artículo 61. Acciones de responsabilidad."
     ]
   ],
   "fundacionales": [
@@ -44335,6 +44449,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 8/2007, de 23 de ab"
     ]
   ],
   "fusionadas": [
@@ -44535,6 +44655,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Fusión de cámaras."
+    ],
+    [
+      "BOE-A-2019-805",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento de fusión e integración de la"
     ]
   ],
   "fundados": [
@@ -47299,6 +47425,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-23",
+      "Artículo 23. La nulidad de la sociedad cooperativa."
     ]
   ],
   "fundicion": [
@@ -48817,6 +48949,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-41",
       "Artículo 41. Revisión de los datos iniciales."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la protección social."
     ]
   ],
   "fundamenten": [
@@ -52841,6 +52979,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-56",
       "Artículo 56. Colaboración con las oficinas notariales."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-93",
+      "Artículo 93. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-94",
+      "Artículo 94. Proyecto común de fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-96",
+      "Artículo 96. El acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-99",
+      "Artículo 99. Escritura e inscripción de la fusión."
     ]
   ],
   "funcionen": [
@@ -53269,6 +53431,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-17",
       "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho de participación a distancia."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-111",
+      "Artículo 111. Otras instalaciones de transporte público"
     ]
   ],
   "funerarias": [
@@ -54871,6 +55045,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-4",
       "Artículo 4. Fusión de entidades deportivas de Cataluña."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-100",
+      "Artículo 100. Fusión de sociedades cooperativas con otr"
     ]
   ],
   "funcionariado": [
@@ -55119,6 +55299,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-117",
       "Artículo 117. Indemnizaciones por razón del servicio."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title3",
+      "art-57",
+      "Artículo 57. Personal de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2019-751",
+      "title5",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "fundo": [
@@ -55363,6 +55555,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title3",
+      "art-46",
+      "Artículo 46. Inversión de la carga de la prueba."
     ]
   ],
   "funebres": [
@@ -57071,6 +57269,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title7",
+      "art-79",
+      "Artículo 79. Los transportes funerarios."
     ]
   ],
   "fuertes": [
@@ -58023,6 +58233,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-56",
       "Artículo 56. Obligaciones de impermeabilización de los "
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2019-364",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos y obligaciones."
     ]
   ],
   "fungible": [
@@ -58907,6 +59129,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-2714",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2019-2714",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "fundador": [
@@ -60409,6 +60643,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-94",
+      "Artículo 94. Proyecto común de fusión."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-96",
+      "Artículo 96. El acuerdo de fusión."
     ]
   ],
   "funcione": [
@@ -64049,6 +64295,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la Universidad Interconti"
+    ]
+  ],
+  "fusiladas": [
+    [
+      "BOE-A-2019-751",
+      "title1",
+      "art-2",
+      "Artículo 2. Lugares de la memoria histórica de Navarra."
     ]
   ]
 };

@@ -23301,6 +23301,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Orientación."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-36",
+      "Artículo 36. El deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title3",
+      "art-27",
+      "Artículo 27. Objetivos de los servicios integrados zona"
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-19",
+      "Artículo 19. Orientación y apoyo para el empleo."
     ]
   ],
   "ordenadora": [
@@ -23699,6 +23717,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-105",
       "Artículo 105. Medidas e instrumentos para el seguimient"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title7",
+      "art-76",
+      "Artículo 76. Los transportes privados."
     ]
   ],
   "ordenadas": [
@@ -32289,6 +32313,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title6",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y al deporte."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title5",
+      "art-43",
+      "Artículo 43. Deberes de las personas voluntarias."
     ]
   ],
   "organizarse": [
@@ -32831,6 +32867,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-35",
       "Artículo 35. Los Servicios."
+    ],
+    [
+      "BOE-A-2019-1792",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11931",
+      "title2",
+      "art-17",
+      "Artículo 17. Los programas de acción voluntaria."
     ]
   ],
   "organizan": [
@@ -33541,6 +33589,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-105",
       "Artículo 105. Organización de los foros de participació"
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-32",
+      "Artículo 32. Medidas de actuación desarrolladas con las"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-65",
+      "Artículo 65. Las federaciones deportivas canarias."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-75",
+      "Artículo 75. Las federaciones canarias de deportes y ju"
     ]
   ],
   "ordenando": [
@@ -34371,6 +34437,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-130",
+      "Artículo 130. Comunicación previa."
     ]
   ],
   "ordenado": [
@@ -38839,6 +38911,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Políticas públicas."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-69",
+      "Artículo 69. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title4",
+      "art-53",
+      "Artículo 53. Apoyos a la comunicación y comprensión de "
     ]
   ],
   "originado": [
@@ -43443,6 +43527,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Cierre de la situación de riesgo sanitario"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-55",
+      "Artículo 55. Extinción de las federaciones deportivas a"
     ]
   ],
   "organiza": [
@@ -46535,6 +46625,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-75",
+      "Artículo 75. Las federaciones canarias de deportes y ju"
     ]
   ],
   "organizaran": [
@@ -61579,6 +61675,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-46",
       "Artículo 46. Autorización de gastos."
+    ],
+    [
+      "BOE-A-2018-15241",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
     ]
   ],
   "ordenandose": [
@@ -62101,6 +62203,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligación de declaración e ingreso y oblig"
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente de Inversiones."
     ]
   ],
   "originariamente": [
@@ -62499,6 +62607,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title4",
+      "art-50",
+      "Artículo 50. Tráficos e itinerarios."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
     ]
   ],
   "ordenaran": [
@@ -63215,6 +63335,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-123",
       "Artículo 123. Ordenación de los servicios."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "ornamentacion": [
@@ -65217,6 +65349,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-11905",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones específicas del titular de la"
     ]
   ],
   "ornamental": [
@@ -67681,6 +67819,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-173",
       "Artículo 173. Descalificación."
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de gratuidad."
     ]
   ],
   "originarian": [
@@ -70261,6 +70405,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-134",
       "Artículo 134. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title1",
+      "art-4",
+      "Artículo 4. Encargos a medios propios personificados de"
     ]
   ],
   "ordinales": [
@@ -72251,6 +72401,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-87",
       "Artículo 87. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-23",
+      "Artículo 23. Competiciones no oficiales."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-25",
+      "Artículo 25. Organización de competiciones deportivas n"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de acceso a las competiciones,"
     ]
   ],
   "organizadora": [
@@ -72799,6 +72967,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-41",
       "Artículo 41. Secciones deportivas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-29",
+      "Artículo 29. El seguro de accidentes obligatorio."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-55",
+      "Artículo 55. Cobertura de riesgos de instalaciones y eq"
     ]
   ],
   "organizada": [
@@ -75023,6 +75209,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-20",
       "Artículo 20. Medidas extraordinarias de movilidad de lo"
+    ],
+    [
+      "BOE-A-2019-1791",
+      "title6",
+      "art-39",
+      "Artículo 39. Reconocimiento de obligaciones."
     ]
   ],
   "ordeno": [
@@ -76385,6 +76577,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
     ]
   ],
   "ordenare": [
@@ -78569,6 +78767,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Suspensión de la actividad."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title8",
+      "art-87",
+      "Artículo 87. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title12",
+      "art-150",
+      "Artículo 150. Sanciones."
     ]
   ],
   "orientativo": [
@@ -80087,6 +80297,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-139",
       "Artículo 139. Presupuesto."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "ortogonal": [
@@ -83249,6 +83471,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-11415",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio integral de apoyo a familias y pe"
     ]
   ],
   "ortofotografias": [
@@ -83639,6 +83867,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title2",
+      "art-6",
+      "Artículo 6. Del fomento del consumo de productos y serv"
     ]
   ],
   "ordenamientos": [
@@ -85575,6 +85815,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
     ]
   ],
   "organizativamente": [
@@ -86331,6 +86577,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en el ámbito de la salud."
     ]
   ],
   "ordenantes": [
@@ -87415,6 +87667,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, apoyo institucional y conci"
     ]
   ],
   "originadoras": [
@@ -87811,6 +88069,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-45",
       "Artículo 45. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12517",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluación de la responsabilidad social. L"
     ]
   ],
   "ortografico": [
@@ -89579,6 +89843,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-4-2",
       "Artículo 4. Potestades administrativas generales."
+    ],
+    [
+      "BOE-A-2019-397",
+      "title5",
+      "art-4-2",
+      "Artículo 4. Potestades administrativas generales."
     ]
   ],
   "origi": [
@@ -89693,6 +89963,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-93",
       "Artículo 93. Personal inspector."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-80",
+      "Artículo 80. Publicidad de las sanciones."
     ]
   ],
   "ortogonalidad": [

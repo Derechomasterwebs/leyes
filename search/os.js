@@ -7319,6 +7319,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-51",
+      "Artículo 51. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-63",
+      "Artículo 63. Funciones y composición."
     ]
   ],
   "ostentaria": [
@@ -7439,6 +7457,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-101",
       "Artículo 101. Función directiva."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
     ]
   ],
   "ostentadas": [
@@ -7865,6 +7889,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de excedentes y beneficios."
     ]
   ],
   "ostensiblemente": [
@@ -9383,6 +9413,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2019-3492",
+      "title4",
+      "art-82",
+      "Artículo 82. Otros responsables."
     ]
   ],
   "osce": [
@@ -10175,6 +10211,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-9",
+      "Artículo 9. Logopedas del Servicio Navarro de Salud-Osa"
+    ],
+    [
+      "BOE-A-2018-16535",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Anexo de estamentos y esp"
     ]
   ],
   "oseas": [

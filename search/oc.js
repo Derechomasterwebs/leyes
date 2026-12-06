@@ -12703,6 +12703,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
     ]
   ],
   "ocupados": [
@@ -15349,6 +15355,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14",
       "Artículo 14. Provisión de las vacantes del Pleno, del C"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-77",
+      "Artículo 77. Escuela Aragonesa del Deporte."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Permanente."
     ]
   ],
   "ocupe": [
@@ -16835,6 +16853,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-102",
       "Artículo 102. Cooperativas de trabajo."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-7",
+      "Artículo 7. Clasificación de otros modos de transporte "
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-128",
+      "Artículo 128. Clasificación en cuanto al régimen de uso"
     ]
   ],
   "ochenta": [
@@ -18531,6 +18561,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-31",
       "Artículo 31. Régimen específico de las terrazas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-107",
+      "Artículo 107. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-107",
+      "Artículo 107. Zona de influencia."
+    ],
+    [
+      "BOE-A-2018-12518",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente de Inversiones."
     ]
   ],
   "ocurra": [
@@ -21631,6 +21685,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de protección."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y disposiciones generales."
     ]
   ],
   "ocasionar": [
@@ -27111,6 +27171,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2019-1630",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en la prestación de servicios soci"
     ]
   ],
   "occitano": [
@@ -27709,6 +27775,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-74",
       "Artículo 74. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2018-16540",
+      "title3",
+      "art-11",
+      "Artículo 11. Cambio de vivienda."
     ]
   ],
   "ocde": [
@@ -28487,6 +28559,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido del Plan de sequía de la Demarcac"
+    ],
+    [
+      "BOE-A-2018-14293",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de Prevención de la Corrupción."
     ]
   ],
   "ocultas": [
@@ -29279,6 +29357,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Profesión de Entrenador o Entrenadora."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title5",
+      "art-71",
+      "Artículo 71. Información y protección al usuario."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title10",
+      "art-115",
+      "Artículo 115. Ámbito de aplicación."
     ]
   ],
   "octiesdecies": [
@@ -30871,6 +30961,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. La asamblea constituyente."
+    ],
+    [
+      "BOE-A-2019-2863",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios personales asociados a la delegació"
     ]
   ],
   "ocuparen": [
@@ -30927,6 +31023,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23",
       "Artículo 23. Potestad de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2019-804",
+      "title2",
+      "art-10",
+      "Artículo 10. Miembros no adscritos."
     ]
   ],
   "ocupantes": [
@@ -34419,6 +34521,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-87",
       "Artículo 87. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title4",
+      "art-55",
+      "Artículo 55. Cobertura de riesgos de instalaciones y eq"
     ]
   ],
   "ocupaba": [
@@ -35891,6 +35999,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-15",
       "Artículo 15. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones."
     ]
   ],
   "ocasionara": [
@@ -36133,6 +36253,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-22",
       "Artículo 22. Reclamaciones por daños a las personas, a "
+    ],
+    [
+      "BOE-A-2019-751",
+      "title4",
+      "art-16",
+      "Artículo 16. Mapa de lugares de la memoria histórica de"
     ]
   ],
   "ocultase": [
@@ -37725,6 +37851,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-76",
       "Artículo 76. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas extraordinarias de supervisión y c"
     ]
   ],
   "ocurre": [
@@ -38103,6 +38235,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-82",
       "Artículo 82. Establecimientos de acuicultura."
+    ],
+    [
+      "BOE-A-2019-465",
+      "title1",
+      "art-8",
+      "Artículo 8. Expresión territorial y coordinación."
     ]
   ],
   "ocupo": [
@@ -39537,6 +39675,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2018-16345",
+      "title1",
+      "art-51",
+      "Artículo 51. Nombramiento y cese."
     ]
   ],
   "ocultasen": [
@@ -40479,6 +40623,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-34",
       "Artículo 34. Régimen retributivo del personal laboral a"
+    ]
+  ],
+  "ocupador": [
+    [
+      "BOE-A-2018-12517",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporación de cláusulas de responsabili"
     ]
   ]
 };

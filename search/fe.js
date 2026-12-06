@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Registros locales."
+    ],
+    [
+      "BOE-A-2019-1697",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen tarifario del transporte público."
     ]
   ],
   "ferroviarias": [
@@ -8791,6 +8797,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-117",
       "Artículo 117. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-4",
+      "Artículo 4. Igualdad efectiva de mujeres y de hombres."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-66",
+      "Artículo 66. Las funciones de las federaciones deportiv"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-76",
+      "Artículo 76. Selecciones canarias."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-83",
+      "Artículo 83. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-27",
+      "Artículo 27. Árbitros y jueces en la actividad deportiv"
     ]
   ],
   "federacion": [
@@ -14499,6 +14541,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-63",
       "Artículo 63. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-11",
+      "Artículo 11. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2019-398",
+      "title2",
+      "art-13",
+      "Artículo 13. Fedatarios especiales."
     ]
   ],
   "ferial": [
@@ -17741,6 +17795,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-102",
       "Artículo 102. Suscripción y transmisión."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-46",
+      "Artículo 46. Organización."
     ]
   ],
   "federal": [
@@ -20859,6 +20919,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-123",
       "Artículo 123. Funciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-68",
+      "Artículo 68. Organización interna y territorial."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-69",
+      "Artículo 69. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen electoral."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-76",
+      "Artículo 76. Selecciones canarias."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de formación."
     ]
   ],
   "fes": [
@@ -21163,6 +21265,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-10",
       "Artículo 10. Igualdad de oportunidades en el apoyo a em"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-19",
+      "Artículo 19. Igualdad de género y de identidad sexual e"
     ]
   ],
   "federativa": [
@@ -21753,6 +21861,90 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipología de la actividad deportiva."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-68",
+      "Artículo 68. Organización interna y territorial."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen electoral."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipología de los recursos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-27",
+      "Artículo 27. Árbitros y jueces en la actividad deportiv"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-33",
+      "Artículo 33. Selecciones deportivas aragonesas."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-43",
+      "Artículo 43. Constitución."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title6",
+      "art-83",
+      "Artículo 83. Voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-115",
+      "Artículo 115. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-363",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
     ]
   ],
   "federativos": [
@@ -22199,6 +22391,90 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-42",
       "Artículo 42. Modificación de la Ley 3/2012, de 2 de abr"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-32",
+      "Artículo 32. Las titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-60",
+      "Artículo 60. Los clubes deportivos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-66",
+      "Artículo 66. Las funciones de las federaciones deportiv"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-69",
+      "Artículo 69. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades de tutela de la Administración."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-76",
+      "Artículo 76. Selecciones canarias."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipología de los recursos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title6",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatutos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas extraordinarias de supervisión y c"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title9",
+      "art-120",
+      "Artículo 120. Competencias."
     ]
   ],
   "federada": [
@@ -22441,6 +22717,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-60",
       "Artículo 60. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title2",
+      "art-32",
+      "Artículo 32. Medidas de actuación desarrolladas con las"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipología de la actividad deportiva."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-19",
+      "Artículo 19. Los derechos y deberes de las personas dep"
     ]
   ],
   "federativo": [
@@ -22605,6 +22905,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-69",
+      "Artículo 69. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-47",
+      "Artículo 47. Estatutos."
     ]
   ],
   "federado": [
@@ -22937,6 +23249,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-61",
       "Artículo 61. Planes Directores de Instalaciones Deporti"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias comunes de las administracione"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-22",
+      "Artículo 22. Actividades deportivas con riesgo intrínse"
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title3",
+      "art-23",
+      "Artículo 23. Competiciones no oficiales."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-60",
+      "Artículo 60. Los clubes deportivos."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title5",
+      "art-61",
+      "Artículo 61. Los grupos de recreación físico-deportiva."
     ]
   ],
   "federados": [
@@ -23185,6 +23545,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2713",
+      "title1",
+      "art-5",
+      "Artículo 5. Diversidad sexual e inclusión en el deporte"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title7",
+      "art-84",
+      "Artículo 84. Protección de la salud del deportista."
     ]
   ],
   "federatario": [
@@ -23993,6 +24365,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2019-2712",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title3",
+      "art-19",
+      "Artículo 19. Igualdad de género y de identidad sexual e"
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "fehacientes": [
@@ -30141,6 +30537,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-15",
+      "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title2",
+      "art-16",
+      "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2019-1541",
+      "title3",
+      "art-25",
+      "Artículo 25. Las Administraciones Públicas y el fomento"
     ]
   ],
   "fechando": [
@@ -33259,6 +33673,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-84",
       "Artículo 84. Otros requisitos."
+    ],
+    [
+      "BOE-A-2019-993",
+      "title4",
+      "art-46",
+      "Artículo 46. Organización."
     ]
   ],
   "ferrico": [
@@ -34095,6 +34515,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-43",
       "Artículo 43. Consejo de la Memoria Histórica y Democrát"
+    ],
+    [
+      "BOE-A-2019-1938",
+      "title5",
+      "art-45",
+      "Artículo 45. Fondo de financiación incondicionado para "
     ]
   ],
   "federeciones": [
@@ -34315,6 +34741,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2019-1695",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "fepc": [
