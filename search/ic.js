@@ -2969,6 +2969,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de Financiación, Aseguramiento y"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley de Cantabria 2/2008"
     ]
   ],
   "ictiologicos": [

@@ -1378,5 +1378,13 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "art-21",
       "Artículo 21. Prohibición de vertidos al Mar Menor."
     ]
+  ],
+  "oxycedrus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
   ]
 };

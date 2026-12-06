@@ -747,6 +747,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2016-11672",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2016-730",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas Abiertas."
     ]
   ],
   "ibiza": [
@@ -2497,6 +2509,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información clínica."
     ]
   ],
   "ibaizabal": [

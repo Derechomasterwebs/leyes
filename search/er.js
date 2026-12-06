@@ -5629,6 +5629,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-25",
       "Artículo 25. Extinción del derecho a la prestación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "eruptivos": [
@@ -6281,6 +6287,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "erasmus": [
@@ -6651,6 +6663,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-35",
       "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-48",
+      "Artículo 48. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
     ]
   ],
   "erige": [
@@ -6689,6 +6713,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-91",
       "Artículo 91. Naturaleza."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-61",
+      "Artículo 61. Creación y composición."
     ]
   ],
   "erroneamente": [
@@ -6799,6 +6829,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones con respecto a las personas q"
     ]
   ],
   "erha": [
@@ -8409,6 +8445,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-11",
       "Artículo 11. Departamento competente en materia de segu"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-25",
+      "Artículo 25. Criterios de actuación policial."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-61",
+      "Artículo 61. Formación."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-44",
+      "Artículo 44. Práctica de la inspección."
     ]
   ],
   "eresma": [

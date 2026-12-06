@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["bp"] = {
       "title9",
       "art-199",
       "Artículo 199. Cuota."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "bp3": [
@@ -85,6 +91,12 @@ window.BOE_SEARCH_SHARDS["bp"] = {
       "title3",
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "bpfv": [
@@ -101,6 +113,12 @@ window.BOE_SEARCH_SHARDS["bp"] = {
       "title3",
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ]
 };

@@ -12033,6 +12033,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-10",
       "Artículo 10. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-58",
+      "Artículo 58. Funciones del registro."
     ]
   ],
   "volviendo": [
@@ -16037,6 +16043,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-89",
       "Artículo 89. Publicidad en contratos de valor estimado "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-30",
+      "Artículo 30. Otras formas de publicidad en materia de b"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-37",
+      "Artículo 37. Otras formas de publicidad en materia de t"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-45",
+      "Artículo 45. Otras formas de publicidad."
     ]
   ],
   "vocacion": [
@@ -17669,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-10358",
+      "title1",
+      "art-4",
+      "Artículo 4. Voluntariedad de la colegiación."
     ]
   ],
   "volado": [
@@ -24559,6 +24589,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras sustancias."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
     ]
   ],
   "voltio": [
@@ -24979,6 +25027,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas usuarias de centr"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento para la toma de decisiones y"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a otorgar instrucciones previas."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-9",
+      "Artículo 9. Persona representante designada en el docum"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho de las personas en situación de"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones en torno a la toma de decisio"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-16",
+      "Artículo 16. Cumplimientos en torno a las instrucciones"
     ]
   ],
   "volviesen": [

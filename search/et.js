@@ -9745,6 +9745,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-59",
       "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "etilico": [
@@ -12347,6 +12353,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a personas LGTBI en situ"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "etanol": [
@@ -14327,6 +14351,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title36",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "etologia": [
@@ -14365,6 +14395,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title3",
+      "art-9",
+      "Artículo 9. Registros para la protección animal."
     ]
   ],
   "etnograficos": [

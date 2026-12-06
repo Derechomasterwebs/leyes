@@ -21343,6 +21343,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-14",
       "Artículo 14. Suministro de información por las galerías"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "ganaderia": [
@@ -22433,6 +22439,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "gases": [
@@ -26913,6 +26925,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-87",
       "Artículo 87. Institución garante."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-6",
+      "Artículo 6. Explicaciones adecuadas."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-14",
+      "Artículo 14. Oferta vinculante."
     ]
   ],
   "garantes": [
@@ -27185,6 +27215,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de actuación de las empresas pres"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-6",
+      "Artículo 6. Explicaciones adecuadas."
     ]
   ],
   "gaciones": [
@@ -30325,6 +30379,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorizaciones interurbanas de taxi con sa"
     ]
   ],
   "gaseosas": [
@@ -34765,6 +34825,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura orgánica de la Asesoría Jurídic"
     ]
   ],
   "garantista": [
@@ -38551,6 +38617,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-50",
+      "Artículo 50. Promoción del turismo LGTBI y apoyo a fech"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de impacto sobre orientación se"
     ]
   ],
   "garantizaba": [
@@ -40489,6 +40609,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gardunas": [
@@ -42213,6 +42339,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-15",
       "Artículo 15. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "gala": [
@@ -42587,6 +42731,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestigio."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "gangas": [
@@ -43167,6 +43317,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-103",
       "Artículo 103. Estadística forestal gallega."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "galgas": [
@@ -43587,6 +43743,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "galisancho": [
@@ -45129,6 +45297,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-26",
       "Artículo 26. Campañas públicas de sensibilización."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "gazapos": [
@@ -45409,6 +45583,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas en el ámbito del turismo."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
     ]
   ],
   "gargantillo": [
@@ -46143,6 +46323,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
     ]
   ],
   "gazteriaren": [
@@ -46607,6 +46793,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-11",
       "Artículo 11. Tramitación de la Estrategia gallega de ac"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-49",
+      "Artículo 49. Informe preceptivo de la Agencia Gallega d"
     ]
   ],
   "gallegoasturiano": [
@@ -46799,6 +46991,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "gain": [
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-48",
+      "Artículo 48. Órganos de gobierno y gestión de la RIS3 d"
     ]
   ]
 };

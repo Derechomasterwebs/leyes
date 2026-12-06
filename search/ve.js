@@ -18723,6 +18723,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-30",
       "Artículo 30. Requisitos para los verificadores ambienta"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "verificaciones": [
@@ -22651,6 +22657,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Autorización de la constitución y firma de"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-52",
+      "Artículo 52. Inspección de las fundaciones."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "velaran": [
@@ -34551,6 +34569,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-28",
       "Artículo 28. El plurilingüismo en los procesos de forma"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-22",
+      "Artículo 22. Plazo de resolución."
     ]
   ],
   "veintiuno": [
@@ -38033,6 +38063,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
     ]
   ],
   "veintisiete": [
@@ -38887,6 +38929,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "veintiseis": [
@@ -49209,6 +49257,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas y actuaciones."
     ]
   ],
   "vencimientos": [
@@ -50269,6 +50323,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title17",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorizaciones interurbanas de taxi con sa"
     ]
   ],
   "venido": [
@@ -52995,6 +53055,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title15",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-5",
+      "Artículo 5. División del contrato en lotes."
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-6",
+      "Artículo 6. Valoración de las proposiciones."
     ]
   ],
   "venga": [
@@ -56441,6 +56513,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la toma de decisiones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información clínica."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento para la toma de decisiones y"
     ]
   ],
   "vencida": [
@@ -65027,6 +65111,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "venda": [
@@ -65359,6 +65455,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-18",
       "Artículo 18. Limitaciones al acceso de la infancia y ad"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-32",
+      "Artículo 32. Limitaciones a la entrada y permanencia en"
     ]
   ],
   "vendidos": [
@@ -68293,6 +68395,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Suministro de bebidas alcohólicas en máqui"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "verano": [
@@ -71393,6 +71501,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-174",
       "Artículo 174. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "veintiocho": [
@@ -73373,6 +73487,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-126",
       "Artículo 126. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los informes o dictámenes."
     ]
   ],
   "versado": [
@@ -73405,6 +73525,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-52",
       "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-12",
+      "Artículo 12. Ejecución de sentencias."
     ]
   ],
   "ventaja": [
@@ -74885,6 +75011,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. El Plan de transporte público de Galicia."
     ]
   ],
   "venza": [
@@ -75279,6 +75411,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de otras personas sin relación co"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-18",
+      "Artículo 18. Horario."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrazas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "vecinal": [
@@ -78065,6 +78221,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. El Plan de transporte público de Galicia."
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
     ]
   ],
   "velando": [
@@ -80675,6 +80843,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "vegetacion": [
@@ -82561,6 +82735,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-35",
       "Artículo 35. Protección de las personas trans mayores, "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
     ]
   ],
   "veda": [
@@ -92345,6 +92531,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-60",
       "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "vestigios": [
@@ -93557,6 +93749,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-46",
+      "Artículo 46. Suministro y venta."
     ]
   ],
   "venceran": [
@@ -94973,6 +95177,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "velamen": [
@@ -95363,6 +95579,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "velocipedos": [
@@ -96159,6 +96387,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-22",
       "Artículo 22. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vector": [
@@ -96781,6 +97021,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "vertebrado": [
@@ -96807,6 +97059,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vertebrados": [
@@ -97069,6 +97327,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
     ]
   ],
   "vendedoras": [
@@ -98555,6 +98819,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "verbenas": [
@@ -99247,6 +99517,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Recursos de protección y de atención a nec"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "vendiere": [
@@ -100761,6 +101043,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "vehiculadas": [
@@ -100775,6 +101063,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-30",
       "Artículo 30. Funciones consultivas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
     ]
   ],
   "verificadoras": [
@@ -101665,6 +101959,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Consumo de bebidas alcohólicas en vías y z"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "vehicule": [
@@ -102157,6 +102457,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas y subvenciones."
     ]
   ],
   "veci": [

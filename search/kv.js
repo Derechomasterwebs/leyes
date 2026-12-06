@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["kv"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "kvarh": [

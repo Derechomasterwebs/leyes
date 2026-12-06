@@ -1743,6 +1743,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "vulnerado": [
@@ -11585,6 +11591,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-4",
       "Artículo 4. Cómputo de las plazas a incluir en la ofert"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vuelquen": [

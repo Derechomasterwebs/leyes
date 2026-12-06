@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2016-730 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2016-730"] = {
+  "idBoe": "BOE-A-2016-730",
+  "titulo": "Ley 18/2015, de 23 de diciembre, de cuentas abiertas para la Administración Pública Extremeña.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20151223",
+  "fechaPublicacion": "20160127",
+  "fechaVigencia": "20151230",
+  "fechaActualizacionBoe": "20251219T191801Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ex/l/2015/12/23/18",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Ámbito subjetivo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-730/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Cuentas Abiertas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-730/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Lugar de publicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-730/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Presentación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-730/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Formato.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-730/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Impulso y seguimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-730/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO ÚNICO",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

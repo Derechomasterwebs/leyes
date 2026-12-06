@@ -3681,6 +3681,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-27",
       "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo de aplicación."
     ]
   ],
   "economicas": [
@@ -12855,6 +12861,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y ámbito territorial"
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso del gallego en las comunicaciones."
     ]
   ],
   "ecosistemicos": [
@@ -16529,6 +16559,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-71",
       "Artículo 71. Programa formativo para los agentes turíst"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación. Plan de ayudas, incentivos y "
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
     ]
   ],
   "ecosocial": [
@@ -18083,6 +18125,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-10",
       "Artículo 10. Conocimiento de los olivos monumentales y "
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-15",
+      "Artículo 15. Uso educativo."
     ]
   ],
   "ecofisiologicos": [

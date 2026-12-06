@@ -23557,6 +23557,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "fase": [
@@ -27989,6 +27995,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "factores": [
@@ -33847,6 +33859,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-56",
       "Artículo 56. Permuta de puestos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
     ]
   ],
   "facultativa": [
@@ -37107,6 +37125,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "falsa": [
@@ -45823,6 +45847,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo al desarrollo de infraest"
     ]
   ],
   "favoreceran": [
@@ -48393,6 +48429,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-16",
+      "Artículo 16. Información y publicidad."
     ]
   ],
   "favoritismo": [
@@ -52607,6 +52649,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Vinculación con Cataluña."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusula social referente a la subrogación."
     ]
   ],
   "facilitadas": [
@@ -58081,6 +58129,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "fachada": [
@@ -70245,6 +70299,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title2",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "facultara": [
@@ -71437,6 +71497,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-6",
+      "Artículo 6. Explicaciones adecuadas."
     ]
   ],
   "favorecen": [
@@ -71673,6 +71739,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de prevención en el ámbito laboral"
     ]
   ],
   "falseando": [
@@ -73105,6 +73177,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas usuarias de centr"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-13",
+      "Artículo 13. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas"
     ]
   ],
   "falseen": [
@@ -76597,6 +76687,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-141",
       "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "fabricarse": [
@@ -80059,6 +80155,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen de contratación y responsabilidad "
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
     ]
   ],
   "facturando": [
@@ -80963,6 +81071,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-33",
       "Artículo 33. Denuncias."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-21",
+      "Artículo 21. Sustitución y suspensión de los patronos o"
     ]
   ],
   "facturara": [
@@ -81255,6 +81369,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
     ]
   ],
   "farmacopea": [
@@ -85953,6 +86073,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-62",
+      "Artículo 62. Investigación."
     ]
   ],
   "favorecedora": [
@@ -86449,6 +86581,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ],
   "falsamente": [
@@ -90169,6 +90307,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-5",
+      "Artículo 5. Trámite de admisión."
     ]
   ],
   "farmacologica": [
@@ -95647,6 +95791,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "faginea": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "facultarles": [
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "favorecerlas": [
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo y colaboración con otros agentes que"
     ]
   ]
 };

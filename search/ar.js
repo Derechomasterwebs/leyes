@@ -15687,6 +15687,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-15",
+      "Artículo 15. Uso educativo."
     ]
   ],
   "area": [
@@ -18563,6 +18569,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-30",
       "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación en la provisión de servicios d"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title2",
+      "art-7",
+      "Artículo 7. Catálogo gallego de entidades de la economí"
     ]
   ],
   "arbitral": [
@@ -21493,6 +21511,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-30",
       "Artículo 30. Tramitación de los procedimientos para la "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-58",
+      "Artículo 58. Funciones del registro."
     ]
   ],
   "artistas": [
@@ -26933,6 +26957,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-18",
       "Artículo 18. Colaboración de las instituciones y los ór"
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "aras": [
@@ -36815,6 +36851,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-37",
       "Artículo 37. Ámbito."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title1",
+      "art-2",
+      "Artículo 2. Acciones y medidas."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title1",
+      "art-2",
+      "Artículo 2. Acciones y medidas."
     ]
   ],
   "aranceles": [
@@ -37291,6 +37339,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-133",
       "Artículo 133. Reordenación interna del patrimonio empre"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "arbitrarse": [
@@ -43155,6 +43209,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "arquitectura": [
@@ -45747,6 +45819,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos de concertación y criterios "
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores."
     ]
   ],
   "arte": [
@@ -47089,6 +47167,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-24",
       "Artículo 24. Patrimonio material."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "arruina": [
@@ -59633,6 +59717,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-26",
+      "Artículo 26. Indemnización en los casos de denegación d"
     ]
   ],
   "arbitrariedad": [
@@ -67625,6 +67715,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-61",
+      "Artículo 61. Formación."
     ]
   ],
   "armonico": [
@@ -71543,6 +71639,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-24",
+      "Artículo 24. Comisos."
     ]
   ],
   "armonizara": [
@@ -76887,6 +76995,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación. Plan de ayudas, incentivos y "
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-11",
+      "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones y aprovechamientos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-22",
+      "Artículo 22. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-26",
+      "Artículo 26. Competencia."
     ]
   ],
   "arrendadora": [
@@ -83199,6 +83361,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-40",
       "Artículo 40. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de otras personas sin relación co"
     ]
   ],
   "artis": [
@@ -83273,6 +83441,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones en torno a la toma de decisio"
     ]
   ],
   "articulados": [
@@ -84751,6 +84925,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones relativas a los bienes objeto d"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "arrendando": [
@@ -84941,6 +85121,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "arada": [
@@ -86099,6 +86285,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-43",
       "Artículo 43. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas espectadoras y usu"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "articulo15": [
@@ -88095,6 +88293,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-33",
+      "Artículo 33. Consumo de bebidas alcohólicas."
     ]
   ],
   "armazon": [
@@ -89335,6 +89539,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-561-30",
       "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-24",
+      "Artículo 24. Comisos."
     ]
   ],
   "arrancar": [
@@ -89457,6 +89679,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "arrancado": [
@@ -90935,6 +91169,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "arriesguen": [
@@ -91885,6 +92125,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "articulo102": [
@@ -92251,6 +92497,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-40",
       "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "arrendarse": [
@@ -92807,6 +93059,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "archivisticas": [
@@ -93729,6 +93993,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title14",
       "art-140",
       "Artículo 140. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
     ]
   ],
   "artilleria": [
@@ -96339,6 +96609,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
     ]
   ],
   "arboreo": [
@@ -96407,6 +96683,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia para la protección y catalogaci"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación. Plan de ayudas, incentivos y "
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-15",
+      "Artículo 15. Uso educativo."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-22",
+      "Artículo 22. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-27",
+      "Artículo 27. Comisión."
     ]
   ],
   "arboreos": [
@@ -96529,6 +96847,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Conservación del hábitat cinegético y de s"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección expresa por los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
     ]
   ],
   "arpsis": [
@@ -98973,6 +99321,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
     ]
   ],
   "aridez": [
@@ -102453,6 +102807,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "ariza": [
@@ -103009,6 +103369,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "artificializados": [
@@ -104053,6 +104419,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "aroche": [
@@ -104507,6 +104879,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "articulata": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "arbutus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

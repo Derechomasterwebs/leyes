@@ -12549,6 +12549,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de disposición o gravamen."
     ]
   ],
   "efectuara": [
@@ -24719,6 +24725,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "eficientes": [
@@ -26253,6 +26265,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusula social referente a la subrogación."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "efectuarlas": [

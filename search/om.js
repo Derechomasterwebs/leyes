@@ -3105,6 +3105,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-2",
       "Artículo 2. Registro electrónico de comunicaciones de l"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "omitido": [

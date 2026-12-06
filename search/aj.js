@@ -16963,6 +16963,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-139",
       "Artículo 139. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-3192",
+      "title1",
+      "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+      "Artículo único. Actos promovidos por las administracion"
     ]
   ],
   "ajonjoli": [

@@ -17701,6 +17701,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-37",
       "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-17",
+      "Artículo 17. Venta de entradas y localidades."
     ]
   ],
   "numericas": [
@@ -20617,6 +20623,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades de ejecución que conserva la Adm"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y régimen jurídico."
     ]
   ],
   "nutren": [
@@ -24639,6 +24651,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-37",
       "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-29",
+      "Artículo 29. Infracciones leves."
     ]
   ],
   "nutria": [
@@ -25481,6 +25499,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-50",
       "Artículo 50. Procedimiento de inscripción de las modifi"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
     ]
   ],
   "numerandolos": [
@@ -25647,6 +25671,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de las tasas aplicables por la"
     ]
   ],
   "numerado": [
@@ -26103,6 +26133,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
     ]
   ],
   "numeraciones": [
@@ -27031,6 +27067,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2015-13493",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2015-13493",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-13493",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2015-13493",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2015-13493",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "nutrir": [
@@ -27371,6 +27437,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-9",
       "Artículo 9. Pliegos de recogida de firmas."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
     ]
   ],
   "nupcialidad": [

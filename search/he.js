@@ -7797,6 +7797,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-44",
       "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title5",
+      "art-27",
+      "Artículo 27. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-30",
+      "Artículo 30. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-39",
+      "Artículo 39. Documentación."
     ]
   ],
   "hechas": [
@@ -12131,6 +12173,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley del Principado de As"
     ]
   ],
   "hemofilia": [
@@ -12187,6 +12235,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para obtener la ayuda."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley del Principado de As"
     ]
   ],
   "heredad": [
@@ -17267,6 +17321,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-185",
       "Artículo 185. Cuotas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "helipuerto": [
@@ -18949,6 +19009,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-76",
       "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de cobertura."
     ]
   ],
   "hermeticos": [
@@ -22877,6 +22943,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-134",
       "Artículo 134. Reconocimiento a la labor policial por da"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-8",
+      "Artículo 8. Formas de constitución."
     ]
   ],
   "heniles": [
@@ -23011,6 +23083,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-19",
       "Artículo 19. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "heroina": [

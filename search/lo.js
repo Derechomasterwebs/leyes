@@ -6805,6 +6805,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title25",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicidad de bebidas alcohólicas en medio"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-36",
+      "Artículo 36. Publicidad de tabaco en medios de comunica"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-44",
+      "Artículo 44. Publicidad en medios de comunicación."
     ]
   ],
   "lotes": [
@@ -9081,6 +9099,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-12",
       "Artículo 12. Garantías para la utilización de la inteli"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones con respecto a las personas q"
     ]
   ],
   "logicas": [
@@ -12585,6 +12609,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "localizados": [
@@ -13103,6 +13133,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "localizadas": [
@@ -13567,6 +13603,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "logra": [
@@ -13647,6 +13689,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-27",
       "Artículo 27. Evaluación de los planes, programas y proy"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones con respecto a las personas q"
     ]
   ],
   "lograrse": [
@@ -15271,6 +15319,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2016-10358",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución, naturaleza jurídica y régimen"
+    ],
+    [
+      "BOE-A-2016-10358",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2016-10358",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-10358",
+      "title1",
+      "art-4",
+      "Artículo 4. Voluntariedad de la colegiación."
+    ],
+    [
+      "BOE-A-2016-10358",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
     ]
   ],
   "log": [
@@ -17011,6 +17089,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-9",
+      "Artículo 9. Persona representante designada en el docum"
     ]
   ],
   "longitudinal": [
@@ -17941,6 +18025,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-16",
       "Artículo 16. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-7",
+      "Artículo 7. Compatibilidad."
     ]
   ],
   "localizado": [
@@ -18231,6 +18321,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "longitud": [
@@ -21465,6 +21567,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Ocupación de terrenos."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
     ]
   ],
   "logo": [
@@ -22314,6 +22422,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     ],
     [
       "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
       "title1",
       "art-5",
       "Artículo 5. Tasas."
@@ -23761,6 +23875,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividad de comercialización y distribució"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "locuciones": [
@@ -24533,6 +24653,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2016-10358",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "lorenzo": [

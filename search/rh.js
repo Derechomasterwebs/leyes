@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["rh"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "rhamnus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
   ]
 };

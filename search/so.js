@@ -34079,6 +34079,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-68",
       "Artículo 68. Composición."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-27",
+      "Artículo 27. Promoción de bebidas alcohólicas."
     ]
   ],
   "solicitada": [
@@ -39271,6 +39277,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-30",
+      "Artículo 30. Barracas y atracciones de feria."
     ]
   ],
   "solucion": [
@@ -54743,6 +54761,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "sobreseimiento": [
@@ -63841,6 +63865,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-28",
+      "Artículo 28. Publicidad exterior e interior en materia "
     ]
   ],
   "someterla": [
@@ -67657,6 +67687,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. Estrategia de promoción del Tercer Sector "
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-17",
+      "Artículo 17. Estrategia de promoción del tercer sector "
     ]
   ],
   "solicitarse": [
@@ -76219,6 +76255,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-37",
       "Artículo 37. Trabajo doméstico y personas cuidadas y cu"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-3",
+      "Artículo 3. Elección por el Parlamento de Navarra."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
     ]
   ],
   "sobres": [
@@ -79151,6 +79205,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-11",
       "Artículo 11. Tramitación ante las entidades locales."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-14",
+      "Artículo 14. Supuestos de falta de autorización interur"
     ]
   ],
   "solar": [
@@ -80787,6 +80847,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Estatutos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-43",
+      "Artículo 43. Destino del patrimonio sobrante."
     ]
   ],
   "soportaron": [
@@ -82145,6 +82211,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "soja": [
@@ -87015,6 +87087,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-61",
       "Artículo 61. Vacaciones."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-14",
+      "Artículo 14. Tramitación de la información y consecuenc"
     ]
   ],
   "sostener": [
@@ -87323,6 +87401,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "sordas": [
@@ -88763,6 +88847,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "societario": [
@@ -94067,6 +94157,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "sobrevenir": [
@@ -94627,6 +94723,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-225",
       "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "sol": [
@@ -96239,6 +96341,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
     ]
   ],
   "sordociegas": [
@@ -96985,6 +97093,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-40",
       "Artículo 40. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Coordinación Jurídica."
     ]
   ],
   "sobrevenga": [
@@ -97201,6 +97315,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-26",
+      "Artículo 26. Indemnización en los casos de denegación d"
     ]
   ],
   "sosteniendo": [
@@ -98711,6 +98831,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-68",
       "Artículo 68. Principios de la administración electrónic"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-11",
+      "Artículo 11. Gastos preparatorios del préstamo hipoteca"
     ]
   ],
   "sometiendose": [
@@ -100691,6 +100817,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-80",
       "Artículo 80. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
     ]
   ],
   "socioprofesionales": [
@@ -101115,6 +101265,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "sofia": [
@@ -101915,6 +102071,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de las Casas de Cantabria en el or"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
     ]
   ],
   "socioeducativas": [
@@ -104711,6 +104879,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejecución de las funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios básicos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-19",
+      "Artículo 19. Coordinación de servicios y medidas de apo"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-52",
+      "Artículo 52. Principios generales de la asistencia sani"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-55",
+      "Artículo 55. Atención a colectivos específicos."
     ]
   ],
   "sociosanitarias": [
@@ -104923,6 +105139,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-54",
       "Artículo 54. Modelo asistencial en el medio rural."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-18",
+      "Artículo 18. Garantías de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-19",
+      "Artículo 19. Coordinación de servicios y medidas de apo"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "soportando": [
@@ -106715,6 +106949,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Interinstitucional para la Raciona"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-65",
+      "Artículo 65. Competencias de las administraciones públi"
     ]
   ],
   "sonoras": [
@@ -108067,6 +108313,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de activos no productivos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
     ]
   ],
   "solados": [
@@ -109483,6 +109735,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-69",
       "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligación de mantenimiento y revisión."
     ]
   ],
   "solventes": [
@@ -111869,6 +112133,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "sobreimpresion": [
@@ -112295,6 +112565,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "socializados": [
@@ -113069,6 +113345,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-19",
+      "Artículo 19. Coordinación de servicios y medidas de apo"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-80",
+      "Artículo 80. Conciertos para la prestación de servicios"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-81",
+      "Artículo 81. Requisitos de actuación de los centros, se"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "sobrepeso": [
@@ -113461,6 +113785,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "sobreembalajes": [
@@ -115891,6 +116221,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "sobrecarga": [
@@ -116489,6 +116825,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "sordoceguera": [
@@ -117905,6 +118247,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Prevención."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "sonas": [
@@ -121139,6 +121487,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Estudios sistemáticos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "soladas": [
@@ -122467,6 +122821,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos informativos."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
     ]
   ],
   "soterrarse": [
@@ -123029,6 +123389,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al rechazo de intervenciones y a la"
     ]
   ],
   "sozietateen": [
@@ -123679,6 +124045,76 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ]
+  ],
+  "sociojudicial": [
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
+    ]
+  ],
+  "sociohabitacional": [
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
+    ]
+  ],
+  "socieducativo": [
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
+    ]
+  ],
+  "sosegamiento": [
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
+    ]
+  ],
+  "sociologicamente": [
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-55",
+      "Artículo 55. Atención a colectivos específicos."
+    ]
+  ],
+  "sobrepujar": [
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-35",
+      "Artículo 35. Financiación."
+    ]
+  ],
+  "sobredichas": [
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-65",
+      "Artículo 65. Adopción excepcional de medidas cautelares"
+    ]
+  ],
+  "sobreendeudadas": [
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ]
 };

@@ -16341,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-26",
       "Artículo 26. Impugnación de actos de naturaleza adminis"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de la asistencia."
     ]
   ],
   "emanadas": [
@@ -18927,6 +18933,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Delimitación de funciones y colaboración."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-3",
+      "Artículo 3. Ley 9/2010, de 30 de julio, de Aguas de And"
     ]
   ],
   "empleados": [
@@ -28981,6 +28993,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-37",
       "Artículo 37. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-36",
+      "Artículo 36. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "empleen": [
@@ -42619,6 +42643,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "embriaguez": [
@@ -47243,6 +47273,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "emitan": [
@@ -52821,6 +52881,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Cláusula universal de competencias municip"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-17",
+      "Artículo 17. Racionalización, simplificación y mejora d"
     ]
   ],
   "embalajes": [
@@ -57227,6 +57293,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-35",
       "Artículo 35. Concertación o reserva previa."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "emisor": [
@@ -60715,6 +60787,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusula social referente a la subrogación."
     ]
   ],
   "empatado": [
@@ -61955,6 +62033,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-29",
       "Artículo 29. Objeto."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras sustancias."
     ]
   ],
   "empotrados": [
@@ -64237,6 +64321,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "emocional": [
@@ -65895,6 +65985,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-19",
+      "Artículo 19. Prevención en el medio laboral."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de prevención en el ámbito laboral"
     ]
   ],
   "empresarias": [
@@ -66365,6 +66467,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de prevención en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title3",
+      "art-7",
+      "Artículo 7. Incumplimientos."
     ]
   ],
   "empezada": [
@@ -67423,6 +67537,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-14",
+      "Articulo 14. Modificación de la Ley de Cantabria 1/2005"
     ]
   ],
   "empadronamiento": [
@@ -68983,6 +69127,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de constitución de una AMIC."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-17",
+      "Artículo 17. Plazos."
     ]
   ],
   "emergente": [
@@ -69631,6 +69781,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios básicos."
     ]
   ],
   "emblemas": [
@@ -72345,6 +72501,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "embalsadas": [
@@ -73355,6 +73517,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-9",
       "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos exigidos."
     ]
   ],
   "embotellado": [
@@ -75841,6 +76009,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "emplazando": [
@@ -76227,6 +76401,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "empoderamiento": [
@@ -77701,6 +77881,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la universalidad de"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-14",
+      "Articulo 14. Modificación de la Ley de Cantabria 1/2005"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "emprendidas": [
@@ -79215,6 +79437,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-23",
+      "Artículo 23. Cese."
     ]
   ],
   "embajador": [
@@ -79641,6 +79869,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "empatica": [
@@ -80321,6 +80555,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-5",
       "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "empeorado": [
@@ -80503,6 +80749,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2016-3192",
+      "title1",
+      "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+      "Artículo único. Actos promovidos por las administracion"
     ]
   ],
   "emitirlos": [
@@ -82937,6 +83189,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-27",
       "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "embaladas": [
@@ -84784,6 +85042,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
@@ -86757,6 +87021,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
     ]
   ],
   "empenar": [
@@ -87383,6 +87659,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "empriu": [
@@ -87471,6 +87753,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-24",
       "Artículo 24. Naturaleza del Sistema Público de Servicio"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
     ]
   ],
   "empoderador": [
@@ -87649,6 +87937,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Reglas y criterios de elaboración de la re"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title6",
+      "art-29",
+      "Artículo 29. Creación y composición."
     ]
   ],
   "emprendizaje": [
@@ -87657,6 +87951,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
     ]
   ],
   "emprendiendo": [
@@ -87853,6 +88153,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Hotel y casa emblemática."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "empezarlo": [

@@ -235,6 +235,18 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title5",
       "art-7",
       "Artículo 7. Medidas de reducción de precios en los serv"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de Intersexualidad y Transexualidad"
     ]
   ],
   "uimp": [

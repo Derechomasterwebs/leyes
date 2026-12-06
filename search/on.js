@@ -1023,6 +1023,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-99",
       "Artículo 99. Reglas generales para las adquisiciones a "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
     ]
   ],
   "oneroso": [
@@ -5065,6 +5071,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de cobertura."
     ]
   ],
   "ondeara": [
@@ -5147,6 +5159,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-20",
       "Artículo 20. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación de los cuerpos y fuerzas de segu"
     ]
   ],
   "onoro": [

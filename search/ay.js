@@ -6429,6 +6429,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-32",
       "Artículo 32. Derecho a la atención social integral."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información clínica."
     ]
   ],
   "ayudando": [

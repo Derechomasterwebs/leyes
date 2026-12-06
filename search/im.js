@@ -28867,6 +28867,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-125",
       "Artículo 125. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-31",
+      "Artículo 31. Verificación de documentos."
     ]
   ],
   "impiden": [
@@ -31207,6 +31213,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-21",
       "Artículo 21. Asociación de municipios para la prestació"
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de devolución de ayudas para la ad"
     ]
   ],
   "implementar": [
@@ -35315,6 +35327,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-29",
       "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-60",
+      "Artículo 60. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación social y política."
     ]
   ],
   "impidan": [
@@ -38865,6 +38907,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-43",
       "Artículo 43. Organización, participación y cooperación "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-8",
+      "Artículo 8. No discriminación por motivos de orientació"
     ]
   ],
   "implicadas": [
@@ -43635,6 +43683,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-52",
       "Artículo 52. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-23",
+      "Artículo 23. Consideración de la contribución del terce"
     ]
   ],
   "implementarse": [
@@ -47027,6 +47081,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-23",
+      "Artículo 23. Salud en el trabajo."
     ]
   ],
   "impugnado": [
@@ -51549,6 +51609,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "impugnarla": [
@@ -54625,6 +54697,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
     ]
   ],
   "impugnarse": [
@@ -59695,6 +59773,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicaciones en la página web corporativa"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "impugnable": [
@@ -65693,6 +65777,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title14",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-20",
+      "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-88",
+      "Artículo 88. Responsabilidad."
     ]
   ],
   "imparta": [
@@ -66541,6 +66637,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-60",
       "Artículo 60. Convenios de colaboración con entes locale"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación en igualdad."
     ]
   ],
   "impulsara": [
@@ -70417,6 +70519,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-50",
       "Artículo 50. Consejo para la promoción de la Accesibili"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-48",
+      "Artículo 48. Medicamentos."
     ]
   ],
   "impusiere": [
@@ -70853,6 +70961,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Regreso a Cataluña."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
     ]
   ],
   "impugnables": [
@@ -71425,6 +71539,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-26",
       "Artículo 26. Asamblea de las personas y entidades socia"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-55",
+      "Artículo 55. Recursos jurisdiccionales."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title4",
+      "art-24",
+      "Artículo 24. Personal."
     ]
   ],
   "imperativo": [
@@ -72455,6 +72587,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-121",
       "Artículo 121. Reducción de la sanción."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "imparcial": [
@@ -80995,6 +81133,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
     ]
   ],
   "imputada": [
@@ -86323,6 +86473,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-31",
       "Artículo 31. Quejas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-52",
+      "Artículo 52. Inspección de las fundaciones."
     ]
   ],
   "impugnadas": [
@@ -87199,6 +87355,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-83",
       "Artículo 83. Instrucción."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "impediran": [
@@ -87627,6 +87789,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-39",
       "Artículo 39. Solicitudes imprecisas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de la tasación pericial contr"
     ]
   ],
   "imposibilitado": [
@@ -88213,6 +88381,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-93",
       "Artículo 93. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-25",
+      "Artículo 25. Prescripción de infracción y sanción."
     ]
   ],
   "imposibilitada": [
@@ -89601,6 +89775,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Medición y análisis normativo de cargas ad"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "impago": [
@@ -91655,6 +91835,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos profesionales de los servicios soc"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-22",
+      "Artículo 22. Conciliación corresponsable."
     ]
   ],
   "imponen": [
@@ -97579,6 +97771,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-34",
+      "Artículo 34. Publicidad en materia de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-42",
+      "Artículo 42. Publicidad."
     ]
   ],
   "impresionados": [
@@ -102833,6 +103037,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-66",
       "Artículo 66. Facultades de la Consejería de Economía y "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del Decreto Legislativo 62/08,"
     ]
   ],
   "impulsen": [
@@ -105057,6 +105267,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-18",
+      "Artículo 18. Horario."
     ]
   ],
   "imposibilitan": [
@@ -107663,6 +107879,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-46",
       "Artículo 46. Formación del personal de las Administraci"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title13",
+      "art-44",
+      "Artículo 44. Formación de empleados públicos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-41",
+      "Artículo 41. Formación de empleados públicos."
     ]
   ],
   "implicado": [
@@ -108559,6 +108793,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "imponerla": [
@@ -109797,6 +110037,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades del Tercer Sector Social en Extre"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Censo de organizaciones del tercer sector s"
     ]
   ],
   "imprescriptibles": [
@@ -111617,6 +111863,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen general de declaraciones responsab"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-31",
+      "Artículo 31. Títulos habilitantes."
     ]
   ],
   "impidiendo": [
@@ -113093,6 +113345,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-32",
+      "Artículo 32. Prevención de la corrupción."
     ]
   ],
   "implicitos": [
@@ -113403,6 +113661,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-24",
       "Artículo 24. Adición del artículo 21 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
     ]
   ],
   "impulsadas": [
@@ -113765,6 +114029,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-22",
       "Artículo 22. Encuentros geográficos de comunidades cata"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-19",
+      "Artículo 19. Informe sobre las medidas de promoción del"
     ]
   ],
   "imdg": [
@@ -114175,6 +114445,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
     ]
   ],
   "impugnando": [
@@ -116115,6 +116391,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-96",
       "Artículo 96. Responsabilidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-88",
+      "Artículo 88. Responsabilidad."
     ]
   ],
   "impedida": [
@@ -116993,6 +117275,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-21",
       "Artículo 21. Buzones."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "impositora": [
@@ -125653,6 +125947,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-128",
       "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de otras personas sin relación co"
     ]
   ],
   "imprimirlos": [
@@ -126371,6 +126671,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Prohibición de suministro de bebidas que i"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
     ]
   ],
   "impedidas": [
@@ -126773,6 +127079,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
     ]
   ],
   "imprimiendose": [
@@ -127533,6 +127845,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "impermeables": [
@@ -129511,6 +129829,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
     ]
   ],
   "implicaren": [
@@ -129733,6 +130057,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-60",
       "Artículo 60. Responsabilidades de las infracciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-46",
+      "Artículo 46. Suministro y venta."
     ]
   ],
   "imprescindibilidad": [
@@ -131057,6 +131393,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
     ]
   ],
   "imputaren": [
@@ -131283,6 +131631,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-36",
       "Artículo 36. Medidas en el ámbito de la Cooperación Int"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-20",
+      "Artículo 20. Formación y sensibilización."
     ]
   ],
   "importantisimo": [
@@ -132917,6 +133271,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y líneas de actuación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "imposibilitarla": [
@@ -133009,6 +133369,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
     ]
   ],
   "implantan": [
@@ -133277,6 +133643,22 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title17",
       "art-69",
       "Artículo 69."
+    ]
+  ],
+  "imida": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-27",
+      "Artículo 27. Comisión."
+    ]
+  ],
+  "impulsividad": [
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ]
 };

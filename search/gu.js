@@ -5331,6 +5331,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-88",
+      "Artículo 88. Responsabilidad."
     ]
   ],
   "guardadores": [
@@ -6203,6 +6209,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-20",
+      "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores Trans."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-10",
+      "Artículo 10. Menores trans."
     ]
   ],
   "guardador": [
@@ -6445,6 +6475,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Responsables del perro de asistencia."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de la Ley 1/2006, de 28 de fe"
     ]
   ],
   "guardadora": [
@@ -7157,6 +7193,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-8",
       "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de Control de Conflictos de Intere"
     ]
   ],
   "guardar": [
@@ -12725,6 +12767,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-35",
       "Artículo 35. Ejecutantes."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las y los artistas, intérprete"
     ]
   ],
   "guarderia": [
@@ -13087,6 +13135,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación. Plan de ayudas, incentivos y "
     ]
   ],
   "gubernamental": [
@@ -17877,6 +17931,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas de seguridad de los documentos ele"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte escolar de la Cruz Roja y centr"
     ]
   ],
   "guiarse": [
@@ -18879,6 +18945,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-89",
       "Artículo 89. Colaboración y coordinación administrativa"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-28",
+      "Artículo 28. Principios de actuación y funcionamiento."
     ]
   ],
   "guardados": [
@@ -19825,6 +19897,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "guadalmellato": [

@@ -9431,6 +9431,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratación pública socialmente responsab"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de trato."
     ]
   ],
   "usuaria": [
@@ -15491,6 +15497,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "usera": [

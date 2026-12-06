@@ -17943,6 +17943,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas provisionales."
     ]
   ],
   "obstaculizar": [
@@ -33065,6 +33071,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
     ]
   ],
   "obrantes": [
@@ -37095,6 +37107,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-42",
       "Artículo 42. Régimen de permutas."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "objetividad": [
@@ -46839,6 +46863,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-5",
+      "Artículo 5. Trámite de admisión."
     ]
   ],
   "obren": [
@@ -48397,6 +48427,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-17",
+      "Artículo 17. Plazos."
     ]
   ],
   "obligarse": [
@@ -48819,6 +48855,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos o servicios accesorios."
     ]
   ],
   "objeciones": [
@@ -51099,6 +51141,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-41",
       "Artículo 41. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-5",
+      "Artículo 5. Organización."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-14",
+      "Artículo 14. Elección."
     ]
   ],
   "obtenerla": [
@@ -51821,6 +51875,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-14",
+      "Artículo 14. Supuestos de falta de autorización interur"
     ]
   ],
   "obtuviese": [
@@ -61075,6 +61135,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "observaren": [
@@ -65281,6 +65347,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-34",
       "Artículo 34. Salud laboral."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-21",
+      "Artículo 21. Intervención administrativa en los órganos"
     ]
   ],
   "obstaculizado": [
@@ -66555,6 +66627,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. No discriminación por motivos de identidad "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
     ]
   ],
   "objetivables": [
@@ -68647,6 +68725,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-29",
       "Artículo 29. Normas generales."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-26",
+      "Artículo 26. Emisión de informe del órgano autonómico c"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-33",
+      "Artículo 33. Espectáculos y actividades en espacios abi"
     ]
   ],
   "objetivadas": [
@@ -69735,6 +69825,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-36",
       "Artículo 36. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las organizaciones del ter"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-32",
+      "Artículo 32. Prevención de la corrupción."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title5",
+      "art-58",
+      "Artículo 58. Áreas y criterios de actuación aplicables "
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones."
     ]
   ],
   "obtendria": [
@@ -70483,6 +70597,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-9",
+      "Artículo 9. No discriminación por motivos de identidad "
     ]
   ],
   "obligarle": [
@@ -72921,6 +73041,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del respeto a la libertad y "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "observandose": [
@@ -73289,6 +73421,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-24",
       "Artículo 24. Potestades de la Agencia."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-8",
+      "Artículo 8. Contraposición de intereses."
     ]
   ],
   "obtenerlo": [
@@ -76951,6 +77089,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Calidad de la prestación y evaluación del s"
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-3",
+      "Artículo 3. Lugar de publicación."
     ]
   ],
   "obtenible": [
@@ -77207,6 +77351,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "obte": [
@@ -77481,6 +77631,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Deber de colaboración."
+    ]
+  ],
+  "obstruyen": [
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
     ]
   ]
 };

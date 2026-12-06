@@ -27645,6 +27645,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-98",
       "Artículo 98. Reutilización y transferencia de sistemas "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "celeridad": [
@@ -33625,6 +33631,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificaciones en instalaciones, actividad"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title3",
+      "art-12",
+      "Artículo 12. Nombramientos y ceses."
     ]
   ],
   "cerradas": [
@@ -34293,6 +34305,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-133",
       "Artículo 133. Órganos sociales."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "cerrado": [
@@ -36819,6 +36837,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-12",
       "Artículo 12. Cese."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-61",
+      "Artículo 61. Creación y composición."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-70",
+      "Artículo 70. Infracciones leves."
     ]
   ],
   "cesado": [
@@ -39287,6 +39317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-89",
       "Artículo 89. Sanciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "celebra": [
@@ -39631,6 +39667,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Día Internacional de la Cataluña Exterior."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
     ]
   ],
   "celebrarlo": [
@@ -42185,6 +42227,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-155",
       "Artículo 155. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-16",
+      "Artículo 16. Cese."
     ]
   ],
   "cesa": [
@@ -47641,6 +47689,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-43",
       "Artículo 43. Obligaciones del sector residencial en edi"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title2",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 5/2010, de 14 de ma"
     ]
   ],
   "cederan": [
@@ -51099,6 +51153,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-109",
       "Artículo 109. Cesión global de activo y pasivo."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "cedulas": [
@@ -57247,6 +57307,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "cedan": [
@@ -57651,6 +57717,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Coeficientes de participación y régimen de"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "cero": [
@@ -67955,6 +68027,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-38",
       "Artículo 38. Zona Básica de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
     ]
   ],
   "cederse": [
@@ -72027,6 +72111,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-62",
+      "Artículo 62. Investigación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-66",
+      "Artículo 66. Competencias del Gobierno Vasco."
     ]
   ],
   "celestes": [
@@ -74757,6 +74853,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-74",
       "Artículo 74. Principios de la actividad planificadora."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho de las personas en situación de"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales."
     ]
   ],
   "certificable": [
@@ -75133,6 +75241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-66",
       "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibición y suspensión."
     ]
   ],
   "cerrara": [
@@ -75453,6 +75567,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-42",
       "Artículo 42. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-2",
+      "Artículo 2. Organizaciones del tercer sector social de "
     ]
   ],
   "cesadas": [
@@ -75593,6 +75713,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-33",
       "Artículo 33. Las Secretarías Generales Técnicas."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones al cese."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title3",
+      "art-12",
+      "Artículo 12. Nombramientos y ceses."
     ]
   ],
   "celebrase": [
@@ -78547,6 +78679,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-22",
       "Artículo 22. Competencias y controles."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cerqueros": [
@@ -81923,6 +82061,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-80",
       "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cer": [
@@ -81961,6 +82105,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28",
       "Artículo 28. Colonias felinas urbanas."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "celebraciones": [
@@ -82209,6 +82359,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Devengo."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "certificante": [
@@ -82967,6 +83123,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "centesimo": [
@@ -85305,6 +85467,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "cepa": [
@@ -88223,6 +88391,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-31",
       "Artículo 31. Tipos de población."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "cervical": [
@@ -90137,6 +90311,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-285",
       "Artículo 285. Tarifas."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "cenir": [
@@ -91081,6 +91261,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "cedeira": [
@@ -91095,6 +91281,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "cemit": [
@@ -91343,6 +91535,38 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "celica": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "celtis": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "ceratonia": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "cenae": [
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
     ]
   ]
 };

@@ -14343,6 +14343,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funciones."
     ]
   ],
   "editor": [
@@ -19429,6 +19435,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-106",
       "Artículo 106. El procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "editado": [
@@ -19735,6 +19747,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-44",
       "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-34",
+      "Artículo 34. Publicidad en materia de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-42",
+      "Artículo 42. Publicidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-51",
+      "Artículo 51. Limitaciones sobre la oferta de medios sus"
     ]
   ],
   "educador": [
@@ -20321,6 +20351,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-61",
+      "Artículo 61. Formación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "ede": [
@@ -21183,6 +21231,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "editen": [
@@ -22823,6 +22877,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-33",
       "Artículo 33. Protección de la juventud LGTBI+."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
     ]
   ],
   "edu": [
@@ -23871,6 +23937,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicidad de bebidas alcohólicas en medio"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-36",
+      "Artículo 36. Publicidad de tabaco en medios de comunica"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-44",
+      "Artículo 44. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "edifact": [
@@ -24539,6 +24629,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-61",
+      "Artículo 61. Formación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "edic": [

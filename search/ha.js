@@ -32695,6 +32695,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47-bis",
       "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento para la obtención de la auto"
     ]
   ],
   "habilita": [
@@ -34315,6 +34321,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "habil": [
@@ -45001,6 +45013,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
     ]
   ],
   "habitaciones": [
@@ -45441,6 +45465,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-21",
+      "Artículo 21. Permanencia de las personas que se encuent"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "haciendas": [
@@ -55489,6 +55525,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
       "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
     ]
   ],
   "habiendolos": [
@@ -59205,6 +59247,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
     ]
   ],
   "habilitaran": [
@@ -62403,6 +62451,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Permisos de acceso a los terrenos de inter"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "habite": [
@@ -62746,6 +62800,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
     ],
     [
       "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -63561,6 +63621,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y garantía de cumplimi"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hablantes": [
@@ -64165,6 +64255,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "haberlas": [
@@ -65723,6 +65819,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "habilitare": [
@@ -66255,6 +66357,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-78",
       "Artículo 78. Segundos o posteriores contratos de arrend"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "halones": [
@@ -66737,6 +66845,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción en materia de tabaco."
     ]
   ],
   "hacerle": [
@@ -70845,6 +70959,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "hacinamiento": [
@@ -72475,6 +72595,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-20",
       "Artículo 20. Cómputo del plazo de cancelación de inscri"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17",
+      "Artículo 17. Minoraciones de renta del 100% por alterac"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-16",
+      "Artículo 16. Minoraciones de renta del 100 % por altera"
     ]
   ],
   "haciendola": [
@@ -73375,6 +73507,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-16",
       "Artículo 16. Objetivos y finalidades."
+    ]
+  ],
+  "halepensis": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

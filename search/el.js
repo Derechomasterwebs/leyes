@@ -6555,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
     ]
   ],
   "elaborando": [
@@ -29061,6 +29067,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-63",
       "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición del patronato."
     ]
   ],
   "electorales": [
@@ -38335,6 +38347,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "elabora": [
@@ -41039,6 +41057,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de los catalanes en el exterior."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las organizaciones del ter"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-11",
+      "Artículo 11. Gastos preparatorios del préstamo hipoteca"
     ]
   ],
   "eligen": [
@@ -47185,6 +47215,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-49",
       "Artículo 49. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Vocales electivos."
     ]
   ],
   "elaborarlo": [
@@ -51999,6 +52041,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la ley."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title1",
+      "art-4",
+      "Artículo 4. Las asesorías jurídicas. Funciones."
     ]
   ],
   "elevando": [
@@ -53007,6 +53055,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title4",
+      "art-16",
+      "Artículo 16. Sanciones y principios para su aplicación."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title5",
+      "art-19",
+      "Artículo 19. Transparencia."
     ]
   ],
   "eliminatorias": [
@@ -53443,6 +53509,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title27",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-32",
+      "Artículo 32. Tratamiento de las solicitudes de potencia"
     ]
   ],
   "electrico": [
@@ -56383,6 +56455,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "elegibilidad": [
@@ -61379,6 +61457,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "elevan": [
@@ -61807,6 +61891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-8",
+      "Artículo 8. Actualización de tasas de la Administración"
     ]
   ],
   "electromagneticas": [
@@ -62117,6 +62207,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "elprimer": [
@@ -65335,6 +65431,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre transmisiones patrimoniales "
     ]
   ],
   "eligio": [
@@ -67111,6 +67213,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-197",
       "Artículo 197. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "electrovalvulas": [

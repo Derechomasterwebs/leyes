@@ -559,6 +559,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-13",
+      "Artículo 13. Transporte escolar de la Cruz Roja y centr"
     ]
   ],
   "rol": [
@@ -2973,6 +2979,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-33",
       "Artículo 33. Funciones de los servicios sociales especi"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-23",
+      "Artículo 23. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title5",
+      "art-28",
+      "Artículo 28. Estudios, investigaciones y estadísticas."
     ]
   ],
   "rodeado": [
@@ -3387,6 +3411,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "robos": [
@@ -4563,6 +4593,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-23",
+      "Artículo 23. Salud en el trabajo."
     ]
   ],
   "ropas": [
@@ -4819,6 +4855,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-76",
       "Artículo 76. Presidente del Consejo de Transparencia y "
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-14",
+      "Artículo 14. Elección."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-21",
+      "Artículo 21. Elección."
     ]
   ],
   "rompa": [
@@ -9509,6 +9557,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "rocas": [
@@ -11873,6 +11927,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title15",
       "art-17-11",
       "Artículo 17. Sistema Cenia-Maestrazgo."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "robella": [
@@ -12225,6 +12285,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-51",
       "Artículo 51. Tasa por la gestión técnico-facultativa de"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "rociadas": [
@@ -13347,6 +13413,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de transporte, carreter"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "rosas": [
@@ -14857,6 +14929,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "rotundifolia": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

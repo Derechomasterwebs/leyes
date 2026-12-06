@@ -52183,6 +52183,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estibadora": [
@@ -80781,6 +80799,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-85",
       "Artículo 85. Resolución, vigencia, revocación, suspensi"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-26",
+      "Artículo 26. Indemnización en los casos de denegación d"
     ]
   ],
   "especificara": [
@@ -88669,6 +88693,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-25",
+      "Artículo 25. Observatorio Vasco del Tercer Sector Socia"
     ]
   ],
   "estudiantil": [
@@ -92237,6 +92267,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-50",
       "Artículo 50. Tasa de expedición de material de informac"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-13",
+      "Artículo 13. Situaciones excepcionales."
     ]
   ],
   "estimatoria": [
@@ -128447,6 +128483,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "estaba": [
@@ -129647,6 +129689,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. Suministro de bebidas alcohólicas en máqui"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "estarlo": [
@@ -130213,6 +130267,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-3",
       "Artículo 3. Programas y servicios."
+    ],
+    [
+      "BOE-A-2016-4954",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title5",
+      "art-58",
+      "Artículo 58. Áreas y criterios de actuación aplicables "
     ]
   ],
   "estella": [
@@ -132285,6 +132351,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-18",
       "Artículo 18. Impulso del reconocimiento del Tercer Sect"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-17",
+      "Artículo 17. Estrategia de promoción del tercer sector "
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-22",
+      "Artículo 22. Impulso del reconocimiento del tercer sect"
     ]
   ],
   "escolares": [
@@ -136117,6 +136195,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title4",
+      "art-17",
+      "Artículo 17. Arbitraje, mediación y acciones de cesació"
     ]
   ],
   "especificidad": [
@@ -138915,6 +139005,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-20",
+      "Artículo 20. Voluntariado."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-57",
+      "Artículo 57. Sanciones por la comisión de infracciones "
     ]
   ],
   "especificados": [
@@ -140573,6 +140681,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-67",
       "Artículo 67. Valoración de la adecuación de la familia "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
     ]
   ],
   "establecieron": [
@@ -141827,6 +141941,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-5",
       "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "estipulado": [
@@ -147197,6 +147317,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-55",
       "Artículo 55. Uso reservado de las plazas de estacionami"
+    ],
+    [
+      "BOE-A-2016-11098",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
+      "Artículo único. Modificación de la Ley 9/2010, de 23 de"
     ]
   ],
   "estipule": [
@@ -149395,6 +149521,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "estimar": [
@@ -152693,6 +152825,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-108",
       "Artículo 108. Escisión de sociedades cooperativas en ot"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-39",
+      "Artículo 39. Escisión."
     ]
   ],
   "estuvieren": [
@@ -159971,6 +160109,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title5",
+      "art-13",
+      "Artículo 13. Requisitos de núcleos zoológicos de animal"
     ]
   ],
   "espacial": [
@@ -165151,6 +165295,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de medidas de eficiencia energética."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-62",
+      "Artículo 62. Investigación."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación social y política."
     ]
   ],
   "esquejes": [
@@ -165991,6 +166147,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-17",
       "Artículo 17. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "estimuladores": [
@@ -179513,6 +179675,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Anexo de estamentos y esp"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-48",
+      "Artículo 48. Medicamentos."
     ]
   ],
   "especificarse": [
@@ -180537,6 +180705,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "espectadoras": [
@@ -180695,6 +180869,48 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas espectadoras y usu"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de las personas espectadoras y usua"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de admisión."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsables."
     ]
   ],
   "estadios": [
@@ -181545,6 +181761,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-25",
       "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2016-730",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
     ]
   ],
   "esperarian": [
@@ -186491,6 +186719,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title36",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción en materia de tabaco."
     ]
   ],
   "estacionado": [
@@ -187861,6 +188095,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley foral."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-25",
+      "Artículo 25. Observatorio Vasco del Tercer Sector Socia"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de promoción de la salud en el ámb"
     ]
   ],
   "espontaneos": [
@@ -189285,6 +189549,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "estimo": [
@@ -189717,6 +189987,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de nueva generación."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "escisiones": [
@@ -191323,6 +191605,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-21",
       "Artículo 21. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de promoción de la salud en el ámb"
     ]
   ],
   "esfuercen": [
@@ -192695,6 +192983,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-45",
       "Artículo 45. Modelo básico de intervención."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las organizaciones del ter"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-25",
+      "Artículo 25. Competencias y funciones."
     ]
   ],
   "escapes": [
@@ -193953,6 +194259,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "estipular": [
@@ -195871,6 +196183,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "escolarizarse": [
@@ -196739,6 +197057,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-50",
       "Artículo 50. Prohibición de instalación de elementos qu"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "estudiados": [
@@ -196989,6 +197319,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios básicos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "estrellada": [
@@ -197933,6 +198275,42 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title6",
+      "art-14",
+      "Artículo 14. Condiciones generales de la cría, venta y "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title9",
+      "art-18",
+      "Artículo 18. Profesión veterinaria."
     ]
   ],
   "espaciamiento": [
@@ -200515,6 +200893,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-33",
       "Artículo 33. Escisión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-39",
+      "Artículo 39. Escisión."
     ]
   ],
   "esperase": [
@@ -203719,6 +204103,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "escalada": [
@@ -205479,6 +205869,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios en la prestación de asistencia."
     ]
   ],
   "estudie": [
@@ -207569,6 +207965,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-80",
       "Artículo 80. Inspección e incoación del procedimiento d"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-33",
+      "Artículo 33. Consumo de bebidas alcohólicas."
     ]
   ],
   "estimativa": [
@@ -209239,6 +209641,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-37",
+      "Artículo 37. Otras formas de publicidad en materia de t"
     ]
   ],
   "especuladores": [
@@ -209849,6 +210257,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-23",
       "Artículo 23. Condiciones de implantación para los estab"
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "escasamente": [
@@ -211089,6 +211503,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "estatismo": [
@@ -211245,6 +211665,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección de derechos de terceros."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-12",
+      "Artículo 12. Órganos."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-28",
+      "Artículo 28. Otros órganos."
     ]
   ],
   "estereotipados": [
@@ -211461,6 +211893,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8",
       "Artículo 8. Entornos amigables y forma de comunicación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "estiercoles": [
@@ -212265,6 +212703,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Registro electrónico de comunicaciones de l"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "escenicos": [
@@ -213087,6 +213531,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-70",
       "Artículo 70. Internacionalización del Sistema universit"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title4",
+      "art-17",
+      "Artículo 17. Lanzamiento de nuevas iniciativas de econo"
     ]
   ],
   "estimulados": [
@@ -215335,6 +215785,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "espeleologicos": [
@@ -219083,6 +219539,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "estableciesen": [
@@ -220047,6 +220509,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-205",
       "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
     ]
   ],
   "estancada": [
@@ -224959,6 +225427,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención sanitaria de menores trans."
     ]
   ],
   "estepa": [
@@ -228629,6 +229109,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-21",
       "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "escapado": [
@@ -228663,6 +229149,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-38",
       "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-17",
+      "Artículo 17. Venta de entradas y localidades."
     ]
   ],
   "estirados": [
@@ -229293,6 +229785,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-46",
       "Artículo 46. Hojas de reclamaciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "esclavizadas": [
@@ -229759,6 +230257,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "estipite": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

@@ -1375,6 +1375,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title13",
       "art-77",
       "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "chinchillas": [
@@ -4613,6 +4619,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-56",
       "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
     ]
   ],
   "chicos": [

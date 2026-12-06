@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2016-8271 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2016-8271"] = {
+  "idBoe": "BOE-A-2016-8271",
+  "titulo": "Ley 11/2016, de 19 de julio, de creación de los colegios provinciales de economistas por fusión de los colegios de titulares mercantiles y de economistas existentes en la Comunidad Autónoma de Galicia.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20160719",
+  "fechaPublicacion": "20160908",
+  "fechaVigencia": "20160727",
+  "fechaActualizacionBoe": "20251219T191848Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ga/l/2016/07/19/11",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación y ámbito territorial",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8271/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Estructura.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8271/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8271/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Relaciones con la Administración de la Comunidad Autónoma de Galicia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8271/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Igualdad de género y composición equilibrada.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8271/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Uso del gallego en las comunicaciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-8271/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

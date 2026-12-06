@@ -4649,6 +4649,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title28",
       "art-90",
       "Artículo 90. Creación de la Autoridad de Transporte Met"
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de la prestación de servicios en e"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "tasa": [
@@ -14523,6 +14535,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "tabaquica": [
@@ -14549,6 +14567,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-92",
+      "Artículo 92. Cuantía de las sanciones."
     ]
   ],
   "tabacos": [
@@ -15235,6 +15265,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción en materia de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "tarifaria": [
@@ -19587,6 +19635,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-32",
       "Artículo 32. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-11",
+      "Artículo 11. Gastos preparatorios del préstamo hipoteca"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title4",
+      "art-17",
+      "Artículo 17. Arbitraje, mediación y acciones de cesació"
     ]
   ],
   "talonarios": [
@@ -19871,6 +19937,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "tanques": [
@@ -32057,6 +32129,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
     ]
   ],
   "tasan": [
@@ -32735,6 +32813,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-48",
       "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "tarifarios": [
@@ -32995,6 +33079,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "taurina": [
@@ -34847,6 +34937,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title4",
+      "art-17",
+      "Artículo 17. Arbitraje, mediación y acciones de cesació"
     ]
   ],
   "tantalio": [
@@ -36311,6 +36407,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-34",
       "Artículo 34. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
     ]
   ],
   "tallas": [
@@ -38563,6 +38665,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-81",
       "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "taludes": [
@@ -39945,6 +40053,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-238",
       "Artículo 238. Infracciones en materia de medio ambiente"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones y aprovechamientos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
     ]
   ],
   "tablero": [
@@ -43391,6 +43511,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "tamarix": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

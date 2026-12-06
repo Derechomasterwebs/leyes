@@ -26431,6 +26431,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Devengo."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title12",
+      "art-42",
+      "Artículo 42. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-38",
+      "Artículo 38. Protocolo de atención policial ante delito"
     ]
   ],
   "viabilidad": [
@@ -28909,6 +28921,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-6",
       "Artículo 6. Unidad perceptora, unidad familiar y núcleo"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de la diversidad familiar."
     ]
   ],
   "viceversa": [
@@ -29745,6 +29775,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title3",
+      "art-65",
+      "Artículo 65. Las fundaciones bancarias."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title4",
+      "art-24",
+      "Artículo 24. Personal."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "vinculos": [
@@ -44033,6 +44081,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Descubrimiento de restos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-9",
+      "Artículo 9. Persona representante designada en el docum"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-44",
+      "Artículo 44. Transformación de fundaciones en otras ent"
     ]
   ],
   "vinieran": [
@@ -44923,6 +44983,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "videoconferencia": [
@@ -45579,6 +45645,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-44",
       "Artículo 44. Funcionamiento de la asamblea."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
     ]
   ],
   "viajeros": [
@@ -46767,6 +46839,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Salas X."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
     ]
   ],
   "viene": [
@@ -54425,6 +54503,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Eficacia."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "viniendo": [
@@ -58779,6 +58863,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-65",
       "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusula social referente a la subrogación."
     ]
   ],
   "viables": [
@@ -60109,6 +60199,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "violentamente": [
@@ -70495,6 +70591,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros y enseñanzas de la Universidad de l"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-51",
+      "Artículo 51. Limitaciones sobre la oferta de medios sus"
     ]
   ],
   "vidrio": [
@@ -74475,6 +74589,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de las personas espectadoras y usua"
     ]
   ],
   "viven": [
@@ -77695,6 +77815,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la disposición adicional oc"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "vinieren": [
@@ -79715,6 +79847,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-56",
       "Artículo 56. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "viese": [
@@ -80037,6 +80175,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Promoción de la diversidad y la inclusión."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "vive": [
@@ -80357,6 +80501,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "violentos": [
@@ -81037,6 +81187,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de admisión."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-45",
+      "Artículo 45. Vigilancia policial."
     ]
   ],
   "virus": [
@@ -81561,6 +81729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley del Principado de As"
     ]
   ],
   "visibilidad": [
@@ -85623,6 +85797,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos de los pacientes en situación de i"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title1",
+      "art-2",
+      "Artículo 2. Acciones y medidas."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title1",
+      "art-2-2",
+      "Artículo 2.bis. Procedimiento de Emergencia Ciudadana."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-9",
+      "Artículo 9. Persona representante designada en el docum"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones en torno a la toma de decisio"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-16",
+      "Artículo 16. Cumplimientos en torno a las instrucciones"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title1",
+      "art-2",
+      "Artículo 2. Acciones y medidas."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
     ]
   ],
   "videos": [
@@ -86761,6 +86989,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-61",
       "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-9",
+      "Artículo 9. No discriminación por motivos de identidad "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "visibilizando": [
@@ -87413,6 +87671,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-42",
       "Artículo 42. Tutela judicial y administrativa del derec"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-64",
+      "Artículo 64. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title13",
+      "art-46",
+      "Artículo 46. Medidas de remoción y cese e indemnización"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-45",
+      "Artículo 45. Disposiciones generales."
     ]
   ],
   "viera": [
@@ -87783,6 +88077,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-66",
       "Artículo 66. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "vitalicios": [
@@ -88651,6 +88951,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. Órganos de la cooperativa rural."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición del patronato."
     ]
   ],
   "vicerrectoras": [
@@ -96617,6 +96923,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vih": [
@@ -96811,6 +97129,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección frente a enfermedades de transm"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-18",
+      "Artículo 18. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-19",
+      "Artículo 19. Campañas de prevención de enfermedades de "
     ]
   ],
   "visor": [
@@ -97485,6 +97821,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2016-3192",
+      "title1",
+      "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+      "Artículo único. Actos promovidos por las administracion"
     ]
   ],
   "vigesimocuarta": [
@@ -97717,6 +98059,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30. Idoneidad del alto cargo."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funciones."
     ]
   ],
   "visibilizacion": [
@@ -98151,6 +98499,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-34",
       "Artículo 34. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-49",
+      "Artículo 49. Apoyo a las organizaciones deportivas LGTB"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-37",
+      "Artículo 37. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-33",
+      "Artículo 33. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a acceder a la titularidad."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title5",
+      "art-27",
+      "Artículo 27. Reconocimiento del trabajo de las mujeres."
     ]
   ],
   "viesen": [
@@ -101351,6 +101747,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "viceconsules": [
@@ -102437,6 +102839,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-33",
       "Artículo 33. Modificación de la Ley 6/1995, de 28 de ju"
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y ámbito territorial"
     ]
   ],
   "visitante": [
@@ -103011,6 +103419,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-76",
       "Artículo 76. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-61",
+      "Artículo 61. Creación y composición."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-62",
+      "Artículo 62. Órganos competentes para el ejercicio de l"
     ]
   ],
   "visceras": [
@@ -103187,6 +103607,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-112",
       "Artículo 112. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "vianda": [
@@ -106501,6 +106927,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "visitaran": [
@@ -109627,6 +110059,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "virginales": [
@@ -114405,6 +114843,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-49",
       "Artículo 49. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-52",
+      "Artículo 52. Derecho de admisión."
     ]
   ],
   "viendose": [
@@ -114691,6 +115135,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-23-2",
       "Artículo 23. Toma de muestras."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "videosensor": [
@@ -114977,6 +115427,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-46",
       "Artículo 46. Promoción del turismo LGTBI."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title5",
+      "art-27",
+      "Artículo 27. Reconocimiento del trabajo de las mujeres."
     ]
   ],
   "villares": [
@@ -115703,6 +116165,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "vitamina": [
@@ -117605,6 +118079,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Órganos superiores y altos cargos."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
     ]
   ],
   "vividas": [
@@ -118689,6 +119169,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "virologica": [
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ]
 };

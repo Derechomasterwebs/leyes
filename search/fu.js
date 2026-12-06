@@ -24307,6 +24307,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-12",
       "Artículo 12. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-55",
+      "Artículo 55. Protocolo de atención a las víctimas."
     ]
   ],
   "fundamento": [
@@ -29961,6 +29967,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-31",
       "Artículo 31. Evaluación de disposiciones legales."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-16",
+      "Artículo 16. Aprobación de los dictámenes y publicidad."
     ]
   ],
   "futura": [
@@ -30967,6 +30979,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-59",
+      "Artículo 59. Medidas de fomento para las fusiones de mu"
     ]
   ],
   "fusionarse": [
@@ -31173,6 +31197,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-100",
       "Artículo 100. Fusión de sociedades cooperativas con otr"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
     ]
   ],
   "futuros": [
@@ -33303,6 +33333,138 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-61",
       "Artículo 61. Los grupos de recreación físico-deportiva."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-9",
+      "Artículo 9. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-10",
+      "Artículo 10. Estatutos de la fundación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-12",
+      "Artículo 12. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición del patronato."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-17",
+      "Artículo 17. Gratuidad del cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-21",
+      "Artículo 21. Sustitución y suspensión de los patronos o"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de disposición o gravamen."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-29",
+      "Artículo 29. Obtención y destino de ingresos y rentas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-39",
+      "Artículo 39. Escisión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-43",
+      "Artículo 43. Destino del patrimonio sobrante."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-48",
+      "Artículo 48. Naturaleza y organización del protectorado"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-50",
+      "Artículo 50. Gobierno de las fundaciones y exigencia de"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia de las fundaciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-53",
+      "Artículo 53. Intervención del protectorado y verificaci"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-66",
+      "Artículo 66. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
     ]
   ],
   "funcionalidades": [
@@ -34857,6 +35019,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-36",
+      "Artículo 36. Publicidad de tabaco en medios de comunica"
     ]
   ],
   "fumadores": [
@@ -34961,6 +35129,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title23",
       "art-23-4",
       "Artículo 23.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "fumar": [
@@ -35755,6 +35929,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-36",
       "Artículo 36. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción en materia de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-84",
+      "Artículo 84. Clubes privados de personas fumadoras."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-92",
+      "Artículo 92. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de las personas espectadoras y usua"
     ]
   ],
   "funiculares": [
@@ -35811,6 +36027,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-104",
       "Artículo 104. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "fuero": [
@@ -36125,6 +36347,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Fuero territorial de la Junta de Extremadur"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas procesales."
     ]
   ],
   "funcionara": [
@@ -38495,6 +38723,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-3",
+      "Artículo 3. Igualdad de trato."
     ]
   ],
   "funciona": [
@@ -40103,6 +40337,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-7",
+      "Artículo 7. Capacidad para fundar."
     ]
   ],
   "funcionaria": [
@@ -44557,6 +44797,90 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificación de la Ley 8/2007, de 23 de ab"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-10",
+      "Artículo 10. Estatutos de la fundación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-12",
+      "Artículo 12. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-13",
+      "Artículo 13. Patronato de la fundación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición del patronato."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de disposición o gravamen."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-28",
+      "Artículo 28. Principios de actuación y funcionamiento."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-29",
+      "Artículo 29. Obtención y destino de ingresos y rentas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-30",
+      "Artículo 30. Financiación y actividades económicas y me"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-36",
+      "Artículo 36. Autocontratación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-39",
+      "Artículo 39. Escisión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-44",
+      "Artículo 44. Transformación de fundaciones en otras ent"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-48",
+      "Artículo 48. Naturaleza y organización del protectorado"
     ]
   ],
   "fusionadas": [
@@ -49081,6 +49405,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y directrices de las po"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los informes o dictámenes."
     ]
   ],
   "fundamenten": [
@@ -52873,6 +53203,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-69",
       "Artículo 69. Parentalidad positiva."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "fusionado": [
@@ -55207,6 +55543,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-100",
       "Artículo 100. Fusión de sociedades cooperativas con otr"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-59",
+      "Artículo 59. Medidas de fomento para las fusiones de mu"
     ]
   ],
   "funcionariado": [
@@ -55753,6 +56095,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-78",
       "Artículo 78. Modelo de calidad del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title2",
+      "art-6",
+      "Artículo 6. Naturaleza de la función de asesoramiento j"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-47",
+      "Artículo 47. Inversión de la carga de la prueba."
     ]
   ],
   "funebres": [
@@ -58813,6 +59167,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-45",
       "Artículo 45. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-84",
+      "Artículo 84. Clubes privados de personas fumadoras."
     ]
   ],
   "furgonetas": [
@@ -60541,6 +60913,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-13",
       "Artículo 13. De las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "fundadora": [
@@ -60633,6 +61011,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-68",
       "Artículo 68. Creación y estatutos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "futbolisticas": [
@@ -60883,6 +61267,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
     ]
   ],
   "funcione": [
@@ -62719,6 +63109,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-40",
       "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "fundan": [
@@ -64525,6 +64921,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-13",
       "Artículo 13. Estatutos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "funes": [
@@ -64555,6 +64957,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ]
+  ],
+  "futilidad": [
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

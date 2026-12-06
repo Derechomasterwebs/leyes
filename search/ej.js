@@ -14333,6 +14333,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-22",
       "Artículo 22. Régimen jurídico-administrativo."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "ejes": [
@@ -25659,6 +25665,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-40",
       "Artículo 40. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title2",
+      "art-7",
+      "Artículo 7. Diálogo civil."
     ]
   ],
   "ejercerla": [
@@ -42895,6 +42907,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-52",
       "Artículo 52. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "ejecutoria": [
@@ -48213,6 +48231,72 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-36",
       "Artículo 36. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de las personas espectadoras y usua"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las y los artistas, intérprete"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de las y los artistas, intérp"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-16",
+      "Artículo 16. Información y publicidad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-28",
+      "Artículo 28. Instalaciones eventuales."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsables."
     ]
   ],
   "ejecutorio": [

@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["uf"] = {
       "art-26",
       "Artículo 26. Recuento de gérmenes totales en leche crud"
     ]
+  ],
+  "ufedega": [
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-24",
+      "Artículo 24. Asociaciones de federaciones deportivas ga"
+    ]
   ]
 };

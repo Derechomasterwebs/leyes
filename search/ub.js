@@ -4305,6 +4305,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-12",
       "Artículo 12. Informes municipales."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "ubicaciones": [
@@ -4769,6 +4775,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-38",
       "Artículo 38. Centro de Coordinación de Emergencias de E"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
     ]
   ],
   "ubiquen": [
@@ -9429,6 +9447,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-17",
       "Artículo 17. Suministro de bebidas alcohólicas en máqui"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "ubicara": [

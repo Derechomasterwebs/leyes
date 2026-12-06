@@ -18447,6 +18447,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-41",
       "Artículo 41. Pase a segunda actividad por insuficiencia"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-13",
+      "Artículo 13. Evaluación de la solvencia."
     ]
   ],
   "evita": [
@@ -20745,6 +20757,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-26",
       "Artículo 26. Estatuto personal de la dirección de la ag"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title5",
+      "art-37",
+      "Artículo 37. Escala de letrados de la Xunta de Galicia."
     ]
   ],
   "evaluables": [
@@ -21233,6 +21251,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-2016-4954",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "evacuados": [
@@ -22619,6 +22643,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-46",
+      "Artículo 46. Suministro y venta."
     ]
   ],
   "evaporada": [
@@ -31407,6 +31443,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-40",
       "Artículo 40. Actos públicos contrarios a la memoria dem"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "eventualidad": [
@@ -31765,6 +31813,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Informe del órgano autonómico competente e"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "evaluativa": [
@@ -32819,6 +32873,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Entrenadora Deportiva/Entrenador Deportivo."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "evisceracion": [
@@ -33363,6 +33423,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Eutanasia."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evaluan": [
@@ -33885,6 +33951,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-59",
       "Artículo 59. Derecho a ser oído y escuchado e informado"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
     ]
   ],
   "evolucionen": [
@@ -35295,6 +35373,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-69",
       "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley de Cantabria 8/2010"
     ]
   ],
   "evolucione": [

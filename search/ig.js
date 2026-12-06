@@ -4627,6 +4627,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-37",
       "Artículo 37. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-36",
+      "Artículo 36. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "iglesia": [
@@ -6127,6 +6139,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
     ]
   ],
   "igc": [
@@ -7263,6 +7281,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-24",
       "Artículo 24. Contratación pública."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "igd": [

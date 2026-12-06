@@ -15501,6 +15501,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-12",
       "Artículo 12. Garantías para la utilización de la inteli"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "vallas": [
@@ -29277,6 +29283,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "vascuence": [
@@ -33163,6 +33175,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "valorativas": [
@@ -33599,6 +33617,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-28",
       "Artículo 28. Encargos a medios propios personificados."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-15",
+      "Artículo 15. El cargo de patrono o patrona."
     ]
   ],
   "valer": [
@@ -36499,6 +36523,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-50",
       "Artículo 50. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "variaran": [
@@ -44517,6 +44559,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-30",
       "Artículo 30. Presupuesto y contabilidad."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title5",
+      "art-19",
+      "Artículo 19. Transparencia."
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
     ]
   ],
   "valldigna": [
@@ -47573,6 +47627,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-45",
       "Artículo 45. Fondo de financiación incondicionado para "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "vacios": [
@@ -48441,6 +48501,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. El Pleno."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación de los estatutos."
     ]
   ],
   "variedades": [
@@ -49921,6 +49987,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "variante": [
@@ -51459,6 +51531,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-44",
+      "Artículo 44. Consejo Asesor en Investigación e Innovaci"
     ]
   ],
   "vainilla": [
@@ -52001,6 +52079,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-121",
       "Artículo 121. Declaración de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-17",
+      "Artículo 17. Infracciones leves"
     ]
   ],
   "varian": [
@@ -60313,6 +60397,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de limitación a la densidad ganader"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "valorizara": [
@@ -60887,6 +60977,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-18",
       "Artículo 18. Especificidades de la contratación de proy"
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-6",
+      "Artículo 6. Valoración de las proposiciones."
     ]
   ],
   "validara": [
@@ -61309,6 +61405,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vasos": [
@@ -62157,6 +62259,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-69",
       "Artículo 69. Reglas de ingreso en policías locales."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley y personas legitimadas."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo Vasco de Espectáculos Públicos y Ac"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title6",
+      "art-29",
+      "Artículo 29. Creación y composición."
     ]
   ],
   "valija": [
@@ -65771,6 +65903,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
     ]
   ],
   "vaciando": [
@@ -67279,6 +67417,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-27",
       "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo de aplicación."
     ]
   ],
   "valorizaran": [
@@ -68747,6 +68891,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicaciones promovidas por el departamen"
+    ]
+  ],
+  "vareo": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones y aprovechamientos."
+    ]
+  ],
+  "varroasis": [
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ]
 };

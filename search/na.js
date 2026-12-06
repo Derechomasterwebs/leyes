@@ -2693,6 +2693,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "nacional": [
@@ -4697,6 +4703,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "navegaciones": [
@@ -11343,6 +11361,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-69",
       "Artículo 69. Plan de Promoción Turística."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "naval": [
@@ -12783,6 +12807,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-16",
+      "Artículo 16. Protocolo de atención integral a personas "
     ]
   ],
   "naufragados": [
@@ -17117,6 +17153,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Compensación económica en caso de incumplim"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "navidad": [
@@ -20081,6 +20123,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-49",
       "Artículo 49. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley de Cantabria 2/2008"
     ]
   ],
   "nauticos": [
@@ -24971,6 +25019,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones al nombramiento y durante el "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "navegado": [
@@ -25781,6 +25859,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "nacidos": [
@@ -26647,6 +26731,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-16",
+      "Artículo 16. Protocolo de atención integral a personas "
     ]
   ],
   "nacionalizado": [
@@ -28993,6 +29089,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "navegantes": [
@@ -30263,6 +30365,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-46",
       "Artículo 46. Entidades de protección animal tipo RAS."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "navegadores": [
@@ -31333,6 +31441,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "naufragada": [

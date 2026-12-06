@@ -3789,6 +3789,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-32",
       "Artículo 32. Estructuras para la innovación y mejora co"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos o servicios accesorios."
     ]
   ],
   "agente": [
@@ -10653,6 +10659,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades del Tercer Sector Social en Extre"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización."
     ]
   ],
   "agroalimentaria": [
@@ -12639,6 +12651,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-19",
+      "Artículo 19. Coordinación de servicios y medidas de apo"
     ]
   ],
   "agroalimentario": [
@@ -17499,6 +17517,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-24",
       "Artículo 24. Composición de la Comisión Regional de Coo"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "agilidad": [
@@ -26279,6 +26303,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-35",
       "Artículo 35. Atención a las urgencias y emergencias soc"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-25",
+      "Artículo 25. Potestad sancionadora."
     ]
   ],
   "agrupados": [
@@ -28453,6 +28483,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-40",
       "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "agrupa": [
@@ -28779,6 +28815,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2016-8273",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "agenda": [
@@ -34785,6 +34827,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-66",
       "Artículo 66. Garantía estadística."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantía estadística"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-55",
+      "Artículo 55. Protocolo de atención a las víctimas."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-56",
+      "Artículo 56. Medidas específicas de apoyo a las víctima"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-57",
+      "Artículo 57. Punto de información y atención a víctimas"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title12",
+      "art-42",
+      "Artículo 42. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-38",
+      "Artículo 38. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-22",
+      "Artículo 22. Plazo de resolución."
     ]
   ],
   "agotaren": [
@@ -35221,6 +35311,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-84",
       "Artículo 84. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title3",
+      "art-20",
+      "Artículo 20. Promoción y empleo por cuenta ajena de las"
     ]
   ],
   "agresion": [
@@ -42233,6 +42335,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Del Secretario o Secretaria General."
+    ],
+    [
+      "BOE-A-2016-11098",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
+      "Artículo único. Modificación de la Ley 9/2010, de 23 de"
     ]
   ],
   "agruparan": [
@@ -42653,6 +42761,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-84",
       "Artículo 84. Contenido mínimo de la normativa disciplin"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "agravado": [
@@ -43475,6 +43589,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-191",
       "Artículo 191. Mediación, conciliación y arbitraje."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17",
+      "Artículo 17. Minoraciones de renta del 100% por alterac"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-16",
+      "Artículo 16. Minoraciones de renta del 100 % por altera"
     ]
   ],
   "agricultora": [
@@ -43627,6 +43759,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción de jóvenes agricultores y agricu"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a acceder a la titularidad."
     ]
   ],
   "agricultor": [
@@ -48305,6 +48449,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-46",
       "Artículo 46. Administración y órganos competentes."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-22",
+      "Artículo 22. Plazo de resolución."
     ]
   ],
   "agotasen": [
@@ -50291,6 +50441,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-90",
       "Artículo 90. Causas modificativas o extintivas de la re"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-73",
+      "Artículo 73. Sanciones."
     ]
   ],
   "agonistas": [
@@ -50649,6 +50805,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Áreas y líneas de actuación para la promoci"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-6",
+      "Artículo 6. Integración de la perspectiva de género."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-8",
+      "Artículo 8. Diversidad de las mujeres agrarias."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a acceder a la titularidad."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación social y política."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-23",
+      "Artículo 23. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-24",
+      "Artículo 24. Protección frente a la violencia contra la"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title5",
+      "art-28",
+      "Artículo 28. Estudios, investigaciones y estadísticas."
     ]
   ],
   "agregara": [
@@ -52923,6 +53133,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-37",
       "Artículo 37. Otros distintivos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "agresividad": [
@@ -53029,6 +53245,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-25",
       "Artículo 25. Prohibiciones generales con respecto a los"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "agravadas": [
@@ -58331,6 +58553,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aglo": [
@@ -58801,6 +59029,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "agader": [

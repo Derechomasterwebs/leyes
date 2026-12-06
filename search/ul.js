@@ -8776,5 +8776,13 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "art-99",
       "Artículo 99. Infracciones leves."
     ]
+  ],
+  "ulmus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
   ]
 };

@@ -9557,6 +9557,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-92",
       "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "ocupacional": [
@@ -15379,6 +15385,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Dirección General."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2015-14218",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación y selección."
     ]
   ],
   "ocupe": [
@@ -18603,6 +18621,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-4",
+      "Artículo 4. Incompatibilidades directas o indirectas du"
     ]
   ],
   "ocurra": [
@@ -24577,6 +24601,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-24",
       "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-16",
+      "Artículo 16. Ocupaciones ilegales de viviendas."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-15",
+      "Artículo 15. Ocupaciones ilegales de viviendas."
     ]
   ],
   "oculten": [
@@ -27249,6 +27285,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-10",
       "Artículo 10. Ingresos no computables de la unidad famil"
+    ],
+    [
+      "BOE-A-2016-8273",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-8273",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-8273",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2016-8273",
+      "title1",
+      "art-5",
+      "Artículo 5. Uso del gallego en las comunicaciones."
     ]
   ],
   "occitano": [
@@ -27859,6 +27919,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los sujetos integrantes de"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "ocde": [
@@ -30371,6 +30437,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-5",
+      "Artículo 5. Trámite de admisión."
     ]
   ],
   "ocasionan": [
@@ -31117,6 +31189,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-39",
       "Artículo 39. Responsabilidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "ocuparen": [
@@ -32371,6 +32449,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos para la anticipación a los ri"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "ocasionada": [
@@ -34421,6 +34505,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-35",
       "Artículo 35. Declaración de situación de emergencia cat"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "ocean": [
@@ -35533,6 +35623,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-35",
       "Artículo 35. Difusión e interpretación de los lugares d"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "octanaje": [
@@ -36209,6 +36305,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del respeto a la libertad y "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "ocasionara": [
@@ -38471,6 +38597,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "octavilla": [
@@ -39807,6 +39939,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-240-6",
       "Artículo 240-6. Efectos de la extinción de las relacion"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-16",
+      "Artículo 16. Ocupaciones ilegales de viviendas."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-15",
+      "Artículo 15. Ocupaciones ilegales de viviendas."
     ]
   ],
   "ocurriesen": [

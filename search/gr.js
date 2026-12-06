@@ -21159,6 +21159,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-40",
       "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
     ]
   ],
   "graduaran": [
@@ -21893,6 +21899,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-31",
       "Artículo 31. Graduación y reducción de las sanciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -33497,6 +33509,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "gravado": [
@@ -34749,6 +34773,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-95",
       "Artículo 95. Acceso a las infraestructuras ferroviarias"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-16",
+      "Artículo 16. Información y publicidad."
     ]
   ],
   "granalla": [
@@ -40565,6 +40595,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "grande": [
@@ -40771,6 +40807,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas de apoyo al desarrollo de infraest"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "graneles": [
@@ -44373,6 +44415,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "gradacion": [
@@ -45503,6 +45551,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "gray": [
@@ -45981,6 +46035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-27",
       "Artículo 27. Servicios sociales comunitarios."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "grafes": [
@@ -47857,6 +47917,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "graena": [
@@ -48215,6 +48281,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-41",
       "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-30",
+      "Artículo 30. Otras formas de publicidad en materia de b"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-37",
+      "Artículo 37. Otras formas de publicidad en materia de t"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-45",
+      "Artículo 45. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras sustancias."
     ]
   ],
   "graveras": [
@@ -52861,6 +52951,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "graja": [
@@ -53183,6 +53279,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ]
+  ],
+  "granatense": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "graduarla": [
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
     ]
   ]
 };

@@ -56335,6 +56335,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-32",
+      "Artículo 32. Limitaciones a la entrada y permanencia en"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
     ]
   ],
   "finalizara": [
@@ -62443,6 +62467,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-82",
       "Artículo 82. Fase preparatoria."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones al cese."
     ]
   ],
   "fijando": [
@@ -66323,6 +66353,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Toma de posesión."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-4",
+      "Artículo 4. Nombramiento y toma de posesión."
     ]
   ],
   "financieramente": [
@@ -67443,6 +67479,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-137",
       "Artículo 137. Acuerdos intercooperativos."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-8",
+      "Artículo 8. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "fiscalizacion": [
@@ -69737,6 +69785,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-27",
       "Artículo 27. Evaluación de los planes, programas y proy"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
     ]
   ],
   "firmara": [
@@ -70447,6 +70501,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Formalización y registro."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-59",
+      "Artículo 59. Medidas de fomento para las fusiones de mu"
     ]
   ],
   "fiscalizador": [
@@ -71185,6 +71245,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes con respecto a la asistencia sanit"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones en torno a la toma de decisio"
     ]
   ],
   "fiscalidad": [
@@ -71625,6 +71691,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-28",
       "Artículo 28. Residuos domésticos y comerciales."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-17",
+      "Artículo 17. Estrategia de promoción del tercer sector "
     ]
   ],
   "figuras": [
@@ -84135,6 +84207,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Artículo 37. Enclaves tecnológicos."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de las tasas aplicables por la"
     ]
   ],
   "financien": [
@@ -92661,6 +92751,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "fijandose": [
@@ -96193,6 +96289,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-17",
+      "Artículo 17. Estatuto personal."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-24",
+      "Artículo 24. Estatuto personal."
     ]
   ],
   "ficticios": [
@@ -101745,6 +101853,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "filmaciones": [
@@ -103389,6 +103503,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "fitogeneticos": [
@@ -104637,6 +104769,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Ingresos no computables de la unidad famil"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-59",
+      "Artículo 59. Medidas de fomento para las fusiones de mu"
     ]
   ],
   "fisionables": [
@@ -106545,6 +106683,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-421-12",
       "Artículo 421-12. Idioma del testamento."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al rechazo de intervenciones y a la"
     ]
   ],
   "fitosanitarios": [
@@ -107865,6 +108009,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Comprobación del cumplimiento del principi"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
     ]
   ],
   "fiadora": [
@@ -107873,6 +108023,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Comprobación del cumplimiento del principi"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-13",
+      "Artículo 13. Evaluación de la solvencia."
     ]
   ],
   "ficac": [
@@ -109247,6 +109409,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. Declaración responsable del alto cargo."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de disposición o gravamen."
     ]
   ],
   "fijarlas": [
@@ -110231,6 +110399,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-26",
       "Artículo 26. Presentación y registro interno."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
     ]
   ],
   "firmando": [
@@ -112029,6 +112203,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "filtrada": [
@@ -115761,6 +115941,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "fisioterapeuta": [
@@ -116965,6 +117151,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "ficus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "fiadoras": [
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "fipre": [
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
     ]
   ]
 };

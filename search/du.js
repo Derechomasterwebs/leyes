@@ -1763,6 +1763,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-34",
       "Artículo 34. La evaluación del desarrollo del modelo co"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios en la prestación de asistencia."
     ]
   ],
   "duelo": [
@@ -1855,6 +1861,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-17",
       "Artículo 17. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "dure": [
@@ -3823,6 +3841,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivo general."
+    ],
+    [
+      "BOE-A-2016-6722",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias distintas de las propias y de "
     ]
   ],
   "duplicidades": [
@@ -4671,6 +4695,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-46",
       "Artículo 46. Proyecto de Intervención Social."
+    ],
+    [
+      "BOE-A-2016-6722",
+      "title1",
+      "art-6",
+      "Artículo 6. Carácter y plazo de emisión de los informes"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-65",
+      "Artículo 65. Competencias de las administraciones públi"
     ]
   ],
   "duplo": [
@@ -9101,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-21",
+      "Artículo 21. Prevención en el ámbito de los medios de c"
     ]
   ],
   "dueno": [
@@ -12221,6 +12263,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "duplicadas": [
@@ -17695,6 +17743,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "dudaren": [

@@ -1265,6 +1265,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title9",
       "art-66",
       "Artículo 66. Transporte y suelta de piezas de caza viva"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "jardin": [

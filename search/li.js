@@ -17849,6 +17849,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "libertades": [
@@ -21741,6 +21747,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-65",
       "Artículo 65. Incorporación de servicios, adjudicación y"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-28",
+      "Artículo 28. Publicidad exterior e interior en materia "
     ]
   ],
   "liderazgo": [
@@ -24799,6 +24811,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-63",
       "Artículo 63. Emisiones de signos de franqueo."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "liquidacion": [
@@ -30829,6 +30847,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-14",
+      "Artículo 14. Dictámenes."
     ]
   ],
   "licenciados": [
@@ -31383,6 +31407,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "limiten": [
@@ -52051,6 +52087,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Confidencialidad."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title3",
+      "art-64",
+      "Artículo 64. Obligaciones de las fundaciones del sector"
     ]
   ],
   "licitadores": [
@@ -53435,6 +53477,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-7",
+      "Artículo 7. Compatibilidad."
     ]
   ],
   "litigiosas": [
@@ -54159,6 +54207,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title13",
       "art-76",
       "Artículo 76. Contratación pública."
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del valor estimado de las concesion"
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-6",
+      "Artículo 6. Valoración de las proposiciones."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-5",
+      "Artículo 5. Cláusula social referente a las condiciones"
     ]
   ],
   "licite": [
@@ -55441,6 +55507,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title13",
       "art-76",
       "Artículo 76. Contratación pública."
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-5",
+      "Artículo 5. División del contrato en lotes."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusulas sociales en la contratación públi"
     ]
   ],
   "liberatorios": [
@@ -55895,6 +55973,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25. Subrogación laboral."
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-5",
+      "Artículo 5. División del contrato en lotes."
     ]
   ],
   "liberada": [
@@ -56635,6 +56719,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Liquidación del patrimonio."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-42",
+      "Artículo 42. Liquidación."
     ]
   ],
   "liberales": [
@@ -63921,6 +64011,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisiones liquidadoras."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-4",
+      "Artículo 4. El control parlamentario."
     ]
   ],
   "limitrofe": [
@@ -65655,6 +65757,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-19",
       "Artículo 19. Modulación de los niveles de alerta por la"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones comerciales y publicidad."
     ]
   ],
   "liquidatorios": [
@@ -66097,6 +66205,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Personal."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "litigar": [
@@ -66645,6 +66765,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Resolución complementaria de concesión de "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material."
     ]
   ],
   "libere": [
@@ -74401,6 +74527,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-30",
       "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title3",
+      "art-9",
+      "Artículo 9. Registros para la protección animal."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title4",
+      "art-15",
+      "Artículo 15. La organización del Servicio Jurídico Cent"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title5",
+      "art-37",
+      "Artículo 37. Escala de letrados de la Xunta de Galicia."
     ]
   ],
   "liquidan": [
@@ -74885,6 +75029,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-42",
+      "Artículo 42. Liquidación."
     ]
   ],
   "liquidable": [
@@ -76515,6 +76665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-45",
       "Artículo 45. Fondo de financiación incondicionado para "
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-27",
+      "Artículo 27. Compensación de gastos en determinados sup"
     ]
   ],
   "litigiosos": [
@@ -81547,6 +81703,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "licuado": [
@@ -82515,6 +82677,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-71",
       "Artículo 71. Tasa por expedición de copias de planos de"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-13",
+      "Artículo 13. Costas y gastos."
     ]
   ],
   "litigantes": [
@@ -83467,6 +83635,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "liberalizadas": [
@@ -84649,6 +84829,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "limitarlo": [
@@ -85579,6 +85765,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-2",
       "Artículo 2. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title5",
+      "art-58",
+      "Artículo 58. Áreas y criterios de actuación aplicables "
     ]
   ],
   "licenciatario": [
@@ -86421,6 +86613,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-10",
+      "Artículo 10. Estatutos de la fundación."
     ]
   ],
   "libranza": [
@@ -89795,6 +89993,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-48",
+      "Artículo 48. Naturaleza y organización del protectorado"
     ]
   ],
   "licitatorio": [
@@ -92807,6 +93011,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos básicos."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-8",
+      "Artículo 8. Contraposición de intereses."
     ]
   ],
   "litiga": [
@@ -93341,6 +93551,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusión."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ],
   "ligamento": [
@@ -94993,6 +95209,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "liebres": [
@@ -95237,6 +95459,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-36",
       "Artículo 36. Deberes relativos a la producción de infor"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 5/2004"
     ]
   ],
   "linterna": [
@@ -97241,6 +97469,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "lianas": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

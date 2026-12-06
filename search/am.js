@@ -1517,6 +1517,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-49",
       "Artículo 49. Autorizaciones."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "ambiente": [
@@ -13149,6 +13161,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-83",
       "Artículo 83. Microplataformas de logística."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "ampliando": [
@@ -13433,6 +13451,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-27",
       "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "amistad": [
@@ -16439,6 +16463,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "amejoramiento": [
@@ -16807,6 +16837,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-129",
       "Artículo 129. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-14",
+      "Artículo 14. Dictámenes."
     ]
   ],
   "amplien": [
@@ -17995,6 +18031,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-25",
+      "Artículo 25. Título habilitante."
     ]
   ],
   "ampliarse": [
@@ -25815,6 +25875,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Publicidad y registro."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "amortizada": [
@@ -26555,6 +26621,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "amparado": [
@@ -31315,6 +31387,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio integral de apoyo a familias y pe"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-16",
+      "Artículo 16. Conservación del germoplasma."
     ]
   ],
   "amplian": [
@@ -35249,6 +35327,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las empresas en relación co"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title4",
+      "art-17",
+      "Artículo 17. Personal del Servicio Jurídico Central del"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-9",
+      "Artículo 9. Educación para la salud."
     ]
   ],
   "ambulatorio": [
@@ -36663,6 +36753,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "amenace": [
@@ -40033,6 +40129,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Área industrial consolidada."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title5",
+      "art-28",
+      "Artículo 28. Estudios, investigaciones y estadísticas."
     ]
   ],
   "amistosas": [
@@ -41785,6 +41887,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-45",
       "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas"
     ]
   ],
   "amarras": [
@@ -42897,6 +43005,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "amplificacion": [
@@ -44521,6 +44635,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-97",
       "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "ambicion": [

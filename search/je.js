@@ -9075,6 +9075,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-46-ter",
       "Artículo 46 ter. Planificación económica."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-56",
+      "Artículo 56. Planificación económica."
     ]
   ],
   "jedes": [

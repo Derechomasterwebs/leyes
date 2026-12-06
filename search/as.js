@@ -14733,6 +14733,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title1",
+      "art-2",
+      "Artículo 2. Acciones y medidas."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto de la universalización de la atenció"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos exigidos."
     ]
   ],
   "asimilables": [
@@ -15587,6 +15605,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "asegurar": [
@@ -57663,6 +57687,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-42",
       "Artículo 42. Reconocimiento como municipio industrial e"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "asistenciales": [
@@ -64689,6 +64719,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "asesorara": [
@@ -65189,6 +65225,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-35",
       "Artículo 35. Voluntariado cívico."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-32",
+      "Artículo 32. Prevención de la corrupción."
     ]
   ],
   "asesoria": [
@@ -72605,6 +72653,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas usuarias de centr"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-24",
+      "Artículo 24. Asociaciones de federaciones deportivas ga"
     ]
   ],
   "asume": [
@@ -84011,6 +84071,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Potestades de la Agencia."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Coordinación Jurídica."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title1",
+      "art-3",
+      "Artículo 3. La Asesoría Jurídica General."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-18",
+      "Artículo 18. Participación en la elaboración de las nor"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title3",
+      "art-33",
+      "Artículo 33. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title5",
+      "art-39",
+      "Artículo 39. Actuación profesional."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title5",
+      "art-42",
+      "Artículo 42. Habilitación a personal funcionario que pr"
     ]
   ],
   "asegurables": [
@@ -89575,6 +89677,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Titulares del derecho a los servicios socia"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-53",
+      "Artículo 53. Inmigración y asilo."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "ascendiente": [
@@ -95633,6 +95759,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23. Elaboración de estadísticas, estudios e in"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title5",
+      "art-28",
+      "Artículo 28. Estudios, investigaciones y estadísticas."
     ]
   ],
   "asumiendolas": [
@@ -97223,6 +97355,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre transmisiones patrimoniales "
     ]
   ],
   "asociativo": [
@@ -99065,6 +99203,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de las y los artistas, intérp"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-24",
+      "Artículo 24. Seguro."
     ]
   ],
   "asemejaran": [
@@ -100571,6 +100739,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-15",
       "Artículo 15. Actividades que requieren autorización dem"
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "asalariado": [
@@ -101435,6 +101615,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-18",
+      "Artículo 18. Garantías de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-20",
+      "Artículo 20. Defensa de funcionarios/as, autoridades y "
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-29",
+      "Artículo 29. Asistencia a órganos colegiados."
     ]
   ],
   "asignandoseles": [
@@ -102113,6 +102323,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-35",
       "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "asesoras": [
@@ -102771,6 +102993,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-34",
       "Artículo 34. Criterios con relación a las actuaciones d"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-24",
+      "Artículo 24. Denegación de la autorización."
     ]
   ],
   "asumieran": [
@@ -104517,6 +104745,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "asemeja": [
@@ -104531,6 +104765,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "asistiere": [
@@ -105125,6 +105365,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-62",
       "Artículo 62. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-60",
+      "Artículo 60. Información."
     ]
   ],
   "asentarse": [
@@ -105599,6 +105851,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Utilización de biocarburantes y biolíquidos"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "asumirlos": [
@@ -106867,6 +107125,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-23",
+      "Artículo 23. Asunciones de gastos."
     ]
   ],
   "asesoradas": [
@@ -107849,6 +108113,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "astm": [
@@ -108301,6 +108583,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "aspiradoras": [
@@ -109025,6 +109319,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "ascendiendo": [
@@ -109545,6 +109845,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-66",
       "Artículo 66. Igualdad de género y discapacidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-83",
+      "Artículo 83. Entidades de personas consumidoras de cann"
     ]
   ],
   "aspiracion": [
@@ -109895,6 +110201,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "asilvestramiento": [
@@ -109915,6 +110227,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-28",
       "Artículo 28. Zonas rurales naturalizadas."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "asocien": [
@@ -110333,6 +110651,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes, protocolos de actuación y coordina"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-16",
+      "Artículo 16. Cumplimientos en torno a las instrucciones"
     ]
   ],
   "asignandose": [
@@ -111635,6 +111959,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-22",
       "Artículo 22. Plan Integral de Emigración."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la disposición adicional pr"
     ]
   ],
   "asturianas": [
@@ -113609,6 +113939,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Deberes de los especialmente obligados."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-21",
+      "Artículo 21. Intervención administrativa en los órganos"
     ]
   ],
   "asertos": [
@@ -114193,6 +114529,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Abogacía General de la Junta de Extre"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title1",
+      "art-4",
+      "Artículo 4. Las asesorías jurídicas. Funciones."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title2",
+      "art-6",
+      "Artículo 6. Naturaleza de la función de asesoramiento j"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Coordinación Jurídica."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyecto de escritura pública del préstamo"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de la asistencia."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura orgánica de la Asesoría Jurídic"
     ]
   ],
   "asegurarle": [
@@ -116647,6 +117037,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Las personas en los espacios productivos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "asnos": [
@@ -117895,6 +118291,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "asar": [

@@ -11335,6 +11335,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del Estatuto del Servicio Cán"
     ]
   ],
   "geograficos": [
@@ -20063,6 +20075,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del respeto a la libertad y "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de Intersexualidad y Transexualidad"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "genetico": [
@@ -25317,6 +25353,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "gestionado": [
@@ -29585,6 +29633,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan Autonómico de Prevención y Sensibiliza"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "generalizada": [
@@ -32131,6 +32185,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-38",
       "Artículo 38. Ayudas públicas a la creación, desarrollo "
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto del servicio público de comunicación"
     ]
   ],
   "geotermicos": [
@@ -38069,6 +38129,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-66",
       "Artículo 66. Emprendimiento e innovación social."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title5",
+      "art-28",
+      "Artículo 28. Estudios, investigaciones y estadísticas."
     ]
   ],
   "gestiones": [
@@ -47045,6 +47111,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de la diversidad familiar."
     ]
   ],
   "gestiona": [
@@ -48225,6 +48297,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-16",
       "Artículo 16. Mapa de lugares de la memoria histórica de"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
     ]
   ],
   "genital": [
@@ -48671,6 +48749,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "genocidio": [
@@ -52205,6 +52307,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-16",
       "Artículo 16. El Pleno."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "geoportal": [
@@ -54791,6 +54899,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "geologico": [
@@ -59089,6 +59203,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-17",
+      "Artículo 17. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "generalistas": [
@@ -59133,6 +59259,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Centros de Atención e Intervención Tempran"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "generalizacion": [
@@ -59903,6 +60041,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-15",
+      "Artículo 15. Asunción por la Comunidad Autónoma de Cant"
     ]
   ],
   "geneticas": [
@@ -60405,6 +60549,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-35",
       "Artículo 35. Protección de las personas trans mayores, "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
     ]
   ],
   "geriatrica": [
@@ -63595,6 +63745,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "genomica": [
@@ -66529,6 +66685,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-78",
       "Artículo 78. Centros de recuperación de fauna silvestre"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-11",
+      "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-16",
+      "Artículo 16. Conservación del germoplasma."
     ]
   ],
   "generacional": [
@@ -69823,6 +69991,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-49",
       "Artículo 49. Protección de las personas trans e interse"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
     ]
   ],
   "geomaticos": [
@@ -69877,6 +70051,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "generarles": [
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas consumidoras y us"
     ]
   ]
 };

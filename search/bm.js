@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["bm"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ]
 };

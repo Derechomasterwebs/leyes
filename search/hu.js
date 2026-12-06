@@ -4787,6 +4787,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-73",
       "Artículo 73. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "hundido": [
@@ -9633,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "humeral": [
@@ -10397,6 +10409,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-20",
       "Artículo 20. Instalaciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "humanistico": [
@@ -11349,6 +11367,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-32",
       "Artículo 32. Régimen estatutario."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del Estatuto del Servicio Cán"
     ]
   ],
   "huespedes": [
@@ -11677,6 +11701,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de prevención en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
     ]
   ],
   "humos": [
@@ -11955,6 +11991,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "humanitaria": [
@@ -13617,6 +13659,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-56",
       "Artículo 56. Tarjeta de aparcamiento para personas con "
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
     ]
   ],
   "huevos": [
@@ -18741,6 +18813,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-56",
       "Artículo 56. Medidas para el acceso a la vivienda y res"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
     ]
   ],
   "huertos": [
@@ -21195,6 +21291,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "huertas": [
@@ -21837,6 +21945,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-15",
       "Artículo 15. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "huron": [
@@ -21881,6 +22001,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "humedo": [

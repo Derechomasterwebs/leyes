@@ -19753,6 +19753,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-23",
+      "Artículo 23. Primeros auxilios y evacuación de emergenc"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "autonomo": [
@@ -23211,6 +23223,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Acceso al empleo."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title4",
+      "art-14",
+      "Artículo 14. Fomento y difusión."
     ]
   ],
   "autonomicos": [
@@ -24979,6 +24997,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "automatico": [
@@ -32835,6 +32859,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-35",
       "Artículo 35. Servicio de control de admisión."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-51",
+      "Artículo 51. Limitaciones sobre la oferta de medios sus"
     ]
   ],
   "auditorias": [
@@ -36263,6 +36293,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-65",
       "Artículo 65. Sistema público de participación digital."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-8",
+      "Artículo 8. Autenticación de las firmas."
     ]
   ],
   "aulas": [
@@ -36871,6 +36913,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title19",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "audiovisuales": [
@@ -38363,6 +38411,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-27",
+      "Artículo 27. Acciones de formación y divulgación."
     ]
   ],
   "automaticas": [
@@ -48215,6 +48275,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "autentico": [
@@ -51659,6 +51731,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-12",
+      "Artículo 12. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "auditados": [
@@ -57315,6 +57399,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-75",
       "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al rechazo de intervenciones y a la"
     ]
   ],
   "autores": [
@@ -61861,6 +61951,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones comerciales y publicidad."
     ]
   ],
   "autotaxis": [
@@ -63181,6 +63277,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-8",
+      "Artículo 8. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-16",
+      "Artículo 16. Aceptación y renuncia de los miembros del "
     ]
   ],
   "autorizase": [
@@ -71075,6 +71183,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Comisión Regional de Coordinación en Atenc"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "autosuficiencia": [
@@ -72037,6 +72151,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "auditora": [
@@ -73103,6 +73229,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-76",
       "Artículo 76. Formación de los técnicos deportivos."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "autocartera": [
@@ -74225,6 +74357,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "autoliquidar": [
@@ -76963,6 +77101,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-40",
       "Artículo 40. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
     ]
   ],
   "ausentes": [
@@ -77541,6 +77685,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones y régimen de funcionamiento de l"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
     ]
   ],
   "autoproductores": [
@@ -79555,6 +79705,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-28",
       "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "autogestion": [
@@ -79647,6 +79803,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "autoproteccion": [
@@ -80833,6 +80995,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "autoaprendizaje": [
@@ -81593,6 +81761,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-21",
+      "Artículo 21. Estadísticas y tratamiento de datos."
     ]
   ],
   "autocontratacion": [
@@ -81637,6 +81811,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-29",
       "Artículo 29. Autocontratación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-18",
+      "Artículo 18. Delegación de facultades y apoderamientos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-36",
+      "Artículo 36. Autocontratación."
     ]
   ],
   "autorregula": [
@@ -82313,6 +82499,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-38",
       "Artículo 38. Código deontológico."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-37",
+      "Artículo 37. Código deontológico."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funciones."
     ]
   ],
   "autoctonos": [
@@ -82735,6 +82933,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "automocion": [
@@ -84205,6 +84409,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de la iniciativa legislativa pop"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-35",
+      "Artículo 35. Libros obligatorios."
     ]
   ],
   "autoliquidado": [
@@ -85987,6 +86203,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aumentados": [
@@ -86689,6 +86911,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "autopromocion": [
@@ -88275,6 +88503,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Naturaleza del Sistema Público de Servicio"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "autocuidado": [
@@ -93093,6 +93339,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-50",
       "Artículo 50. Acceso y utilización de bienes y servicios"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "autodesplegables": [
@@ -93459,6 +93711,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-108",
       "Artículo 108. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicidad de bebidas alcohólicas en medio"
     ]
   ],
   "audiologico": [
@@ -95557,6 +95815,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-67",
       "Artículo 67. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones de iniciativa social."
     ]
   ],
   "autoconstruidas": [
@@ -95659,6 +95923,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema Público de Servicios Sociales de An"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "autocuidados": [
@@ -95945,6 +96215,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "autodefinicion": [
@@ -96001,6 +96277,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "autogestionado": [
@@ -96319,6 +96613,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Abogacía General de la Junta de Extre"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoprovisión dentro del sector público y c"
     ]
   ],
   "aunen": [
@@ -97433,6 +97733,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Código Ético y de Austeridad."
+    ]
+  ],
+  "australis": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "autodescripcion": [
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ]
 };

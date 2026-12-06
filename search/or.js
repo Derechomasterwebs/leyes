@@ -23337,6 +23337,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-34",
       "Artículo 34. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos de la promoción de la salud en e"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos en el ámbito de la prevención de"
     ]
   ],
   "ordenadora": [
@@ -28079,6 +28091,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-39",
       "Artículo 39. Área de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades de la economía social de Galicia."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "ordenara": [
@@ -34509,6 +34539,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-130",
       "Artículo 130. Comunicación previa."
+    ],
+    [
+      "BOE-A-2016-3192",
+      "title1",
+      "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+      "Artículo único. Actos promovidos por las administracion"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-56",
+      "Artículo 56. Planificación económica."
     ]
   ],
   "ordenado": [
@@ -38995,6 +39037,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-57",
       "Artículo 57. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-19",
+      "Artículo 19. Prevención en el medio laboral."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-55",
+      "Artículo 55. Principios de la gestión económico-financi"
     ]
   ],
   "originado": [
@@ -51713,6 +51767,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. La promoción y reconocimiento de los produc"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-2",
+      "Artículo 2. Organizaciones del tercer sector social de "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-44",
+      "Artículo 44. Transformación de fundaciones en otras ent"
     ]
   ],
   "oro": [
@@ -57399,6 +57465,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-28",
       "Artículo 28. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación en el sector público."
     ]
   ],
   "originar": [
@@ -61849,6 +61921,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-35",
       "Artículo 35. Condiciones de accesibilidad en la socieda"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title1",
+      "art-2-2",
+      "Artículo 2.bis. Procedimiento de Emergencia Ciudadana."
     ]
   ],
   "ordenandose": [
@@ -65069,6 +65147,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención de las adicciones."
     ]
   ],
   "ortopedias": [
@@ -70875,6 +70959,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley de Cantabria 3/2009"
     ]
   ],
   "ordinal": [
@@ -72653,6 +72743,72 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas titulares y organ"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las y los artistas, intérprete"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-16",
+      "Artículo 16. Información y publicidad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-17",
+      "Artículo 17. Venta de entradas y localidades."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones de admisión."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-24",
+      "Artículo 24. Seguro."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligación de mantenimiento y revisión."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-44",
+      "Artículo 44. Práctica de la inspección."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "organizadora": [
@@ -73249,6 +73405,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-12",
       "Artículo 12. Tipo de gravamen aplicable en los juegos d"
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-5",
+      "Artículo 5. Igualdad de género y composición equilibrad"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-16",
+      "Artículo 16. Información y publicidad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen de comunicación previa."
     ]
   ],
   "organizada": [
@@ -75871,6 +76051,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-9",
+      "Artículo 9. Ejercicio y disposición de acciones."
     ]
   ],
   "originaran": [
@@ -76871,6 +77057,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-14",
+      "Artículo 14. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title3",
+      "art-33",
+      "Artículo 33. Deber de colaboración."
     ]
   ],
   "ordenare": [
@@ -78095,6 +78299,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-58",
       "Artículo 58. Conciliación en las empresas privadas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-60",
+      "Artículo 60. Información."
     ]
   ],
   "originando": [
@@ -79079,6 +79289,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación de la Ley 3/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejercicio y disposición de acciones."
     ]
   ],
   "orientativo": [
@@ -80639,6 +80861,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Fomento de la I+D+i en el ámbito del ahorr"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-58",
+      "Artículo 58. Asignación presupuestaria y gestión orient"
     ]
   ],
   "ortogonal": [
@@ -86275,6 +86503,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "oreja": [
@@ -86319,6 +86553,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "orina": [
@@ -86979,6 +87219,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "ordenantes": [
@@ -87693,6 +87945,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas"
     ]
   ],
   "ortopedicas": [
@@ -88087,6 +88345,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-51",
+      "Artículo 51. Apoyo al Orgullo LGTBI."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
     ]
   ],
   "originadoras": [
@@ -90387,6 +90657,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "ordenaron": [
@@ -90487,6 +90763,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
+    ]
+  ],
+  "orientalis": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

@@ -5989,6 +5989,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Formato."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-23",
+      "Artículo 23. Salud en el trabajo."
     ]
   ],
   "equidad": [
@@ -7305,6 +7317,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-46",
       "Artículo 46. Representación."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "eqar": [
@@ -16767,6 +16785,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-20",
       "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de la Ley 1/2006, de 28 de fe"
     ]
   ],
   "equiparable": [
@@ -18443,6 +18467,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Características del patrimonio cultural inm"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
     ]
   ],
   "equiparara": [
@@ -21045,6 +21075,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones con respecto a las personas q"
     ]
   ],
   "equavet": [
@@ -21467,6 +21503,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "equilibrios": [
@@ -22142,6 +22184,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
       "title1",
       "art-5",
       "Artículo 5. Tasas."
@@ -22845,6 +22893,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto del servicio público de comunicación"
     ]
   ],
   "equidos": [
@@ -23297,6 +23351,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "equidistribucion": [
@@ -24091,6 +24157,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-90",
       "Artículo 90. Régimen urbanístico de los inmuebles afect"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "equitativamente": [
@@ -24533,6 +24605,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "equipa": [

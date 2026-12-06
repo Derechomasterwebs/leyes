@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["gv"] = {
       "title4",
       "art-31",
       "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-3",
+      "Artículo 3. Lugar de publicación."
     ]
   ]
 };

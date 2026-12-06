@@ -11571,6 +11571,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-101",
       "Artículo 101. Participación de la iniciativa social y p"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a otorgar instrucciones previas."
     ]
   ],
   "otorgandole": [
@@ -15511,6 +15517,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de prevención en el ámbito laboral"
     ]
   ],
   "otorgaren": [
@@ -15791,6 +15803,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-35",
       "Artículo 35. Informe del órgano autonómico competente e"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "otorgandose": [
@@ -16949,6 +16967,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-20",
       "Artículo 20. Cooperación interadministrativa con las en"
+    ]
+  ],
+  "otectomia": [
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ]
 };

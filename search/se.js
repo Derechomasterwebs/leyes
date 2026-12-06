@@ -46261,6 +46261,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "separados": [
@@ -61413,6 +61425,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Encargos a medios propios personificados de"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "sesgos": [
@@ -64851,6 +64869,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Coordinación y garantía de los servicios mu"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "senalen": [
@@ -87733,6 +87757,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "senalizada": [
@@ -95885,6 +95915,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de situación de vulnerabilidad y"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "senalarse": [
@@ -96385,6 +96421,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "secuelas": [
@@ -98725,6 +98767,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title26",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos de la promoción de la salud en e"
     ]
   ],
   "senalaran": [
@@ -108355,6 +108403,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "seleccionara": [
@@ -119103,6 +119157,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title5",
+      "art-19",
+      "Artículo 19. Transparencia."
     ]
   ],
   "selladas": [
@@ -119479,6 +119539,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-33",
       "Artículo 33. Pago de las cuotas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "servi": [
@@ -124515,6 +124581,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Usos de los senderos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
     ]
   ],
   "sendos": [
@@ -126785,6 +126863,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-35",
       "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "senorios": [
@@ -126933,6 +127029,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Vinculación con el orden jurisdiccional pen"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "semejante": [
@@ -130939,6 +131041,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-75",
       "Artículo 75. Cultura."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "sedentarismo": [
@@ -132073,6 +132181,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-31",
       "Artículo 31. Producción estadística."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-4954",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sepa": [
@@ -135265,6 +135391,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "secundariamente": [
@@ -138785,6 +138917,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Prestación: alcance y procedimiento."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "semiconductores": [
@@ -139755,6 +139893,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-186",
       "Artículo 186. Obtención del suelo y derechos destinados"
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "sectorizados": [
@@ -139909,6 +140053,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-56",
       "Artículo 56. Composición del consejo de administración."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-8",
+      "Artículo 8. Autenticación de las firmas."
     ]
   ],
   "seprona": [
@@ -140973,6 +141123,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
     ]
   ],
   "sestra": [
@@ -142555,6 +142717,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "seriado": [
@@ -142807,6 +142999,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 5/2012, de 29 de ju"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "seudonimizacion": [
@@ -143769,6 +143967,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-6",
       "Artículo 6. Objeto de las campañas."
+    ],
+    [
+      "BOE-A-2016-1273",
+      "title1",
+      "articulo-unico-derogacion-de-la-ley-6-2015-de-2-de-abril-de-",
+      "Artículo único. Derogación de la Ley 6/2015, de 2 de ab"
     ]
   ],
   "semipresenciales": [
@@ -144817,6 +145021,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-40",
       "Artículo 40. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-13",
+      "Artículo 13. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "separaciones": [
@@ -145453,6 +145681,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyecto de escritura pública del préstamo"
     ]
   ],
   "secuestros": [
@@ -147537,6 +147771,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-104",
       "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
     ]
   ],
   "seve": [
@@ -149417,6 +149657,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-53",
       "Artículo 53. Separación estructural de actividades y si"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "seguridades": [
@@ -150805,6 +151051,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "seriales": [
@@ -151157,6 +151409,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-51",
       "Artículo 51. Reconocimiento de programas de mejora."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "senalizarse": [
@@ -151381,6 +151639,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-creacion-de-aukerak-agencia-vasca-de-reinserc",
       "Artículo único. Creación de Aukerak, Agencia Vasca de R"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sead0412": [
@@ -151389,6 +151653,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Naturaleza del Sistema Central de Registro"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title3",
+      "art-9",
+      "Artículo 9. Registros para la protección animal."
     ]
   ],
   "sea531": [
@@ -151397,6 +151667,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Naturaleza del Sistema Central de Registro"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title3",
+      "art-9",
+      "Artículo 9. Registros para la protección animal."
     ]
   ],
   "semoviente": [
@@ -151627,6 +151903,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-6",
+      "Artículo 6. Explicaciones adecuadas."
     ]
   ],
   "semi": [
@@ -154113,6 +154395,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos de productores y establecimiento"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "semiconfinado": [
@@ -155733,6 +156021,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "severamente": [
@@ -157725,6 +158019,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ],
   "senaldas": [
@@ -158803,6 +159103,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Ordenación del territorio y el urbanismo."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-54",
+      "Artículo 54. Informes sobre los instrumentos de ordenac"
     ]
   ],
   "seleccionarla": [
@@ -162499,6 +162805,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a personas LGTBI en situ"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
     ]
   ],
   "selenio": [
@@ -163859,6 +164183,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "sexualizacion": [
@@ -165539,6 +165869,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Pliegos de recogida de firmas."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
     ]
   ],
   "sensacionalismo": [
@@ -165589,6 +165925,38 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "sempervirens": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "seropositivas": [
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-62",
+      "Artículo 62. Plan de formación."
+    ]
+  ],
+  "semicerradas": [
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ]
+  ],
+  "semicerrados": [
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ]
 };

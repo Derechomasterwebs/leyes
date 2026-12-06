@@ -2597,6 +2597,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title3",
+      "art-9",
+      "Artículo 9. Registros para la protección animal."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title5",
+      "art-13",
+      "Artículo 13. Requisitos de núcleos zoológicos de animal"
     ]
   ],
   "zoologia": [
@@ -2871,6 +2895,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-65",
       "Artículo 65. Incorporación de servicios, adjudicación y"
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de la prestación de servicios en e"
     ]
   ],
   "zonificacion": [
@@ -6591,6 +6621,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title3",
+      "art-9",
+      "Artículo 9. Registros para la protección animal."
     ]
   ],
   "zoo": [

@@ -1030,5 +1030,13 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
+  ],
+  "ientiscus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
   ]
 };

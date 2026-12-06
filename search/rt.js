@@ -399,6 +399,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-17",
+      "Artículo 17. Estatuto personal."
     ]
   ],
   "rtc": [
@@ -523,6 +529,18 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-14",
       "Artículo 14. Programa de concienciación social y capaci"
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-3",
+      "Artículo 3. Reversión de los bienes necesarios para la "
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-4",
+      "Artículo 4. El control parlamentario."
     ]
   ],
   "rtva": [
@@ -581,6 +599,14 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-24",
       "Artículo 24. Gestión y mantenimiento."
+    ]
+  ],
+  "rtvm": [
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-40",
+      "Artículo 40. Contratación."
     ]
   ]
 };

@@ -613,6 +613,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-20",
+      "Artículo 20. Cese de los patronos o patronas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-28",
+      "Artículo 28. Principios de actuación y funcionamiento."
     ]
   ],
   "lecho": [
@@ -25973,6 +25991,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-2",
+      "Artículo 2. Materias excluidas de la iniciativa legisla"
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias."
     ]
   ],
   "legislador": [
@@ -27671,6 +27707,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-14",
       "Artículo 14. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-8",
+      "Artículo 8. Dictámenes de carácter preceptivo."
     ]
   ],
   "legados": [
@@ -28785,6 +28833,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
     ]
   ],
   "lenguas": [
@@ -31215,6 +31269,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-5",
+      "Artículo 5. Trámite de admisión."
     ]
   ],
   "legitimos": [
@@ -42719,6 +42779,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title1",
+      "art-3",
+      "Artículo 3. El Servicio Jurídico Central del Gobierno V"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title2",
+      "art-6",
+      "Artículo 6. Naturaleza de la función de asesoramiento j"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-7",
+      "Artículo 7. Representación y defensa."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-10",
+      "Artículo 10. Representación y defensa de autoridades y "
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas procesales."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-12",
+      "Artículo 12. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-13",
+      "Artículo 13. Costas y gastos."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Coordinación Jurídica."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title4",
+      "art-17",
+      "Artículo 17. Personal del Servicio Jurídico Central del"
     ]
   ],
   "leera": [
@@ -43599,6 +43713,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. Personal de investigación de la Universida"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-18",
+      "Artículo 18. Horario."
     ]
   ],
   "lesionen": [
@@ -44305,6 +44425,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "legado": [
@@ -46701,6 +46827,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-137",
       "Artículo 137. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-89",
+      "Artículo 89. Medidas cautelares."
     ]
   ],
   "legalizada": [
@@ -51323,6 +51461,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-44",
       "Artículo 44. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de disposición o gravamen."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-27",
+      "Artículo 27. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "lento": [
@@ -52389,6 +52551,84 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-38",
+      "Artículo 38. Atención sanitaria a mujeres lesbianas, bi"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-50",
+      "Artículo 50. Promoción del turismo LGTBI y apoyo a fech"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-62",
+      "Artículo 62. Plan de formación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "legatario": [
@@ -53469,6 +53709,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-34",
+      "Artículo 34. Obligación de facturación con base en cons"
     ]
   ],
   "leyenda": [
@@ -53801,6 +54047,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
     ]
   ],
   "ler": [
@@ -54729,6 +54981,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-40",
       "Artículo 40. Protección de la infancia y de la adolesce"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyecto de escritura pública del préstamo"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "lenguajes": [
@@ -55787,6 +56057,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones en torno a la toma de decisio"
     ]
   ],
   "leidos": [
@@ -56861,6 +57137,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-33",
       "Artículo 33. Adopción excepcional de medidas cautelares"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-65",
+      "Artículo 65. Adopción excepcional de medidas cautelares"
     ]
   ],
   "leyendo": [
@@ -57871,6 +58153,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-16",
+      "Artículo 16. Información y publicidad."
     ]
   ],
   "lea": [
@@ -59181,6 +59469,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
     ]
   ],
   "legionella": [
@@ -64923,6 +65217,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-30",
       "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-11",
+      "Artículo 11. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-29",
+      "Artículo 29. Universidad."
     ]
   ],
   "lesionarse": [
@@ -64995,6 +65313,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "lentos": [
@@ -65677,6 +66001,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-61",
       "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "lentejuela": [
@@ -65965,6 +66301,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-29",
       "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
     ]
   ],
   "leonado": [
@@ -66003,6 +66345,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "lesbofobas": [
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ]
 };

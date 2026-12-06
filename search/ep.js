@@ -1311,6 +1311,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-18",
+      "Artículo 18. Horario."
     ]
   ],
   "epidemiologica": [
@@ -5439,6 +5445,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-25",
       "Artículo 25. Actividades de salud laboral."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-62",
+      "Artículo 62. Investigación."
     ]
   ],
   "epizootias": [

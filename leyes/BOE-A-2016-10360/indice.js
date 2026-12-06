@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2016-10360 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2016-10360"] = {
+  "idBoe": "BOE-A-2016-10360",
+  "titulo": "Ley 2/2016, de 27 de septiembre, para la modificación de la Ley 6/2002, de 12 de junio, sobre medidas de ordenación territorial de la actividad turística en las islas de El Hierro, La Gomera y La Palma.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20160927",
+  "fechaPublicacion": "20161110",
+  "fechaVigencia": "20161006",
+  "fechaActualizacionBoe": "20251219T191852Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-cn/l/2016/09/27/2",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero",
+      "titulo": "Artículo primero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-10360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo",
+      "titulo": "Artículo segundo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-10360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero",
+      "titulo": "Artículo tercero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-10360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto",
+      "titulo": "Artículo cuarto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-10360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto",
+      "titulo": "Artículo quinto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-10360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto",
+      "titulo": "Artículo sexto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-10360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

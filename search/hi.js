@@ -8431,6 +8431,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "historica": [
@@ -11095,6 +11101,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-29",
       "Artículo 29. Plan de Protección Civil de Euskadi."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-2",
+      "Artículo 2. Organizaciones del tercer sector social de "
     ]
   ],
   "hidraulicos": [
@@ -22097,6 +22109,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-60",
       "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-67",
+      "Artículo 67. Sujetos responsables."
     ]
   ],
   "hipotecaria": [
@@ -25297,6 +25321,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-34",
       "Artículo 34. Criterios con relación a las actuaciones d"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones comerciales y publicidad."
     ]
   ],
   "historial": [
@@ -27931,6 +27961,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title1",
+      "art-2-2",
+      "Artículo 2.bis. Procedimiento de Emergencia Ciudadana."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17-bis",
+      "Artículo 17 bis. Ayudas para familias afectadas por eje"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-18",
+      "Artículo 18. Ayudas al alquiler para familias afectadas"
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de devolución de ayudas para la ad"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title4",
+      "art-17",
+      "Artículo 17. Arbitraje, mediación y acciones de cesació"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-17",
+      "Artículo 17. Ayudas al alquiler para familias afectadas"
     ]
   ],
   "hipotecado": [
@@ -28137,6 +28209,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-569-33",
       "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "hipotecante": [
@@ -28665,6 +28743,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hicieren": [
@@ -28991,6 +29081,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-33",
       "Artículo 33. Precios máximos en materia de vivienda pro"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de la Ley 1/2006, de 28 de fe"
     ]
   ],
   "hicieran": [
@@ -40143,6 +40239,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "higienica": [
@@ -41303,6 +41435,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "hito": [
@@ -43307,6 +43445,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho de las personas en situación de"
     ]
   ],
   "hidratados": [
@@ -45789,6 +45933,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-262-3",
       "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hipc": [
@@ -46145,6 +46295,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-92",
       "Artículo 92. Las actividades de buceo."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "hihi305": [
@@ -48591,6 +48747,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones exteriores y en el entorno de l"
+    ]
+  ],
+  "hil": [
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a otorgar instrucciones previas."
+    ]
+  ],
+  "histopatologico": [
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ]
 };

@@ -7471,6 +7471,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-59",
       "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "tutora": [
@@ -17445,6 +17451,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
     ]
   ],
   "turistico": [
@@ -21513,6 +21537,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-52",
       "Artículo 52. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-4",
+      "Artículo 4. Incompatibilidades directas o indirectas du"
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones al nombramiento y durante el "
     ]
   ],
   "tutelando": [
@@ -24221,6 +24257,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-46",
+      "Artículo 46. Aplicación del derecho privado a los contr"
     ]
   ],
   "tutelante": [
@@ -24745,6 +24787,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-50",
       "Artículo 50. Presupuestos y liquidaciones del Consejo d"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-21",
+      "Artículo 21. Intervención administrativa en los órganos"
     ]
   ],
   "tutelantes": [
@@ -26133,6 +26181,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-18",
       "Artículo 18. Limitaciones al acceso de la infancia y ad"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-60",
+      "Artículo 60. Información."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-88",
+      "Artículo 88. Responsabilidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-93",
+      "Artículo 93. Sustitución de sanciones."
     ]
   ],
   "turbinacion": [
@@ -28735,6 +28819,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "tutoriales": [

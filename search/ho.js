@@ -1791,6 +1791,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-76",
       "Artículo 76. Vigencia y efectos del Plan Estratégico de"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-37",
+      "Artículo 37. Presupuestos."
     ]
   ],
   "homologaciones": [
@@ -18211,6 +18217,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-58",
       "Artículo 58. Coordinación entre los servicios sociales "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la intimidad, privacidad y confi"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-21",
+      "Artículo 21. Permanencia de las personas que se encuent"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "hospitalizados": [
@@ -18525,6 +18561,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "hospitalaria": [
@@ -21763,6 +21805,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title4",
+      "art-34",
+      "Artículo 34. Nombramiento y funciones de la persona tit"
     ]
   ],
   "hoteles": [
@@ -22353,6 +22401,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
       "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "hostales": [
@@ -23571,6 +23631,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-52",
+      "Artículo 52. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-11",
+      "Artículo 11. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-29",
+      "Artículo 29. Universidad."
     ]
   ],
   "hogares": [
@@ -30653,6 +30743,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hotelera": [
@@ -34993,6 +35089,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-21",
+      "Artículo 21. Prevención en el ámbito de los medios de c"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "honorifica": [
@@ -36323,6 +36431,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-73",
       "Artículo 73. Cooperación con instituciones homólogas de"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "hoc": [
@@ -39971,6 +40085,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-64",
+      "Artículo 64. Reconocimientos en materia de adicciones."
     ]
   ],
   "honorifico": [
@@ -40919,6 +41039,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hostiles": [
@@ -41223,6 +41361,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-40",
       "Artículo 40. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-38",
+      "Artículo 38. Atención sanitaria a mujeres lesbianas, bi"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención sanitaria de menores trans."
     ]
   ],
   "horticola": [
@@ -41317,6 +41491,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-144",
       "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de actuación de las empresas pres"
     ]
   ],
   "homoge": [
@@ -41801,6 +41981,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-65",
       "Artículo 65. Principios éticos."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "hollin": [
@@ -42241,6 +42427,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
       "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "homogeneizados": [
@@ -43001,6 +43193,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-37",
       "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "horizontalidad": [
@@ -45387,6 +45585,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-35",
       "Artículo 35. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
     ]
   ],
   "hostilizar": [
@@ -45793,6 +46009,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de la diversidad familiar."
     ]
   ],
   "homosexual": [
@@ -46073,6 +46295,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a personas LGTBI en situ"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del respeto a la libertad y "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-17",
+      "Artículo 17. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "honorificamente": [
@@ -46315,6 +46573,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "horticultor": [
@@ -46745,6 +47009,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-29",
       "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
     ]
   ],
   "homonimos": [
@@ -46879,6 +47149,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "honra": [
@@ -46943,6 +47219,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-60",
       "Artículo 60. Derechos específicos en la atención sanita"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la intimidad, privacidad y confi"
     ]
   ],
   "hostele": [
@@ -47211,6 +47499,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-37",
+      "Artículo 37. Formación, protocolos e investigación en a"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación de los profesionales sanitarios."
     ]
   ],
   "homofobica": [
@@ -47273,6 +47573,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-61",
       "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de asistencia."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "horreos": [
@@ -47481,6 +47799,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "homofamilifobicas": [

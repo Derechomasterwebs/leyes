@@ -2917,6 +2917,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantías de los terceros países autorizado"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "pierda": [
@@ -5441,6 +5447,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
     ]
   ],
   "pignoraticios": [
@@ -6503,6 +6527,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre sucesiones y donaciones."
     ]
   ],
   "pignoracion": [
@@ -6835,6 +6865,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "pinacotecas": [
@@ -15695,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "pipa": [
@@ -16187,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-54",
       "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "pirotecnia": [
@@ -17045,6 +17093,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-17",
       "Artículo 17. Normas especiales para las cooperativas ti"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-10",
+      "Artículo 10. Estructura de Radio Televisión Madrid."
     ]
   ],
   "pignorarse": [
@@ -17689,6 +17743,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-22",
       "Artículo 22. Escrito de presentación de candidaturas y "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
     ]
   ],
   "pino": [
@@ -23827,6 +23887,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "pistacho": [
@@ -23977,6 +24043,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "piramidal": [
@@ -25545,6 +25617,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "pilates": [
@@ -25833,6 +25911,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-122-quater",
       "Artículo 122 quater. Del reconocimiento de las agrupaci"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "pirineo": [
@@ -26151,6 +26235,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "pinea": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

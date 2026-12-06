@@ -4365,6 +4365,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-25",
       "Artículo 25. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-12",
+      "Artículo 12. Productos o servicios accesorios."
     ]
   ],
   "ofrecer": [
@@ -13599,6 +13617,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-22",
       "Artículo 22. Presupuesto."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "ofrecerse": [
@@ -15435,6 +15471,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-20",
       "Artículo 20. Guías de recomendaciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías de Recomendaciones."
     ]
   ],
   "ofertar": [
@@ -21657,6 +21699,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-77",
       "Artículo 77. Los transportes turísticos."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
     ]
   ],
   "ofreceran": [
@@ -22457,6 +22511,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-9",
+      "Artículo 9. Persona representante designada en el docum"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
     ]
   ],
   "ofreciera": [
@@ -24085,6 +24151,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "oferte": [
@@ -27621,6 +27693,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación en la provisión de servicios d"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-49",
+      "Artículo 49. Funciones del protectorado."
     ]
   ],
   "ofrecerla": [
@@ -27991,6 +28075,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-27",
+      "Artículo 27. Acciones de formación y divulgación."
     ]
   ],
   "ofrecerles": [
@@ -28571,6 +28661,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "off": [
@@ -30799,6 +30913,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicación de la resolución."
+    ]
+  ],
+  "oficia": [
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ]
 };

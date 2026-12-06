@@ -775,6 +775,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-37",
       "Artículo 37. Enclaves tecnológicos."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-59",
+      "Artículo 59. Medidas de fomento para las fusiones de mu"
     ]
   ],
   "clasificacion": [
@@ -17595,6 +17601,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title35",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-84",
+      "Artículo 84. Clubes privados de personas fumadoras."
     ]
   ],
   "climatica": [
@@ -35497,6 +35509,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "cloro": [
@@ -36139,6 +36157,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title5",
+      "art-13",
+      "Artículo 13. Requisitos de núcleos zoológicos de animal"
     ]
   ],
   "clarificar": [
@@ -37619,6 +37643,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "cl2020m": [
@@ -38507,6 +38537,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "clemente": [
@@ -38611,6 +38647,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "cl2015m": [
@@ -40251,6 +40293,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "clarificadora": [

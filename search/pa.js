@@ -49203,6 +49203,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "parientes": [
@@ -59493,6 +59499,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-14",
+      "Articulo 14. Modificación de la Ley de Cantabria 1/2005"
     ]
   ],
   "pactaran": [
@@ -64121,6 +64133,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-25",
       "Artículo 25. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios básicos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "pareja": [
@@ -66059,6 +66101,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a un trato digno."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "paralizara": [
@@ -68415,6 +68463,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-38",
       "Artículo 38. Asociados."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "papeletas": [
@@ -78071,6 +78125,96 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-61",
       "Artículo 61. Apoyo en el proceso de toma de decisiones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-11",
+      "Artículo 11. Fundaciones en proceso de inscripción."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición del patronato."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-15",
+      "Artículo 15. El cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-17",
+      "Artículo 17. Gratuidad del cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-20",
+      "Artículo 20. Cese de los patronos o patronas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-21",
+      "Artículo 21. Sustitución y suspensión de los patronos o"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-27",
+      "Artículo 27. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-49",
+      "Artículo 49. Funciones del protectorado."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-50",
+      "Artículo 50. Gobierno de las fundaciones y exigencia de"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-58",
+      "Artículo 58. Funciones del registro."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-67",
+      "Artículo 67. Sujetos responsables."
     ]
   ],
   "pasaporte": [
@@ -81639,6 +81783,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "parques": [
@@ -84697,6 +84847,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "paralelo": [
@@ -85149,6 +85311,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "participa": [
@@ -90965,6 +91133,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "paisaje": [
@@ -99387,6 +99561,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-32",
       "Artículo 32. Principios de interpretación del Derecho a"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pasado": [
@@ -104075,6 +104267,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de activos no productivos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "participada": [
@@ -105271,6 +105469,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-187",
       "Artículo 187. Modos de constitución de garantías."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-26",
+      "Artículo 26. Indemnización en los casos de denegación d"
     ]
   ],
   "particularizarse": [
@@ -107943,6 +108147,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-37",
       "Artículo 37. Reuniones del Patronato."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-15",
+      "Artículo 15. El cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-17",
+      "Artículo 17. Gratuidad del cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-73",
+      "Artículo 73. Sanciones."
     ]
   ],
   "patriotica": [
@@ -108463,6 +108697,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
     ]
   ],
   "paralimpico": [
@@ -109039,6 +109279,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "pandemia": [
@@ -111271,6 +111517,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas espectadoras y usu"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "participaba": [
@@ -116161,6 +116419,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de situación de vulnerabilidad y"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
     ]
   ],
   "parada": [
@@ -118189,6 +118453,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
     ]
   ],
   "pair": [
@@ -119771,6 +120041,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-48",
       "Artículo 48. Normas generales."
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title3",
+      "art-12",
+      "Artículo 12. Ámbito de aplicación de la participación i"
     ]
   ],
   "paternidad": [
@@ -122587,6 +122863,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre sucesiones y donaciones."
     ]
   ],
   "paralizados": [
@@ -124111,6 +124393,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-17",
       "Artículo 17. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de prevención en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "participasen": [
@@ -126665,6 +126965,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-24",
       "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
     ]
   ],
   "padecido": [
@@ -134457,6 +134763,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "pandemias": [
@@ -138767,6 +139085,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios en la prestación de asistencia."
     ]
   ],
   "pagara": [
@@ -139363,6 +139687,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "padecida": [
@@ -139837,6 +140167,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-625-2",
       "Artículo 625-2. Modalidades y contratos excluidos."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "paguen": [
@@ -142973,6 +143309,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
     ]
   ],
   "partirse": [
@@ -143303,6 +143645,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
     ]
   ],
   "parecen": [
@@ -143341,6 +143689,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-58",
       "Artículo 58. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-62",
+      "Artículo 62. Investigación."
     ]
   ],
   "paridades": [
@@ -150491,6 +150845,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Fines."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "paut": [
@@ -151849,6 +152209,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y principios orientadores de la p"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios orientadores."
     ]
   ],
   "pacificamente": [
@@ -153989,6 +154355,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-39",
+      "Artículo 39. Escisión."
     ]
   ],
   "patologica": [
@@ -154543,6 +154921,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "palancas": [
@@ -155003,6 +155387,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "padecerlos": [
@@ -157453,6 +157843,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Animales en el espacio público."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "pastoreo": [
@@ -157875,6 +158271,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title3",
+      "art-9",
+      "Artículo 9. Registros para la protección animal."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title6",
+      "art-14",
+      "Artículo 14. Condiciones generales de la cría, venta y "
     ]
   ],
   "pasten": [
@@ -158445,6 +158859,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pasasen": [
@@ -158643,6 +159075,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-71",
       "Artículo 71. Reajuste de anualidades de los contratos."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "palangreros": [
@@ -159227,6 +159665,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "pax": [
@@ -159387,6 +159831,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "paros": [
@@ -161737,6 +162187,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "palanca": [
@@ -164375,6 +164831,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "patronas": [
@@ -164599,6 +165061,96 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-73",
       "Artículo 73. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-11",
+      "Artículo 11. Fundaciones en proceso de inscripción."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición del patronato."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-15",
+      "Artículo 15. El cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-17",
+      "Artículo 17. Gratuidad del cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-20",
+      "Artículo 20. Cese de los patronos o patronas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-21",
+      "Artículo 21. Sustitución y suspensión de los patronos o"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-27",
+      "Artículo 27. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-50",
+      "Artículo 50. Gobierno de las fundaciones y exigencia de"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-58",
+      "Artículo 58. Funciones del registro."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-67",
+      "Artículo 67. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "patrona": [
@@ -164685,6 +165237,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-37",
       "Artículo 37. Reuniones del Patronato."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-15",
+      "Artículo 15. El cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-17",
+      "Artículo 17. Gratuidad del cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos o patronas"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-73",
+      "Artículo 73. Sanciones."
     ]
   ],
   "paraciencias": [
@@ -165251,6 +165833,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-24",
       "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
     ]
   ],
   "pastores": [
@@ -165349,6 +165937,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "pasatiempo": [
@@ -167371,6 +167977,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-27",
       "Artículo 27. Empleo público."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title5",
+      "art-58",
+      "Artículo 58. Áreas y criterios de actuación aplicables "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title5",
+      "art-59",
+      "Artículo 59. Áreas y criterios de actuación aplicables "
     ]
   ],
   "parcelarias": [
@@ -168805,6 +169423,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "paletizados": [
@@ -174717,6 +175341,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicidad de bebidas alcohólicas en medio"
     ]
   ],
   "padecieren": [
@@ -174817,6 +175447,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-21",
       "Artículo 21. Contenido del Plan director."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pareados": [
@@ -176751,6 +177387,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
     ]
   ],
   "parvovirosis": [
@@ -177271,6 +177913,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "papp": [
@@ -177667,6 +178315,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title1",
+      "art-3",
+      "Artículo 3. El Servicio Jurídico Central del Gobierno V"
     ]
   ],
   "pareadas": [
@@ -178141,6 +178795,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "parroquial": [
@@ -178457,6 +179117,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-24",
+      "Artículo 24. Prevención en los ámbitos judicial, penite"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-52",
+      "Artículo 52. Principios generales de la asistencia sani"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-55",
+      "Artículo 55. Atención a colectivos específicos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title5",
+      "art-57",
+      "Artículo 57. Principios generales de los sistemas públi"
     ]
   ],
   "palmerero": [
@@ -178601,6 +179297,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la acción pública en materia"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-48",
+      "Artículo 48. Medicamentos."
     ]
   ],
   "paternales": [
@@ -178735,6 +179437,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "paseen": [
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ]
 };

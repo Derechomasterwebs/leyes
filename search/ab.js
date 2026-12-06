@@ -7805,6 +7805,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
     ]
   ],
   "abandono": [
@@ -9363,6 +9375,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-45",
       "Artículo 45. Modelo básico de intervención."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las organizaciones del ter"
     ]
   ],
   "abusiva": [
@@ -10217,6 +10235,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores Trans."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-10",
+      "Artículo 10. Menores trans."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "abono": [
@@ -14293,6 +14329,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a recibir cuidados paliativos."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-9",
+      "Artículo 9. Discriminación múltiple."
     ]
   ],
   "abandona": [
@@ -20543,6 +20585,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-37",
       "Artículo 37. Condiciones de accesibilidad para el acces"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "abandonar": [
@@ -25639,6 +25693,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-34",
       "Artículo 34. Sistema de alerta para la detección tempra"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-58",
+      "Artículo 58. Funciones del registro."
     ]
   ],
   "abstendran": [
@@ -29119,6 +29179,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-105",
       "Artículo 105. Régimen de la escisión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
     ]
   ],
   "abiertas": [
@@ -30623,6 +30689,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Constitución."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
     ]
   ],
   "abiotica": [
@@ -31371,6 +31443,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-71",
       "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyecto de escritura pública del préstamo"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas consumidoras y us"
     ]
   ],
   "absolutos": [
@@ -32395,6 +32479,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-29",
       "Artículo 29. Ámbito material."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación en la provisión de servicios d"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-9",
+      "Artículo 9. Educación para la salud."
     ]
   ],
   "abonado": [
@@ -35041,6 +35143,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Garantías procedimentales."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
     ]
   ],
   "absorbidas": [
@@ -35325,6 +35433,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-93",
       "Artículo 93. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
     ]
   ],
   "abonos": [
@@ -39555,6 +39669,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del valor estimado de las concesion"
     ]
   ],
   "abonables": [
@@ -41487,6 +41607,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-52",
       "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
     ]
   ],
   "abandonarlo": [
@@ -41615,6 +41741,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-35",
       "Artículo 35. Ejecutantes."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las y los artistas, intérprete"
     ]
   ],
   "abreviado": [
@@ -43011,6 +43143,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-27",
+      "Artículo 27. Promoción de bebidas alcohólicas."
     ]
   ],
   "absolucion": [
@@ -44223,6 +44361,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos en el ámbito de la prevención de"
     ]
   ],
   "abstendra": [
@@ -46611,6 +46755,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-7",
+      "Artículo 7. Representación y defensa."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas procesales."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-13",
+      "Artículo 13. Costas y gastos."
     ]
   ],
   "absteniendose": [
@@ -49123,6 +49285,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-102",
       "Artículo 102. Escisión total."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-38",
+      "Artículo 38. Fusión."
     ]
   ],
   "abreviaturas": [
@@ -52917,6 +53085,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "abertura": [
@@ -54651,6 +54831,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de los medios de difusión."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención de las adicciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-48",
+      "Artículo 48. Medicamentos."
     ]
   ],
   "abanico": [
@@ -56679,6 +56871,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías de Recomendaciones."
     ]
   ],
   "abastecer": [
@@ -57061,6 +57259,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abarcan": [
@@ -57255,6 +57459,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura y organización académica."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-57",
+      "Artículo 57. Planes sectoriales y transversales."
     ]
   ],
   "abe": [
@@ -57917,6 +58127,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-13",
       "Artículo 13. Determinaciones prohibidas a los instrumen"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
     ]
   ],
   "abriendo": [
@@ -60501,6 +60735,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Red de casas de acogida del Principado de "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abandonarlos": [
@@ -60569,6 +60809,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "abstracto": [
@@ -60811,6 +61057,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-17",
       "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-55",
+      "Artículo 55. Atención a colectivos específicos."
     ]
   ],
   "abordada": [
@@ -62627,6 +62879,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-26",
+      "Artículo 26. Indemnización en los casos de denegación d"
     ]
   ],
   "abordadas": [
@@ -64465,6 +64723,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abordarlos": [
@@ -64775,6 +65045,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-25",
       "Artículo 25. Acciones de sensibilización, información, "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de formación y divulgación."
     ]
   ],
   "abades": [

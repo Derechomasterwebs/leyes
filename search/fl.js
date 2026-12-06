@@ -1951,6 +1951,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-19",
       "Artículo 19. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "flote": [
@@ -2145,6 +2151,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "flujos": [
@@ -12189,6 +12201,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación de los cuerpos y fuerzas de segu"
     ]
   ],
   "flexibilizarse": [
@@ -12993,6 +13011,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones comerciales y publicidad."
     ]
   ],
   "fluctuacion": [
@@ -13037,6 +13061,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-32",
       "Artículo 32. Fluctuación de precios."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "flexibilizaciones": [

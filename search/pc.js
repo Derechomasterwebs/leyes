@@ -695,6 +695,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "pcm": [

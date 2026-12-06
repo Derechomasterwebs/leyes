@@ -15609,6 +15609,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-35",
       "Artículo 35. Atención a las urgencias y emergencias soc"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-60",
+      "Artículo 60. Información."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "urbanizado": [
@@ -16963,6 +16981,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-62",
       "Artículo 62. Actuaciones en el patrimonio edificado exi"
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "urbanisticamente": [

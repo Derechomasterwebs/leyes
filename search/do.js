@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-56",
+      "Artículo 56. Planificación económica."
     ]
   ],
   "doce": [
@@ -16939,6 +16945,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "doctor": [
@@ -28891,6 +28909,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al rechazo de intervenciones y a la"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
     ]
   ],
   "domestico": [
@@ -30467,6 +30515,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Fundamentos."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoprovisión dentro del sector público y c"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-30",
+      "Artículo 30. Comunicación con el Consejo Consultivo de "
     ]
   ],
   "documentales": [
@@ -35247,6 +35307,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de micromedidas de eficiencia energéti"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "domiciliada": [
@@ -40801,6 +40867,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-31",
       "Artículo 31. Autocontrol."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "documentada": [
@@ -42505,6 +42577,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
     ]
   ],
   "documentarios": [
@@ -43519,6 +43597,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-25",
       "Artículo 25. Financiación del Consell de la Joventut de"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-12",
+      "Artículo 12. Dotación de la fundación."
     ]
   ],
   "documenten": [
@@ -46671,6 +46755,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
     ]
   ],
   "domicilios": [
@@ -50597,6 +50693,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title20",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "doctoras": [
@@ -50683,6 +50785,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Profesorado permanente laboral."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "dolosos": [
@@ -51985,6 +52093,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-222",
       "Artículo 222. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 5/2004"
     ]
   ],
   "donatario": [
@@ -53689,6 +53803,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "dolencias": [
@@ -60273,6 +60393,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-29",
+      "Artículo 29. Obtención y destino de ingresos y rentas."
     ]
   ],
   "dorado": [
@@ -64279,6 +64405,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "doblada": [
@@ -66891,6 +67023,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Funciones del Consejo Valenciano de Transp"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title5",
+      "art-43",
+      "Artículo 43. Formación."
     ]
   ],
   "doseles": [

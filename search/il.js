@@ -5221,6 +5221,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title11",
       "art-79",
       "Artículo 79. Órganos competentes."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-16",
+      "Artículo 16. Ocupaciones ilegales de viviendas."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-15",
+      "Artículo 15. Ocupaciones ilegales de viviendas."
     ]
   ],
   "ilicitos": [
@@ -5949,6 +5961,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-59",
       "Artículo 59. Denunciante."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-65",
+      "Artículo 65. Adopción excepcional de medidas cautelares"
     ]
   ],
   "ilustrisima": [
@@ -8233,6 +8257,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-61",
       "Artículo 61. Funciones del Protectorado."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-50",
+      "Artículo 50. Gobierno de las fundaciones y exigencia de"
     ]
   ],
   "ilegitimos": [
@@ -8825,6 +8861,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title12",
       "art-150",
       "Artículo 150. Sanciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
     ]
   ],
   "ilustrada": [
@@ -10817,6 +10859,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-24",
       "Artículo 24. Títulos habilitantes."
+    ]
+  ],
+  "ilex": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

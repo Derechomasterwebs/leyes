@@ -4185,6 +4185,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "trabajo": [
@@ -42795,6 +42801,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación del Consejo Riojano del Diálogo So"
     ]
   ],
   "trazabilidad": [
@@ -52843,6 +52855,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuotas aplicables en los juegos mediante la"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "trimestralmente": [
@@ -72475,6 +72499,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-75",
       "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las organizaciones del ter"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "trabajasen": [
@@ -73641,6 +73677,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-28",
+      "Artículo 28. Otros órganos."
     ]
   ],
   "tradicion": [
@@ -74351,6 +74393,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Apoyo y protección a colectivos vulnerable"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
     ]
   ],
   "transitar": [
@@ -76241,6 +76295,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Patrimonio no computable de la unidad fami"
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-14",
+      "Artículo 14. Dictámenes."
     ]
   ],
   "transmisiones": [
@@ -77943,6 +78003,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "tramitado": [
@@ -80025,6 +80115,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-55",
       "Artículo 55. Responsabilidad."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-48",
+      "Artículo 48. Responsabilidad."
     ]
   ],
   "trabajan": [
@@ -81571,6 +81667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-57",
+      "Artículo 57. Eficacia del Registro de Fundaciones del P"
     ]
   ],
   "tramitaran": [
@@ -90799,6 +90901,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-57",
       "Artículo 57. Viviendas convertibles."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-44",
+      "Artículo 44. Transformación de fundaciones en otras ent"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-45",
+      "Artículo 45. Transformación de otras entidades en funda"
     ]
   ],
   "transformaciones": [
@@ -92051,6 +92165,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Destino de los fondos y reservas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-44",
+      "Artículo 44. Transformación de fundaciones en otras ent"
     ]
   ],
   "trienal": [
@@ -94801,6 +94921,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
     ]
   ],
   "transborden": [
@@ -96753,6 +96879,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-20",
       "Artículo 20. Eliminación de la brecha salarial de géner"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "transfiera": [
@@ -97313,6 +97445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-34",
       "Artículo 34. Personal."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-46",
+      "Artículo 46. Aplicación del derecho privado a los contr"
     ]
   ],
   "tradicional": [
@@ -102215,6 +102353,54 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-44",
       "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-9",
+      "Artículo 9. No discriminación por motivos de identidad "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-39",
+      "Artículo 39. Documentación."
     ]
   ],
   "transversalidad": [
@@ -111435,6 +111621,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la disposición adicional oc"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "transferido": [
@@ -118451,6 +118655,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-70",
       "Artículo 70. Estrategia de ética de los servicios socia"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "trayectorias": [
@@ -119543,6 +119753,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
     ]
   ],
   "transmitido": [
@@ -122873,6 +123095,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
     ]
   ],
   "trazado": [
@@ -129853,6 +130081,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
     ]
   ],
   "traductores": [
@@ -139489,6 +139741,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del Decreto Legislativo 62/08,"
     ]
   ],
   "tradiciones": [
@@ -141307,6 +141565,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
     ]
   ],
   "transitado": [
@@ -142111,6 +142375,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-26",
       "Artículo 26. Estatuto personal de la dirección de la ag"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre sucesiones y donaciones."
     ]
   ],
   "tramitador": [
@@ -142571,6 +142841,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas y actuaciones."
     ]
   ],
   "trasnacional": [
@@ -144817,6 +145093,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-46",
       "Artículo 46. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-95",
+      "Artículo 95. Competencias de inspección y sanción."
     ]
   ],
   "transmitidas": [
@@ -148449,6 +148731,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-113",
       "Artículo 113. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-7",
+      "Artículo 7. Permiso por asuntos particulares por antigü"
     ]
   ],
   "transcurrida": [
@@ -150983,6 +151271,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-18",
+      "Artículo 18. Horario."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-45",
+      "Artículo 45. Vigilancia policial."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "trajera": [
@@ -151625,6 +151943,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-84",
       "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-14",
+      "Artículo 14. Principio de colaboración."
     ]
   ],
   "trasladarlas": [
@@ -152819,6 +153143,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-28",
       "Artículo 28. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2015-13493",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "transeuropeos": [
@@ -154767,6 +155097,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-19",
       "Artículo 19. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
     ]
   ],
   "transforman": [
@@ -155913,6 +156255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del Decreto Legislativo 62/08,"
     ]
   ],
   "traspasarle": [
@@ -159913,6 +160261,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title22",
       "art-77",
       "Artículo 77. Plazo para resolver y notificar y del régi"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-11",
+      "Artículo 11. Excepciones."
     ]
   ],
   "tropa": [
@@ -161381,6 +161747,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-28",
       "Artículo 28. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-33",
+      "Artículo 33. Consumo de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a acceder a la titularidad."
     ]
   ],
   "transcritas": [
@@ -161777,6 +162155,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de medidas de eficiencia energética."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-56",
+      "Artículo 56. Medidas específicas de apoyo a las víctima"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title7",
+      "art-33",
+      "Artículo 33. Adopción y acogimiento familiar."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-23",
+      "Artículo 23. Adopción y acogimiento familiar."
     ]
   ],
   "trb": [
@@ -162485,6 +162881,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "trashumante": [
@@ -164371,6 +164773,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-92",
       "Artículo 92. Transformación de otras sociedades en soci"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-44",
+      "Artículo 44. Transformación de fundaciones en otras ent"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-45",
+      "Artículo 45. Transformación de otras entidades en funda"
     ]
   ],
   "tranvias": [
@@ -165017,6 +165431,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-21",
+      "Artículo 21. Intervención administrativa en los órganos"
     ]
   ],
   "transcurren": [
@@ -170411,6 +170831,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones del Consejo de la Juventud del P"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
     ]
   ],
   "traduzca": [
@@ -170473,6 +170899,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Diálogo ciudadano."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title2",
+      "art-7",
+      "Artículo 7. Diálogo civil."
     ]
   ],
   "troncal": [
@@ -172079,6 +172511,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
     ]
   ],
   "traumatologia": [
@@ -173179,6 +173617,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-59",
       "Artículo 59. Extinción de la autorización de actividad "
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones al cese."
     ]
   ],
   "triangulacion": [
@@ -173451,6 +173895,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-41",
       "Artículo 41. Asistencia mutua y cooperación."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-44",
+      "Artículo 44. Transformación de fundaciones en otras ent"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-62",
+      "Artículo 62. Órganos competentes para el ejercicio de l"
     ]
   ],
   "tragsatec": [
@@ -174465,6 +174927,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "traen": [
@@ -177625,6 +178093,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "traccionadas": [
@@ -180043,6 +180529,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "transbordan": [
@@ -184061,6 +184553,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-38",
+      "Artículo 38. Estabilidad presupuestaria y sostenibilida"
     ]
   ],
   "triangular": [
@@ -186753,6 +187251,66 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-44",
       "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-13",
+      "Artículo 13. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-39",
+      "Artículo 39. Documentación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de impacto sobre orientación se"
     ]
   ],
   "transexuales": [
@@ -187385,6 +187943,222 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-44",
       "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo y protección a personas LGTBI en situ"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-13",
+      "Artículo 13. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación de los cuerpos y fuerzas de segu"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-37",
+      "Artículo 37. Formación, protocolos e investigación en a"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-38",
+      "Artículo 38. Atención sanitaria a mujeres lesbianas, bi"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-50",
+      "Artículo 50. Promoción del turismo LGTBI y apoyo a fech"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-62",
+      "Artículo 62. Plan de formación."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del respeto a la libertad y "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de Intersexualidad y Transexualidad"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías de Recomendaciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-21",
+      "Artículo 21. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title9",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-10",
+      "Artículo 10. Menores trans."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-30",
+      "Artículo 30. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-39",
+      "Artículo 39. Documentación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de impacto sobre orientación se"
     ]
   ],
   "tri": [
@@ -190115,6 +190889,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-15",
       "Artículo 15. Transmisión de olivos monumentales."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-24",
+      "Artículo 24. Comisos."
     ]
   ],
   "trisodio": [
@@ -190149,6 +190929,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "trascurran": [
@@ -190669,6 +191455,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-425-7",
       "Artículo 425-7. Principio de troncalidad."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-12",
+      "Artículo 12. Dotación de la fundación."
     ]
   ],
   "translucida": [
@@ -193221,6 +194013,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-44",
       "Artículo 44. Documentación."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-5",
+      "Artículo 5. No discriminación."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "transportare": [
@@ -194063,6 +194879,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-14",
       "Artículo 14. Transformación de las oficinas que prestan"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title3",
+      "art-65",
+      "Artículo 65. Las fundaciones bancarias."
     ]
   ],
   "trampones": [
@@ -194821,6 +195643,48 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-30",
       "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-52",
+      "Artículo 52. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title6",
+      "art-31",
+      "Artículo 31. Atención a víctimas de violencia por trans"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-11",
+      "Artículo 11. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-29",
+      "Artículo 29. Universidad."
     ]
   ],
   "trioza": [
@@ -196971,6 +197835,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-33",
       "Artículo 33. Escisión."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-39",
+      "Artículo 39. Escisión."
     ]
   ],
   "trativa": [
@@ -197577,6 +198447,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-29",
       "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
     ]
   ],
   "transversalidades": [
@@ -197623,6 +198499,54 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-96",
       "Artículo 96. Apoyo a la identidad de género y a la dive"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-50",
+      "Artículo 50. Promoción del turismo LGTBI y apoyo a fech"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-30",
+      "Artículo 30. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "trasladarle": [
@@ -197631,6 +198555,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-49",
       "Artículo 49. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-43",
+      "Artículo 43. Personal investigador de los agentes del S"
     ]
   ],
   "transmisario": [
@@ -197837,6 +198767,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "transregionales": [
@@ -197891,6 +198827,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "tratarlo": [
@@ -198287,6 +199229,90 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-37",
+      "Artículo 37. Formación, protocolos e investigación en a"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del respeto a la libertad y "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores Trans."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de Intersexualidad y Transexualidad"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención sanitaria de menores trans."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación de los profesionales sanitarios."
     ]
   ],
   "translinoleicos": [
@@ -199321,6 +200347,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-61",
       "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "transita": [
@@ -200347,6 +201385,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "trifuncional": [
@@ -200449,6 +201505,46 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "trepadoras": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "transplantar": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ]
+  ],
+  "transplantados": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-24",
+      "Artículo 24. Comisos."
+    ]
+  ],
+  "transfobas": [
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ]
+  ],
+  "transfoba": [
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de asistencia."
     ]
   ]
 };

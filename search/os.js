@@ -3703,6 +3703,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-6",
       "Artículo 6. Planificación de la Generalidad."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "ostentaran": [
@@ -7469,6 +7475,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-62",
       "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la Ley de Cantabria 9/2010"
     ]
   ],
   "ostentadas": [
@@ -10583,6 +10595,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-79",
       "Artículo 79. Plan trienal de empleo de Euskadi."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-95",
+      "Artículo 95. Competencias de inspección y sanción."
     ]
   ],
   "ostentes": [

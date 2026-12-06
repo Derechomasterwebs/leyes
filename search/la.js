@@ -10047,6 +10047,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ],
   "laborable": [
@@ -14771,6 +14777,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-20",
       "Artículo 20. Suspensión de los lanzamientos en situació"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "laterales": [
@@ -18299,6 +18311,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-140",
       "Artículo 140. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-23",
+      "Artículo 23. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-35",
+      "Artículo 35. Ejecución forzosa en materia de seguridad "
     ]
   ],
   "laboratoriales": [
@@ -25077,6 +25101,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "laviana": [
@@ -25481,6 +25511,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "lancha": [
@@ -26825,6 +26861,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-27",
       "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-23",
+      "Artículo 23. Consideración de la contribución del terce"
     ]
   ],
   "lapuebla": [
@@ -27039,6 +27087,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-46",
       "Artículo 46. Sistema Andaluz de Información y Asesorami"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "lapida": [

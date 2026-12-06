@@ -10427,6 +10427,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-26",
       "Artículo 26. Órganos del Consell de la Joventut de la C"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-25",
+      "Artículo 25. Observatorio Vasco del Tercer Sector Socia"
     ]
   ],
   "biblioteca": [
@@ -17221,6 +17227,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-12",
       "Artículo 12. Mesa del Diálogo Civil del Tercer Sector S"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title2",
+      "art-7",
+      "Artículo 7. Diálogo civil."
     ]
   ],
   "biotecnologia": [
@@ -21613,6 +21625,84 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-38",
+      "Artículo 38. Atención sanitaria a mujeres lesbianas, bi"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-50",
+      "Artículo 50. Promoción del turismo LGTBI y apoyo a fech"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-62",
+      "Artículo 62. Plan de formación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "bilateralmente": [
@@ -22129,6 +22219,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Principios reguladores de la intervención "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "biorresiduos": [
@@ -24791,6 +24887,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-29",
       "Artículo 29. Necesidades de las personas LGTBI en el si"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "biopsicosociales": [
@@ -26641,6 +26743,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "bioenergia": [
@@ -28701,6 +28815,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-47",
       "Artículo 47. Estructura orgánica y relación de puestos."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de la titularidad compartida."
     ]
   ],
   "biologos": [
@@ -31015,6 +31135,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "biera": [
@@ -31777,6 +31903,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-30",
       "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-52",
+      "Artículo 52. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-11",
+      "Artículo 11. Atención a víctimas de violencia por homof"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-29",
+      "Artículo 29. Universidad."
     ]
   ],
   "bison": [
@@ -33411,6 +33567,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "biunivoca": [
@@ -33479,6 +33641,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-29",
       "Artículo 29. Protocolo de actuación ante comportamiento"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-28",
+      "Artículo 28. Protocolo de prevención de comportamientos"
     ]
   ],
   "bibliobus": [
@@ -33995,6 +34163,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Formación del personal sanitario."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-37",
+      "Artículo 37. Formación, protocolos e investigación en a"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación de los profesionales sanitarios."
     ]
   ],
   "bifobica": [
@@ -34051,6 +34231,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-61",
       "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "bipolaridad": [
@@ -34401,6 +34593,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Traslado de restos y pruebas genéticas."
+    ]
+  ],
+  "bifobas": [
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ]
+  ],
+  "bifoba": [
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de asistencia."
     ]
   ]
 };

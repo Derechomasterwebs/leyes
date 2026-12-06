@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2016-6722 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2016-6722"] = {
+  "idBoe": "BOE-A-2016-6722",
+  "titulo": "Ley 8/2015, de 2 de diciembre, de medidas para la garantía y continuidad en Castilla-La Mancha de los servicios públicos como consecuencia de la entrada en vigor de la Ley 27/2013, de 27 de diciembre, de racionalización y sostenibilidad de la Administración Local.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20151202",
+  "fechaPublicacion": "20160714",
+  "fechaVigencia": "20151217",
+  "fechaActualizacionBoe": "20251219T191838Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-cm/l/2015/12/02/8",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto de la ley.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-6722/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-6722/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Competencias propias de las Entidades Locales de Castilla-La Mancha.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-6722/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Delegación de competencias.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-6722/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Competencias distintas de las propias y de las atribuidas por delegación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-6722/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Carácter y plazo de emisión de los informes de inexistencia de duplicidades.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-6722/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

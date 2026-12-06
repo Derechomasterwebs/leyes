@@ -1521,6 +1521,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "psicologica": [
@@ -2551,6 +2557,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de trato."
     ]
   ],
   "psiquica": [
@@ -3671,6 +3683,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-30",
       "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de Intersexualidad y Transexualidad"
     ]
   ],
   "psicologico": [
@@ -5247,6 +5265,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos de los pacientes en situación de i"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la información clínica."
     ]
   ],
   "psiquicamente": [
@@ -5767,6 +5791,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-48",
       "Artículo 48. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas de prevención en el ámbito laboral"
     ]
   ],
   "psiquicas": [
@@ -6603,6 +6639,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-48",
       "Artículo 48. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre sucesiones y donaciones."
     ]
   ],
   "psiquicos": [
@@ -7901,6 +7949,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "psicofisica": [
@@ -9827,6 +9881,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-41",
       "Artículo 41. Personas transexuales, transgénero y perso"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
     ]
   ],
   "psicosocial": [
@@ -10663,6 +10735,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-42",
       "Artículo 42. Prestaciones garantizadas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
     ]
   ],
   "psicofisico": [
@@ -11075,6 +11159,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas de prevención de infecciones de tr"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-62",
+      "Artículo 62. Investigación."
     ]
   ],
   "psicotropicos": [
@@ -11763,6 +11859,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "psicopedagogia": [
@@ -12465,6 +12579,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-30",
       "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "psicofarmacos": [
@@ -12729,6 +12849,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de las familias."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
     ]
   ],
   "psiquiatria": [
@@ -12967,6 +13093,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-24",
       "Artículo 24. Prestación en el ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "psicoterapia": [
@@ -13087,6 +13219,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "psics": [
@@ -14257,6 +14401,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-39",
       "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
     ]
   ],
   "psl": [
@@ -14653,6 +14809,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Ratios mínimas de profesionales de la salu"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de Intersexualidad y Transexualidad"
     ]
   ],
   "psicologas": [
@@ -14739,6 +14901,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-42",
       "Artículo 42. Prestaciones garantizadas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
     ]
   ],
   "psicopedagogicas": [
@@ -14977,6 +15151,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-31",
       "Artículo 31. Modificación del Decreto 149/2013, de 5 de"
+    ]
+  ],
+  "psicorganico": [
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ]
 };

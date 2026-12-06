@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["px"] = {
       "art-47",
       "Artículo 47. Tarifas."
     ]
+  ],
+  "pxom": [
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-59",
+      "Artículo 59. Medidas de fomento para las fusiones de mu"
+    ]
   ]
 };

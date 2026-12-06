@@ -7507,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-52",
+      "Artículo 52. Inspección de las fundaciones."
     ]
   ],
   "irrelevante": [
@@ -8925,6 +8931,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-24",
+      "Artículo 24. Composición y administración del patrimoni"
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
     ]
   ],
   "irrogarian": [
@@ -9031,6 +9055,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-4",
       "Artículo 4. Irrenunciabilidad de los derechos reconocid"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-3",
+      "Artículo 3. Irrenunciabilidad de derechos."
     ]
   ],
   "irreducibles": [
@@ -9561,6 +9591,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Código de identificación personal del Siste"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ],
   "irrepetibilidad": [
@@ -10549,6 +10585,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "irrecuperable": [
@@ -12285,6 +12333,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto de trastorno adictivo, adicción y"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "irrespetuoso": [
@@ -12651,6 +12705,22 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ]
+  ],
+  "irrogarles": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación. Plan de ayudas, incentivos y "
+    ]
+  ],
+  "irrepetibles": [
+    [
+      "BOE-A-2016-5904",
+      "title4",
+      "art-12",
+      "Artículo 12. Ayudas extraordinarias de apoyo social par"
     ]
   ]
 };

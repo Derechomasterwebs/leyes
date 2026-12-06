@@ -559,6 +559,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-82",
       "Artículo 82. Condiciones de los centros de transporte y"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "municipal": [
@@ -13103,6 +13109,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-35",
       "Artículo 35. Personas en situación de exclusión social "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-36",
+      "Artículo 36. Publicidad de tabaco en medios de comunica"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-44",
+      "Artículo 44. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "multidisciplinares": [
@@ -25217,6 +25241,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "multilaterales": [
@@ -33037,6 +33067,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Suspensión temporal de los procedimientos a"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17",
+      "Artículo 17. Minoraciones de renta del 100% por alterac"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-16",
+      "Artículo 16. Minoraciones de renta del 100 % por altera"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "multiplo": [
@@ -33545,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores."
     ]
   ],
   "murales": [
@@ -35303,6 +35357,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "mutualismo": [
@@ -44297,6 +44357,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "multiplicacion": [
@@ -53795,6 +53861,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-62",
       "Artículo 62. Tribunal médico."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-15",
+      "Artículo 15. Uso educativo."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "multipantalla": [
@@ -54187,6 +54265,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-624-11",
       "Artículo 624-11. Transmisión y extinción de la obligaci"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "multiculturalidad": [
@@ -58547,6 +58631,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "multirrepresentacion": [
@@ -58981,6 +59071,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-16",
       "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
     ]
   ],
   "multicasco": [
@@ -59233,6 +59329,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "muras": [
@@ -60345,6 +60447,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "multifondo": [
@@ -60477,6 +60591,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "multicentenarios": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ]
 };

@@ -17335,6 +17335,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-20",
       "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-16",
+      "Artículo 16. Cumplimientos en torno a las instrucciones"
     ]
   ],
   "afectarse": [
@@ -19591,6 +19597,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-11",
       "Artículo 11. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17-bis",
+      "Artículo 17 bis. Ayudas para familias afectadas por eje"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo al desarrollo de infraest"
     ]
   ],
   "afectaran": [
@@ -21023,6 +21041,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de situación de vulnerabilidad y"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-39",
+      "Artículo 39. Documentación."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-14",
+      "Articulo 14. Modificación de la Ley de Cantabria 1/2005"
     ]
   ],
   "afloren": [
@@ -21049,6 +21085,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-190",
       "Artículo 190. Derechos del concesionario."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "afectaciones": [
@@ -23593,6 +23635,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-45",
+      "Artículo 45. Vigilancia policial."
     ]
   ],
   "afirmada": [
@@ -25839,6 +25887,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-31",
       "Artículo 31. Medidas que afectan a las entidades deport"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-34",
+      "Artículo 34. Espectáculos y festejos taurinos."
     ]
   ],
   "aficionados": [
@@ -26767,6 +26821,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-24",
       "Artículo 24. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos."
     ]
   ],
   "afecciones": [
@@ -28211,6 +28271,48 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
     ]
   ],
   "afianzamiento": [
@@ -28453,6 +28555,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-139",
       "Artículo 139. Promoción autonómica de medidas municipal"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "afirma": [
@@ -30955,6 +31063,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de la diversidad familiar."
     ]
   ],
   "afianzando": [
@@ -31345,6 +31471,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ],
   "aflore": [
@@ -33279,6 +33411,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades de intervención del Tercer Sect"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-2",
+      "Artículo 2. Organizaciones del tercer sector social de "
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title2",
+      "art-7",
+      "Artículo 7. Diálogo civil."
     ]
   ],
   "afd614": [

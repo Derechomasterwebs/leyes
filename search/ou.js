@@ -115,6 +115,18 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title3",
       "art-69",
       "Artículo 69. Distritos sanitarios."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y ámbito territorial"
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "outes": [

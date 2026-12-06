@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T14:04:49.327120+00:00",
-  "totalNormas": 4430,
+  "actualizado": "2026-12-06T14:35:16.972744+00:00",
+  "totalNormas": 4480,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -583236,6 +583236,5858 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "15/2016"
+      ]
+    },
+    "BOE-A-2016-11672": {
+      "idBoe": "BOE-A-2016-11672",
+      "titulo": "Ley Foral 16/2016, de 11 de noviembre, de Cuentas Abiertas.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161111",
+      "fechaPublicacion": "20161208",
+      "fechaActualizacionBoe": "20251219T191856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161123",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2016/11/11/16",
+      "indiceScript": "leyes/BOE-A-2016-11672/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-11672 (vigencia 2016-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Cuentas públicas.",
+          "nota": "Ref. BOE-A-2016-11672 (vigencia 2016-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Lugar de publicación.",
+          "nota": "Ref. BOE-A-2016-11672 (vigencia 2016-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación.",
+          "nota": "Ref. BOE-A-2016-11672 (vigencia 2016-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formato.",
+          "nota": "Ref. BOE-A-2016-11672 (vigencia 2016-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Responsabilidad.",
+          "nota": "Ref. BOE-A-2016-11672 (vigencia 2016-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Seguimiento.",
+          "nota": "Ref. BOE-A-2016-11672 (vigencia 2016-11-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2016"
+      ]
+    },
+    "BOE-A-2016-11097": {
+      "idBoe": "BOE-A-2016-11097",
+      "titulo": "Ley 4/2016, de 22 de julio, de Protección de los Animales de Compañía de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160722",
+      "fechaPublicacion": "20161125",
+      "fechaActualizacionBoe": "20251219T191855Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2016/07/22/4",
+      "indiceScript": "leyes/BOE-A-2016-11097/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 11,
+      "articulosConHistorial": 22,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-11097 (vigencia 2016-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2016-11097 (vigencia 2016-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-11097 (vigencia 2016-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Se modifica por el art. 9.1 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Exclusiones.",
+          "nota": "Se modifica por el art. 9.2 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones con respecto a los animales de compañía.",
+          "nota": "Se modifica por el art. 9.3 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prohibiciones con respecto a los animales de compañía.",
+          "nota": "Se modifica por el art. 9.4 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inspección y control.",
+          "nota": "Ref. BOE-A-2016-11097 (vigencia 2016-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registros para la protección animal.",
+          "nota": "Se modifica por el art. 9.5 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tratamientos obligatorios.",
+          "nota": "Ref. BOE-A-2016-11097 (vigencia 2016-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Identificación de animales de compañía.",
+          "nota": "Se modifica por el art. 9.6 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gestión del Registro de identificación de animales de compañía de la Comunidad de Madrid.",
+          "nota": "Se modifica por el art. 9.7 y 8 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos de núcleos zoológicos de animales de compañía.",
+          "nota": "Se modifica por el art. 9.7 y 9 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Condiciones generales de la cría, venta y transmisión de animales de compañía.",
+          "nota": "Se modifica por el art. 9.7 y 11 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Empleo de animales en actividades culturales y festivas.",
+          "nota": "Se modifica por el art. 9.12 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recogida y atención de animales extraviados y abandonados.",
+          "nota": "Se modifica por el art. 9.14 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Entidades de protección de los animales.",
+          "nota": "Se modifica por el art. 9.10 y 15 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Profesión veterinaria.",
+          "nota": "Se modifica por el art. 9.16 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación y divulgación.",
+          "nota": "Se modifica por el art. 9.16 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones.",
+          "nota": "Se modifica por el art. 9.13 y 18 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sanciones.",
+          "nota": "Se modifica por el art. 9.13 y 19 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas provisionales.",
+          "nota": "Se modifica por el art. 9.20 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Daños y gastos.",
+          "nota": "Se modifica por el art. 9.20 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento y competencia.",
+          "nota": "Se modifica por el art. 9.20 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Prescripción de infracción y sanción.",
+          "nota": "Se modifica por el art. 9.17 y 21 de la Ley 7/2024, de 26 de diciembre. Ref. BOE-A-2025-5522",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2016"
+      ]
+    },
+    "BOE-A-2016-11098": {
+      "idBoe": "BOE-A-2016-11098",
+      "titulo": "Ley 5/2016, de 22 de julio, por la que se modifica la Regulación del Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160722",
+      "fechaPublicacion": "20161125",
+      "fechaActualizacionBoe": "20251219T191855Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160811",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2016/07/22/5",
+      "indiceScript": "leyes/BOE-A-2016-11098/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
+          "titulo": "Artículo único. Modificación de la Ley 9/2010, de 23 de diciembre, de Medidas Fiscales, Administrativas y Racionalización del Sector Público",
+          "nota": "Ref. BOE-A-2016-11098 (vigencia 2016-08-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2016"
+      ]
+    },
+    "BOE-A-2016-11095": {
+      "idBoe": "BOE-A-2016-11095",
+      "titulo": "Ley 14/2016, de 7 de noviembre, de Patrimonio Arbóreo Monumental de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161107",
+      "fechaPublicacion": "20161125",
+      "fechaActualizacionBoe": "20251219T191854Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2016/11/07/14",
+      "indiceScript": "leyes/BOE-A-2016-11095/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia para la protección y catalogación.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Protección genérica.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protección expresa por la Comunidad Autónoma de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Protección expresa por los Ayuntamientos.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la protección expresa.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Catálogo de Árboles Monumentales y Singulares de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Conservación. Plan de ayudas, incentivos y actividades de promoción.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prohibiciones.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Excepciones.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actuaciones y aprovechamientos.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Otros aprovechamientos.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Aprovechamiento agrícola y fomento.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Uso educativo.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Conservación del germoplasma.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Denuncias.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clasificación de infracciones.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Prescripción de las infracciones.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones aplicables.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Indemnizaciones.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Multas coercitivas.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Comisos.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Potestad sancionadora.",
+          "nota": "Ref. BOE-A-2016-11095 (vigencia 2016-11-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2016"
+      ]
+    },
+    "BOE-A-2016-11096": {
+      "idBoe": "BOE-A-2016-11096",
+      "titulo": "Ley 3/2016, de 22 de julio, de Protección Integral contra LGTBIfobia y la Discriminación por Razón de Orientación e Identidad Sexual en la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160722",
+      "fechaPublicacion": "20161125",
+      "fechaActualizacionBoe": "20251219T191854Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160811",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2016/07/22/3",
+      "indiceScript": "leyes/BOE-A-2016-11096/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 76,
+      "totalBloques": 5,
+      "articulosConHistorial": 33,
+      "modificadosUltimaPasada": 76,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se suprimen las letras h), p) y r) por el art. único.3 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Se suprime el apartado 1.g) por el art. único.4 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tutela Institucional.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo LGTBI de la Comunidad de Madrid.",
+          "nota": "Se suprime por el art. único.5 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Igualdad de trato.",
+          "nota": "Se modifica el apartado 2 por el art. único.6 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. No discriminación por motivos de orientación sexual e identidad o expresión de género.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Apoyo y protección a personas LGTBI en situación de vulnerabilidad o exclusión social.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Apoyo y protección a personas LGTBI y su entorno familiar.",
+          "nota": "Se modifica por el art. único.7 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acción positiva.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medios de comunicación.",
+          "nota": "Se suprime por el art. único.8 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Orden público y privación de libertad.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso y promoción en los cuerpos y fuerzas de seguridad.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formación de los cuerpos y fuerzas de seguridad.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas de asistencia.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Documentación.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Contratación administrativa y subvenciones.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Criterio de actuación de la Administración.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Formación y sensibilización.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Evaluación del impacto sobre orientación sexual e identidad de género.",
+          "nota": "Se suprime por el art. único.9 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reconocimiento y apoyo institucional.",
+          "nota": "Se suprime por el art. único.9 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Actuaciones.",
+          "nota": "Se suprime el apartado 2 por el art. único.10 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Creación y funciones.",
+          "nota": "Se suprime por el art. único.10 de la Ley 18/2023, de 27 de diciembre. Ref. BOE-A-2024-10768",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Protección de los jóvenes LGTBI.",
+          "nota": "Ref. BOE-A-2016-11096 (vigencia 2016-08-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
+    },
+    "BOE-A-2016-11021": {
+      "idBoe": "BOE-A-2016-11021",
+      "titulo": "Ley 8/2016, de 28 de octubre, de Incompatibilidades y Conflictos de Intereses de Personas con Cargos Públicos no Electos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161028",
+      "fechaPublicacion": "20161123",
+      "fechaActualizacionBoe": "20251219T191853Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161108",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2016/10/28/8",
+      "indiceScript": "leyes/BOE-A-2016-11021/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 5,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-11021 (vigencia 2016-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Se modifica por el art. 98 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen de dedicación.",
+          "nota": "Se añade el apartado 3, con efectos desde el 27 de agosto de 2024, por el art. 1 de la Ley 4/2024, de 26 de julio. Ref. BOE-A-2024-20162",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Incompatibilidades directas o indirectas durante el mandato.",
+          "nota": "Se modifica el apartado 4, con efectos desde el 27 de agosto de 2024, por el art. 2 de la Ley 4/2024, de 26 de julio. Ref. BOE-A-2024-20162",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incompatibilidades después del cese en el cargo.",
+          "nota": "Se añade el apartado 4, con efectos desde el 27 de agosto de 2024, por el art. 3 de la Ley 4/2024, de 26 de julio. Ref. BOE-A-2024-20162",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inhibición y abstención.",
+          "nota": "Ref. BOE-A-2016-11021 (vigencia 2016-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Compatibilidad.",
+          "nota": "Se modifica el apartado 1.f), con efectos desde el 27 de agosto de 2024, por el art. 15 de la Ley 4/2024, de 26 de julio. Ref. BOE-A-2024-20162",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-bis",
+          "titulo": "Artículo 7 bis. Compatibilidad con el ejercicio de la docencia.",
+          "nota": "Se añade por el art. 29 de la Ley 7/2023, de 26 de diciembre. Ref. BOE-A-2024-2666",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reingreso.",
+          "nota": "Ref. BOE-A-2016-11021 (vigencia 2016-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registro de Control de Conflictos de Intereses.",
+          "nota": "Se añade el apartado 3 por el art. 4 de la Ley 4/2024, de 26 de julio. Ref. BOE-A-2024-20162",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Oficina de Control del Conflicto de Intereses.",
+          "nota": "Se modifica, con efectos desde el 27 de agosto de 2024, por el art. 5 de la Ley 4/2024, de 26 de julio. Ref. BOE-A-2024-20162",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Personal.",
+          "nota": "Se modifica, con efectos desde el 27 de agosto de 2024, por el art. 6 de la Ley 4/2024, de 26 de julio. Ref. BOE-A-2024-20162",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones al nombramiento y durante el ejercicio del cargo público.",
+          "nota": "Se modifica por el art. 102 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-1859#a1-14",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones al cese.",
+          "nota": "Se modifica por el art. 102 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-1859#a1-14",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tramitación de la información y consecuencias jurídicas.",
+          "nota": "Ref. BOE-A-2016-11021 (vigencia 2016-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Infracciones.",
+          "nota": "Se modifica por el art. 98 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sanciones y principios para su aplicación.",
+          "nota": "Ref. BOE-A-2016-11021 (vigencia 2016-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Tramitación del expediente sancionador.",
+          "nota": "Se modifica por el art. 102 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-1859#a1-14",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Prescripciones de infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2016-11021 (vigencia 2016-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Transparencia.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Accesibilidad para denunciar.",
+          "nota": "Ref. BOE-A-2016-11021 (vigencia 2016-11-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2016"
+      ]
+    },
+    "BOE-A-2016-10358": {
+      "idBoe": "BOE-A-2016-10358",
+      "titulo": "Ley 2/2016, de 14 de octubre, por la que se crea el Colegio Profesional de Logopedas de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20161014",
+      "fechaPublicacion": "20161110",
+      "fechaActualizacionBoe": "20251219T191852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161020",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2016/10/14/2",
+      "indiceScript": "leyes/BOE-A-2016-10358/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución, naturaleza jurídica y régimen jurídico.",
+          "nota": "Ref. BOE-A-2016-10358 (vigencia 2016-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2016-10358 (vigencia 2016-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2016-10358 (vigencia 2016-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Voluntariedad de la colegiación.",
+          "nota": "Ref. BOE-A-2016-10358 (vigencia 2016-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración de la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2016-10358 (vigencia 2016-10-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2016"
+      ]
+    },
+    "BOE-A-2016-10360": {
+      "idBoe": "BOE-A-2016-10360",
+      "titulo": "Ley 2/2016, de 27 de septiembre, para la modificación de la Ley 6/2002, de 12 de junio, sobre medidas de ordenación territorial de la actividad turística en las islas de El Hierro, La Gomera y La Palma.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160927",
+      "fechaPublicacion": "20161110",
+      "fechaActualizacionBoe": "20251219T191852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161006",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2016/09/27/2",
+      "indiceScript": "leyes/BOE-A-2016-10360/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero",
+          "titulo": "Artículo primero.",
+          "nota": "Ref. BOE-A-2016-10360 (vigencia 2016-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo",
+          "titulo": "Artículo segundo.",
+          "nota": "Ref. BOE-A-2016-10360 (vigencia 2016-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero",
+          "titulo": "Artículo tercero.",
+          "nota": "Ref. BOE-A-2016-10360 (vigencia 2016-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto",
+          "titulo": "Artículo cuarto.",
+          "nota": "Ref. BOE-A-2016-10360 (vigencia 2016-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto",
+          "titulo": "Artículo quinto.",
+          "nota": "Ref. BOE-A-2016-10360 (vigencia 2016-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto",
+          "titulo": "Artículo sexto.",
+          "nota": "Ref. BOE-A-2016-10360 (vigencia 2016-10-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2016",
+        "6/2002"
+      ]
+    },
+    "BOE-A-2016-8270": {
+      "idBoe": "BOE-A-2016-8270",
+      "titulo": "Ley 10/2016, de 19 de julio, de medidas urgentes para la actualización del sistema de transporte público de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160719",
+      "fechaPublicacion": "20160908",
+      "fechaActualizacionBoe": "20251219T191848Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160723",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2016/07/19/10",
+      "indiceScript": "leyes/BOE-A-2016-8270/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2016-8270 (vigencia 2016-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. El Plan de transporte público de Galicia.",
+          "nota": "Ref. BOE-A-2016-8270 (vigencia 2016-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Garantía de la prestación de servicios en el periodo transitorio.",
+          "nota": "Ref. BOE-A-2016-8270 (vigencia 2016-07-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2016"
+      ]
+    },
+    "BOE-A-2016-8271": {
+      "idBoe": "BOE-A-2016-8271",
+      "titulo": "Ley 11/2016, de 19 de julio, de creación de los colegios provinciales de economistas por fusión de los colegios de titulares mercantiles y de economistas existentes en la Comunidad Autónoma de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160719",
+      "fechaPublicacion": "20160908",
+      "fechaActualizacionBoe": "20251219T191848Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160727",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2016/07/19/11",
+      "indiceScript": "leyes/BOE-A-2016-8271/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y ámbito territorial",
+          "nota": "Ref. BOE-A-2016-8271 (vigencia 2016-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Estructura.",
+          "nota": "Ref. BOE-A-2016-8271 (vigencia 2016-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2016-8271 (vigencia 2016-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración de la Comunidad Autónoma de Galicia.",
+          "nota": "Ref. BOE-A-2016-8271 (vigencia 2016-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Igualdad de género y composición equilibrada.",
+          "nota": "Ref. BOE-A-2016-8271 (vigencia 2016-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Uso del gallego en las comunicaciones.",
+          "nota": "Ref. BOE-A-2016-8271 (vigencia 2016-07-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2016"
+      ]
+    },
+    "BOE-A-2016-8273": {
+      "idBoe": "BOE-A-2016-8273",
+      "titulo": "Ley 13/2016, de 26 de julio, de creación del Colegio Oficial de Terapeutas Ocupacionales de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160726",
+      "fechaPublicacion": "20160908",
+      "fechaActualizacionBoe": "20251219T191848Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160818",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2016/07/26/13",
+      "indiceScript": "leyes/BOE-A-2016-8273/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-8273 (vigencia 2016-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2016-8273 (vigencia 2016-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2016-8273 (vigencia 2016-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Colegiación.",
+          "nota": "Ref. BOE-A-2016-8273 (vigencia 2016-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Uso del gallego en las comunicaciones.",
+          "nota": "Ref. BOE-A-2016-8273 (vigencia 2016-08-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2016"
+      ]
+    },
+    "BOE-A-2016-7692": {
+      "idBoe": "BOE-A-2016-7692",
+      "titulo": "Ley 7/2016, de 21 de julio, de medidas extraordinarias contra la exclusión social.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160721",
+      "fechaPublicacion": "20160810",
+      "fechaActualizacionBoe": "20251219T191843Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2016/07/21/7",
+      "indiceScript": "leyes/BOE-A-2016-7692/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 6,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Acciones y medidas.",
+          "nota": "Se declara inconstitucional y nulo el apartado a), por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2.bis. Procedimiento de Emergencia Ciudadana.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto de la universalización de la atención sanitaria en el ámbito de la Comunidad Autónoma de Extremadura.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación de la universalidad de la atención sanitaria en el ámbito de la Comunidad Autónoma de Extremadura.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prestaciones asistenciales.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos exigidos.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento, solicitud y fecha de efecto.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Asignación de médico y centro de atención primaria.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Supuestos de exclusión.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 2/2018, de 11 de enero. Ref. BOE-A-2018-1678",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley 9/2014, de 1 de octubre, por la que se regula la Renta Básica Extremeña de Inserción.",
+          "nota": "Téngase en cuenta que este artículo se deroga por la disposición derogatoria única de la Ley 5/2019, de 20 de febrero. Ref. BOE-A-2019-3491#dd, con efectos de 26 de junio de 2019, según establece su disposición final 3.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ayudas extraordinarias de apoyo social para contingencias.",
+          "nota": "Téngase en cuenta que la última modificación de los apartados 1 y 7 establecida por la disposición adicional 3 de la Ley 5/2019, de 20 de febrero. Ref. BOE-A-2019-3491#da-3 entra en vigor el 26 de junio de 2019, según determina su disposición final 3:",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Situaciones excepcionales.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Garantía de suministros mínimos vitales.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Sistemas de adjudicación de viviendas.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ocupaciones ilegales de viviendas.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Minoraciones de renta del 100% por alteración significativa de ingresos.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17-bis",
+          "titulo": "Artículo 17 bis. Ayudas para familias afectadas por ejecuciones inmobiliarias no hipotecarias.",
+          "nota": "Se añade por la disposición final 6 de la Ley 2/2017, de 17 de febrero. Ref. BOE-A-2017-3067",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ayudas al alquiler para familias afectadas por ejecuciones hipotecarias.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación de la Ley 1/2008, de 22 de mayo, de creación de Entidades Públicas de la Junta de Extremadura.",
+          "nota": "Ref. BOE-A-2016-7692 (vigencia 2016-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2016"
+      ]
+    },
+    "BOE-A-2016-7564": {
+      "idBoe": "BOE-A-2016-7564",
+      "titulo": "Decreto-ley 3/2016, de 31 de mayo, de medidas urgentes en materia de contratación pública.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160531",
+      "fechaPublicacion": "20160805",
+      "fechaActualizacionBoe": "20251219T191842Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160603",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2016/05/31/3",
+      "indiceScript": "leyes/BOE-A-2016-7564/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-7564 (vigencia 2016-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contratos de gestión de servicios públicos y de concesión de obra pública.",
+          "nota": "Ref. BOE-A-2016-7564 (vigencia 2016-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cálculo del valor estimado de las concesiones.",
+          "nota": "Ref. BOE-A-2016-7564 (vigencia 2016-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Documentación acreditativa del cumplimiento de requisitos de capacidad y solvencia.",
+          "nota": "Se deroga por la disposición derogatoria 1.h) de la Ley 2/2021, de 29 de diciembre. Ref. BOE-A-2022-953",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. División del contrato en lotes.",
+          "nota": "Ref. BOE-A-2016-7564 (vigencia 2016-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Valoración de las proposiciones.",
+          "nota": "Ref. BOE-A-2016-7564 (vigencia 2016-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento negociado.",
+          "nota": "Ref. BOE-A-2016-7564 (vigencia 2016-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas de gestión eficiente en la tramitación.",
+          "nota": "Se deroga por la disposición derogatoria 1.h) de la Ley 2/2021, de 29 de diciembre. Ref. BOE-A-2022-953",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Causas de modificación de los contratos.",
+          "nota": "Ref. BOE-A-2016-7564 (vigencia 2016-06-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
+    },
+    "BOE-A-2016-7567": {
+      "idBoe": "BOE-A-2016-7567",
+      "titulo": "Ley 2/2016, de 1 de julio, de medidas financieras y de gestión presupuestaria y de creación de tarifas por expedición de licencias interautonómicas de caza y pesca.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160701",
+      "fechaPublicacion": "20160805",
+      "fechaActualizacionBoe": "20251219T191842Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160708",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2016/07/01/2",
+      "indiceScript": "leyes/BOE-A-2016-7567/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Operaciones de crédito a corto plazo.",
+          "nota": "Ref. BOE-A-2016-7567 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Segundo aval a empresas.",
+          "nota": "Ref. BOE-A-2016-7567 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Exención de devolución de ayudas para la adquisición de vivienda y del requisito de autorización administrativa previa.",
+          "nota": "Véase la disposición transitoria en cuanto que retrotae los efectos del apartado 1 al 15 de mayo de 2013.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la disposición adicional primera, «Fondo de Cooperación Municipal», de la Ley del Principado de Asturias 6/2008, de 30 de diciembre, de Medidas Presupuestarias, Administrativas y Tributarias de Acompañamiento a los Presupuestos Generales para 2009.",
+          "nota": "Ref. BOE-A-2016-7567 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la disposición adicional octava, «De la Caja de Crédito de Cooperación Local», de la Ley del Principado de Asturias 3/2012, de 28 de diciembre, de Presupuestos Generales para 2013.",
+          "nota": "Ref. BOE-A-2016-7567 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley del Principado de Asturias 10/2015, de 20 de marzo, por la que se establecen ayudas sociales a las personas con hemofilia u otras coagulopatías congénitas que hayan desarrollado la hepatitis C como consecuencia de haber recibido tratamiento con concentrados de factores de coagulación en el ámbito del sistema sanitario público de Asturias.",
+          "nota": "Ref. BOE-A-2016-7567 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del Texto Refundido de las Leyes de Tasas y de Precios Públicos, aprobado por Decreto Legislativo del Principado de Asturias 1/1998, de 11 de junio.",
+          "nota": "Ref. BOE-A-2016-7567 (vigencia 2016-07-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2016"
+      ]
+    },
+    "BOE-A-2016-6996": {
+      "idBoe": "BOE-A-2016-6996",
+      "titulo": "Ley 10/2016, de 30 de junio, reguladora de la Iniciativa Legislativa Popular.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160630",
+      "fechaPublicacion": "20160721",
+      "fechaActualizacionBoe": "20251219T191841Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160708",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2016/06/30/10",
+      "indiceScript": "leyes/BOE-A-2016-6996/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley y personas legitimadas.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Materias excluidas de la iniciativa legislativa popular.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de la iniciativa legislativa popular.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Iniciación del procedimiento.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Trámite de admisión.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Iniciación del procedimiento y plazo de recogida de firmas.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Pliegos para la recogida de firmas.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autenticación de las firmas.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Acreditación de la inscripción en el censo electoral o en el padrón municipal.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Presentación, comprobación y recuento de las firmas.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación parlamentaria.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. No caducidad de las proposiciones en caso de disolución del Parlamento.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Protección de datos personales.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Compensación por los gastos realizados.",
+          "nota": "Ref. BOE-A-2016-6996 (vigencia 2016-07-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2016"
+      ]
+    },
+    "BOE-A-2016-6997": {
+      "idBoe": "BOE-A-2016-6997",
+      "titulo": "Ley 11/2016, de 8 de julio, de garantía de los derechos y de la dignidad de las personas en el proceso final de su vida.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160708",
+      "fechaPublicacion": "20160721",
+      "fechaActualizacionBoe": "20251219T191841Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161014",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2016/07/08/11",
+      "indiceScript": "leyes/BOE-A-2016-6997/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Alcance y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios básicos.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho a la información clínica.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consentimiento para la toma de decisiones y basado en la información.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho al rechazo de intervenciones y a la adecuación de los medios de soporte vital.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho a otorgar instrucciones previas.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Persona representante designada en el documento de voluntades anticipadas.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El derecho de las personas en situación de incapacidad a tomar decisiones y a dar su consentimiento basado en la información.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Los derechos de las personas menores.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho de las personas a recibir cuidados paliativos integrales y a elegir el lugar donde desean recibirlos.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a la intimidad, privacidad y confidencialidad.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones en torno a la información clínica.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones en torno a la toma de decisiones clínicas y proporcionalidad de las medidas terapéuticas.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cumplimientos en torno a las instrucciones previas otorgadas.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones con respecto a las personas que pueden encontrarse en situación de incapacidad de hecho.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Garantías de los derechos de las personas asistidas.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Coordinación de servicios y medidas de apoyo.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Apoyo a la familia y a las personas cuidadoras.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Permanencia de las personas que se encuentran en el proceso del final de su vida en habitaciones individuales.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2016-6997 (vigencia 2016-10-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2016"
+      ]
+    },
+    "BOE-A-2016-6728": {
+      "idBoe": "BOE-A-2016-6728",
+      "titulo": "Ley 2/2016, de 29 de marzo, de Identidad y Expresión de Género e Igualdad Social y no Discriminación de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160329",
+      "fechaPublicacion": "20160714",
+      "fechaActualizacionBoe": "20251219T191839Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160427",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2016/03/29/2",
+      "indiceScript": "leyes/BOE-A-2016-6728/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 15,
+      "articulosConHistorial": 28,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definiciones.",
+          "nota": "Se suprimen los apartados 1 y 8 por el art. único.2 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de la Ley.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto.",
+          "nota": "Se suprimen los apartados 1, 2 y 3 por el art. único.3 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimiento del respeto a la libertad y dignidad de las personas transexuales.",
+          "nota": "Se modifica por el art. único.4 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. No discriminación.",
+          "nota": "Se modifica por el art. único.5 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Menores Trans.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación administrativa.",
+          "nota": "Se suprime por el art. único.7 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Servicios de asesoramiento y apoyo a las personas transexuales, sus familiares y personas allegadas.",
+          "nota": "Se suprime el apartado 2 por el art. único.7 bis de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Confidencialidad y respeto a la privacidad.",
+          "nota": "Se suprime el apartado 2 por el art. único.8 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas contra la transfobia.",
+          "nota": "Se modifica por el art. único.9 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Principios de la actuación administrativa en materia de identidad de género.",
+          "nota": "Se suprime el apartado 2 por el art. único.10 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Protección del derecho a la salud física, mental, sexual y reproductiva.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Atención sanitaria a personas transexuales.",
+          "nota": "Se modifica por el art. único.11 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Atención sanitaria de menores.",
+          "nota": "Se modifica por el art. único.12 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Atención sanitaria a personas intersexuales.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Atención sanitaria en el ámbito reproductivo y sexual.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formación de los profesionales sanitarios.",
+          "nota": "Se modifica el apartado 3 por el art. único.7 ter de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Campañas de prevención de enfermedades de transmisión sexual.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Unidad de Intersexualidad y Transexualidad.",
+          "nota": "Se modifica por el art. único.13 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Guías de Recomendaciones.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Estadísticas y tratamiento de datos.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuaciones en materia de transexualidad en el ámbito educativo.",
+          "nota": "Se modifica por el art. único.14 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Protocolo de atención educativa.",
+          "nota": "Se modifica por el art. único.15 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Planes y contenidos educativos.",
+          "nota": "Se suprime por el art. único.16 de la Ley 17/2023, de 27 de diciembre. Ref. BOE-A-2024-10767",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Acciones de formación y divulgación.",
+          "nota": "Ref. BOE-A-2016-6728 (vigencia 2016-04-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2016"
+      ]
+    },
+    "BOE-A-2016-6722": {
+      "idBoe": "BOE-A-2016-6722",
+      "titulo": "Ley 8/2015, de 2 de diciembre, de medidas para la garantía y continuidad en Castilla-La Mancha de los servicios públicos como consecuencia de la entrada en vigor de la Ley 27/2013, de 27 de diciembre, de racionalización y sostenibilidad de la Administración Local.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151202",
+      "fechaPublicacion": "20160714",
+      "fechaActualizacionBoe": "20251219T191838Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151217",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2015/12/02/8",
+      "indiceScript": "leyes/BOE-A-2016-6722/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2016-6722 (vigencia 2015-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-6722 (vigencia 2015-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias propias de las Entidades Locales de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2016-6722 (vigencia 2015-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Delegación de competencias.",
+          "nota": "Ref. BOE-A-2016-6722 (vigencia 2015-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias distintas de las propias y de las atribuidas por delegación.",
+          "nota": "Ref. BOE-A-2016-6722 (vigencia 2015-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Carácter y plazo de emisión de los informes de inexistencia de duplicidades.",
+          "nota": "Ref. BOE-A-2016-6722 (vigencia 2015-12-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2015",
+        "27/2013"
+      ]
+    },
+    "BOE-A-2016-6085": {
+      "idBoe": "BOE-A-2016-6085",
+      "titulo": "Ley 6/2016, de 12 de mayo, del Tercer Sector Social de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160512",
+      "fechaPublicacion": "20160623",
+      "fechaActualizacionBoe": "20251219T191836Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160520",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2016/05/12/6",
+      "indiceScript": "leyes/BOE-A-2016-6085/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Organizaciones del tercer sector social de Euskadi.",
+          "nota": "Se modifica el apartado 1 por la disposición final 3 de la Ley 21/2023, de 22 de diciembre. Ref. BOE-A-2024-995",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organizaciones de iniciativa social.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actividades de intervención social y actividades sociales de interés general.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Censo de organizaciones del tercer sector social de Euskadi.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios de actuación.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Diálogo civil.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Participación en órganos consultivos de las administraciones públicas vascas y en iniciativas puntuales relacionadas con la orientación de su acción.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Participación en el Consejo Económico y Social Vasco.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cooperación en los sistemas de responsabilidad pública y en los espacios de interacción entre sistemas.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cooperación en la gestión de sistemas de responsabilidad pública y de espacios de interacción entre sistemas.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cooperación en la provisión de servicios de responsabilidad pública.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cooperación en la función de referente y la coordinación de caso.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Colaboración en otras actividades sociales de interés general.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Instrumentos para formalizar la cooperación y colaboración entre las administraciones públicas y las organizaciones del tercer sector social de Euskadi.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones de las organizaciones del tercer sector social de Euskadi que cooperen y colaboren con las administraciones públicas vascas.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Estrategia de promoción del tercer sector social de Euskadi.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Medidas de promoción de otros niveles de las administraciones públicas vascas.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Informe sobre las medidas de promoción del tercer sector social de Euskadi.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Apoyo y colaboración con otros agentes que llevan a cabo acciones de promoción de las actividades sociales de interés general de las organizaciones, ajenas a la provisión de servicios de responsabilidad pública.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas de apoyo al desarrollo de infraestructuras, la realización de inversiones, la mejora de la gestión y el impulso de la actividad económica de las organizaciones.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Impulso del reconocimiento del tercer sector social de Euskadi y su contribución, de su estructuración y de la colaboración entre organizaciones y redes.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Consideración de la contribución del tercer sector social de Euskadi y evaluación del impacto de otras medidas del sector público sobre el tercer sector social de Euskadi.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Promoción por las administraciones públicas vascas de la colaboración entre las empresas y el tercer sector social de Euskadi.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Observatorio Vasco del Tercer Sector Social.",
+          "nota": "Ref. BOE-A-2016-6085 (vigencia 2016-05-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2016"
+      ]
+    },
+    "BOE-A-2016-6086": {
+      "idBoe": "BOE-A-2016-6086",
+      "titulo": "Ley 7/2016, de 2 de junio, de Ordenación del Servicio Jurídico del Gobierno Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160602",
+      "fechaPublicacion": "20160623",
+      "fechaActualizacionBoe": "20251219T191836Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160608",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2016/06/02/7",
+      "indiceScript": "leyes/BOE-A-2016-6086/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. El Servicio Jurídico Central del Gobierno Vasco. Funciones.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Las asesorías jurídicas. Funciones.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Naturaleza de la función de asesoramiento jurídico.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Representación y defensa.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contraposición de intereses.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio y disposición de acciones.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Representación y defensa de autoridades y personal.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reglas procesales.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ejecución de sentencias.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Costas y gastos.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Principio de colaboración.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La organización del Servicio Jurídico Central del Gobierno Vasco.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Junta de Coordinación Jurídica.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Personal del Servicio Jurídico Central del Gobierno Vasco.",
+          "nota": "Ref. BOE-A-2016-6086 (vigencia 2016-06-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2016"
+      ]
+    },
+    "BOE-A-2016-6088": {
+      "idBoe": "BOE-A-2016-6088",
+      "titulo": "Ley 9/2016, de 2 de junio, de Fundaciones del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160602",
+      "fechaPublicacion": "20160623",
+      "fechaActualizacionBoe": "20251219T191836Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160614",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2016/06/02/9",
+      "indiceScript": "leyes/BOE-A-2016-6088/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 74,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 74,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Denominación.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines y personas beneficiarias.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Domicilio.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Capacidad para fundar.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formas de constitución.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Escritura pública de constitución.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estatutos de la fundación.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Fundaciones en proceso de inscripción.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Dotación de la fundación.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Patronato de la fundación.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición del patronato.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El cargo de patrono o patrona.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Aceptación y renuncia de los miembros del patronato.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gratuidad del cargo de patrono o patrona.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Delegación de facultades y apoderamientos.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Otros órganos.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Cese de los patronos o patronas.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sustitución y suspensión de los patronos o patronas.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Responsabilidad de los patronos o patronas.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Composición y administración del patrimonio.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Titularidad de bienes y derechos.",
+          "nota": "Ref. BOE-A-2016-6088 (vigencia 2016-06-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2016"
+      ]
+    },
+    "BOE-A-2016-6170": {
+      "idBoe": "BOE-A-2016-6170",
+      "titulo": "Ley 8/2016, de 27 de mayo, de igualdad social de lesbianas, gais, bisexuales, transexuales, transgénero e intersexuales, y de políticas públicas contra la discriminación por orientación sexual e identidad de género en la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160527",
+      "fechaPublicacion": "20160625",
+      "fechaActualizacionBoe": "20251219T191836Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160601",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2016/05/27/8",
+      "indiceScript": "leyes/BOE-A-2016-6170/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Observatorio regional contra la discriminación por orientación sexual e identidad de género.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reconocimiento y apoyo institucional.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Apoyo y protección a colectivos vulnerables.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reconocimiento del derecho a la identidad de género libremente manifestada.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. No discriminación por motivos de identidad de género, expresión de género o características sexuales.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Menores trans.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Atención a víctimas de violencia por homofobia, lesbofobia, bifobia o transfobia.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Atención a víctimas de violencia machista contra personas con identidad de género de mujer.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Protección del derecho a la salud física, mental, sexual y reproductiva.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Protocolo de atención integral a personas transexuales.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Atención sanitaria de menores trans.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Protocolo de atención integral a personas intersexuales.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Atención sanitaria en el ámbito reproductivo y sexual.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Formación de los profesionales sanitarios.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Campañas de prevención de enfermedades de transmisión sexual.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Consentimiento.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Documentación.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Protección de la diversidad familiar.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Adopción y acogimiento familiar.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Violencia en el ámbito familiar.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Plan integral sobre educación y diversidad LGBTI.",
+          "nota": "Ref. BOE-A-2016-6170 (vigencia 2016-06-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2016"
+      ]
+    },
+    "BOE-A-2016-6309": {
+      "idBoe": "BOE-A-2016-6309",
+      "titulo": "Ley 3/2016, de 9 de junio, para la protección de los derechos de las personas consumidoras y usuarias en la contratación de préstamos y créditos hipotecarios sobre la vivienda.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160609",
+      "fechaPublicacion": "20160630",
+      "fechaActualizacionBoe": "20251219T191836Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160916",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2016/06/09/3",
+      "indiceScript": "leyes/BOE-A-2016-6309/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 6,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y régimen jurídico.",
+          "nota": "Se modifica el apartado 3 por el art.único.1 del el art. 16.4 Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Irrenunciabilidad de derechos.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Se modifica el apartado a) por la disposición final 3.1 del Decreto-ley 2/2021, de 2 de febrero. Ref. BOJA-b-2021-90044#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios de actuación de las empresas prestamistas y los servicios de intermediación.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Explicaciones adecuadas.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicaciones comerciales y publicidad.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Índice de documentación de entrega preceptiva y cartel informativo.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información precontractual.",
+          "nota": "Se modifica el apartado 3 por el art. único.4 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Información personalizada.",
+          "nota": "Se modifica por el art. único.5 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gastos preparatorios del préstamo hipotecario.",
+          "nota": "Se modifica el apartado 1 por el art. único.6 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Productos o servicios accesorios.",
+          "nota": "Se modifica por el art. único.7 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Evaluación de la solvencia.",
+          "nota": "Se modifica por el art. único.8 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Oferta vinculante.",
+          "nota": "Se modifica por el art. único.9 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Proyecto de escritura pública del préstamo hipotecario y contenido del documento contractual.",
+          "nota": "Se modifica el apartado 5 por la disposición final 3.2 del Decreto-ley 2/2021, de 2 de febrero. Ref. BOJA-b-2021-90044#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derechos de las personas consumidoras y usuarias en notarías y registros de la propiedad y el deber de colaboración con las administraciones públicas.",
+          "nota": "Se deroga el apartado 4 por el art. único.11 del Decreto-ley 5/2019, de 17 de diciembre. Ref. BOJA-b-2019-90589",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Arbitraje, mediación y acciones de cesación.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Promoción y difusión de los derechos reconocidos en esta ley.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho a la formación en materia de contratación de préstamos hipotecarios.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2016-6309 (vigencia 2016-09-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
+    },
+    "BOE-A-2016-6347": {
+      "idBoe": "BOE-A-2016-6347",
+      "titulo": "Ley Foral 8/2016, de 9 de junio, sobre el Consejo de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160609",
+      "fechaPublicacion": "20160701",
+      "fechaActualizacionBoe": "20251219T191836Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160616",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2016/06/09/8",
+      "indiceScript": "leyes/BOE-A-2016-6347/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Miembros.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Elección por el Parlamento de Navarra.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Nombramiento y toma de posesión.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organización.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones del Consejo en pleno.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones de la Presidencia.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones de la Secretaría.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cese.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Suspensión.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Compensaciones económicas.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Dictámenes.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Petición de dictamen.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Aprobación de los dictámenes y publicidad.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Plazos.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Documentación.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Audiencia a las partes interesadas.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Informes y concurso de expertos.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Memoria.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen económico-financiero.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Personal.",
+          "nota": "Ref. BOE-A-2016-6347 (vigencia 2016-06-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2016"
+      ]
+    },
+    "BOE-A-2016-5904": {
+      "idBoe": "BOE-A-2016-5904",
+      "titulo": "Decreto-ley 1/2016, de 10 de mayo, de medidas extraordinarias contra la exclusión social.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160510",
+      "fechaPublicacion": "20160617",
+      "fechaActualizacionBoe": "20251219T191832Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160511",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/dl/2016/05/10/1",
+      "indiceScript": "leyes/BOE-A-2016-5904/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Acciones y medidas.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto de la universalización de la atención sanitaria en el ámbito de la Comunidad Autónoma de Extremadura.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación de la universalidad de la atención sanitaria en el ámbito de la Comunidad Autónoma de Extremadura.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prestaciones asistenciales.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos exigidos.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento, solicitud y fecha de efecto.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Asignación de médico y centro de atención primaria.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Supuestos de exclusión.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley 9/2014, de 1 de octubre, por la que se regula la Renta Básica Extremeña de Inserción.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ayudas extraordinarias de apoyo social para contingencias.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Garantía de suministros mínimos vitales.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sistemas de adjudicación de viviendas.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ocupaciones ilegales de viviendas.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Minoraciones de renta del 100 % por alteración significativa de ingresos.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ayudas al alquiler para familias afectadas por ejecuciones hipotecarias.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación de la Ley 1/2008, de 22 de mayo, de creación de Entidades Públicas de la Junta de Extremadura.",
+          "nota": "Ref. BOE-A-2016-5904 (vigencia 2016-05-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2016"
+      ]
+    },
+    "BOE-A-2016-5943": {
+      "idBoe": "BOE-A-2016-5943",
+      "titulo": "Ley 6/2016, de 4 de mayo, de la economía social de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160504",
+      "fechaPublicacion": "20160618",
+      "fechaActualizacionBoe": "20251219T191832Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160607",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2016/05/04/6",
+      "indiceScript": "leyes/BOE-A-2016-5943/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios orientadores.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Entidades de la economía social de Galicia.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Catálogo gallego de entidades de la economía social.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consejo de la Economía Social de Galicia.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Nombramientos y ceses.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funcionamiento.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fomento y difusión.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La Red Eusumo para el fomento del cooperativismo y la economía social.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Planificación y ejecución de las actividades de fomento.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Lanzamiento de nuevas iniciativas de economía social.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Impulso de la responsabilidad social empresarial, igualdad y conciliación en las entidades de la economía social de Galicia.",
+          "nota": "Ref. BOE-A-2016-5943 (vigencia 2016-06-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2016"
+      ]
+    },
+    "BOE-A-2016-4954": {
+      "idBoe": "BOE-A-2016-4954",
+      "titulo": "Ley 4/2016, de 15 de abril, de regulación de los procedimientos de emergencia ciudadana en la Administración de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160415",
+      "fechaPublicacion": "20160525",
+      "fechaActualizacionBoe": "20251219T191831Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160420",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2016/04/15/4",
+      "indiceScript": "leyes/BOE-A-2016-4954/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-4954 (vigencia 2016-04-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y definición de Procedimiento de Emergencia Ciudadana.",
+          "nota": "Ref. BOE-A-2016-4954 (vigencia 2016-04-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tramitación.",
+          "nota": "Ref. BOE-A-2016-4954 (vigencia 2016-04-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Limitación de modificaciones presupuestarias.",
+          "nota": "Se modifica el apartado 2 por la disposición final 6 de la Ley 4/2023, de 28 de diciembre. Ref. BOE-A-2024-2045",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de ordenación de pagos de los procedimientos de emergencia ciudadana.",
+          "nota": "Ref. BOE-A-2016-4954 (vigencia 2016-04-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2016"
+      ]
+    },
+    "BOE-A-2016-5204": {
+      "idBoe": "BOE-A-2016-5204",
+      "titulo": "Ley 5/2016, de 6 de mayo, de cuentas abiertas para la Generalitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160506",
+      "fechaPublicacion": "20160601",
+      "fechaActualizacionBoe": "20251219T191831Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160531",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2016/05/06/5",
+      "indiceScript": "leyes/BOE-A-2016-5204/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Cuentas públicas.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Lugar de publicación.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formato.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Impulso y seguimiento.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Garantías.",
+          "nota": "Ref. BOE-A-2016-5204 (vigencia 2016-05-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2016"
+      ]
+    },
+    "BOE-A-2016-4174": {
+      "idBoe": "BOE-A-2016-4174",
+      "titulo": "Ley 4/2016, de 4 de abril, de ordenación de la asistencia jurídica de la Administración General de la Comunidad Autónoma de Galicia y de su sector público.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160404",
+      "fechaPublicacion": "20160502",
+      "fechaActualizacionBoe": "20251219T191826Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2016/04/04/4",
+      "indiceScript": "leyes/BOE-A-2016-4174/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de la asistencia.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La Asesoría Jurídica General.",
+          "nota": "Se modifica el apartado 1 por el art. 54.1 de la Ley 7/2022, de 27 de diciembre. Ref. BOE-A-2023-6382",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ejercicio de funciones de asistencia jurídica.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoprovisión dentro del sector público y contratos de asistencia jurídica con medios externos.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formas de ejercicio.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Carácter de los informes o dictámenes.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dictámenes de carácter preceptivo.",
+          "nota": "Se modifica la letra d) por el art. 41 de la Ley 7/2019, de 23 de diciembre. Ref. BOE-A-2020-1849",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido de los informes o dictámenes.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Representación y defensa.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Especialidades procesales.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ejercicio y disposición de acciones.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ejecución de sentencias.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actuaciones en procedimientos arbitrales y en otras reclamaciones extrajudiciales.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones en materia de derecho de la Unión Europea e internacional.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones en materia de asuntos constitucionales.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Racionalización, simplificación y mejora de la calidad normativa.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Participación en la elaboración de las normas.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adaptación de la regulación vigente a los principios de racionalización, simplificación y mejora de la calidad normativa.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Defensa de funcionarios/as, autoridades y empleados/as públicos/as.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Concesión de la autorización.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Plazo de resolución.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Asunciones de gastos.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Denegación de la autorización.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Revocación de la autorización.",
+          "nota": "Ref. BOE-A-2016-4174 (vigencia 2016-04-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2016"
+      ]
+    },
+    "BOE-A-2016-4170": {
+      "idBoe": "BOE-A-2016-4170",
+      "titulo": "Ley 1/2016, de 7 de abril, de Atención Integral de Adicciones y Drogodependencias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160407",
+      "fechaPublicacion": "20160502",
+      "fechaActualizacionBoe": "20251219T191825Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160414",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2016/04/07/1",
+      "indiceScript": "leyes/BOE-A-2016-4170/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 97,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 97,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la ley.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito material.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fundamentos básicos del modelo de prevención y atención integral a las adicciones y drogodependencias.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos generales.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos y obligaciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Definiciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Carácter y extensión de la promoción de la salud y prevención de las adicciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Educación para la salud.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La promoción de la salud en el ámbito de las adicciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Objetivos de la promoción de la salud en el ámbito de las adicciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de promoción de la salud en el ámbito de las adicciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Prevención de las adicciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objetivos en el ámbito de la prevención de adicciones.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Prevención en el ámbito familiar.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Prevención en el ámbito comunitario.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Prevención en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Prevención en el ámbito de las personas menores de edad y la juventud en situación de alto riesgo.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Prevención en el medio laboral.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas de prevención en el ámbito laboral.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prevención en el ámbito de los medios de comunicación social.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prevención en el ámbito del deporte, del ocio y del tiempo libre.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prevención en el ámbito del medio ambiente y urbanístico.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prevención en los ámbitos judicial, penitenciario y de seguridad.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Criterios de actuación policial.",
+          "nota": "Ref. BOE-A-2016-4170 (vigencia 2016-04-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2016"
+      ]
+    },
+    "BOE-A-2016-4172": {
+      "idBoe": "BOE-A-2016-4172",
+      "titulo": "Ley 3/2016, de 7 de abril, para la inclusión de determinadas cláusulas sociales en la contratación pública.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160407",
+      "fechaPublicacion": "20160502",
+      "fechaActualizacionBoe": "20251219T191825Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160615",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2016/04/07/3",
+      "indiceScript": "leyes/BOE-A-2016-4172/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-4172 (vigencia 2016-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2016-4172 (vigencia 2016-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2016-4172 (vigencia 2016-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cláusulas sociales en la contratación pública.",
+          "nota": "Ref. BOE-A-2016-4172 (vigencia 2016-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cláusula social referente a las condiciones laborales mínimas de las empresas contratistas.",
+          "nota": "Ref. BOE-A-2016-4172 (vigencia 2016-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cláusula social referente a la subrogación.",
+          "nota": "Ref. BOE-A-2016-4172 (vigencia 2016-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incumplimientos.",
+          "nota": "Ref. BOE-A-2016-4172 (vigencia 2016-06-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
+    },
+    "BOE-A-2016-3831": {
+      "idBoe": "BOE-A-2016-3831",
+      "titulo": "Ley 1/2016, de 4 de abril, de impulso y consolidación del diálogo social en La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160404",
+      "fechaPublicacion": "20160421",
+      "fechaActualizacionBoe": "20251219T191823Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160409",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2016/04/04/1",
+      "indiceScript": "leyes/BOE-A-2016-3831/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Creación del Consejo Riojano del Diálogo Social.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Naturaleza.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos del Consejo.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición del Pleno del Consejo.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funcionamiento del Pleno.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias del Pleno.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El presidente.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisiones especializadas y comisiones negociadoras.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Participación institucional.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ámbito de aplicación de la participación institucional.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos y deberes.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fomento y financiación.",
+          "nota": "Ref. BOE-A-2016-3831 (vigencia 2016-04-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2016"
+      ]
+    },
+    "BOE-A-2016-3877": {
+      "idBoe": "BOE-A-2016-3877",
+      "titulo": "Ley 3/2016, de 21 de marzo, para el funcionamiento pleno del Hospital Santa María del Rosell como hospital general.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160321",
+      "fechaPublicacion": "20160422",
+      "fechaActualizacionBoe": "20251219T191823Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160329",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2016/03/21/3",
+      "indiceScript": "leyes/BOE-A-2016-3877/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2016-3877 (vigencia 2016-03-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
+    },
+    "BOE-A-2016-3192": {
+      "idBoe": "BOE-A-2016-3192",
+      "titulo": "Ley 3/2016, de 1 de marzo, de medidas en materia de proyectos públicos de urgencia o de excepcional interés.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160301",
+      "fechaPublicacion": "20160404",
+      "fechaActualizacionBoe": "20251219T191819Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160320",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2016/03/01/3",
+      "indiceScript": "leyes/BOE-A-2016-3192/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+          "titulo": "Artículo único. Actos promovidos por las administraciones públicas para la aprobación de proyectos públicos de urgencia o de excepcional interés.",
+          "nota": "Ref. BOE-A-2016-3192 (vigencia 2016-03-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
+    },
+    "BOE-A-2016-2870": {
+      "idBoe": "BOE-A-2016-2870",
+      "titulo": "Ley 7/2015, de 28 de diciembre, de Supresión del Consejo Consultivo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151228",
+      "fechaPublicacion": "20160323",
+      "fechaActualizacionBoe": "20251219T191818Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2015/12/28/7",
+      "indiceScript": "leyes/BOE-A-2016-2870/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 2,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. 5.1 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2016-2870 (vigencia 2015-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición y nombramiento.",
+          "nota": "Se modifica por el art. 5.2 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-bis",
+          "titulo": "Artículo 3 bis. Vocales electivos.",
+          "nota": "Se añade por el art. 5.3 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Duración del mandato y régimen de incompatibilidad.",
+          "nota": "Se modifica por el art. 5.4 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias.",
+          "nota": "Ref. BOE-A-2016-2870 (vigencia 2015-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencia para la incoación e instrucción de expedientes sancionadores.",
+          "nota": "Se deroga por la disposición derogatoria única.2.h) de la Ley 11/2022, de 21 de diciembre. Ref. BOE-A-2023-7343",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De las sanciones.",
+          "nota": "Se deroga por la disposición derogatoria única.2.h) de la Ley 11/2022, de 21 de diciembre. Ref. BOE-A-2023-7343",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2015"
+      ]
+    },
+    "BOE-A-2016-2871": {
+      "idBoe": "BOE-A-2016-2871",
+      "titulo": "Ley 8/2015, de 28 de diciembre, de Radio Televisión Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151228",
+      "fechaPublicacion": "20160323",
+      "fechaActualizacionBoe": "20251219T191818Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2015/12/28/8",
+      "indiceScript": "leyes/BOE-A-2016-2871/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 43,
+      "totalBloques": 2,
+      "articulosConHistorial": 29,
+      "modificadosUltimaPasada": 43,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-2871 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Prestación del servicio público de comunicación audiovisual.",
+          "nota": "Ref. BOE-A-2016-2871 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de cobertura.",
+          "nota": "Se modifica el apartado 3 por el art. 6.1 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios inspiradores.",
+          "nota": "Se modifica por el art. 6.2 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objeto del servicio público de comunicación audiovisual.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. 6.3 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Carta básica",
+          "nota": "Se modifica el apartado 2 por el art. 6.4 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contrato-programa.",
+          "nota": "Se modifica por el art. 6.5 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2016-2871 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2016-2871 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estructura de Radio Televisión Madrid.",
+          "nota": "Ref. BOE-A-2016-2871 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11 Cooperación.",
+          "nota": "Ref. BOE-A-2016-2871 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Órganos.",
+          "nota": "Se modifican los apartados 2 y 4 por el art. 6.6 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición.",
+          "nota": "Se modifica por el art. 6.7 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección.",
+          "nota": "Se modifican los apartados 1 y 4 por el art. 6.8 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Mandato.",
+          "nota": "Se modifica el apartado 1 por el art. 6.9 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cese.",
+          "nota": "Se modifica por el art. 6.10 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Estatuto personal.",
+          "nota": "Se modifican los apartados 2, 3 y 5 por el art. 6.11 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias y funciones.",
+          "nota": "Se modifica por el art. 6.12 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. El Secretario",
+          "nota": "Se suprime el apartado 4 por el art. 6.13 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funcionamiento.",
+          "nota": "Se modifica el apartado 1 por el art. 6.14 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Elección.",
+          "nota": "Se modifica por el art. 6.15 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Mandato.",
+          "nota": "Se modifica por el art. 6.16 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cese.",
+          "nota": "Se modifica por el art. 6.17 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Estatuto personal.",
+          "nota": "Se modifica el apartado 1 por el art. 6.18 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Competencias y funciones.",
+          "nota": "Se suprime la letra c) del apartado 2 por el art. 6.19 de la Ley 16/2023, de 27 de diciembre. Ref. BOE-A-2024-10766",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2015"
+      ]
+    },
+    "BOE-A-2016-2017": {
+      "idBoe": "BOE-A-2016-2017",
+      "titulo": "Ley 13/2015, de 24 de diciembre, de medidas fiscales y administrativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151224",
+      "fechaPublicacion": "20160229",
+      "fechaActualizacionBoe": "20251219T191811Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2015/12/24/13",
+      "indiceScript": "leyes/BOE-A-2016-2017/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 60,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 60,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Impuesto sobre la renta de las personas físicas.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Impuesto sobre sucesiones y donaciones.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Impuesto sobre transmisiones patrimoniales y actos jurídicos documentados.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento de la tasación pericial contradictoria.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tasas.",
+          "nota": "Redactado conforme a la corrección de errores publicada en DOG núm. 25, de 8 de febrero de 2016. Ref. DOG-g-2016-90556",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Canon del agua.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Permiso por asuntos particulares por antigüedad.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Vacaciones adicionales por antigüedad",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Vinculación de licencias de taxi y de autorizaciones interurbanas de taxi y procedimientos coordinados.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Otorgamiento de licencias de taxi y de autorizaciones interurbanas de taxi",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Transmisión de títulos habilitantes.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen económico.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Transporte escolar de la Cruz Roja y centros especiales de empleo.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Supuestos de falta de autorización interurbana de taxi.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorizaciones interurbanas de taxi con salida desde garaje.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Expropiación en materia de accesibilidad.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Infracciones leves",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Declaración de obras hidráulicas de interés de la Comunidad Autónoma de Galicia.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Usos del agua por parte de entidades de iniciativa social.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Declaración de obras hidráulicas de interés de la Comunidad Autónoma de Galicia.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Intervención administrativa en los órganos de gobierno de las cofradías.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Creación, fusión y disolución de cofradías.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Asistencia sanitaria en los eventos deportivos.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Asociaciones de federaciones deportivas gallegas.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Actuación pública en la prevención y represión de la violencia y de las conductas contrarias al buen orden deportivo.",
+          "nota": "Ref. BOE-A-2016-2017 (vigencia 2016-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2015"
+      ]
+    },
+    "BOE-A-2016-1272": {
+      "idBoe": "BOE-A-2016-1272",
+      "titulo": "Ley 12/2015, de 29 de diciembre, para la recuperación del servicio público de radiodifusión y televisión de ámbito autonómico, de titularidad de la Generalitat.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151229",
+      "fechaPublicacion": "20160210",
+      "fechaActualizacionBoe": "20251219T191805Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2015/12/29/12",
+      "indiceScript": "leyes/BOE-A-2016-1272/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-1272 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos para el restablecimiento de la prestación de los servicios.",
+          "nota": "Ref. BOE-A-2016-1272 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reversión de los bienes necesarios para la prestación de los servicios públicos de radiodifusión y televisión.",
+          "nota": "Ref. BOE-A-2016-1272 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El control parlamentario.",
+          "nota": "Ref. BOE-A-2016-1272 (vigencia 2016-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2015"
+      ]
+    },
+    "BOE-A-2016-1273": {
+      "idBoe": "BOE-A-2016-1273",
+      "titulo": "Ley 1/2016, de 26 de enero, de derogación de la Ley 6/2015, de 2 de abril, de la Generalitat, de Reconocimiento, Protección y Promoción de las Señas de Identidad del Pueblo Valenciano.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160126",
+      "fechaPublicacion": "20160210",
+      "fechaActualizacionBoe": "20251219T191805Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160128",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2016/01/26/1",
+      "indiceScript": "leyes/BOE-A-2016-1273/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-derogacion-de-la-ley-6-2015-de-2-de-abril-de-",
+          "titulo": "Artículo único. Derogación de la Ley 6/2015, de 2 de abril, de la Generalitat, de reconocimiento, protección y promoción de las señas de identidad del pueblo valenciano.",
+          "nota": "Ref. BOE-A-2016-1273 (vigencia 2016-01-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2016",
+        "6/2015"
+      ]
+    },
+    "BOE-A-2016-1404": {
+      "idBoe": "BOE-A-2016-1404",
+      "titulo": "Ley 1/2016, de 28 de enero, de Creación del Colegio Profesional de Ingenieros Técnicos en Informática de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160128",
+      "fechaPublicacion": "20160212",
+      "fechaActualizacionBoe": "20251219T191805Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160205",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2016/01/28/1",
+      "indiceScript": "leyes/BOE-A-2016-1404/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2016-1404 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2016-1404 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Colegiación.",
+          "nota": "Ref. BOE-A-2016-1404 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2016-1404 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2016-1404 (vigencia 2016-02-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2016"
+      ]
+    },
+    "BOE-A-2016-1405": {
+      "idBoe": "BOE-A-2016-1405",
+      "titulo": "Ley 2/2016, de 28 de enero, de Creación del Colegio Profesional de Ingenieros en Informática de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20160128",
+      "fechaPublicacion": "20160212",
+      "fechaActualizacionBoe": "20251219T191805Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160205",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2016/01/28/2",
+      "indiceScript": "leyes/BOE-A-2016-1405/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2016-1405 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2016-1405 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Colegiación.",
+          "nota": "Ref. BOE-A-2016-1405 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2016-1405 (vigencia 2016-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2016-1405 (vigencia 2016-02-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2016"
+      ]
+    },
+    "BOE-A-2016-958": {
+      "idBoe": "BOE-A-2016-958",
+      "titulo": "Ley 3/2015, de 29 de diciembre, de medidas en materia de gestión integrada de calidad ambiental, de aguas, tributaria y de sanidad animal.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151229",
+      "fechaPublicacion": "20160202",
+      "fechaActualizacionBoe": "20251219T191802Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160112",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2015/12/29/3",
+      "indiceScript": "leyes/BOE-A-2016-958/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integrada de la Calidad Ambiental de Andalucía.",
+          "nota": "Ref. BOE-A-2016-958 (vigencia 2016-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Supresión del apartado 12 del Anexo I.",
+          "nota": "Ref. BOE-A-2016-958 (vigencia 2016-01-12)",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ley 9/2010, de 30 de julio, de Aguas de Andalucía.",
+          "nota": "Ref. BOE-A-2016-958 (vigencia 2016-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que se aprueban medidas en materia tributaria, presupuestaria, de empresas de la Junta de Andalucía y otras entidades, de recaudación, de contratación, de Función Pública y de fianzas de arrendamientos y suministros.",
+          "nota": "Ref. BOE-A-2016-958 (vigencia 2016-01-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2015"
+      ]
+    },
+    "BOE-A-2016-729": {
+      "idBoe": "BOE-A-2016-729",
+      "titulo": "Ley 10/2015, de 23 de diciembre, de Espectáculos Públicos y Actividades Recreativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151223",
+      "fechaPublicacion": "20160127",
+      "fechaActualizacionBoe": "20251219T191801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160108",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2015/12/23/10",
+      "indiceScript": "leyes/BOE-A-2016-729/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 66,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 66,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Finalidades.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios orientadores.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prohibiciones.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Consejo Vasco de Espectáculos Públicos y Actividades Recreativas.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de las personas espectadoras y usuarias.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Deberes de las personas espectadoras y usuarias.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos de otras personas sin relación con las actividades.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de las personas titulares y organizadoras.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de las personas titulares y organizadoras.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos de las y los artistas, intérpretes y ejecutantes y demás personal.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de las y los artistas, intérpretes y ejecutantes y demás personal.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Condiciones técnicas.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Información y publicidad.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Venta de entradas y localidades.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Horario.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Protección a menores de edad.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Voluntariado.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones de vigilancia y control de acceso.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Condiciones de admisión.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Primeros auxilios y evacuación de emergencia.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Seguro.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Título habilitante.",
+          "nota": "Ref. BOE-A-2016-729 (vigencia 2016-01-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2015"
+      ]
+    },
+    "BOE-A-2016-730": {
+      "idBoe": "BOE-A-2016-730",
+      "titulo": "Ley 18/2015, de 23 de diciembre, de cuentas abiertas para la Administración Pública Extremeña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151223",
+      "fechaPublicacion": "20160127",
+      "fechaActualizacionBoe": "20251219T191801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2015/12/23/18",
+      "indiceScript": "leyes/BOE-A-2016-730/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2016-730 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Cuentas Abiertas.",
+          "nota": "Ref. BOE-A-2016-730 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Lugar de publicación.",
+          "nota": "Ref. BOE-A-2016-730 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación.",
+          "nota": "Ref. BOE-A-2016-730 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formato.",
+          "nota": "Ref. BOE-A-2016-730 (vigencia 2015-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Impulso y seguimiento.",
+          "nota": "Ref. BOE-A-2016-730 (vigencia 2015-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2015"
+      ]
+    },
+    "BOE-A-2016-731": {
+      "idBoe": "BOE-A-2016-731",
+      "titulo": "Ley 19/2015, de 23 de diciembre, por la que se deroga la Ley 16/2001, de 14 de diciembre, reguladora del Consejo Consultivo de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151223",
+      "fechaPublicacion": "20160127",
+      "fechaActualizacionBoe": "20251219T191801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2015/12/23/19",
+      "indiceScript": "leyes/BOE-A-2016-731/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-derogacion-de-la-ley-16-2001-de-14-de-diciemb",
+          "titulo": "Artículo único. Derogación de la Ley 16/2001, de 14 de diciembre, del Consejo Consultivo de Extremadura.",
+          "nota": "Ref. BOE-A-2016-731 (vigencia 2016-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2015",
+        "16/2001"
+      ]
+    },
+    "BOE-A-2016-478": {
+      "idBoe": "BOE-A-2016-478",
+      "titulo": "Ley 6/2015, de 28 de diciembre, de Medidas Fiscales y Administrativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151228",
+      "fechaPublicacion": "20160120",
+      "fechaActualizacionBoe": "20251219T191759Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2015/12/28/6",
+      "indiceScript": "leyes/BOE-A-2016-478/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley de Cantabria 2/2014, de 26 de noviembre, de abastecimiento y saneamiento de aguas de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de las tasas aplicables con carácter general en todas las consejerías, organismos públicos y entes de derecho público dependientes.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de las tasas aplicables por la Consejería de Presidencia y Justicia, establecidas por Ley de Cantabria 9/1992, de 18 de diciembre, de Tasas y Precios Públicos de la Diputación Regional de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de las tasas aplicables por la Consejería de Medio Rural, Pesca y Alimentación, establecidas por Ley de Cantabria 9/1992, de 18 de diciembre, de Tasas y Precios Públicos de la Diputación Regional de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de las tasas aplicables por la Consejería de Obras Públicas y Vivienda establecidas por Ley de Cantabria 9/1992, de 18 de diciembre, de Tasas y Precios Públicos de la Diputación Regional de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de las tasas aplicables por la Consejería de Universidades e Investigación, Medio Ambiente y Política Social, establecidas por Ley de Cantabria 9/1992, de 18 de diciembre, de Tasas y Precios Públicos de la Diputación Regional de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de las tasas aplicables por la Consejería de Innovación, Industria, Turismo y Comercio, establecidas por Ley de Cantabria 9/1992, de 18 de diciembre, de Tasas y Precios Públicos de la Diputación Regional de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actualización de tasas de la Administración de la Comunidad Autónoma de Cantabria, Organismos Públicos y Entes de Derecho Público.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del Decreto Legislativo 62/08, de 19 de junio, por el que se aprueba el texto refundido de la Ley de Medidas Fiscales en materia de Tributos cedidos por el Estado.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Articulo 10. Modificación de la Ley de Cantabria 14/2006, de 24 de octubre, de Finanzas.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley de Cantabria 5/2014, de 26 de diciembre, de Vivienda Protegida de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley de Cantabria 6/2002, de 10 de diciembre, de Régimen Jurídico del Gobierno y de la Administración de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la Ley de Cantabria 5/2004, de 16 de noviembre, de Puertos de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Articulo 14. Modificación de la Ley de Cantabria 1/2005, de 16 de mayo, de parejas de hecho de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Asunción por la Comunidad Autónoma de Cantabria de la titularidad de las competencias relativas a servicios sociales.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asunción por la Comunidad Autónoma de Cantabria de la titularidad de las competencias relativas a Educación.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Articulo 17. Modificación de la Ley de Cantabria 2/2007, de 27 de marzo, de Derechos y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación de la Ley de Cantabria 3/2009, de 27 de noviembre, de creación del Instituto Cántabro de Servicios Sociales.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación de la Ley de Cantabria 8/2010, de 23 de diciembre, de garantía de derechos y atención a la infancia y la adolescencia.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación de la Ley de Cantabria 17/2006, de 11 de diciembre, de Control Ambiental Integrado.",
+          "nota": "Ref. BOE-A-2016-478 (vigencia 2016-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por la disposición derogatoria 2 de la Ley 12/2020, de 28 de diciembre. Ref. BOE-A-2021-842",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por la disposición derogatoria 2 de la Ley 12/2020, de 28 de diciembre. Ref. BOE-A-2021-842",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por la disposición derogatoria 2 de la Ley 12/2020, de 28 de diciembre. Ref. BOE-A-2021-842",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por la disposición derogatoria 2 de la Ley 12/2020, de 28 de diciembre. Ref. BOE-A-2021-842",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por la disposición derogatoria 2 de la Ley 12/2020, de 28 de diciembre. Ref. BOE-A-2021-842",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2015"
+      ]
+    },
+    "BOE-A-2016-392": {
+      "idBoe": "BOE-A-2016-392",
+      "titulo": "Ley 6/2015, de 29 de diciembre, de Medidas Fiscales y Administrativas para el año 2016.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151229",
+      "fechaPublicacion": "20160116",
+      "fechaActualizacionBoe": "20251219T191758Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20160101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2015/12/29/6",
+      "indiceScript": "leyes/BOE-A-2016-392/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bonificación general en el impuesto sobre el patrimonio.",
+          "nota": "Se deroga, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan, por la disposición derogatoria única de la Ley 3/2017, de 31 de marzo. Ref. BOE-A-2017-4394",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2015"
+      ]
+    },
+    "BOE-A-2015-14218": {
+      "idBoe": "BOE-A-2015-14218",
+      "titulo": "Ley 18/2015, de 10 de diciembre, de Medidas de Actualización en el ámbito de la Actividad Investigadora, Científica, Técnica e Innovadora en el Sector Público Regional.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151210",
+      "fechaPublicacion": "20151229",
+      "fechaActualizacionBoe": "20251219T183914Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2015/12/10/18",
+      "indiceScript": "leyes/BOE-A-2015-14218/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Disposiciones específicas del personal investigador y técnico de los organismos públicos de investigación.",
+          "nota": "Ref. BOE-A-2015-14218 (vigencia 2015-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2015-14218 (vigencia 2015-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Financiación y selección.",
+          "nota": "Ref. BOE-A-2015-14218 (vigencia 2015-12-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2015"
+      ]
+    },
+    "BOE-A-2015-13493": {
+      "idBoe": "BOE-A-2015-13493",
+      "titulo": "Ley 4/2015, de 23 de noviembre, de Creación del Colegio Profesional de Dietistas-Nutricionistas de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151123",
+      "fechaPublicacion": "20151212",
+      "fechaActualizacionBoe": "20251219T183912Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2015/11/23/4",
+      "indiceScript": "leyes/BOE-A-2015-13493/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2015-13493 (vigencia 2015-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2015-13493 (vigencia 2015-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Colegiación.",
+          "nota": "Ref. BOE-A-2015-13493 (vigencia 2015-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2015-13493 (vigencia 2015-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2015-13493 (vigencia 2015-12-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2015"
+      ]
+    },
+    "BOE-A-2015-11599": {
+      "idBoe": "BOE-A-2015-11599",
+      "titulo": "Ley 8/2015, de 15 de octubre, del Estatuto de las Mujeres Agricultoras.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20151015",
+      "fechaPublicacion": "20151029",
+      "fechaActualizacionBoe": "20251219T183852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151022",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2015/10/15/8",
+      "indiceScript": "leyes/BOE-A-2015-11599/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Igualdad de trato.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acción positiva.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Integración de la perspectiva de género.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Definiciones.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Diversidad de las mujeres agrarias.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Discriminación múltiple.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho a acceder a la titularidad.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos de la titularidad compartida.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de la titularidad compartida.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro de la titularidad compartida.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Medidas de difusión.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asignaciones y otras medidas.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Fomento de la afiliación de las mujeres en la Seguridad Social.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Participación en el sector público.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Participación social y política.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Promoción y empleo por cuenta ajena de las mujeres en el sector agrario.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Convenios.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Conciliación corresponsable.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Salud en el trabajo.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Protección frente a la violencia contra las mujeres y el acoso sexista.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derecho a la formación.",
+          "nota": "Ref. BOE-A-2015-11599 (vigencia 2015-10-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2015"
       ]
     }
   }

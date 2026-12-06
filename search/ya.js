@@ -2083,6 +2083,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title6",
       "art-81",
       "Artículo 81. Cuota."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "yan": [

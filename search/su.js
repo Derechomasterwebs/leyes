@@ -32453,6 +32453,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-47-bis",
       "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-21",
+      "Artículo 21. Estadísticas y tratamiento de datos."
     ]
   ],
   "suspension": [
@@ -45881,6 +45887,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-43",
       "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-20",
+      "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
     ]
   ],
   "subditos": [
@@ -49145,6 +49163,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-33",
       "Artículo 33. Potestad Sancionadora."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al rechazo de intervenciones y a la"
     ]
   ],
   "subsanar": [
@@ -90117,6 +90141,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-27",
       "Artículo 27. Sucesión de entidades y cambios de titular"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "subsidiario": [
@@ -95289,6 +95319,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
     ]
   ],
   "sustituible": [
@@ -99127,6 +99163,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusula social referente a la subrogación."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title2",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "sueldo": [
@@ -116287,6 +116341,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title3",
+      "art-13",
+      "Artículo 13. Funcionamiento."
     ]
   ],
   "sustituir": [
@@ -124461,6 +124521,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones de los Subdirectores."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del Estatuto del Servicio Cán"
     ]
   ],
   "subdirector": [
@@ -127415,6 +127481,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "suprimen": [
@@ -128511,6 +128583,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2016-11098",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
+      "Artículo único. Modificación de la Ley 9/2010, de 23 de"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "susciten": [
@@ -132995,6 +133079,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title1",
+      "art-3",
+      "Artículo 3. El Servicio Jurídico Central del Gobierno V"
     ]
   ],
   "suministrados": [
@@ -140327,6 +140417,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-29",
       "Artículo 29. Condiciones de accesibilidad en el sistema"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "suspendidas": [
@@ -146143,6 +146239,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad y cómputo de rentas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-42",
+      "Artículo 42. Competencias inspectoras y de control."
     ]
   ],
   "supramunicipales": [
@@ -149107,6 +149209,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-14",
+      "Artículo 14. Elección."
     ]
   ],
   "subrogatoria": [
@@ -151671,6 +151779,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "sustitutos": [
@@ -153415,6 +153529,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "supraterritorial": [
@@ -154525,6 +154669,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "suplementarios": [
@@ -158775,6 +158925,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-5",
       "Artículo 5. Enajenación de promociones y garantías al i"
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "supervisado": [
@@ -164641,6 +164797,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "subyacentes": [
@@ -175095,6 +175257,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title3",
+      "art-12",
+      "Artículo 12. Nombramientos y ceses."
     ]
   ],
   "sustituirlos": [
@@ -183315,6 +183483,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Constitución."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "sustraer": [
@@ -187187,6 +187361,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-45",
       "Artículo 45. Actos de disposición o de gravamen de las "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusula social referente a la subrogación."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "subcontratado": [
@@ -188217,6 +188415,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-76",
       "Artículo 76. Responsabilidad."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de la iniciativa legislativa pop"
     ]
   ],
   "subsanables": [
@@ -188981,6 +189185,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-16",
+      "Artículo 16. Cese."
     ]
   ],
   "sufragados": [
@@ -190037,6 +190247,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de concertación, procedimientos y c"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-5",
+      "Artículo 5. Trámite de admisión."
     ]
   ],
   "subsistan": [
@@ -190603,6 +190819,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-59",
       "Artículo 59. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-47",
+      "Artículo 47. Clausura y precinto."
     ]
   ],
   "sub": [
@@ -190833,6 +191055,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "suministradores": [
@@ -193475,6 +193703,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de la prestación de servicios en e"
     ]
   ],
   "subcontratos": [
@@ -196495,6 +196729,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sustituiran": [
@@ -198775,6 +199027,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-19",
       "Artículo 19. Control de las condiciones de accesibilida"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "subhipotecados": [
@@ -202459,6 +202729,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
     ]
   ],
   "suscriptores": [
@@ -207173,6 +207449,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones en materia de derecho de la Unió"
     ]
   ],
   "supriman": [
@@ -213175,6 +213457,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-25",
       "Artículo 25. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2016-3192",
+      "title1",
+      "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+      "Artículo único. Actos promovidos por las administracion"
     ]
   ],
   "suiza": [
@@ -215077,6 +215365,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-5",
+      "Artículo 5. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley de Cantabria 17/200"
     ]
   ],
   "sucintamente": [
@@ -215939,6 +216239,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
     ]
   ],
   "supiera": [
@@ -216765,6 +217071,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-28",
       "Artículo 28. Acoso escolar."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-11",
+      "Artículo 11. Gastos preparatorios del préstamo hipoteca"
     ]
   ],
   "suspenderan": [
@@ -218303,6 +218615,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-331",
       "Artículo 331."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title3",
+      "art-33",
+      "Artículo 33. Deber de colaboración."
     ]
   ],
   "sucesora": [
@@ -222625,6 +222943,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-130",
       "Artículo 130. Sanciones."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyecto de escritura pública del préstamo"
     ]
   ],
   "sustanciar": [
@@ -226163,6 +226487,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-6",
+      "Artículo 6. Explicaciones adecuadas."
     ]
   ],
   "suprima": [
@@ -229157,6 +229487,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-30",
       "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "subescala": [
@@ -231317,6 +231653,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisito y límite de las indemnizaciones y"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "subvencionable": [
@@ -232547,6 +232889,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-40",
       "Artículo 40. Régimen de incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas y subvenciones."
     ]
   ],
   "supeditandose": [
@@ -233705,6 +234053,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-17",
       "Artículo 17. Alcance y finalidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-45",
+      "Artículo 45. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-54",
+      "Artículo 54. Servicios sanitarios y sociosanitarios."
     ]
   ],
   "sumariales": [
@@ -233761,6 +234121,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-104",
       "Artículo 104. Obligación de facilitar datos por parte d"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
     ]
   ],
   "suscite": [
@@ -233991,6 +234357,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-120",
       "Artículo 120. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-20",
+      "Artículo 20. Defensa de funcionarios/as, autoridades y "
     ]
   ],
   "supervisores": [
@@ -235811,6 +236183,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-28",
       "Artículo 28. Otras infraestructuras de excelencia."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-17",
+      "Artículo 17. Estrategia de promoción del tercer sector "
     ]
   ],
   "sustituyendolo": [
@@ -239255,6 +239633,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para evitar la suspensión del"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
     ]
   ],
   "sufrida": [
@@ -239851,6 +240235,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "subestimados": [
@@ -239963,6 +240353,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-24",
       "Artículo 24. Otras medidas públicas de apoyo."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-33",
+      "Artículo 33. Universidades."
     ]
   ],
   "suscribira": [
@@ -240757,6 +241153,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-57",
       "Artículo 57. Convenio bilateral económico-financiero en"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title5",
+      "art-14",
+      "Artículo 14. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al rechazo de intervenciones y a la"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title5",
+      "art-13",
+      "Artículo 13. Garantía de suministros mínimos vitales."
     ]
   ],
   "surtan": [
@@ -242115,6 +242535,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-22",
       "Artículo 22. Protección de los bienes materiales vincul"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores."
     ]
   ],
   "sustentaran": [
@@ -242875,6 +243301,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "subcuencas": [
@@ -246167,6 +246599,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-50",
       "Artículo 50. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "suministrara": [
@@ -246787,6 +247225,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. Instrumentos de ordenación del territorio "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-56",
+      "Artículo 56. Medidas específicas de apoyo a las víctima"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-10",
+      "Artículo 10. Información personalizada."
     ]
   ],
   "sustitutorias": [
@@ -247417,6 +247873,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-36",
       "Artículo 36. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "surta": [
@@ -248031,6 +248493,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "subrogasen": [
@@ -248605,6 +249073,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Relaciones con otros órganos de carácter so"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "superviviente": [
@@ -250785,6 +251271,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-14",
       "Artículo 14. Transmisión de títulos habilitantes."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
     ]
   ],
   "subalterno": [
@@ -252903,6 +253395,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-13",
       "Artículo 13. Mecanismos de control."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-58",
+      "Artículo 58. Protocolo de actuación en casos de acoso e"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones con respecto a las personas q"
     ]
   ],
   "sustrato": [
@@ -254267,6 +254771,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-11",
       "Artículo 11. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-8",
+      "Artículo 8. Formas de constitución."
     ]
   ],
   "sucederle": [
@@ -255701,6 +256211,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-50",
+      "Artículo 50. Gobierno de las fundaciones y exigencia de"
     ]
   ],
   "superfluas": [
@@ -256049,6 +256565,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho de las personas en situación de"
     ]
   ],
   "suscitase": [
@@ -256629,6 +257151,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title14",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "supuesta": [
@@ -259579,6 +260107,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones de iniciativa social."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusula social referente a la subrogación."
     ]
   ],
   "suministrarla": [
@@ -263633,6 +264173,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-10",
       "Artículo 10. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-21",
+      "Artículo 21. Intervención administrativa en los órganos"
     ]
   ],
   "subsistemas": [
@@ -264805,6 +265351,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-20",
       "Artículo 20. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo y colaboración con otros agentes que"
     ]
   ],
   "sucios": [
@@ -265069,6 +265621,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. De la Comisión de Juegos de Castilla-La Ma"
+    ],
+    [
+      "BOE-A-2016-11098",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
+      "Artículo único. Modificación de la Ley 9/2010, de 23 de"
     ]
   ],
   "sustentar": [
@@ -265239,6 +265797,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de otras personas sin relación co"
     ]
   ],
   "suecia": [
@@ -268103,6 +268667,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-66",
       "Artículo 66. Autorización de actividades arqueológicas "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "suplidas": [
@@ -273373,6 +273943,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificaciones de la acción concertada."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "suspensivas": [
@@ -273679,6 +274261,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-109",
       "Artículo 109. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "subarrendamiento": [
@@ -275495,6 +276083,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "subconjunto": [
@@ -276305,6 +276905,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
     ]
   ],
   "subdelegarse": [
@@ -278715,6 +279321,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
     ]
   ],
   "substancial": [
@@ -278759,6 +279377,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-27",
       "Artículo 27. Proyectos sometidos a tramitación ambienta"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "submarina": [
@@ -279815,6 +280439,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "superestructuras": [
@@ -280911,6 +281541,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-37",
       "Artículo 37. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-54",
+      "Artículo 54. Informes sobre los instrumentos de ordenac"
     ]
   ],
   "suscitara": [
@@ -284183,6 +284819,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "subalternos": [
@@ -285583,6 +286225,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de formación y divulgación."
     ]
   ],
   "subalterna": [
@@ -285945,6 +286593,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "subdito": [
@@ -286383,6 +287037,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-66",
       "Artículo 66. Transporte y suelta de piezas de caza viva"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
     ]
   ],
   "sucia": [
@@ -287777,6 +288443,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-20",
       "Artículo 20. Procedimiento para la revisión excepcional"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "suelen": [
@@ -287875,6 +288547,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Líneas generales de actuación dentro de la "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "subscripcion": [
@@ -289449,6 +290127,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
     ]
   ],
   "sujetado": [
@@ -291665,6 +292349,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title25",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "suicidas": [
@@ -296127,6 +296817,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-35",
       "Artículo 35. Condiciones de accesibilidad en la socieda"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "superaron": [
@@ -297797,6 +298493,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-59",
       "Artículo 59. Pactos sucesorios aplicables en las islas "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-12",
+      "Artículo 12. Dotación de la fundación."
     ]
   ],
   "subforos": [
@@ -299079,6 +299781,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sumir": [
@@ -302171,6 +302879,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-41",
       "Artículo 41. La Comisión Interinstitucional de Salud Pú"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-72",
+      "Artículo 72. Comisión de Coordinación Interinstituciona"
     ]
   ],
   "suis": [
@@ -302767,6 +303481,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-23",
       "Artículo 23. Ordenación del territorio."
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "sufragan": [
@@ -304263,6 +304983,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-7",
       "Artículo 7. Ingresos derivados de la actividad."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-35",
+      "Artículo 35. Financiación."
     ]
   ],
   "subtitular": [
@@ -305731,6 +306457,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-25",
       "Artículo 25. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-5",
+      "Artículo 5. Censo de organizaciones del tercer sector s"
     ]
   ],
   "sucedieron": [
@@ -306385,6 +307117,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "suprimia": [
@@ -307961,6 +308699,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-12",
       "Artículo 12. Requisitos de inclusión de actuaciones est"
+    ]
+  ],
+  "sustentarla": [
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
+    ]
+  ],
+  "substantivas": [
+    [
+      "BOE-A-2016-5943",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "subrayar": [
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ]
 };

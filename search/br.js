@@ -4801,6 +4801,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-9",
       "Artículo 9. Complemento de jefatura."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "brigadas": [
@@ -7279,6 +7285,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "brindara": [
@@ -10921,6 +10933,22 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "bromatologico": [
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ]
+  ],
+  "brasicas": [
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ]
 };

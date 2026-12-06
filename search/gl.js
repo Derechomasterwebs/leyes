@@ -4338,5 +4338,13 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "art-2",
       "Artículo 2. Objetivos."
     ]
+  ],
+  "globulus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
   ]
 };

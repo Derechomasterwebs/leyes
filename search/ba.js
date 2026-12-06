@@ -5797,6 +5797,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación."
+    ],
+    [
+      "BOE-A-2016-11672",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
     ]
   ],
   "baja": [
@@ -23189,6 +23207,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-32",
+      "Artículo 32. Limitaciones a la entrada y permanencia en"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-38",
+      "Artículo 38. Suministro y venta de productos del tabaco"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
     ]
   ],
   "bancaria": [
@@ -26763,6 +26811,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "basa": [
@@ -41673,6 +41727,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-35",
+      "Artículo 35. Espectáculos pirotécnicos."
     ]
   ],
   "basal": [
@@ -42723,6 +42783,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "bajos": [
@@ -43215,6 +43287,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "basculas": [
@@ -43429,6 +43507,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-62",
       "Artículo 62. Vivienda sobreocupada."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "balnearios": [
@@ -43685,6 +43769,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-30",
+      "Artículo 30. Barracas y atracciones de feria."
     ]
   ],
   "batida": [
@@ -46603,6 +46693,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "basar": [
@@ -48393,6 +48489,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "bajura": [
@@ -48691,6 +48793,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Convenio regulador entre ayuntamiento y Com"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de las tasas aplicables por la"
     ]
   ],
   "bastare": [
@@ -50839,6 +50947,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-6",
+      "Artículo 6. Formas de ejercicio."
     ]
   ],
   "batiduras": [
@@ -53745,6 +53859,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "barra": [
@@ -53813,6 +53933,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "banderines": [
@@ -55187,6 +55313,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-31",
+      "Artículo 31. Verificación de documentos."
     ]
   ],
   "batimetria": [
@@ -55843,6 +55975,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "baranain": [
@@ -55923,6 +56061,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "banyoles": [
@@ -57099,6 +57243,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "balnearia": [
@@ -57355,6 +57505,22 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ]
+  ],
+  "banalizacion": [
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-21",
+      "Artículo 21. Prevención en el ámbito de los medios de c"
+    ]
+  ],
+  "bacteriologica": [
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ]
 };

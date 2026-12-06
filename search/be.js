@@ -5735,6 +5735,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-63",
       "Artículo 63. Captación de inversiones productivas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del Decreto Legislativo 62/08,"
     ]
   ],
   "beneficioso": [
@@ -5953,6 +5959,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "bellas": [
@@ -7187,6 +7199,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-17",
+      "Artículo 17. Venta de entradas y localidades."
     ]
   ],
   "benefico": [
@@ -12175,6 +12193,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-40",
       "Artículo 40. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
     ]
   ],
   "beneficencia": [
@@ -12845,6 +12869,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "belico": [
@@ -13717,6 +13753,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-6",
       "Artículo 6. Integración de la especificidad de los cata"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
     ]
   ],
   "benefician": [
@@ -16941,6 +16983,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-54",
       "Artículo 54. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -19337,6 +19391,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "benissanet": [
@@ -19563,6 +19623,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-22",
       "Artículo 22. Solicitud del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "becerradas": [
@@ -19927,6 +19993,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-16",
+      "Artículo 16. Protocolo de atención integral a personas "
     ]
   ],
   "beps": [

@@ -15981,6 +15981,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "dacion": [
@@ -16475,6 +16481,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de devolución de ayudas para la ad"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "danosa": [
@@ -17443,6 +17461,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
     ]
   ],
   "danando": [
@@ -19275,6 +19311,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-89",
       "Artículo 89. Custodia del territorio y fomento de la pr"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-22",
+      "Artículo 22. Indemnizaciones."
     ]
   ],
   "damasquinados": [
@@ -20541,6 +20583,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "daimiel": [
@@ -21309,6 +21357,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ],
   "dactilares": [

@@ -13129,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-42",
       "Artículo 42. Reconocimiento como municipio industrial e"
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17-bis",
+      "Artículo 17 bis. Ayudas para familias afectadas por eje"
     ]
   ],
   "mientras": [
@@ -34919,6 +34925,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores."
     ]
   ],
   "microfilmes": [
@@ -35623,6 +35641,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-50",
       "Artículo 50. Aprobación del presupuesto municipal."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17",
+      "Artículo 17. Minoraciones de renta del 100% por alterac"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title6",
+      "art-16",
+      "Artículo 16. Minoraciones de renta del 100 % por altera"
     ]
   ],
   "milesimas": [
@@ -38307,6 +38337,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-27",
       "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo de aplicación."
     ]
   ],
   "mic": [
@@ -38369,6 +38405,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-27",
       "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo de aplicación."
     ]
   ],
   "misiones": [
@@ -41143,6 +41185,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas para reforzar la cobertura."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-8",
+      "Artículo 8. Diversidad de las mujeres agrarias."
     ]
   ],
   "miras": [
@@ -47365,6 +47413,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Declaración de zonas de protección agraria"
+    ],
+    [
+      "BOE-A-2016-4954",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitación de modificaciones presupuestaria"
     ]
   ],
   "miradores": [
@@ -51023,6 +51077,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios Jurídicos delegados centrales."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-13",
+      "Artículo 13. Costas y gastos."
     ]
   ],
   "miedo": [
@@ -51193,6 +51253,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "minimice": [
@@ -53099,6 +53171,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-30",
+      "Artículo 30. Financiación y actividades económicas y me"
     ]
   ],
   "minimizaran": [
@@ -56099,6 +56177,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas de incentivo del emprendimiento in"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title4",
+      "art-17",
+      "Artículo 17. Lanzamiento de nuevas iniciativas de econo"
     ]
   ],
   "midan": [
@@ -59047,6 +59131,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "mimos": [
@@ -62259,6 +62349,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-40",
       "Artículo 40. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
     ]
   ],
   "mincotur": [
@@ -65119,6 +65215,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-103",
       "Artículo 103. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos."
     ]
   ],
   "miren": [
@@ -65209,6 +65311,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10. Financiación de los planes de medidas de m"
+    ]
+  ],
+  "minorn": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "minorandolos": [
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ]
 };

@@ -21469,6 +21469,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
     ]
   ],
   "perdure": [
@@ -21585,6 +21591,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "percepcion": [
@@ -39509,6 +39521,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-12",
       "Artículo 12. Uso general común de los montes demaniales"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-47",
+      "Artículo 47. Clausura y precinto."
     ]
   ],
   "persistido": [
@@ -55737,6 +55755,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-34",
       "Artículo 34. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-86",
+      "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-16",
+      "Artículo 16. Información y publicidad."
     ]
   ],
   "pequenas": [
@@ -64001,6 +64043,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto."
     ]
   ],
   "permitiendose": [
@@ -65139,6 +65187,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones de iniciativa social."
     ]
   ],
   "permanentes": [
@@ -69355,6 +69409,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-37",
       "Artículo 37. Atención en supuestos de penas de privació"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-24",
+      "Artículo 24. Prevención en los ámbitos judicial, penite"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-65",
+      "Artículo 65. Competencias de las administraciones públi"
     ]
   ],
   "pescadores": [
@@ -81051,6 +81117,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title20",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "percibida": [
@@ -83501,6 +83579,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-34",
       "Artículo 34. Liquidación y fiscalización de cuentas anu"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-13",
+      "Artículo 13. Costas y gastos."
     ]
   ],
   "permaneceran": [
@@ -93725,6 +93809,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-24",
+      "Artículo 24. Denegación de la autorización."
     ]
   ],
   "pertenecen": [
@@ -101945,6 +102041,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-25",
       "Artículo 25. Extinción del derecho a la prestación."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "perseguiran": [
@@ -102103,6 +102205,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-25",
+      "Artículo 25. Criterios de actuación policial."
     ]
   ],
   "pertenecido": [
@@ -102357,6 +102465,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Miembros no adscritos."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades después del cese en el c"
     ]
   ],
   "permaneciendo": [
@@ -103243,6 +103357,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "personalizadas": [
@@ -105105,6 +105225,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-51",
       "Artículo 51. Infracciones administrativas y personas re"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-3",
+      "Artículo 3. Igualdad de trato."
     ]
   ],
   "penas": [
@@ -125021,6 +125147,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen jurídico y resolución de conflicto"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "periodificarse": [
@@ -131453,6 +131585,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-12",
       "Artículo 12. Inspección y control."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title3",
+      "art-7",
+      "Artículo 7. Incumplimientos."
     ]
   ],
   "personificados": [
@@ -132443,6 +132581,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-32",
+      "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title4",
+      "art-70",
+      "Artículo 70. Infracciones leves."
     ]
   ],
   "perfeccionaran": [
@@ -138075,6 +138225,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de las tasas aplicables por la"
     ]
   ],
   "perduracion": [
@@ -140501,6 +140657,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-86",
       "Artículo 86. Tasaciones periciales."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-23",
+      "Artículo 23. Asunciones de gastos."
     ]
   ],
   "perforacion": [
@@ -147365,6 +147527,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-42",
       "Artículo 42. Tutela judicial y administrativa del derec"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-64",
+      "Artículo 64. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title13",
+      "art-46",
+      "Artículo 46. Medidas de remoción y cese e indemnización"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-45",
+      "Artículo 45. Disposiciones generales."
     ]
   ],
   "permanencias": [
@@ -147885,6 +148065,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-34",
       "Artículo 34. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-36",
+      "Artículo 36. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "perspectivas": [
@@ -150507,6 +150699,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-152",
       "Artículo 152. Actuaciones previas: informe preliminar."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-21",
+      "Artículo 21. Concesión de la autorización."
     ]
   ],
   "perturbados": [
@@ -157663,6 +157861,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas de incentivo del emprendimiento in"
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title3",
+      "art-14",
+      "Artículo 14. Fomento y financiación."
     ]
   ],
   "peores": [
@@ -162725,6 +162929,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "pecuniario": [
@@ -163117,6 +163339,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-54",
       "Artículo 54. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "peligrosos": [
@@ -164567,6 +164801,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title8",
+      "art-16",
+      "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
     ]
   ],
   "peligrosa": [
@@ -165121,6 +165367,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras sustancias."
     ]
   ],
   "perjudican": [
@@ -165987,6 +166239,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "percibiera": [
@@ -170329,6 +170587,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2016-10360",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "perimetro": [
@@ -173213,6 +173477,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-48",
       "Artículo 48. Adjudicación e inauguración del servicio."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-5",
+      "Artículo 5. Exclusiones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de disposición o gravamen."
     ]
   ],
   "permanece": [
@@ -173767,6 +174049,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de activos no productivos."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "percebeiros": [
@@ -174465,6 +174753,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-23",
+      "Artículo 23. Daños y gastos."
     ]
   ],
   "perceptible": [
@@ -176771,6 +177065,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-35",
       "Artículo 35. Inspección: Procedimiento."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title11",
+      "art-27",
+      "Artículo 27. Partes interesadas en el procedimiento."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-25",
+      "Artículo 25. Revocación de la autorización."
     ]
   ],
   "personare": [
@@ -178011,6 +178317,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-14",
       "Artículo 14. Acción pública."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejercicio y disposición de acciones."
     ]
   ],
   "personar": [
@@ -181407,6 +181719,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del artículo 30 de la Ley 23/"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "penalice": [
@@ -181513,6 +181831,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-80",
       "Artículo 80. Información sobre consumo energético de pr"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras sustancias."
     ]
   ],
   "pet": [
@@ -182873,6 +183203,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "pedagogia": [
@@ -184793,6 +185135,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-48",
       "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligación de mantenimiento y revisión."
     ]
   ],
   "peritacion": [
@@ -185135,6 +185489,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-57",
+      "Artículo 57. Eficacia del Registro de Fundaciones del P"
     ]
   ],
   "pendera": [
@@ -189127,6 +189487,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificaciones."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-17",
+      "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "pecuniarios": [
@@ -193365,6 +193731,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Del Consejo Valenciano de la Innovación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
     ]
   ],
   "pelagicas": [
@@ -198103,6 +198475,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-13",
       "Artículo 13. Permisos de pesca."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "personero": [
@@ -201259,6 +201637,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "perdiera": [
@@ -203757,6 +204141,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-25",
       "Artículo 25. Zonas aptas y zonas de interés."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
     ]
   ],
   "perimetrales": [
@@ -204199,6 +204589,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "pelvica": [
@@ -204777,6 +205173,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "peldanos": [
@@ -204949,6 +205351,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "pediatricos": [
@@ -204999,6 +205413,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención sanitaria de menores trans."
     ]
   ],
   "perseverancia": [
@@ -206781,6 +207207,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "perforar": [
@@ -210323,6 +210755,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "petromyzon": [
@@ -211267,6 +211705,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-36",
       "Artículo 36. Medidas en el ámbito de la Cooperación Int"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-54",
+      "Artículo 54. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title10",
+      "art-39",
+      "Artículo 39. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-35",
+      "Artículo 35. Cooperación internacional al desarrollo."
     ]
   ],
   "perviva": [
@@ -212767,6 +213223,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-46-quater",
       "Artículo 46 quater. Planes sectoriales y transversales."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-56",
+      "Artículo 56. Planificación económica."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-57",
+      "Artículo 57. Planes sectoriales y transversales."
     ]
   ],
   "pentatreotida": [
@@ -213943,6 +214411,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-31",
       "Artículo 31. Promoción del voluntariado en contenidos e"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
     ]
   ],
   "personaran": [
@@ -214419,6 +214893,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores Trans."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención sanitaria de menores trans."
     ]
   ],
   "peligrada": [

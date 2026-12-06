@@ -44147,6 +44147,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-14",
       "Artículo 14. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-4",
+      "Artículo 4. Nombramiento y toma de posesión."
     ]
   ],
   "juventud": [
@@ -45441,6 +45447,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-2",
+      "Artículo 2. Miembros."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title4",
+      "art-34",
+      "Artículo 34. Nombramiento y funciones de la persona tit"
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y nombramiento."
     ]
   ],
   "jurisdiccionalmente": [
@@ -55071,6 +55095,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-13",
+      "Artículo 13. Costas y gastos."
     ]
   ],
   "juveniles": [
@@ -56047,6 +56077,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-27",
       "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo de aplicación."
     ]
   ],
   "justifico": [
@@ -58816,6 +58852,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
     ],
     [
       "BOE-A-2019-3997",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
       "title1",
       "art-5",
       "Artículo 5. Tasas."
@@ -62737,6 +62779,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "justos": [
@@ -64741,6 +64795,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "judo": [
@@ -66151,6 +66211,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "judio": [
@@ -66225,6 +66291,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Unidad de los Procedimientos Contenciosos d"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title5",
+      "art-43",
+      "Artículo 43. Formación."
     ]
   ],
   "juntarse": [
@@ -66779,6 +66851,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "junteros": [
@@ -66973,6 +67051,20 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-45",
       "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ]
+  ],
+  "juras": [
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-26",
+      "Artículo 26. Indemnización en los casos de denegación d"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-27",
+      "Artículo 27. Compensación de gastos en determinados sup"
     ]
   ]
 };

@@ -38881,6 +38881,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-130",
       "Artículo 130. Sanciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-49",
+      "Artículo 49. Concurrencia con el orden jurisdiccional p"
     ]
   ],
   "satisfactoria": [
@@ -47407,6 +47413,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-42",
       "Artículo 42. Procedimiento de sustitución de sanciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación de los estatutos."
     ]
   ],
   "satisface": [
@@ -51263,6 +51275,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "sabia": [
@@ -53411,6 +53441,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "salvoconductos": [
@@ -70187,6 +70223,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-11",
+      "Artículo 11. Especialidades procesales."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-29",
+      "Artículo 29. Infracciones leves."
     ]
   ],
   "salamanca": [
@@ -71159,6 +71207,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-441-4",
       "Artículo 441-4. Cómputo del parentesco."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sahara": [
@@ -76063,6 +76117,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "salmones": [
@@ -76453,6 +76513,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Exoneración del pago de la renta de vivien"
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-3",
+      "Artículo 3. Reversión de los bienes necesarios para la "
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-4",
+      "Artículo 4. El control parlamentario."
     ]
   ],
   "saliendo": [
@@ -78039,6 +78111,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-58",
       "Artículo 58. Registro electrónico de movimientos de dey"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "salchicherias": [
@@ -78775,6 +78853,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "saro": [
@@ -79077,6 +79161,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "santaella": [
@@ -80763,6 +80853,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ]
+  ],
+  "salix": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

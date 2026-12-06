@@ -821,6 +821,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title9",
       "art-199",
       "Artículo 199. Cuota."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "nc2710": [

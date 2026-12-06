@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "giro": [
@@ -3541,6 +3547,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-47",
       "Artículo 47. Estructura orgánica y relación de puestos."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de la titularidad compartida."
     ]
   ],
   "giese": [
@@ -4403,6 +4415,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "girase": [
@@ -4547,6 +4565,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-15",
       "Artículo 15. De la promoción y formación del empleo."
+    ]
+  ],
+  "gimnospermas": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

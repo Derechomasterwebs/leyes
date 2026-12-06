@@ -1683,6 +1683,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "uc1083": [

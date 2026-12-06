@@ -14015,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-26",
       "Artículo 26. Finalidad y contenido."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-16",
+      "Artículo 16. Aprobación de los dictámenes y publicidad."
     ]
   ],
   "racionalizacion": [
@@ -20053,6 +20059,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea de ratificación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-41",
+      "Artículo 41. Formas de extinción."
     ]
   ],
   "ratificar": [
@@ -25925,6 +25937,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-22",
+      "Artículo 22. Mandato."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-47",
+      "Artículo 47. Clausura y precinto."
     ]
   ],
   "ratifican": [
@@ -27591,6 +27615,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas de promoción del asociacionismo y "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "radiofonica": [
@@ -27701,6 +27731,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-54",
       "Artículo 54. Cuotas."
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
     ]
   ],
   "rama": [
@@ -28447,6 +28483,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Agentes de la Red."
+    ],
+    [
+      "BOE-A-2016-7564",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de modificación de los contratos."
     ]
   ],
   "razonadamente": [
@@ -29085,6 +29127,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title1",
+      "art-5",
+      "Artículo 5. Autoprovisión dentro del sector público y c"
     ]
   ],
   "ratio": [
@@ -34151,6 +34199,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Procedimiento abreviado especial."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-9",
+      "Artículo 9. Ejercicio y disposición de acciones."
     ]
   ],
   "radiactivas": [
@@ -37415,6 +37469,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-6",
+      "Artículo 6. Formas de ejercicio."
     ]
   ],
   "racionalidad": [
@@ -38293,6 +38353,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-23",
+      "Artículo 23. Prevención en el ámbito del medio ambiente"
     ]
   ],
   "radica": [
@@ -39155,6 +39221,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-41",
       "Artículo 41. Difusión de los deportes autóctonos y trad"
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-3",
+      "Artículo 3. Reversión de los bienes necesarios para la "
     ]
   ],
   "radicado": [
@@ -44663,6 +44741,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "radiactivos": [
@@ -47299,6 +47395,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "rastreo": [
@@ -47445,6 +47547,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Realización de rastreo de contagios y cont"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "ramales": [
@@ -54965,6 +55073,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-33",
       "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
     ]
   ],
   "ratificandola": [
@@ -56525,6 +56639,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-35",
       "Artículo 35. Servicio de atención a la persona consumid"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "radiofonicas": [
@@ -56563,6 +56683,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de los catalanes en el exterior."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "raciones": [
@@ -59319,6 +59445,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-47",
       "Artículo 47. Requisitos generales."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "rancio": [
@@ -59865,6 +59997,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "racionalizaran": [
@@ -60826,6 +60970,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2017-5830",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2016-11672",
       "title1",
       "art-2",
       "Artículo 2. Cuentas públicas."
@@ -64635,6 +64785,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Registro de perros y unidades de vinculació"
+    ]
+  ],
+  "rapaz": [
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "rastrero": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "radioyente": [
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-12",
+      "Artículo 12. Órganos."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-28",
+      "Artículo 28. Otros órganos."
     ]
   ]
 };

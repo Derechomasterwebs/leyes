@@ -53687,6 +53687,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la consejería competente en"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "cumplimentacion": [
@@ -56563,6 +56569,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2016-3192",
+      "title1",
+      "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+      "Artículo único. Actos promovidos por las administracion"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "cuantificables": [
@@ -58501,6 +58525,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos de concertación y criterios "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
     ]
   ],
   "cumpliran": [
@@ -66861,6 +66891,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones específicas del titular de la"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
     ]
   ],
   "culpa": [
@@ -86815,6 +86851,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-131",
       "Artículo 131. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusulas sociales en la contratación públi"
     ]
   ],
   "cumplida": [
@@ -96231,6 +96273,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición de zonas prioritarias."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "cuadernos": [
@@ -99561,6 +99609,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "culto": [
@@ -101037,6 +101091,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-30",
       "Artículo 30. Idoneidad del alto cargo."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funciones."
     ]
   ],
   "cubriran": [
@@ -101699,6 +101765,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de la acción concertad"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto del servicio público de comunicación"
     ]
   ],
   "cubre": [
@@ -107649,6 +107721,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
     ]
   ],
   "cup": [
@@ -108529,6 +108607,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cumplio": [
@@ -111943,6 +112027,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-31",
       "Artículo 31. Declaración responsable del alto cargo."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
     ]
   ],
   "curativos": [
@@ -112095,6 +112185,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title4",
+      "art-10",
+      "Artículo 10. Tratamientos obligatorios."
     ]
   ],
   "cuali": [
@@ -115337,6 +115433,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-40",
       "Artículo 40. Instrumentos de acceso."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "cumplirlo": [
@@ -116147,6 +116249,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "cuantificara": [
@@ -116561,6 +116669,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-16",
+      "Artículo 16. Cumplimientos en torno a las instrucciones"
     ]
   ],
   "cuadrilateros": [
@@ -117661,6 +117775,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-22",
+      "Artículo 22. Conciliación corresponsable."
     ]
   ],
   "cundo": [
@@ -118987,6 +119107,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "curtido": [
@@ -119179,6 +119305,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-41",
       "Artículo 41. Conciliación prejudicial."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "cumplimentandose": [
@@ -119937,6 +120069,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-13",
       "Artículo 13. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title5",
+      "art-13",
+      "Artículo 13. Requisitos de núcleos zoológicos de animal"
     ]
   ],
   "cultivando": [
@@ -120263,6 +120401,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-76",
       "Artículo 76. Establecimientos de primera transformación"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "custodiarse": [
@@ -121759,6 +121903,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
     ]
   ],
   "cura": [
@@ -121821,6 +121971,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cuarentenas": [
@@ -122059,6 +122215,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "cuidarlas": [
@@ -122471,6 +122633,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-130",
       "Artículo 130. Sanciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title4",
+      "art-22",
+      "Artículo 22. Conciliación corresponsable."
     ]
   ],
   "cuasi": [
@@ -123331,6 +123505,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-66",
       "Artículo 66. Adaptación al cambio climático en materia "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la intimidad, privacidad y confi"
     ]
   ],
   "cutanea": [
@@ -126103,6 +126283,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "curricaneros": [
@@ -128379,6 +128565,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
     ]
   ],
   "cuidarlo": [
@@ -128479,6 +128671,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title4",
+      "art-20",
+      "Artículo 20. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "cuidadosa": [
@@ -129239,6 +129437,22 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title17",
       "art-69",
       "Artículo 69."
+    ]
+  ],
+  "cupressus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "cuartes": [
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación, fusión y disolución de cofradías"
     ]
   ]
 };

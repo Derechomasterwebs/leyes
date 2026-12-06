@@ -1,0 +1,4 @@
+<!-- ART:art-22 -->
+# Artículo 22. Régimen sancionador.
+
+El incumplimiento de las obligaciones o prohibiciones establecidas en esta ley, así como la privación de los derechos establecidos en ella, serán sancionados de conformidad con lo previsto en la Ley 8/1997, de 26 de junio, de Ordenación Sanitaria de Euskadi, y demás legislación aplicable, sin perjuicio de las responsabilidades civiles, penales o de otro orden que puedan concurrir y, en particular, sin perjuicio de la responsabilidad disciplinaria en que, de conformidad, entre otras, con la Ley 6/1989, de 6 de julio, de la Función Pública Vasca, y la Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud, puedan incurrir los profesionales del ámbito social y sanitario incluidos en el ámbito de aplicación de esta ley.

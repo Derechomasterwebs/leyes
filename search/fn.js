@@ -257,6 +257,12 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "title9",
       "art-192",
       "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "fna": [

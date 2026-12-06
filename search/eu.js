@@ -5223,6 +5223,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "euro": [
@@ -10781,6 +10793,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title7",
       "art-59",
       "Artículo 59. Órganos de gestión específicos y planes de"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-74",
+      "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title6",
+      "art-29",
+      "Artículo 29. Creación y composición."
     ]
   ],
   "euskaldunizacion": [
@@ -10981,6 +11005,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "eusumo": [
@@ -10989,6 +11019,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-14",
       "Artículo 14. Políticas activas de la Xunta de Galicia e"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title4",
+      "art-15",
+      "Artículo 15. La Red Eusumo para el fomento del cooperat"
     ]
   ],
   "eustat": [
@@ -11079,6 +11115,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "europaeam": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

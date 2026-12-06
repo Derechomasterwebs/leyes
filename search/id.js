@@ -19621,6 +19621,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-27",
       "Artículo 27. Normas generales."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title1",
+      "art-2",
+      "Artículo 2. Acciones y medidas."
     ]
   ],
   "idoneo": [
@@ -23851,6 +23857,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "idiomas": [
@@ -25049,6 +25061,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identidades": [
@@ -25501,6 +25531,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identificadores": [
@@ -27235,6 +27271,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-49",
       "Artículo 49. Medios de transporte público."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-58",
+      "Artículo 58. Asignación presupuestaria y gestión orient"
     ]
   ],
   "ida": [
@@ -29481,6 +29523,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "identificandose": [
@@ -29615,6 +29687,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-58",
+      "Artículo 58. Funciones del registro."
     ]
   ],
   "idiomaticos": [
@@ -30459,6 +30537,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-2",
       "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-26",
+      "Artículo 26. Consejo Asesor."
     ]
   ],
   "ideales": [
@@ -31147,6 +31231,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Profesionalidad de la gestión."
+    ],
+    [
+      "BOE-A-2016-11672",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-39",
+      "Artículo 39. Documentación."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2016-730",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas Abiertas."
     ]
   ],
   "identification": [
@@ -31651,6 +31777,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas usuarias de centr"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "ideologia": [
@@ -32337,6 +32469,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-61",
       "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "identificarlas": [
@@ -33201,6 +33339,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-55",
       "Artículo 55. Información juvenil."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores."
     ]
   ],
   "ideologicos": [
@@ -33759,6 +33903,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos para el restablecimiento de la pr"
     ]
   ],
   "identitaria": [
@@ -33993,6 +34143,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "identificabilidad": [
@@ -34121,6 +34277,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ]
+  ],
+  "idep": [
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice de documentación de entrega precepti"
     ]
   ]
 };

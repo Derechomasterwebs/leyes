@@ -21779,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-60",
+      "Artículo 60. Información."
     ]
   ],
   "monitorizacion": [
@@ -22603,6 +22609,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Plan de actuación y memorias de actividad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "modulos": [
@@ -31007,6 +31019,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2016-11672",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas públicas."
+    ],
+    [
+      "BOE-A-2016-730",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuentas Abiertas."
     ]
   ],
   "motivaron": [
@@ -34097,6 +34127,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-20",
       "Artículo 20. De los Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
     ]
   ],
   "motivadoras": [
@@ -37067,6 +37103,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-18",
       "Artículo 18. Atribuciones de la Presidencia, Vicepresid"
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-9",
+      "Artículo 9. El presidente."
     ]
   ],
   "motivar": [
@@ -39629,6 +39671,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-16",
       "Artículo 16. Sobre las garantías para el efectivo respe"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-10",
+      "Artículo 10. Representación y defensa de autoridades y "
     ]
   ],
   "montante": [
@@ -45429,6 +45477,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-15",
+      "Artículo 15. Uso educativo."
     ]
   ],
   "montana": [
@@ -54669,6 +54735,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Accesibilidad en los espacios urbanos de u"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-17",
+      "Artículo 17. Denuncias."
     ]
   ],
   "movilizarlo": [
@@ -58561,6 +58633,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-65",
       "Artículo 65. Incorporación de servicios, adjudicación y"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "motivando": [
@@ -66833,6 +66911,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-25",
+      "Artículo 25. Protección de los jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-48",
+      "Artículo 48. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-35",
+      "Artículo 35. Protección de los jóvenes."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección de los jóvenes LGBTI."
     ]
   ],
   "monitor": [
@@ -69517,6 +69619,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-19",
+      "Artículo 19. Prevención en el medio laboral."
     ]
   ],
   "motivaba": [
@@ -71927,6 +72047,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Determinación de la cuantía de Renta Garan"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la intimidad, privacidad y confi"
     ]
   ],
   "modernizar": [
@@ -73813,6 +73951,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-27",
+      "Artículo 27. Protección de la diversidad familiar."
     ]
   ],
   "morbilidad": [
@@ -74079,6 +74223,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. De los principios informadores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title6",
+      "art-60",
+      "Artículo 60. Información."
     ]
   ],
   "monoparental": [
@@ -76581,6 +76731,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-148-3",
       "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "moroso": [
@@ -77017,6 +77173,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-53",
       "Artículo 53. Remuneración."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos en el ámbito de la prevención de"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "modificaran": [
@@ -77337,6 +77505,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-50",
+      "Artículo 50. Organización y funcionamiento del Registro"
     ]
   ],
   "mostrasen": [
@@ -80171,6 +80345,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de las sanciones"
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title4",
+      "art-16",
+      "Artículo 16. Sanciones y principios para su aplicación."
     ]
   ],
   "mostraran": [
@@ -85119,6 +85299,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones al nombramiento y durante el "
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones al cese."
     ]
   ],
   "motw": [
@@ -85363,6 +85555,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto de la ley y definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "monotonamente": [
@@ -89239,6 +89437,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-48",
+      "Artículo 48. Medicamentos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-50",
+      "Artículo 50. Limitaciones sobre la actividad de juego."
     ]
   ],
   "motociclismo": [
@@ -89643,6 +89853,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-8",
+      "Artículo 8. Formas de constitución."
     ]
   ],
   "moderada": [
@@ -91409,6 +91625,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-47",
       "Artículo 47. Adecuación del ordenamiento urbanístico, t"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección expresa por los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación. Plan de ayudas, incentivos y "
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-16",
+      "Artículo 16. Conservación del germoplasma."
     ]
   ],
   "molestar": [
@@ -93717,6 +93969,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de la Administración portuaria."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "motocultores": [
@@ -95515,6 +95773,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-51",
+      "Artículo 51. Limitaciones sobre la oferta de medios sus"
     ]
   ],
   "mollina": [
@@ -96105,6 +96369,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-85",
       "Artículo 85. Relación de Puestos de Trabajo y Plantilla"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "motoricas": [
@@ -97177,6 +97447,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-29",
       "Artículo 29. Transparencia en las cuentas bancarias."
+    ],
+    [
+      "BOE-A-2016-11672",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
     ]
   ],
   "modulos05": [
@@ -98043,6 +98325,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "montu": [
@@ -98307,6 +98595,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-19",
       "Artículo 19. Promoción por las Administraciones pública"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-24",
+      "Artículo 24. Promoción por las administraciones pública"
     ]
   ],
   "motoras": [
@@ -98585,6 +98879,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-59",
       "Artículo 59. Intervenciones arqueológicas o paleontológ"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
     ]
   ],
   "montanana": [
@@ -99967,6 +100273,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "morus": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "modelar": [
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
     ]
   ]
 };

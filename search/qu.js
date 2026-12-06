@@ -7489,6 +7489,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "quercineas": [
@@ -9031,6 +9037,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Legitimación y contenido de la solicitud de"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "quality": [
@@ -9431,6 +9443,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento para la toma de decisiones y"
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "quinientos": [
@@ -14611,6 +14647,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "quintas": [
@@ -17309,6 +17351,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Planificación autonómica y local."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-70",
+      "Artículo 70. Plan sobre Adicciones de Euskadi."
     ]
   ],
   "quintos": [
@@ -20821,6 +20869,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "quimicos": [
@@ -25909,6 +25969,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-35",
       "Artículo 35. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-16",
+      "Artículo 16. Cese."
     ]
   ],
   "quitas": [
@@ -26151,6 +26217,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-17",
       "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de devolución de ayudas para la ad"
     ]
   ],
   "quimica": [
@@ -29647,6 +29719,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-16",
+      "Artículo 16. Protocolo de atención integral a personas "
     ]
   ],
   "quirurgicas": [
@@ -30063,6 +30159,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de Intersexualidad y Transexualidad"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "queriendo": [
@@ -30469,6 +30583,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-53",
       "Artículo 53. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-8",
+      "Artículo 8. Reingreso."
     ]
   ],
   "quisiere": [
@@ -31033,6 +31153,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "qualifications": [
@@ -31623,6 +31749,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-13",
+      "Artículo 13. Orden público y privación de libertad."
     ]
   ],
   "quemador": [
@@ -31973,6 +32105,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "quedaria": [
@@ -35739,6 +35883,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-11",
       "Artículo 11. Ejercicio de acciones legales."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-9",
+      "Artículo 9. Ejercicio y disposición de acciones."
     ]
   ],
   "quem": [
@@ -36593,6 +36743,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "queridas": [
@@ -36607,6 +36769,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-33",
       "Artículo 33. Acceso y características."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones con respecto a las personas q"
     ]
   ],
   "queriendola": [

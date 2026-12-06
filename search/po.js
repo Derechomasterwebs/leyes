@@ -16339,6 +16339,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-39",
       "Artículo 39. Titularidad de la Administración y prestac"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-33",
+      "Artículo 33. Consumo de bebidas alcohólicas."
     ]
   ],
   "posterior": [
@@ -30261,6 +30267,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2016-7692",
+      "title6",
+      "art-17-bis",
+      "Artículo 17 bis. Ayudas para familias afectadas por eje"
     ]
   ],
   "potenciales": [
@@ -33421,6 +33433,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-8",
+      "Artículo 8. Formas de constitución."
     ]
   ],
   "porciones": [
@@ -36443,6 +36461,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "porcinas": [
@@ -48935,6 +48959,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Autonomía."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-14",
+      "Artículo 14. Dictámenes."
     ]
   ],
   "ponderandose": [
@@ -49533,6 +49563,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-74",
       "Artículo 74. Principios de la actividad planificadora."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title8",
+      "art-95",
+      "Artículo 95. Competencias de inspección y sanción."
     ]
   ],
   "polizas": [
@@ -78843,6 +78879,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-16",
       "Artículo 16. Ingresos excluidos del cómputo de los ingr"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "potestativas": [
@@ -79423,6 +79465,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-47",
       "Artículo 47. Instrumentos técnicos."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title4",
+      "art-53",
+      "Artículo 53. Criterios en la prestación de asistencia."
     ]
   ],
   "porcentuales": [
@@ -83041,6 +83089,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación parlamentaria."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de la Presidencia."
     ]
   ],
   "posponer": [
@@ -86525,6 +86585,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "porrata": [
@@ -88671,6 +88737,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "policial": [
@@ -91009,6 +91081,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y ámbito territorial"
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "potenciaran": [
@@ -91587,6 +91677,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención de las adicciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-16",
+      "Artículo 16. Prevención en el ámbito comunitario."
     ]
   ],
   "potencialmente": [
@@ -93185,6 +93287,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Lugar de publicación."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-3",
+      "Artículo 3. Lugar de publicación."
     ]
   ],
   "poseera": [
@@ -106139,6 +106247,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-69",
       "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title4",
+      "art-43",
+      "Artículo 43. Criterios y coordinación de las inspeccion"
     ]
   ],
   "pormenorizada": [
@@ -112007,6 +112121,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material."
     ]
   ],
   "postcombustion": [
@@ -112451,6 +112571,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-27",
       "Artículo 27. Servicios sociales comunitarios."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-4",
+      "Artículo 4. Acción positiva."
     ]
   ],
   "posteriori": [
@@ -113249,6 +113375,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. El Plan de transporte público de Galicia."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "portatil": [
@@ -113897,6 +114035,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-51",
       "Artículo 51. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title2",
+      "art-13",
+      "Artículo 13. Compensaciones económicas."
     ]
   ],
   "posidonia": [
@@ -114155,6 +114299,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "pozo": [
@@ -115363,6 +115513,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-231",
       "Artículo 231. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-7",
+      "Artículo 7. Representación y defensa."
     ]
   ],
   "poca": [
@@ -116305,6 +116461,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-37",
       "Artículo 37. Mapa de Servicios Sociales de Andalucía."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las tasas aplicables por la"
     ]
   ],
   "postergara": [
@@ -116751,6 +116913,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2016-4172",
+      "title2",
+      "art-4",
+      "Artículo 4. Cláusulas sociales en la contratación públi"
     ]
   ],
   "poseeran": [
@@ -118569,6 +118737,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-38",
       "Artículo 38. Órganos competentes para la ordenación, in"
+    ],
+    [
+      "BOE-A-2016-2870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "postumos": [
@@ -119255,6 +119429,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title13",
       "art-220",
       "Artículo 220. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "poo": [
@@ -121619,6 +121799,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "poblando": [
@@ -123393,6 +123579,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones y aprovechamientos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ],
   "porn": [
@@ -125561,6 +125765,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-227",
       "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "porticos": [
@@ -125611,6 +125821,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Suministro de bebidas alcohólicas en máqui"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-39",
+      "Artículo 39. Limitaciones al suministro y venta de prod"
     ]
   ],
   "potabilizadoras": [
@@ -126001,6 +126217,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "pobra": [
@@ -126021,6 +126243,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "posesionado": [
@@ -128841,6 +129069,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "posarse": [
@@ -129859,6 +130093,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "postcontroles": [
@@ -131453,6 +131693,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "portosin": [
@@ -131461,6 +131707,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "portonovo": [
@@ -131469,6 +131721,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "poscontractual": [
@@ -132037,6 +132295,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "potenciadas": [
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-13",
+      "Artículo 13. Prevención de las adicciones."
+    ]
+  ],
+  "potentes": [
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "pornografica": [
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-19",
+      "Artículo 19. Protección a menores de edad."
     ]
   ]
 };

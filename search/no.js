@@ -14013,6 +14013,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "normalidad": [
@@ -14813,6 +14819,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-28",
       "Artículo 28. El plurilingüismo en los procesos de forma"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
     ]
   ],
   "notificado": [
@@ -26217,6 +26229,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a otorgar instrucciones previas."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-12",
+      "Artículo 12. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-16",
+      "Artículo 16. Aceptación y renuncia de los miembros del "
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyecto de escritura pública del préstamo"
     ]
   ],
   "notificar": [
@@ -30013,6 +30049,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-56",
+      "Artículo 56. Sanciones por la comisión de infracciones "
     ]
   ],
   "noche": [
@@ -42379,6 +42421,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-56",
       "Artículo 56. Colaboración con las oficinas notariales."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-57",
+      "Artículo 57. Eficacia del Registro de Fundaciones del P"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas consumidoras y us"
     ]
   ],
   "nombren": [
@@ -54673,6 +54727,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Subvenciones por el ejercicio de la partic"
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title3",
+      "art-14",
+      "Artículo 14. Fomento y financiación."
     ]
   ],
   "notoria": [
@@ -57399,6 +57459,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-11",
+      "Artículo 11 Cooperación."
     ]
   ],
   "nombro": [
@@ -57623,6 +57689,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-51",
       "Artículo 51. Órganos de dirección de los organismos púb"
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-6",
+      "Artículo 6. Inhibición y abstención."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-61",
+      "Artículo 61. Creación y composición."
     ]
   ],
   "nombrada": [
@@ -58703,6 +58781,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-22",
       "Artículo 22. Compromisos del Código de Transparencia, É"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title2",
+      "art-50",
+      "Artículo 50. Gobierno de las fundaciones y exigencia de"
     ]
   ],
   "notorios": [
@@ -61029,6 +61113,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "notificarla": [
@@ -63807,6 +63897,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2016-8270",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de la prestación de servicios en e"
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la disposición adicional oc"
     ]
   ],
   "notoriedad": [
@@ -65051,6 +65153,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-11",
       "Artículo 11. Medios personales asociados a la delegació"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del Estatuto del Servicio Cán"
     ]
   ],
   "notifico": [
@@ -65673,6 +65781,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Inscripción."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-16",
+      "Artículo 16. Aceptación y renuncia de los miembros del "
     ]
   ],
   "notificase": [
@@ -67457,6 +67571,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Objeto de las campañas."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "novedosas": [
@@ -69029,6 +69149,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-135",
       "Artículo 135. Condecoraciones honoríficas."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
     ]
   ],
   "notificarselos": [
@@ -69223,6 +69349,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-23",
       "Artículo 23. Elección de la junta directiva."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-28",
+      "Artículo 28. Publicidad exterior e interior en materia "
     ]
   ],
   "novedosa": [
@@ -69577,6 +69709,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "noticiables": [
@@ -70349,6 +70487,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Disposiciones generales sobre las moratoria"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorizaciones interurbanas de taxi con sa"
     ]
   ],
   "novelda": [
@@ -70631,6 +70775,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-40",
       "Artículo 40. Audiencia a las personas interesadas."
+    ],
+    [
+      "BOE-A-2016-3192",
+      "title1",
+      "articulo-unico-actos-promovidos-por-las-administraciones-pub",
+      "Artículo único. Actos promovidos por las administracion"
     ]
   ],
   "noveles": [
@@ -72981,6 +73131,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición y funciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a otorgar instrucciones previas."
     ]
   ],
   "noventina": [

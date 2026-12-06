@@ -10811,6 +10811,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-21",
+      "Artículo 21. Intervención administrativa en los órganos"
     ]
   ],
   "llegue": [
@@ -14251,6 +14257,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "llegasen": [
@@ -15709,6 +15721,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-34",
       "Artículo 34. Límites de gastos electorales."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-11",
+      "Artículo 11. Gastos preparatorios del préstamo hipoteca"
     ]
   ],
   "llegado": [
@@ -18083,6 +18101,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-42",
       "Artículo 42. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "llengua": [
@@ -18151,6 +18175,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-27",
       "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo de aplicación."
     ]
   ],
   "llevarlo": [
@@ -21353,6 +21383,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-59",
       "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Comunidad Autónom"
     ]
   ],
   "llamando": [
@@ -24853,6 +24889,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-82",
       "Artículo 82. Concepto y funciones del agente de la reha"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministro y venta de bebidas alcohólicas."
     ]
   ],
   "llaves": [
@@ -27685,6 +27727,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "llevandolas": [

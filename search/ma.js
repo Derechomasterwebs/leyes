@@ -26537,6 +26537,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-11",
       "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-9",
+      "Artículo 9. Persona representante designada en el docum"
     ]
   ],
   "matricula": [
@@ -45375,6 +45381,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-31",
       "Artículo 31. Comercio, ferias y mercados."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-4",
+      "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
     ]
   ],
   "mantendran": [
@@ -46581,6 +46593,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-54",
       "Artículo 54. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title4",
+      "art-24",
+      "Artículo 24. Promoción por las administraciones pública"
     ]
   ],
   "manifestar": [
@@ -61473,6 +61491,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-20",
       "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2016-6347",
+      "title3",
+      "art-16",
+      "Artículo 16. Aprobación de los dictámenes y publicidad."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-40",
+      "Artículo 40. Consumo de tabaco."
     ]
   ],
   "mandatarios": [
@@ -73253,6 +73283,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-24",
       "Artículo 24. Procesos de presupuestos participativos de"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "magistrados": [
@@ -74283,6 +74319,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de eficiencia, eficacia y econo"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title10",
+      "art-39",
+      "Artículo 39. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-26",
+      "Artículo 26. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-28",
+      "Artículo 28. Otros órganos."
     ]
   ],
   "madrid": [
@@ -82219,6 +82279,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas para reforzar la cobertura."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title5",
+      "art-19",
+      "Artículo 19. Transparencia."
     ]
   ],
   "mantenidos": [
@@ -86831,6 +86897,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-13",
       "Artículo 13. Coeficientes horizontales de aportación."
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "materializacion": [
@@ -91155,6 +91227,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-16",
+      "Artículo 16. Aceptación y renuncia de los miembros del "
     ]
   ],
   "maestranzas": [
@@ -92975,6 +93053,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-61",
       "Artículo 61. Documentación de inspecciones."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho de las personas en situación de"
     ]
   ],
   "mandamientos": [
@@ -98313,6 +98397,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "mapas": [
@@ -101797,6 +101887,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-121",
       "Artículo 121. Aportaciones de las personas usuarias a l"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
     ]
   ],
   "maltratadas": [
@@ -101975,6 +102071,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-13",
       "Artículo 13. Creación del Consejo Asesor de la Música d"
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "manutencion": [
@@ -104227,6 +104329,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-71",
       "Artículo 71. La sede electrónica."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
     ]
   ],
   "materializar": [
@@ -111321,6 +111429,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Reglamentación."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-14",
+      "Artículo 14. Oferta vinculante."
     ]
   ],
   "masas": [
@@ -116499,6 +116613,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen de la titularidad compartida."
     ]
   ],
   "marisquera": [
@@ -117277,6 +117397,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-106",
       "Artículo 106. Plan territorial sectorial de equipamient"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title7",
+      "art-68",
+      "Artículo 68. Competencias de los ayuntamientos."
     ]
   ],
   "materializaciones": [
@@ -118233,6 +118359,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-52",
       "Artículo 52. Vehículos."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Texto Refundido de las Ley"
     ]
   ],
   "marquesinas": [
@@ -119987,6 +120119,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "malta": [
@@ -124261,6 +124399,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
     ]
   ],
   "maestro": [
@@ -125267,6 +125411,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Cómputo del periodo de suspensión educativ"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "mamparas": [
@@ -128269,6 +128419,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-27",
       "Artículo 27. Modo de ejercicio."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title3",
+      "art-10",
+      "Artículo 10. Cooperación en los sistemas de responsabil"
     ]
   ],
   "marginales": [
@@ -128703,6 +128859,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2016-478",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
     ]
   ],
   "manipuladora": [
@@ -129481,6 +129643,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-39",
       "Artículo 39. Seguimiento de la Red."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-30",
+      "Artículo 30. Financiación y actividades económicas y me"
     ]
   ],
   "mantenerlas": [
@@ -130629,6 +130797,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "maltrato": [
@@ -132405,6 +132579,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title36",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "manuscritos": [
@@ -135549,6 +135735,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-9",
+      "Artículo 9. Educación para la salud."
     ]
   ],
   "macroeconomicos": [
@@ -136841,6 +137033,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-18",
       "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2016-5204",
+      "title1",
+      "art-5",
+      "Artículo 5. Formato."
     ]
   ],
   "magnetica": [
@@ -137577,6 +137781,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "marruecos": [
@@ -138581,6 +138791,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-5",
+      "Artículo 5. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "marea": [
@@ -141981,6 +142203,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Ayudas y subvenciones en el ámbito agrario"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-16",
+      "Artículo 16. Asignaciones y otras medidas."
     ]
   ],
   "manufacturadas": [
@@ -142707,6 +142947,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "manteniendolos": [
@@ -143459,6 +143717,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "mapeo": [
@@ -147639,6 +147903,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Coordinación y fomento de la diversificaci"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "marineros": [
@@ -154313,6 +154583,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-23",
+      "Artículo 23. Prevención en el ámbito del medio ambiente"
     ]
   ],
   "maximum": [
@@ -156565,6 +156841,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "malpartida": [
@@ -158019,6 +158301,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-10",
+      "Artículo 10. Apoyo y protección a personas LGTBI y su e"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-36",
+      "Artículo 36. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección frente a enfermedades de transm"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-55",
+      "Artículo 55. Protocolo de atención a las víctimas."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-56",
+      "Artículo 56. Medidas específicas de apoyo a las víctima"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-12",
+      "Artículo 12. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías de Recomendaciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-21",
+      "Artículo 21. Estadísticas y tratamiento de datos."
     ]
   ],
   "masculinizadas": [
@@ -159291,6 +159621,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-25",
       "Artículo 25. Actuaciones en memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de la actuación administrativa "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación de los profesionales sanitarios."
     ]
   ],
   "madrilena": [
@@ -159461,6 +159815,78 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-22",
       "Artículo 22. Compromisos del Código de Transparencia, É"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-13",
+      "Artículo 13. Orden público y privación de libertad."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantía estadística"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-42",
+      "Artículo 42. La realidad LGTBI en el ámbito de la respo"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-51",
+      "Artículo 51. Apoyo al Orgullo LGTBI."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-53",
+      "Artículo 53. Inmigración y asilo."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-63",
+      "Artículo 63. Promoción de la solidaridad."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title5",
+      "art-28",
+      "Artículo 28. Acciones en el ámbito de la Responsabilida"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-26",
+      "Artículo 26. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-28",
+      "Artículo 28. Otros órganos."
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title2",
+      "art-32",
+      "Artículo 32. Pluralismo democrático y derecho de acceso"
     ]
   ],
   "machacar": [
@@ -160423,6 +160849,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "mandados": [
@@ -160547,6 +160985,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-77",
       "Artículo 77. Comercio de proximidad."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-52",
+      "Artículo 52. Guía para la gestión de la transferencia e"
     ]
   ],
   "marato": [
@@ -160687,6 +161131,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "malversar": [
@@ -160741,6 +161191,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-40",
       "Artículo 40. Protección de la infancia y de la adolesce"
+    ]
+  ],
+  "macrocarpa": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "manifestaria": [
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho de las personas en situación de"
+    ]
+  ],
+  "mamoplastia": [
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
     ]
   ]
 };

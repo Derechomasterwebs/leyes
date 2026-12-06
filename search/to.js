@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones de la Vicepresidencia Ejecutiva."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-20",
+      "Artículo 20. Defensa de funcionarios/as, autoridades y "
     ]
   ],
   "totalidad": [
@@ -6791,6 +6797,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "toracico": [
@@ -9273,6 +9291,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-65",
       "Artículo 65. Derechos y garantías de las personas con d"
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-14",
+      "Artículo 14. Compensación por los gastos realizados."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al rechazo de intervenciones y a la"
+    ],
+    [
+      "BOE-A-2016-6086",
+      "title3",
+      "art-9",
+      "Artículo 9. Ejercicio y disposición de acciones."
     ]
   ],
   "tomo": [
@@ -23017,6 +23053,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de las tasas aplicables por la"
     ]
   ],
   "toponimia": [
@@ -25689,6 +25737,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras sustancias."
     ]
   ],
   "toxica": [
@@ -28219,6 +28273,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-113",
       "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "torre": [
@@ -29511,6 +29577,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-49",
       "Artículo 49. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsables."
     ]
   ],
   "tomate": [
@@ -29615,6 +29687,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title1",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "toxicomanias": [
@@ -29671,6 +29749,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a las limitaciones de consumo "
     ]
   ],
   "toledo": [
@@ -30601,6 +30685,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-26",
+      "Artículo 26. Emisión de informe del órgano autonómico c"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title3",
+      "art-34",
+      "Artículo 34. Espectáculos y festejos taurinos."
     ]
   ],
   "totalizadas": [
@@ -35735,6 +35831,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de atención integral a personas "
     ]
   ],
   "torica": [

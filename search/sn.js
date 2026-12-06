@@ -231,6 +231,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title2",
       "art-22-quater",
       "Artículo 22 quater. Deducción para familias con enferme"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto de la universalización de la atenció"
     ]
   ],
   "sng": [

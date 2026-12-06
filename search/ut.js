@@ -17267,6 +17267,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-25",
       "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "utiliza": [
@@ -20043,6 +20049,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "utillajes": [

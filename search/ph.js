@@ -149,6 +149,12 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "photobacterium": [

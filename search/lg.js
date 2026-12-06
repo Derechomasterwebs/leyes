@@ -1233,6 +1233,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-30",
       "Artículo 30. Promoción de la diversidad y la inclusión."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lgtbifobica": [
@@ -1289,6 +1295,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title4",
       "art-52",
       "Artículo 52. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-48",
+      "Artículo 48. Deporte, ocio y tiempo libre."
     ]
   ],
   "lgp": [
@@ -1811,6 +1823,210 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-96",
       "Artículo 96. Apoyo a la identidad de género y a la dive"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-53",
+      "Artículo 53. Inmigración y asilo."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-54",
+      "Artículo 54. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-5",
+      "Artículo 5. Observatorio regional contra la discriminac"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-19",
+      "Artículo 19. Campañas de prevención de enfermedades de "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-25",
+      "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-27",
+      "Artículo 27. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-29",
+      "Artículo 29. Universidad."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-30",
+      "Artículo 30. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-31",
+      "Artículo 31. La realidad LGBTI en el ámbito de la respo"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-33",
+      "Artículo 33. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-34",
+      "Artículo 34. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-35",
+      "Artículo 35. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-36",
+      "Artículo 36. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-38",
+      "Artículo 38. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-39",
+      "Artículo 39. Documentación."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-45",
+      "Artículo 45. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-46",
+      "Artículo 46. Concepto de interesado."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-48",
+      "Artículo 48. Responsabilidad."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-52",
+      "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title4",
+      "art-55",
+      "Artículo 55. Competencia."
     ]
   ],
   "lgtbifobico": [
@@ -1847,6 +2063,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title4",
       "art-28",
       "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-60",
+      "Artículo 60. Protocolo de prevención de comportamientos"
     ]
   ],
   "lgtbifobicas": [
@@ -1873,6 +2095,18 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-16",
       "Artículo 16. Universidades."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela Institucional."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-60",
+      "Artículo 60. Protocolo de prevención de comportamientos"
     ]
   ],
   "lgbtifobia": [

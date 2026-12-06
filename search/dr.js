@@ -3491,6 +3491,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-36",
       "Artículo 36. Acción social en materia de drogodependenc"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-4",
+      "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-9",
+      "Artículo 9. Educación para la salud."
     ]
   ],
   "drogodependientes": [
@@ -3909,6 +3939,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-59",
       "Artículo 59. Consumo de drogas, estupefacientes y susta"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material."
     ]
   ],
   "drv": [
@@ -4291,6 +4327,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-121",
       "Artículo 121. Aportaciones de las personas usuarias a l"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "drogadiccion": [

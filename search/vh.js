@@ -177,6 +177,12 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para obtener la ayuda."
+    ],
+    [
+      "BOE-A-2016-7567",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley del Principado de As"
     ]
   ],
   "vhs": [

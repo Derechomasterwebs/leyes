@@ -1167,6 +1167,66 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación de los cuerpos y fuerzas de segu"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de asistencia."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantía estadística"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-55",
+      "Artículo 55. Protocolo de atención a las víctimas."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-56",
+      "Artículo 56. Medidas específicas de apoyo a las víctima"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-57",
+      "Artículo 57. Punto de información y atención a víctimas"
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title12",
+      "art-42",
+      "Artículo 42. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-38",
+      "Artículo 38. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de las personas espectadoras y usua"
     ]
   ],
   "odontologo": [

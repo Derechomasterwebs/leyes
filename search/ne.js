@@ -11407,6 +11407,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-79",
       "Artículo 79. Reparación de perjuicios derivados de la i"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "negarse": [
@@ -14493,6 +14499,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-37",
       "Artículo 37. Régimen de funcionamiento de la Asamblea G"
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title2",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "negociados": [
@@ -16521,6 +16533,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos del Consejo."
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisiones especializadas y comisiones neg"
     ]
   ],
   "negociacion": [
@@ -33281,6 +33311,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-15",
       "Artículo 15. Del Secretario o Secretaria General."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "negar": [
@@ -33835,6 +33871,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del respeto a la libertad y "
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "negociable": [
@@ -34205,6 +34271,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-35",
       "Artículo 35. Retribuciones."
+    ],
+    [
+      "BOE-A-2016-6309",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyecto de escritura pública del préstamo"
     ]
   ],
   "neutralizacion": [
@@ -35577,6 +35649,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores Trans."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-10",
+      "Artículo 10. Menores trans."
     ]
   ],
   "negado": [
@@ -36047,6 +36131,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "negados": [
@@ -36199,6 +36289,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-60",
       "Artículo 60. Actuaciones de los agentes de la autoridad"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-54",
+      "Artículo 54. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title10",
+      "art-39",
+      "Artículo 39. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-35",
+      "Artículo 35. Cooperación internacional al desarrollo."
     ]
   ],
   "negociada": [
@@ -36357,6 +36465,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-47",
       "Artículo 47. La formación como derecho."
+    ],
+    [
+      "BOE-A-2016-4174",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones en materia de asuntos constituci"
     ]
   ],
   "neutro": [
@@ -36869,6 +36983,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title1",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "neonatal": [
@@ -38313,6 +38451,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-47",
       "Artículo 47. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de impacto sobre orientación se"
     ]
   ],
   "negandoles": [
@@ -40181,6 +40325,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-50",
       "Artículo 50. Actas de la inspección."
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-11",
+      "Artículo 11. Los derechos de las personas menores."
     ]
   ],
   "negandose": [
@@ -40347,6 +40497,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "nematodos": [
@@ -40513,6 +40669,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "neumaticas": [
@@ -41549,6 +41711,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-12",
       "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "nectarina": [
@@ -41593,6 +41761,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title18",
       "art-288",
       "Artículo 288."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-56",
+      "Artículo 56. Medidas específicas de apoyo a las víctima"
     ]
   ],
   "necesitaren": [
@@ -42399,6 +42573,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-3877",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "ner": [
@@ -42595,6 +42775,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "neuropediatras": [

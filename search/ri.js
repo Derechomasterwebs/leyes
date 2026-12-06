@@ -6201,6 +6201,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-45",
       "Artículo 45. Fondo de financiación incondicionado para "
+    ],
+    [
+      "BOE-A-2016-1272",
+      "title1",
+      "art-4",
+      "Artículo 4. El control parlamentario."
     ]
   ],
   "rigen": [
@@ -16629,6 +16635,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-12",
       "Artículo 12. Tipo de gravamen aplicable en los juegos d"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-30",
+      "Artículo 30. Otras formas de publicidad en materia de b"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-45",
+      "Artículo 45. Otras formas de publicidad."
     ]
   ],
   "rinda": [
@@ -16729,6 +16747,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "rinden": [
@@ -18071,6 +18095,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "ribadavia": [
@@ -18267,6 +18297,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-31",
       "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones con respecto a los animales d"
     ]
   ],
   "rindio": [
@@ -21079,6 +21115,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-21",
       "Artículo 21. Prestación psicológica inmediata y por sec"
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación del Consejo Riojano del Diálogo So"
     ]
   ],
   "rivadedeva": [
@@ -21211,6 +21253,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "ricina": [
@@ -22159,6 +22207,26 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-15",
       "Artículo 15. Prestación: alcance y procedimiento."
+    ]
+  ],
+  "ris3": [
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-44",
+      "Artículo 44. Consejo Asesor en Investigación e Innovaci"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-48",
+      "Artículo 48. Órganos de gobierno y gestión de la RIS3 d"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-49",
+      "Artículo 49. Informe preceptivo de la Agencia Gallega d"
     ]
   ]
 };

@@ -3773,6 +3773,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-21",
       "Artículo 21. Consentimiento."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title3",
+      "art-14",
+      "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención sanitaria de menores trans."
     ]
   ],
   "bloque": [

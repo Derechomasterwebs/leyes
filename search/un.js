@@ -19627,6 +19627,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea general."
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2016-3831",
+      "title2",
+      "art-7",
+      "Artículo 7. Funcionamiento del Pleno."
     ]
   ],
   "unidas": [
@@ -22195,6 +22207,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-47",
       "Artículo 47. Instrumentos técnicos."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la universalidad de"
+    ],
+    [
+      "BOE-A-2016-2871",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios inspiradores."
     ]
   ],
   "unificacion": [
@@ -26871,6 +26895,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-6",
       "Artículo 6. Unidad perceptora, unidad familiar y núcleo"
+    ],
+    [
+      "BOE-A-2016-6997",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho de las personas en situación de"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de la titularidad compartida."
     ]
   ],
   "unido": [
@@ -34261,6 +34303,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2016-6996",
+      "title1",
+      "art-7",
+      "Artículo 7. Pliegos para la recogida de firmas."
     ]
   ],
   "uniforme": [
@@ -36651,6 +36699,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-20",
       "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-10",
+      "Artículo 10. Otorgamiento de licencias de taxi y de aut"
     ]
   ],
   "unira": [
@@ -39397,6 +39451,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "unirse": [
@@ -39765,6 +39825,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Portal Andaluz del Emprendimiento."
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2016-392",
+      "title2",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 5/2010, de 14 de ma"
     ]
   ],
   "unitarias": [
@@ -41165,6 +41237,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-26",
       "Artículo 26. Atención profesional a la persona en el pr"
+    ],
+    [
+      "BOE-A-2016-5904",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto de la universalización de la atenció"
     ]
   ],
   "uns": [
@@ -42639,6 +42717,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
+    ]
+  ],
+  "unedo": [
+    [
+      "BOE-A-2016-11095",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ]
 };

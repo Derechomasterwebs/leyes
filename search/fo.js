@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. La delimitación de los espacios y usos por"
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "fondeados": [
@@ -46855,6 +46861,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Facultades de la Oficina de Control Económ"
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-9",
+      "Artículo 9. Vinculación de licencias de taxi y de autor"
     ]
   ],
   "formadas": [
@@ -51445,6 +51457,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de los deportistas, consumidores y"
+    ],
+    [
+      "BOE-A-2016-5943",
+      "title4",
+      "art-14",
+      "Artículo 14. Fomento y difusión."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación social y política."
     ]
   ],
   "formalizados": [
@@ -55493,6 +55523,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-52",
       "Artículo 52. Ayudas a la accesibilidad por razón de dis"
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "forense": [
@@ -63803,6 +63839,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-29",
       "Artículo 29. Entidades de protección de los animales."
+    ],
+    [
+      "BOE-A-2016-11097",
+      "title9",
+      "art-17",
+      "Artículo 17. Entidades de protección de los animales."
     ]
   ],
   "fortuitas": [
@@ -65559,6 +65601,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-79",
       "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades después del cese en el c"
     ]
   ],
   "fotolito": [
@@ -73711,6 +73759,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2016-958",
+      "title1",
+      "art-1",
+      "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
     ]
   ],
   "fotocopia": [
@@ -75777,6 +75831,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-31",
       "Artículo 31. Formación de formadores."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-25",
+      "Artículo 25. Protección de los jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title8",
+      "art-35",
+      "Artículo 35. Protección de los jóvenes."
+    ],
+    [
+      "BOE-A-2016-6170",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección de los jóvenes LGBTI."
     ]
   ],
   "fotogrametria": [
@@ -77501,6 +77573,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-23",
       "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2016-729",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas titulares y o"
     ]
   ],
   "formaliza": [
@@ -78413,6 +78491,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-478",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "forjado": [
@@ -78727,6 +78811,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-37",
       "Artículo 37. La potestad sancionadora."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-15",
+      "Artículo 15. El cargo de patrono o patrona."
     ]
   ],
   "formarlo": [
@@ -78985,6 +79075,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title2",
+      "art-46",
+      "Artículo 46. Aplicación del derecho privado a los contr"
     ]
   ],
   "foso": [
@@ -81685,6 +81781,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title25",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-23",
+      "Artículo 23. Prevención en el ámbito del medio ambiente"
     ]
   ],
   "foco": [
@@ -82945,6 +83047,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-10",
       "Artículo 10. Participación en políticas públicas."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "fotovoltaicos": [
@@ -84707,6 +84815,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos de la ciudadanía en relación a los"
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de promoción de la salud en el ámb"
     ]
   ],
   "folklore": [
@@ -85797,6 +85911,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-90",
       "Artículo 90. Transición ecológica y sostenibilidad."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "folclore": [
@@ -87679,6 +87799,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-25",
       "Artículo 25. En relación con el género y el respeto a d"
+    ],
+    [
+      "BOE-A-2015-11599",
+      "title3",
+      "art-19",
+      "Artículo 19. Participación social y política."
     ]
   ],
   "formularlo": [
@@ -88939,6 +89065,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "formalizan": [
@@ -89513,6 +89645,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-2017",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasas."
     ]
   ],
   "formulacin": [

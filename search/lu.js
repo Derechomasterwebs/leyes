@@ -6293,6 +6293,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-69",
       "Artículo 69. Oficina de Buen Gobierno y Lucha contra la"
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2016-11096",
+      "title3",
+      "art-62",
+      "Artículo 62. Plan de formación."
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title2",
+      "art-21",
+      "Artículo 21. Prevención en el ámbito de los medios de c"
     ]
   ],
   "lugano": [
@@ -7089,6 +7107,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-11021",
+      "title2",
+      "art-7",
+      "Artículo 7. Compatibilidad."
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones de iniciativa social."
+    ],
+    [
+      "BOE-A-2016-729",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "lubricantes": [
@@ -7401,6 +7437,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-69",
       "Artículo 69. Distritos sanitarios."
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y ámbito territorial"
+    ],
+    [
+      "BOE-A-2016-8271",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "luz": [
@@ -8965,6 +9013,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones de iniciativa social."
+    ],
+    [
+      "BOE-A-2016-6088",
+      "title1",
+      "art-43",
+      "Artículo 43. Destino del patrimonio sobrante."
     ]
   ],
   "luminica": [
@@ -10585,6 +10651,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2016-6085",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de intervención social y activi"
     ]
   ],
   "luc": [
@@ -11829,6 +11901,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-44",
       "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ],
+    [
+      "BOE-A-2016-6728",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "lumbreras": [
@@ -12055,6 +12133,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-54",
       "Artículo 54. Tasas propias y otros ingresos de derecho "
+    ],
+    [
+      "BOE-A-2016-4170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material."
     ]
   ],
   "luminosa": [
