@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["gv"] = {
       "title1",
       "art-4",
       "Artículo 4. Calidad de la prestación y evaluación del s"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

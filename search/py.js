@@ -1263,6 +1263,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title6",
       "art-94",
       "Artículo 94. Impulso al uso de la innovación y las tecn"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "pygmaeus": [
@@ -1319,6 +1325,14 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pyrhocorax": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

@@ -861,6 +861,12 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistemas registradores de datos de la trav"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "rdl": [

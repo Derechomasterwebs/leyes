@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2025-9743 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2025-9743"] = {
+  "idBoe": "BOE-A-2025-9743",
+  "titulo": "Ley 2/2025, de 15 de abril, de medidas urbanísticas urgentes para favorecer las tareas de reconstrucción después de los daños producidos por la dana.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20250415",
+  "fechaPublicacion": "20250517",
+  "fechaVigencia": "20250416",
+  "fechaActualizacionBoe": "20260917T073356Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-vc/l/2025/04/15/2",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9743/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Plan especial urbanístico de reconstrucción.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9743/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Modificaciones de planeamiento municipal en suelos en situación básica urbanizado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9743/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Proyectos de reconstrucción local.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9743/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Reglas especiales de compatibilidad urbanística.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9743/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Reglas especiales en relación con la reparación, restitución o reconstrucción de edificaciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9743/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

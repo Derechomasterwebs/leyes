@@ -2465,6 +2465,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-133",
       "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-115",
+      "Artículo 115. Auditoría de cuentas."
     ]
   ],
   "bloqueada": [
@@ -2781,6 +2793,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "bloqueo": [
@@ -3449,6 +3467,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-3",
       "Artículo 3. Comisión de Coordinación Intersectorial."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-16",
+      "Artículo 16. Atención sanitaria de menores."
     ]
   ],
   "bloque": [
@@ -4755,6 +4779,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
     ]
   ],
   "blandas": [
@@ -4837,6 +4873,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "bloquearan": [

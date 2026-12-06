@@ -367,6 +367,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-21",
       "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios generales de otras políticas se"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-98",
+      "Artículo 98. Políticas y actuaciones de fomento para pr"
     ]
   ],
   "statu": [

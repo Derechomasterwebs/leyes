@@ -3199,6 +3199,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-16",
+      "Artículo 16. Información contenida en el Mapa Agronómic"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-57",
+      "Artículo 57. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Deberes de las personas propietarias de su"
     ]
   ],
   "erradicar": [
@@ -3693,6 +3723,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-59",
+      "Artículo 59. Concepto."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines, finalidades y principios de la ley."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-43",
+      "Artículo 43. Objetivos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y obras provisionales."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
     ]
   ],
   "eran": [
@@ -3941,6 +4001,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-89",
+      "Artículo 89. Derecho de separación."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-11",
+      "Artículo 11. Recuperación de suelo urbanizable residenc"
     ]
   ],
   "erupciones": [
@@ -5093,6 +5165,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-96",
       "Artículo 96. Régimen de la Seguridad Social del persona"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "erasmus": [
@@ -5591,6 +5669,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-423-11",
       "Artículo 423-11. Motivos ilícitos o erróneos en la inst"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-133",
+      "Artículo 133. Planes técnicos de pesca."
     ]
   ],
   "erupcion": [
@@ -5869,6 +5959,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la construcción y reconst"
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-9",
+      "Artículo 9. Personas beneficiarias."
     ]
   ],
   "erigidos": [
@@ -6439,6 +6541,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-142",
       "Artículo 142. El régimen de las edificaciones, construc"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-156",
+      "Artículo 156. Efectos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-159",
+      "Artículo 159. Clases de situaciones legales."
     ]
   ],
   "erosiones": [
@@ -6693,6 +6807,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicación de los originales."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-56",
+      "Artículo 56. Revocación y rectificación."
     ]
   ],
   "errp": [
@@ -6901,6 +7021,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-24",
       "Artículo 24. Espacios educativos virtuales y nuevos ent"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones leves."
     ]
   ],
   "ero": [
@@ -7295,6 +7433,116 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-16",
       "Artículo 16. Memoria de las fosas investigadas."
+    ]
+  ],
+  "errantes": [
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida de animales de compañía perdidos,"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-22",
+      "Artículo 22. Destino de animales extraviados, abandonad"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-23",
+      "Artículo 23. De los centros y casas de acogida."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-41",
+      "Artículo 41. Animales de producción y otros animales en"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ]
+  ],
+  "errante": [
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida de animales de compañía perdidos,"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-22",
+      "Artículo 22. Destino de animales extraviados, abandonad"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-23",
+      "Artículo 23. De los centros y casas de acogida."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title5",
+      "art-25",
+      "Artículo 25. Entidades colaboradoras de protección anim"
+    ]
+  ],
+  "ergonomicas": [
+    [
+      "BOE-A-1995-12102",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración pública d"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones leves."
+    ]
+  ],
+  "erigido": [
+    [
+      "BOE-A-2014-11996",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 6/2009, de 6 de may"
     ]
   ]
 };

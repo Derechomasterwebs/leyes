@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["sd"] = {
       "art-12",
       "Artículo 12. Indicadores y estándares de sostenibilidad"
     ]
+  ],
+  "sddr": [
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 1/1999, de 29 de en"
+    ]
   ]
 };

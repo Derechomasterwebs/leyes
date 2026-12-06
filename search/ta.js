@@ -4337,6 +4337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de los contratos de concesión"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "tasa": [
@@ -6635,6 +6641,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-162",
       "Artículo 162. La inspección urbanística."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación del régimen especial"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-236",
+      "Artículo 236. Opciones frente al rechazo de la oferta d"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-103",
+      "Artículo 103. Sujetos responsables."
     ]
   ],
   "tareas": [
@@ -8379,6 +8409,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-24",
       "Artículo 24. Departamentos de servicios sociales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-72",
+      "Artículo 72. Inspección por organismos de control."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-49",
+      "Artículo 49. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-61",
+      "Artículo 61. Usos, actividades y construcciones complem"
     ]
   ],
   "taquillas": [
@@ -11137,6 +11185,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-184",
       "Artículo 184. Garantías y derechos de las personas que "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-42",
+      "Artículo 42. Comunicación de actuaciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-64",
+      "Artículo 64. Acuerdo de reordenación parcelaria."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "tasacion": [
@@ -13305,6 +13371,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-33",
       "Artículo 33. Utilización de medios de terceros y subcon"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "tabaquica": [
@@ -19787,6 +19859,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "tafia": [
@@ -21019,6 +21097,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-162",
       "Artículo 162. Comunicaciones previas de obras, instalac"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-79",
+      "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-331",
+      "Artículo 331. Actuaciones amparadas por otro título hab"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-344",
+      "Artículo 344. Silencio administrativo negativo."
     ]
   ],
   "tampones": [
@@ -21069,6 +21171,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "taurinos": [
@@ -21857,6 +21965,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones de la ley."
     ]
   ],
   "tarjeta": [
@@ -23837,6 +23951,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Exenciones."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "tachado": [
@@ -25231,6 +25351,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-119",
       "Artículo 119. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de personas."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores del sistema público de "
     ]
   ],
   "tamanos": [
@@ -26685,6 +26817,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-48",
       "Artículo 48. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-73",
+      "Artículo 73. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-37",
+      "Artículo 37. Créditos ampliables."
     ]
   ],
   "tapones": [
@@ -26759,6 +26903,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-43",
       "Artículo 43. Sistemas complementarios de recogida selec"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "tarragona": [
@@ -27177,6 +27327,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "taxi": [
@@ -27593,6 +27749,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-33",
       "Artículo 33. Utilización de medios de terceros y subcon"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "tardia": [
@@ -27875,6 +28049,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-85-bis",
       "Artículo 85 bis. Empresa municipal de vivienda."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-57",
+      "Artículo 57. Ampliaciones de crédito."
     ]
   ],
   "tactico": [
@@ -28361,6 +28541,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-49",
       "Artículo 49. Régimen del suelo rústico de especial prot"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-36",
+      "Artículo 36. Precio de venta y renta."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-300",
+      "Artículo 300. Enajenación de los bienes."
     ]
   ],
   "tasan": [
@@ -29377,6 +29569,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-75",
       "Artículo 75. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-32",
+      "Artículo 32. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "talar": [
@@ -29427,6 +29631,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-77",
       "Artículo 77. Limitaciones de uso."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones en materia de reestructuraci"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "tarifados": [
@@ -31439,6 +31655,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-137",
       "Artículo 137. Disposición de los bienes y derechos de l"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-23",
+      "Artículo 23. Consejo de Archivos de la Comunidad de Mad"
     ]
   ],
   "tarado": [
@@ -31859,6 +32081,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-160",
+      "Artículo 160. Control de especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-121",
+      "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-136",
+      "Artículo 136. Tallas de captura."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-137",
+      "Artículo 137. Cupos de captura."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-189",
+      "Artículo 189. Decomisos y rescate de medios de captura "
     ]
   ],
   "tallas": [
@@ -31891,6 +32149,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-120",
+      "Artículo 120. Práctica de la pesca extractiva."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-136",
+      "Artículo 136. Tallas de captura."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-187",
+      "Artículo 187. Infracciones."
     ]
   ],
   "tacos": [
@@ -31923,6 +32199,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
     ]
   ],
   "taurino": [
@@ -33957,6 +34239,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-42",
       "Artículo 42. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "tangil": [
@@ -34231,6 +34525,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-13",
+      "Artículo 13. Accesibilidad universal para las personas "
     ]
   ],
   "tactica": [
@@ -34275,6 +34575,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title5",
+      "art-58",
+      "Artículo 58. Partenariado, patrocinio y mecenazgo en el"
     ]
   ],
   "talentos": [
@@ -34767,6 +35073,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-146",
       "Artículo 146. Actos sujetos a licencia urbanística muni"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
     ]
   ],
   "tablero": [
@@ -35165,6 +35477,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la construcción y reconst"
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-9",
+      "Artículo 9. Personas beneficiarias."
     ]
   ],
   "taburiente": [
@@ -35341,6 +35665,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "tarradellas": [
@@ -36253,6 +36583,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-93",
+      "Artículo 93. Clasificación de las masas de agua por su "
     ]
   ],
   "tafalla": [
@@ -36615,6 +36951,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación y concepto de oro de "
     ]
   ],
   "tarjeas": [
@@ -36637,6 +36979,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-158-decies",
       "Artículo 158 decies. Obligaciones de las entidades priv"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-91",
+      "Artículo 91. Medio propio y servicio técnico."
     ]
   ],
   "tanteadas": [
@@ -37017,6 +37365,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-162",
       "Artículo 162. Comunicaciones previas de obras, instalac"
+    ]
+  ],
+  "tabaiba": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "taliarte": [
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ]
 };

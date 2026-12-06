@@ -4013,6 +4013,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-52",
       "Artículo 52. Participación en los procesos de selección"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-40",
+      "Artículo 40. Viviendas de protección pública y demás ac"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-328",
+      "Artículo 328. Cédula urbanística."
     ]
   ],
   "ajena": [
@@ -11049,6 +11061,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-123",
       "Artículo 123. Evaluación."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento de elaboración de los presup"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-41",
+      "Artículo 41. Elaboración de los programas plurianuales."
+    ],
+    [
+      "BOE-A-1991-13834",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-33",
+      "Artículo 33. Procedimiento de elaboración."
     ]
   ],
   "ajustandose": [
@@ -11921,6 +11957,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-87",
       "Artículo 87. Concepto, régimen general y principios de "
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión y liquidación de tributos y precio"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-39",
+      "Artículo 39. Archivos que integran la Red de Archivos d"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-72",
+      "Artículo 72. Otras financiaciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-88",
+      "Artículo 88. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas profesionales"
     ]
   ],
   "ajusten": [
@@ -16015,6 +16081,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-73",
       "Artículo 73. Clasificación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Aprovechamiento urbanístico medio."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-33",
+      "Artículo 33. Procedimiento de elaboración."
     ]
   ],
   "ajustarla": [
@@ -16095,6 +16173,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title10",
       "art-310",
       "Artículo 310. Medidas para garantizar la calidad de la "
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-36",
+      "Artículo 36. Declaración de núcleos y zonas a rehabilit"
     ]
   ],
   "ajustandolas": [
@@ -16257,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "ajos": [
@@ -16351,6 +16441,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-86",
       "Artículo 86. Gastos de urbanización"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-207",
+      "Artículo 207. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-295",
+      "Artículo 295. Proyectos de urbanización y de ejecución "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "ajustadores": [
@@ -16413,6 +16521,22 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-235",
       "Artículo 235. Actuaciones promovidas por las Administra"
+    ]
+  ],
+  "ajardinada": [
+    [
+      "BOE-A-1991-16277",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ]
+  ],
+  "ajustarara": [
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas generales."
     ]
   ]
 };

@@ -13785,6 +13785,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title17",
       "art-17-5",
       "Artículo 17.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por prestación de servicios relaciona"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-66",
+      "Artículo 66. Tasa por prestación de servicios administr"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-25",
+      "Artículo 25. Características del Registro de Bienes del"
     ]
   ],
   "formulados": [
@@ -14483,6 +14501,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-11",
       "Artículo 11. Planes supramunicipales de movilidad."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-95",
+      "Artículo 95. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-295",
+      "Artículo 295. Proyectos de urbanización y de ejecución "
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-34",
+      "Artículo 34. Publicidad del informe ambiental estratégi"
     ]
   ],
   "formativas": [
@@ -17737,6 +17785,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-46",
       "Artículo 46. Fomento de la participación ciudadana a tr"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 7/2007, de 13 de ab"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Gobierno de Canarias."
     ]
   ],
   "fondo": [
@@ -27209,6 +27269,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-46",
       "Artículo 46. Visibilidad y sensibilización."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-81",
+      "Artículo 81. Patrimonio Bibliográfico."
     ]
   ],
   "formados": [
@@ -27805,6 +27871,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-24",
       "Artículo 24. Departamentos de servicios sociales."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title2",
+      "art-17",
+      "Artículo 17. De los órganos colegiados."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-140",
+      "Artículo 140. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-20",
+      "Artículo 20. Personal."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-48",
+      "Artículo 48. Definición."
     ]
   ],
   "foro": [
@@ -46149,6 +46239,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-31",
       "Artículo 31. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-54",
+      "Artículo 54. Comisiones del Pleno."
     ]
   ],
   "formal": [
@@ -47665,6 +47779,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-80",
       "Artículo 80. Mercados, ferias, concursos, subastas y ex"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-184",
+      "Artículo 184. Interés social a efectos expropiatorios y"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-58",
+      "Artículo 58. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-47",
+      "Artículo 47. Fases de la gestión económica y financiera"
     ]
   ],
   "formularan": [
@@ -49087,6 +49219,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones específicas en los centros edu"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-82",
+      "Artículo 82. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "formalizados": [
@@ -49893,6 +50043,72 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-99",
       "Artículo 99. Los inspectores e inspectoras deportivos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-102",
+      "Artículo 102. Inspección."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de los derechos económicos de la h"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-104",
+      "Artículo 104. Operaciones susceptibles de ser avaladas."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-140",
+      "Artículo 140. Utilización de medios electrónicos, infor"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-70",
+      "Artículo 70. Generaciones de créditos."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-117",
+      "Artículo 117. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-90",
+      "Artículo 90. Consejo de seguimiento de la actividad de "
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-52",
+      "Artículo 52. Acta de inspección y publicidad."
     ]
   ],
   "foral": [
@@ -52919,6 +53135,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Consulta pública previa."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-133",
+      "Artículo 133. Fines de la contabilidad."
     ]
   ],
   "forense": [
@@ -58105,6 +58327,60 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-93",
       "Artículo 93. Objetivos del control."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title7",
+      "art-80",
+      "Artículo 80. Firma de convenios y acuerdos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-175",
+      "Artículo 175. Valor probatorio y deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-59",
+      "Artículo 59. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-101",
+      "Artículo 101. Endeudamiento de otras entidades instrume"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-107",
+      "Artículo 107. Prestación de garantías por otros entes d"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title4",
+      "art-68",
+      "Artículo 68. Acceso a los documentos conservados en arc"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-91",
+      "Artículo 91. Medio propio y servicio técnico."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-64",
+      "Artículo 64. Atribuciones del presidente o presidenta d"
     ]
   ],
   "formalizaran": [
@@ -58809,6 +59085,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Itinerario de inclusión."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-91",
+      "Artículo 91. Cuentas de la Tesorería y otras normas de "
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-131",
+      "Artículo 131. Avales concedidos por otras entidades del"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title5",
+      "art-32",
+      "Artículo 32. Régimen jurídico de las encomiendas de ges"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de personal estatutario de ca"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal directivo vinculado a programas y"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-92",
+      "Artículo 92. Actas de inspección."
     ]
   ],
   "formulasen": [
@@ -59611,6 +59923,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-120",
       "Artículo 120. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-47",
+      "Artículo 47. Ejercicio de la inspección ambiental."
     ]
   ],
   "formularse": [
@@ -60729,6 +61047,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Niveles de protección."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-78",
+      "Artículo 78. Plazos."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "folios": [
@@ -61051,6 +61387,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "fontaneria": [
@@ -61137,6 +61485,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-162",
       "Artículo 162. Comunicaciones previas de obras, instalac"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "formularios": [
@@ -62701,6 +63055,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12-quater",
       "Artículo 12 quáter. Asimilación a cónyuges de las parej"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-98",
+      "Artículo 98. Operaciones de derivados financieros."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-117",
+      "Artículo 117. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-100",
+      "Artículo 100. Funciones de la Inspección de Archivos."
     ]
   ],
   "forzoso": [
@@ -65351,6 +65723,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-71",
       "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida de animales de compañía perdidos,"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-23",
+      "Artículo 23. De los centros y casas de acogida."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-49",
+      "Artículo 49. Comercio."
     ]
   ],
   "formulase": [
@@ -67169,6 +67565,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-28",
       "Artículo 28. Traslados forzosos."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "formalizando": [
@@ -69665,6 +70067,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-46",
       "Artículo 46. Del codesarrollo."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-61",
+      "Artículo 61. Salud y servicios sociales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-82",
+      "Artículo 82. Criterios de ordenación."
     ]
   ],
   "fortalezas": [
@@ -70773,6 +71193,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-119",
       "Artículo 119. Obligaciones de las personas adquirentes."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "fotovoltaicas": [
@@ -70979,6 +71411,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-148",
       "Artículo 148. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-72",
+      "Artículo 72. Instalaciones de energías renovables."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "fotovoltaico": [
@@ -71265,6 +71709,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-98",
+      "Artículo 98. Apoyo a las energías renovables."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-67",
+      "Artículo 67. Protección minera."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-72",
+      "Artículo 72. Instalaciones de energías renovables."
     ]
   ],
   "fortuita": [
@@ -71945,6 +72413,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-50",
+      "Artículo 50. Definición y tipología de los ingresos."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-6",
+      "Artículo 6. Publicaciones en la web corporativa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-270",
+      "Artículo 270. Situación legal de ruina."
     ]
   ],
   "forjado": [
@@ -72397,6 +72883,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-28",
       "Artículo 28. Participación de las universidades o centr"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
     ]
   ],
   "foso": [
@@ -72673,6 +73165,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-55",
       "Artículo 55. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-46",
+      "Artículo 46. Suelo urbano: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-48",
+      "Artículo 48. Solar."
     ]
   ],
   "fomentandose": [
@@ -72953,6 +73463,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-39",
       "Artículo 39. Creación de impuestos ambientales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-27",
+      "Artículo 27. Vehículos del sector público."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-40",
+      "Artículo 40. Abandono de energías de origen fósil por p"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-45",
+      "Artículo 45. Reducción de la generación eléctrica con c"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-53",
+      "Artículo 53. Infraestructuras de carga de vehículos con"
     ]
   ],
   "fosiles": [
@@ -73309,6 +73843,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-56",
       "Artículo 56. Definición del patrimonio arqueológico y p"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-27",
+      "Artículo 27. Vehículos del sector público."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-29",
+      "Artículo 29. Origen renovable del consumo eléctrico."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-39",
+      "Artículo 39. Priorización de las energías renovables."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-46",
+      "Artículo 46. Producción de biocombustibles."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-54",
+      "Artículo 54. Transporte marítimo y puertos."
     ]
   ],
   "formador": [
@@ -74125,6 +74701,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Participación pública, difusión y acceso a "
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento para la emisión de la autori"
     ]
   ],
   "foco": [
@@ -74779,6 +75373,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-132",
       "Artículo 132. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-319",
+      "Artículo 319. Supuestos expropiatorios."
     ]
   ],
   "foliado": [
@@ -74895,6 +75495,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones generales."
     ]
   ],
   "foliados": [
@@ -75005,6 +75611,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-48",
+      "Artículo 48. Actuaciones y documentación de los expedie"
     ]
   ],
   "fortaleceran": [
@@ -75519,6 +76131,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-124",
+      "Artículo 124. Formalización de los avales."
     ]
   ],
   "fonprode": [
@@ -76249,6 +76867,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-4-7",
       "Artículo 4.1-7 Determinación de la carga contaminante d"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "fonograficas": [
@@ -76287,6 +76911,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "fortalezcan": [
@@ -77063,6 +77693,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de identificación."
     ]
   ],
   "forros": [
@@ -77091,6 +77727,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "fonia": [
@@ -77273,6 +77915,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "fotografiarse": [
@@ -77441,6 +78095,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-72",
       "Artículo 72. Intervenciones en bienes muebles."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-23",
+      "Artículo 23. Denominación Oficial de Bien de Interés Cu"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-47",
+      "Artículo 47. Criterios generales de intervención."
     ]
   ],
   "fonas": [
@@ -78377,6 +79043,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-26",
+      "Artículo 26. Baja voluntaria."
     ]
   ],
   "fotogramas": [
@@ -79387,6 +80059,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title18",
       "art-195",
       "Artículo 195."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-77-ter",
+      "Artículo 77 ter. Autorizaciones de actividades en cueva"
     ]
   ],
   "forzamiento": [
@@ -79791,6 +80469,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-14-bis",
       "Artículo 14 bis. Bonificaciones."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-64",
+      "Artículo 64. Órganos de contratación."
     ]
   ],
   "fogasa": [
@@ -80757,6 +81441,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-97",
+      "Artículo 97. Definición."
     ]
   ],
   "fobico": [
@@ -80899,6 +81589,38 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-126",
       "Artículo 126. Colaboración institucional."
+    ]
+  ],
+  "forums": [
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-5",
+      "Artículo 5. Compromiso institucional de la Generalitat "
+    ]
+  ],
+  "fotosintesis": [
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "fomentarlas": [
+    [
+      "BOE-A-2024-14312",
+      "title4",
+      "art-32",
+      "Artículo 32. Beneficios de las viviendas asequibles inc"
+    ]
+  ],
+  "folk": [
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-97",
+      "Artículo 97. Definición."
     ]
   ]
 };

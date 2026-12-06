@@ -4315,6 +4315,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-36",
       "Artículo 36. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title4",
+      "art-34",
+      "Artículo 34. Principios generales."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-40",
+      "Artículo 40. Tratamiento igualitario de la información "
     ]
   ],
   "iglesia": [
@@ -4821,6 +4839,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-10",
       "Artículo 10. Colaboración con la Iglesia Católica y otr"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-8",
+      "Artículo 8. Colaboración con la Iglesia Católica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-11",
+      "Artículo 11. Órganos asesores."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-69",
+      "Artículo 69. Conservación y restauración."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-122",
+      "Artículo 122. Subvenciones a particulares, entidades lo"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title2",
+      "art-7",
+      "Artículo 7. Colaboración con la Iglesia Católica."
     ]
   ],
   "ignorancia": [
@@ -4937,6 +4991,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-97",
       "Artículo 97. Características y competencia."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por daños y perjuicios."
     ]
   ],
   "igualitaria": [
@@ -5163,6 +5223,66 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Parámetros utilizados."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-5",
+      "Artículo 5. Agente dinamizador."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-34",
+      "Artículo 34. Definición de IGC."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-35",
+      "Artículo 35. Reconocimiento y registro."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-36",
+      "Artículo 36. Promoción de proyectos en IGC."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-48",
+      "Artículo 48. Promoción de iniciativas de gestión en com"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-80",
+      "Artículo 80. Reducciones de la base imponible en adquis"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-81",
+      "Artículo 81. Reducciones en la base imponible en adquis"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-82",
+      "Artículo 82. Transmisiones y arrendamientos de terrenos"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
     ]
   ],
   "ignicion": [
@@ -5459,6 +5579,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-121",
       "Artículo 121. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title9",
+      "art-30",
+      "Artículo 30. Tratamiento de datos de salud en el ámbito"
     ]
   ],
   "iguala": [
@@ -5509,6 +5635,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-96",
+      "Artículo 96. Mejora de las infraestructuras municipales"
     ]
   ],
   "ignorarlas": [
@@ -5871,6 +6003,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-41",
       "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para la constitución."
     ]
   ],
   "ignorarse": [
@@ -6063,6 +6201,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas de las empresas y otras organizaci"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-24",
+      "Artículo 24. Disposiciones generales de contratación."
     ]
   ],
   "igd": [
@@ -6201,6 +6345,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-21",
       "Artículo 21. Acciones en materia de diversidad sexual, "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos del sistema público de servicios "
     ]
   ],
   "igps": [
@@ -6669,6 +6819,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-53",
       "Artículo 53. Protección."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por determinaciones analíticas y por "
     ]
   ],
   "igualase": [
@@ -6779,6 +6935,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-14",
       "Artículo 14. Ámbito de actuación de las empresas manten"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "ignorandose": [

@@ -297,6 +297,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Concepto exportación."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "avales": [
@@ -4003,6 +4009,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Documentos Reconocidos y Registro General d"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-138",
+      "Artículo 138. Protección de los recursos genéticos pesq"
     ]
   ],
   "avocacion": [
@@ -4185,6 +4197,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-62",
       "Artículo 62. Tutela."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-25",
+      "Artículo 25. La delegación interorgánica."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-28",
+      "Artículo 28. La avocación."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-81",
+      "Artículo 81. Competencias de los Consejeros y de los Pr"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-57",
+      "Artículo 57. Avocación."
     ]
   ],
   "avocado": [
@@ -4205,6 +4247,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-9",
       "Artículo 9. Avocación."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-28",
+      "Artículo 28. La avocación."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-57",
+      "Artículo 57. Avocación."
     ]
   ],
   "avocar": [
@@ -4351,6 +4405,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-99",
       "Artículo 99. Competencias."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-57",
+      "Artículo 57. Avocación."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-68",
+      "Artículo 68. Competencias."
     ]
   ],
   "avalada": [
@@ -4647,6 +4713,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-63",
+      "Artículo 63. Cantidades a cuenta."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-104",
+      "Artículo 104. Operaciones susceptibles de ser avaladas."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title7",
+      "art-146",
+      "Artículo 146. Remisión de información al Parlamento."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-91",
+      "Artículo 91. Documentación arqueológica."
     ]
   ],
   "avalados": [
@@ -4949,6 +5039,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-90",
       "Artículo 90. Competencias en el otorgamiento de avales."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title4",
+      "art-12",
+      "Artículo 12. Declaración de interés social a instancia "
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-103",
+      "Artículo 103. Régimen general."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-123",
+      "Artículo 123. Competencias."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-127",
+      "Artículo 127. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-131",
+      "Artículo 131. Avales concedidos por otras entidades del"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "avanza": [
@@ -5301,6 +5427,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones específicas en los centros edu"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-104",
+      "Artículo 104. Operaciones susceptibles de ser avaladas."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-122",
+      "Artículo 122. Objeto de los avales y límites."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-129",
+      "Artículo 129. Operaciones garantizadas por Sociedades d"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
     ]
   ],
   "avalar": [
@@ -5465,6 +5621,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-236-27",
       "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-104",
+      "Artículo 104. Operaciones susceptibles de ser avaladas."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title6",
+      "art-91",
+      "Artículo 91. Objeto y requisitos de las garantías."
     ]
   ],
   "avanzadas": [
@@ -5869,6 +6043,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-54-bis",
       "Artículo 54 bis. Uso de la inteligencia artificial y pl"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación."
     ]
   ],
   "avalista": [
@@ -6057,6 +6237,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-89",
       "Artículo 89. Objeto."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-128",
+      "Artículo 128. Obligación de información."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-131",
+      "Artículo 131. Avales concedidos por otras entidades del"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "avances": [
@@ -8049,6 +8253,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-55",
+      "Artículo 55. Tipo de gravamen incrementado del 9,5 por "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-61",
+      "Artículo 61. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "avion": [
@@ -8345,6 +8567,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-61",
+      "Artículo 61. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "aviacion": [
@@ -10229,6 +10463,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-76",
       "Artículo 76. Derechos individuales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-57",
+      "Artículo 57. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-66",
+      "Artículo 66. Enseñanza universitaria."
     ]
   ],
   "averiguacion": [
@@ -11259,6 +11505,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Fomento de los desplazamientos peatonales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-133",
+      "Artículo 133. Planes técnicos de pesca."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title8",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "avance": [
@@ -12577,6 +12841,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad y objetivos del sistema educativo"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-97",
+      "Artículo 97. Obras de infraestructura para la promoción"
     ]
   ],
   "avisar": [
@@ -12741,6 +13011,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de identificación."
     ]
   ],
   "avenencia": [
@@ -12983,6 +13259,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-55",
+      "Artículo 55. Tipo de gravamen incrementado del 9,5 por "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-61",
+      "Artículo 61. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "averiguaciones": [
@@ -14695,6 +14989,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-184",
       "Artículo 184. Garantías y derechos de las personas que "
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-48",
+      "Artículo 48. Finalidad y objetivos de la inspección."
     ]
   ],
   "avisado": [
@@ -15797,6 +16097,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-77",
+      "Artículo 77. Ámbito objetivo de aplicación."
     ]
   ],
   "averien": [
@@ -16715,6 +17021,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-63",
       "Artículo 63. Competencias de los ministros."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-81",
+      "Artículo 81. Competencias de los Consejeros y de los Pr"
     ]
   ],
   "avocadas": [
@@ -16735,6 +17047,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-283",
       "Artículo 283. La Comisión Regional de Ordenación del Te"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "avanzan": [
@@ -17075,6 +17393,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-26",
       "Artículo 26. Actuaciones de mediación social."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-125",
+      "Artículo 125. Limitación de riesgos."
     ]
   ],
   "avise": [
@@ -17423,6 +17747,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-67",
       "Artículo 67. Contratos."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas responsables l"
     ]
   ],
   "avisando": [
@@ -18279,6 +18609,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-64",
       "Artículo 64. Solicitud de autorización de actividades a"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-68",
+      "Artículo 68. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-159",
+      "Artículo 159. Control poblacional de especies acuícolas"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-73",
+      "Artículo 73. Caza comercial y caza intensiva de especie"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-76",
+      "Artículo 76. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title6",
+      "art-91",
+      "Artículo 91. Objeto y requisitos de las garantías."
     ]
   ],
   "avd": [
@@ -18333,6 +18693,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
     ]
   ],
   "avena": [
@@ -18733,6 +19099,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-37",
       "Artículo 37. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "avalan": [
@@ -19291,6 +19675,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-29",
       "Artículo 29. Avisos de los capitanes."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "averiar": [
@@ -19637,6 +20027,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-17",
       "Artículo 17. Bienes y derechos."
+    ]
+  ],
+  "avutarda": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "avioneta": [
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-61",
+      "Artículo 61. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ]
+  ],
+  "avocaciones": [
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ]
 };

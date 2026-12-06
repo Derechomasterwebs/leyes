@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-66",
+      "Artículo 66. Tasa por prestación de servicios administr"
     ]
   ],
   "dvb": [

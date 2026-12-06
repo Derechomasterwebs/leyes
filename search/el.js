@@ -6953,6 +6953,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. De las competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "elaboracion": [
@@ -10659,6 +10665,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-4",
+      "Artículo 4. La Presidencia."
     ]
   ],
   "elaboraran": [
@@ -27715,6 +27727,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-108",
+      "Artículo 108. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-109",
+      "Artículo 109. Responsables subsidiarios."
     ]
   ],
   "elegiran": [
@@ -28287,6 +28329,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-170",
       "Artículo 170. Composición."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-51",
+      "Artículo 51. Comisiones locales."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-55",
+      "Artículo 55. Duración, cese y vacantes."
     ]
   ],
   "electorales": [
@@ -29809,6 +29863,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Planes de emergencia de eventos especiales"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title4",
+      "art-18",
+      "Artículo 18. Planes Viarios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-43",
+      "Artículo 43. Instrumentos de planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-68",
+      "Artículo 68. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-159",
+      "Artículo 159. Control poblacional de especies acuícolas"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-124",
+      "Artículo 124. Organización de eventos deportivos y soci"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-129",
+      "Artículo 129. Instrumentos de planificación pesquera."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-86",
+      "Artículo 86. Evaluación ambiental estratégica."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-75",
+      "Artículo 75. Fines de la contabilidad pública."
     ]
   ],
   "electoral": [
@@ -34163,6 +34265,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-26",
       "Artículo 26. Electorado."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title5",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "elige": [
@@ -36547,6 +36655,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-165",
       "Artículo 165. Efectos y reingreso al servicio activo en"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos de planificación estratégica p"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-63",
+      "Artículo 63. Capital social."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-94",
+      "Artículo 94. Creación de organismos públicos autonómico"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-127",
+      "Artículo 127. Régimen presupuestario, de contabilidad, "
     ]
   ],
   "eluda": [
@@ -36757,6 +36889,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. De las limitaciones de la venta y del cons"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "elabora": [
@@ -38791,6 +38935,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-211",
+      "Artículo 211. Requisitos para el ejercicio del sistema "
     ]
   ],
   "els": [
@@ -41751,6 +41907,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-22",
       "Artículo 22. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-49",
+      "Artículo 49. Elección."
     ]
   ],
   "elevaran": [
@@ -42467,6 +42629,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-49",
       "Artículo 49. Definición y régimen de protección."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-24",
+      "Artículo 24. Comisión de Acceso y Valoración de Documen"
     ]
   ],
   "elevado": [
@@ -43835,6 +44003,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-55",
       "Artículo 55. Derechos relacionados con el nacimiento y "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración y alternativas."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-38",
+      "Artículo 38. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-49",
+      "Artículo 49. Elección."
     ]
   ],
   "electivos": [
@@ -47213,6 +47399,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-155",
       "Artículo 155. Actos promovidos por Administraciones Púb"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-102",
+      "Artículo 102. Requisitos subjetivos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación del régimen especial"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-138",
+      "Artículo 138. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-138",
+      "Artículo 138. Estándares en suelo urbano no consolidado"
     ]
   ],
   "elegidas": [
@@ -47755,6 +47965,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-65",
       "Artículo 65. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-54",
+      "Artículo 54. Naturaleza y nombramiento."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-55",
+      "Artículo 55. Duración, cese y vacantes."
     ]
   ],
   "elevados": [
@@ -48441,6 +48663,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-123-quinquies",
       "Artículo 123 quinquies. Informes de supervisión continu"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-36",
+      "Artículo 36. Promoción de proyectos en IGC."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos territoriales de precio máximo supe"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen presupuestario, financiero y de co"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-24",
+      "Artículo 24. Las Comisiones Delegadas del Gobierno."
     ]
   ],
   "elevando": [
@@ -48853,6 +49105,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-34",
       "Artículo 34. Toma de posesión y elecciones de segundo g"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-67",
+      "Artículo 67. Carácter y composición."
     ]
   ],
   "electo": [
@@ -49215,6 +49473,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2",
       "Artículo 2. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-7",
+      "Artículo 7. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones como representante de la Comu"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-55",
+      "Artículo 55. Junta de Portavoces."
     ]
   ],
   "eliminatorias": [
@@ -49507,6 +49783,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-87",
       "Artículo 87. Administrador de infraestructuras de trans"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
     ]
   ],
   "electrico": [
@@ -52015,6 +52297,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-59-quater",
       "Artículo 59 quater. Medidas del sistema público sanitar"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos del sistema público de servicios "
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title3",
+      "art-9",
+      "Artículo 9. Documentación administrativa."
     ]
   ],
   "elegibilidad": [
@@ -52889,6 +53183,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-63",
       "Artículo 63. Recaudación de los recursos económicos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Responsabilidad solidaria y subsidiari"
     ]
   ],
   "elevadas": [
@@ -53377,6 +53677,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-25",
       "Artículo 25. Espacios vulnerables."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines, finalidades y principios de la ley."
     ]
   ],
   "eliminarse": [
@@ -55055,6 +55361,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-71",
+      "Artículo 71. Inalienabilidad, imprescriptibilidad e ine"
     ]
   ],
   "eliminado": [
@@ -55273,6 +55585,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-56",
+      "Artículo 56. Procedimiento básico de valoración y de el"
     ]
   ],
   "elor": [
@@ -55815,6 +56133,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-60",
       "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias de los titulares de las consej"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de los organismos autónomos y"
     ]
   ],
   "eliminatorio": [
@@ -55897,6 +56227,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Pliego de concreción de hechos."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
     ]
   ],
   "elimine": [
@@ -56129,6 +56465,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Ordenanzas reguladoras de la contaminación"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-12",
+      "Artículo 12. Información para la venta."
     ]
   ],
   "elevan": [
@@ -56963,6 +57305,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-2025-5522",
+      "title5",
+      "art-11",
+      "Artículo 11. Régimen jurídico de los consejos regulador"
     ]
   ],
   "electromovilidad": [
@@ -58047,6 +58395,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title4",
+      "art-63",
+      "Artículo 63. Instrumentos archivísticos para el acceso "
     ]
   ],
   "elaboradoras": [
@@ -58193,6 +58547,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "elevo": [
@@ -58619,6 +58979,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
     ]
   ],
   "eliminable": [
@@ -58847,6 +59213,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Desarrollo de las elecciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-24",
+      "Artículo 24. Derechos de las personas socias."
     ]
   ],
   "elisa": [
@@ -59347,6 +59719,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-39",
       "Artículo 39. Creación de impuestos ambientales."
+    ],
+    [
+      "BOE-A-2025-5522",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 4/2016, de 22 de jul"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "elevadora": [
@@ -59795,6 +60179,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-159",
       "Artículo 159. Resolución."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
     ]
   ],
   "elevador": [
@@ -60463,6 +60853,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title3",
+      "art-149",
+      "Artículo 149. Constitución e inscripción."
     ]
   ],
   "electrovalvulas": [
@@ -61061,6 +61457,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "elec": [
@@ -61189,6 +61591,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "elaborarlas": [
+    [
+      "BOE-A-2004-19752",
+      "title6",
+      "art-81",
+      "Artículo 81. Concepto y funciones del gestor de la reha"
+    ]
+  ],
+  "electrificaciones": [
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
+    ]
+  ],
+  "elevables": [
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-44",
+      "Artículo 44. Modernización e innovación en la higiene y"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
     ]
   ]
 };

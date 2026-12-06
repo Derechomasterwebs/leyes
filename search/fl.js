@@ -1197,6 +1197,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-22",
       "Artículo 22. Establecimientos acuícolas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-113",
+      "Artículo 113. Artes auxiliares de pesca."
     ]
   ],
   "fletes": [
@@ -1765,6 +1771,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-117",
       "Artículo 117. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "flote": [
@@ -4715,6 +4727,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-79",
       "Artículo 79. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "flora": [
@@ -6539,6 +6563,102 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-30",
+      "Artículo 30. Temporada, periodos y días hábiles de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-32",
+      "Artículo 32. Medios de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-45",
+      "Artículo 45. Planes territoriales de recursos cinegétic"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-46",
+      "Artículo 46. Planes de gestión de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title10",
+      "art-88",
+      "Artículo 88. Especies pescables."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-99",
+      "Artículo 99. Aguas de pesca privada."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-109",
+      "Artículo 109. Temporada, periodos y días hábiles de pes"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-126",
+      "Artículo 126. Pesca en masas de agua del entorno urbano"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-131",
+      "Artículo 131. Planes territoriales de recursos pesquero"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-132",
+      "Artículo 132. Planes de gestión de especies piscícolas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-147",
+      "Artículo 147. Mejora de la conectividad del hábitat."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-164",
+      "Artículo 164. Aprovechamiento pesquero en régimen inten"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-166",
+      "Artículo 166. Autorizaciones de explotaciones de acuicu"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-187",
+      "Artículo 187. Infracciones."
     ]
   ],
   "flujo": [
@@ -7875,6 +7995,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-98",
       "Artículo 98. Dimensiones del índice de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-118",
+      "Artículo 118. Distancias de pesca."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-142",
+      "Artículo 142. Conservación y mejora del hábitat."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-147",
+      "Artículo 147. Mejora de la conectividad del hábitat."
     ]
   ],
   "fletamento": [
@@ -8533,6 +8671,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "fletamiento": [
@@ -8639,6 +8783,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-77",
+      "Artículo 77. Ámbito objetivo de aplicación."
     ]
   ],
   "fletadores": [
@@ -9813,6 +9969,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-18-bis",
       "Artículo 18 bis. Exclusión y limitación del reintegro p"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-9",
+      "Artículo 9. Buena fe."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-333",
+      "Artículo 333. Actuaciones exentas."
     ]
   ],
   "fluye": [
@@ -10087,6 +10261,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-112",
+      "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-122",
+      "Artículo 122. Pesca desde embarcación."
     ]
   ],
   "fluido": [
@@ -10497,6 +10689,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-211",
       "Artículo 211. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-19",
+      "Artículo 19. Constitución de la fianza."
     ]
   ],
   "flexibilizarse": [
@@ -11295,6 +11493,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
     ]
   ],
   "flash": [
@@ -11541,6 +11745,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title7",
+      "art-34",
+      "Artículo 34. Competencias y obligaciones de la administ"
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "flamenco": [
@@ -12011,6 +12227,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-52",
       "Artículo 52. Obligaciones de coordinación de los servic"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-52",
+      "Artículo 52. Plazos para la transición energética de pa"
     ]
   ],
   "flojamente": [
@@ -12493,6 +12715,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "flag": [
@@ -12715,6 +12949,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la Ley de Patrimonio Cultura"
     ]
   ],
   "flavescencia": [
@@ -12877,6 +13117,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-20",
       "Artículo 20. Uso de armas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "fli": [

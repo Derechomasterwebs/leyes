@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title5",
       "art-53",
       "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "yendo": [
@@ -331,6 +337,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title5",
       "art-160",
       "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-333",
+      "Artículo 333. Actuaciones exentas."
     ]
   ],
   "yesosos": [

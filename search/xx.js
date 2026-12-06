@@ -247,6 +247,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad y objetivos del sistema educativo"
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title3",
+      "art-19",
+      "Artículo 19. Patrimonio."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ],
   "xxii": [
@@ -417,6 +429,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-93",
       "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ],
   "xxiii": [
@@ -515,6 +533,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-126",
       "Artículo 126. Modificación de la tasa por el servicio d"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ],
   "xxiv": [

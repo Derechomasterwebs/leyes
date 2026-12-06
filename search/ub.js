@@ -4065,6 +4065,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-70",
       "Artículo 70. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-120",
+      "Artículo 120. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-4",
+      "Artículo 4. Vivienda protegida de promoción pública en "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-3",
+      "Artículo 3. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-331",
+      "Artículo 331. Actuaciones amparadas por otro título hab"
     ]
   ],
   "ubicaciones": [
@@ -4445,6 +4469,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-80",
       "Artículo 80. Planificación."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-84",
+      "Artículo 84. Alcance y contenido de las comunicaciones "
     ]
   ],
   "ubiquen": [
@@ -5937,6 +5967,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-28",
       "Artículo 28. Traslados forzosos."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-19",
+      "Artículo 19. Proyectos de Acción Climática."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración."
     ]
   ],
   "ubicada": [
@@ -7023,6 +7071,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de la solicitud de autorización "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-154",
+      "Artículo 154. Escenarios de pesca."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-112",
+      "Artículo 112. Incoación y medidas provisionales y caute"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-159",
+      "Artículo 159. Clases de situaciones legales."
     ]
   ],
   "ubicado": [
@@ -8331,6 +8397,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-83",
       "Artículo 83. Infraestructuras logísticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-112",
+      "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-60",
+      "Artículo 60. Usos, actividades y construcciones ordinar"
     ]
   ],
   "ubicara": [

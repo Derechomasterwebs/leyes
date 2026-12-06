@@ -918,5 +918,37 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
     ]
+  ],
+  "pcac": [
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-14",
+      "Artículo 14. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan Canario de Adaptación Climática (PCAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-17",
+      "Artículo 17. Planes Insulares de Acción Climática (PIAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-18",
+      "Artículo 18. Planes de Acción para el Clima y la Energí"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ]
   ]
 };

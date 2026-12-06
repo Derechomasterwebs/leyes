@@ -645,6 +645,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-130",
       "Artículo 130. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "girar": [
@@ -985,6 +997,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-57",
       "Artículo 57. Propiedad y procedimiento de reclamación."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-93",
+      "Artículo 93. Instrumentos de pago y de ingreso de la Te"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "gitana": [
@@ -1359,6 +1383,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de apertura mediante autoriz"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-38",
+      "Artículo 38. Canon por aprovechamiento en suelo rústico"
     ]
   ],
   "girada": [
@@ -2243,6 +2273,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
     ]
   ],
   "ginecologico": [
@@ -2277,6 +2313,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "giradas": [
@@ -3727,6 +3769,22 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de apertura mediante autoriz"
+    ]
+  ],
+  "gigante": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "gigantes": [
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ]
 };

@@ -6375,6 +6375,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
     ]
   ],
   "garantizan": [
@@ -7229,6 +7235,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones específicas en los centros edu"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-121",
+      "Artículo 121. Definición."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-74",
+      "Artículo 74. Transferencia de documentos por traspaso d"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-38",
+      "Artículo 38. Atención integrada de carácter social y sa"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-21",
+      "Artículo 21. Actuaciones en materia de identidad de gén"
     ]
   ],
   "garantizara": [
@@ -11601,6 +11637,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-111",
       "Artículo 111. Concurso."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title2",
+      "art-19",
+      "Artículo 19. El Registro de Personas y Entidades Mediad"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-119",
+      "Artículo 119. Personas socias expectantes."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos, centros y servicios del sistema p"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias del sist"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title7",
+      "art-75",
+      "Artículo 75. Planes sectoriales de servicios sociales."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
     ]
   ],
   "garantizando": [
@@ -20947,6 +21019,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-78",
       "Artículo 78. Bienes del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "ganaderia": [
@@ -26325,6 +26415,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-290",
       "Artículo 290. Inspección de los centros."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-10",
+      "Artículo 10. Especificaciones generales sobre el conten"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-12",
+      "Artículo 12. Información para la venta."
     ]
   ],
   "garantes": [
@@ -27145,6 +27247,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "gasoleos": [
@@ -27627,6 +27735,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "garajes": [
@@ -27983,6 +28097,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-97",
       "Artículo 97. Cooperativas de viviendas. Concepto y cara"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-45",
+      "Artículo 45. Extensión de la protección pública."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-3",
+      "Artículo 3. Superficie útil de las viviendas protegidas"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-18",
+      "Artículo 18. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-58",
+      "Artículo 58. Objeto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-139",
+      "Artículo 139. Límites de la potestad de planeamiento ur"
     ]
   ],
   "galvanicos": [
@@ -29239,6 +29407,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-53",
+      "Artículo 53. Infraestructuras de carga de vehículos con"
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto."
     ]
   ],
   "gaseosas": [
@@ -29271,6 +29463,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54-bis",
+      "Artículo 54 bis. Tipo de gravamen reducido del 5 %."
     ]
   ],
   "galenicas": [
@@ -29303,6 +29501,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "galicia": [
@@ -30925,6 +31129,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-20",
       "Artículo 20. Personal eventual."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-30",
+      "Artículo 30. Gabinetes de los miembros del Gobierno."
     ]
   ],
   "garantista": [
@@ -31729,6 +31939,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12. Zona habilitada para el mercadillo."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gananciales": [
@@ -32193,6 +32409,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-15",
       "Artículo 15. Indicios de falta de uso habitacional."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-110",
+      "Artículo 110. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
     ]
   ],
   "gastronomia": [
@@ -32725,6 +32953,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "garantizarlo": [
@@ -33149,6 +33383,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "gasoleo": [
@@ -33847,6 +34093,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-17",
       "Artículo 17. Infracciones y sanciones. Régimen especial"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "gaseoso": [
@@ -35911,6 +36169,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos adicionales para perros, gatos "
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "gardunas": [
@@ -35919,6 +36189,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "gasolineras": [
@@ -35983,6 +36259,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-62",
+      "Artículo 62. Tasas relativas al ejercicio de acciones c"
     ]
   ],
   "gamba": [
@@ -37263,6 +37557,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-133",
       "Artículo 133. Cesión de la tasa por los servicios facul"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-24",
+      "Artículo 24. De las colonias felinas."
     ]
   ],
   "gala": [
@@ -37443,6 +37755,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones."
     ]
   ],
   "gasoil": [
@@ -38175,6 +38493,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-69",
       "Artículo 69. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-61",
+      "Artículo 61. Usos, actividades y construcciones complem"
     ]
   ],
   "gana": [
@@ -38465,6 +38789,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "galileo": [
@@ -38599,6 +38929,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "gasteiz": [
@@ -39035,6 +39371,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-110",
       "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "gallinero": [
@@ -39141,6 +39483,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras actividades."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-35",
+      "Artículo 35. Empleo de perros durante la práctica cineg"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "gaj": [
@@ -39705,6 +40083,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "galones": [
@@ -40173,6 +40557,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ]
+  ],
+  "gallotia": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "galgo": [
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
+    ]
+  ],
+  "garra": [
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ]
+  ],
+  "garlitos": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ]
+  ],
+  "garfios": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ]
+  ],
+  "ganadas": [
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ]
 };

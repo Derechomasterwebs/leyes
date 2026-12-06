@@ -1443,6 +1443,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ],
   "xiii": [
@@ -2087,6 +2093,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "xiphias": [
@@ -2301,6 +2319,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-105",
       "Artículo 105. Modificación del capítulo XIX del título "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ],
   "xinzo": [

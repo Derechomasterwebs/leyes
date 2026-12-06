@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2026-16360 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2026-16360"] = {
+  "idBoe": "BOE-A-2026-16360",
+  "titulo": "Ley 2/2026, de 11 de junio, de medidas urgentes para el incremento de la Oferta de Vivienda con Protección Pública.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20260611",
+  "fechaPublicacion": "20260728",
+  "fechaVigencia": "20260616",
+  "fechaActualizacionBoe": "20260804T110417Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-md/l/2026/06/11/2",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero-modificacion-de-la-ley-3-2024-de-28-de-juni",
+      "titulo": "Artículo primero. Modificación de la Ley 3/2024, de 28 de junio, de medidas urbanísticas para la promoción de vivienda protegida.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-16360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo-modificacion-de-la-ley-9-2001-de-17-de-juli",
+      "titulo": "Artículo segundo. Modificación de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-16360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-modificacion-de-la-ley-9-1995-de-28-de-marz",
+      "titulo": "Artículo tercero. Modificación de la Ley 9/1995, de 28 de marzo, de Medidas de Política Territorial, Suelo y Urbanismo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-16360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto-modificacion-de-la-ley-3-1991-de-7-de-marzo-",
+      "titulo": "Artículo cuarto. Modificación de la Ley 3/1991, de 7 de marzo, de Carreteras de la Comunidad de Madrid.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-16360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto-modificacion-de-la-ley-8-1998-de-15-de-junio",
+      "titulo": "Artículo quinto. Modificación de la Ley 8/1998, de 15 de junio, de Vías Pecuarias de la Comunidad de Madrid.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-16360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-modificacion-de-la-ley-1-1999-de-12-de-marzo-",
+      "titulo": "Artículo sexto. Modificación de la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-16360/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

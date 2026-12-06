@@ -2715,6 +2715,28 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title6",
+      "art-92",
+      "Artículo 92. Documentación, informatización y divulgaci"
+    ]
+  ],
+  "ictiogenicos": [
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-139",
+      "Artículo 139. Cría de especies autóctonas."
+    ]
+  ],
+  "iconograficos": [
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-24",
+      "Artículo 24. Señalización."
     ]
   ]
 };

@@ -1785,6 +1785,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-142",
       "Artículo 142. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-97",
+      "Artículo 97. Requisitos subjetivos del régimen especial"
     ]
   ],
   "ahorradores": [
@@ -1951,6 +1957,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
     ]
   ],
   "ahijado": [

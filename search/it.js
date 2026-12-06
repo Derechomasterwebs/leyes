@@ -3291,6 +3291,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-60",
       "Artículo 60. La atención a la infancia y el apoyo a las"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
     ]
   ],
   "its": [
@@ -3849,6 +3855,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title11",
+      "art-129",
+      "Artículo 129. Modificación del Decreto 10/2021, de 22 d"
     ]
   ],
   "it3": [

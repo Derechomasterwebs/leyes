@@ -787,6 +787,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-190",
       "Artículo 190. Actuaciones de urbanización o de edificac"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title6",
+      "art-25",
+      "Artículo 25. Informe previo."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title2",
+      "art-145",
+      "Artículo 145. Descalificación."
     ]
   ],
   "evaluacion": [
@@ -7817,6 +7829,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-98",
       "Artículo 98. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-121",
+      "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-28",
+      "Artículo 28. Personal de la Generalitat."
     ]
   ],
   "evaluara": [
@@ -11445,6 +11469,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-124",
+      "Artículo 124. Organización de eventos deportivos y soci"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-28",
+      "Artículo 28. Organización de eventos, actos públicos y "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-395",
+      "Artículo 395. Personas responsables."
     ]
   ],
   "evaluado": [
@@ -13529,6 +13577,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-85",
       "Artículo 85. Colaboración de la iniciativa privada."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title7",
+      "art-80",
+      "Artículo 80. Estabilidad laboral y calidad del empleo."
     ]
   ],
   "evidencia": [
@@ -16759,6 +16813,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones de la Red de Tierras."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamientos obligatorios de los animales d"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-15",
+      "Artículo 15. Del sacrificio y eutanasia de los animales"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida de animales de compañía perdidos,"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "evaluada": [
@@ -17235,6 +17325,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-205",
       "Artículo 205. Memoria anual."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title7",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 1/2010, de 26 de fe"
     ]
   ],
   "evita": [
@@ -17309,6 +17405,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-18",
+      "Artículo 18. Delimitación y funciones del parque agrari"
     ]
   ],
   "evidentes": [
@@ -18475,6 +18577,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-69",
       "Artículo 69. Calificación rústica."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza, composición y funciones del Co"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-24",
+      "Artículo 24. Comisión de Acceso y Valoración de Documen"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-76",
+      "Artículo 76. Efectos del reconocimiento voluntario de r"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-113",
+      "Artículo 113. Tramitación."
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales no relevantes d"
     ]
   ],
   "evaluadas": [
@@ -19199,6 +19337,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-54",
       "Artículo 54. Capital social."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "evacuados": [
@@ -19525,6 +19675,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-165",
       "Artículo 165. Bases reguladoras de la concesión de subv"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-51",
+      "Artículo 51. Procedimiento de elaboración de normas con"
     ]
   ],
   "evacuara": [
@@ -20291,6 +20447,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-62",
       "Artículo 62. Niños, niñas y adolescentes con conductas "
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-15",
+      "Artículo 15. Del sacrificio y eutanasia de los animales"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de los artículos 19 y 20 del "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-38",
+      "Artículo 38. Criterios generales de intervención."
     ]
   ],
   "evaporada": [
@@ -22313,6 +22493,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-29",
       "Artículo 29. Protección de la infancia, la adolescencia"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-8",
+      "Artículo 8. Transporte de animales de compañía."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-57",
+      "Artículo 57. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-34",
+      "Artículo 34. Delegación de competencias autonómicas."
     ]
   ],
   "evitarse": [
@@ -22877,6 +23081,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-188",
       "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-3",
+      "Artículo 3. Desarrollo sostenible."
     ]
   ],
   "evangelicas": [
@@ -24307,6 +24517,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-89",
+      "Artículo 89. Figuras de protección."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-61",
+      "Artículo 61. Áreas Arqueológicas de Cautela."
     ]
   ],
   "evolucionar": [
@@ -24491,6 +24725,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-44",
       "Artículo 44. Procedimiento de reintegro de prestaciones"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-347",
+      "Artículo 347. Eficacia temporal de las licencias."
     ]
   ],
   "evasivas": [
@@ -25127,6 +25373,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-23",
+      "Artículo 23. Disposiciones generales en materia presupu"
     ]
   ],
   "evacuen": [
@@ -25183,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de apertura mediante autoriz"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title2",
+      "art-3",
+      "Artículo 3. Conformidad de las solicitudes de autorizac"
     ]
   ],
   "evaluativas": [
@@ -26091,6 +26349,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos y efectos de la declaración de "
     ]
   ],
   "evitan": [
@@ -26479,6 +26755,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Coordinación de las políticas LGTBI."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios generales de otras políticas se"
     ]
   ],
   "evacue": [
@@ -27037,6 +27319,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-46",
       "Artículo 46. Seguimiento y evaluación del Plan Extremeñ"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-56",
+      "Artículo 56. Turismo."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-84",
+      "Artículo 84. Suspensión de obras."
     ]
   ],
   "evaluadoras": [
@@ -27669,6 +27963,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-67",
       "Artículo 67. Derecho al juego."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
     ]
   ],
   "eventualidad": [
@@ -27883,6 +28183,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-32",
       "Artículo 32. Ejecución de los Proyectos Singulares de I"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title6",
+      "art-118",
+      "Artículo 118. Participación en la planificación, progra"
     ]
   ],
   "evaluativa": [
@@ -28167,6 +28473,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title5",
+      "art-37",
+      "Artículo 37. Procedimiento."
     ]
   ],
   "evidenciase": [
@@ -29043,6 +29355,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ],
   "evaluan": [
@@ -29497,6 +29815,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-97",
       "Artículo 97. Declaración de Zonas de Mercado Residencia"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title5",
+      "art-37",
+      "Artículo 37. Procedimiento."
     ]
   ],
   "evolutiva": [
@@ -30161,6 +30485,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-45",
+      "Artículo 45. Características y garantías esenciales de "
     ]
   ],
   "evaporador": [
@@ -30423,6 +30753,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title22",
       "art-544-ter",
       "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos de los establecimientos para el"
     ]
   ],
   "evolucione": [
@@ -30643,6 +30979,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-31",
       "Artículo 31. Criterios de programación de servicios."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-125",
+      "Artículo 125. Informes de control financiero."
     ]
   ],
   "evocar": [
@@ -30697,6 +31039,28 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-158",
       "Artículo 158. Trámite de consulta sustitutiva de la lic"
+    ]
+  ],
+  "evva": [
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57-bis",
+      "Artículo 57 bis. Recuperación de viviendas del parque p"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57-ter",
+      "Artículo 57 ter. Resolución de mutuo acuerdo de contrat"
+    ]
+  ],
+  "evocador": [
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
     ]
   ]
 };

@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["70"] = {
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
     ]
+  ],
+  "70kw": [
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ]
   ]
 };

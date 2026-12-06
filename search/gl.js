@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-22",
       "Artículo 22. Intereses de demora."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-42",
+      "Artículo 42. Generaciones de crédito."
     ]
   ],
   "globales": [
@@ -2823,6 +2829,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title8",
       "art-148",
       "Artículo 148. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "globos": [
@@ -2981,6 +3005,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "gladius": [

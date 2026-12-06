@@ -7159,6 +7159,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-93",
       "Artículo 93. Cooperativas de impulso empresarial."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title5",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "tutora": [
@@ -16235,6 +16241,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-41",
       "Artículo 41. Derechos de los padres y familiares."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-27",
+      "Artículo 27. Licencia de caza."
     ]
   ],
   "tudela": [
@@ -16671,6 +16689,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-29",
       "Artículo 29. Protección de la infancia, la adolescencia"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-27",
+      "Artículo 27. Licencia de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-174",
+      "Artículo 174. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ],
   "turistico": [
@@ -18081,6 +18117,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-75",
       "Artículo 75. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-32",
+      "Artículo 32. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "turisticas": [
@@ -19167,6 +19215,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-3-45",
       "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "tunel": [
@@ -19483,6 +19537,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "tutorizada": [
@@ -20253,6 +20319,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-39",
       "Artículo 39. Viviendas tuteladas."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-45",
+      "Artículo 45. Extensión de la protección pública."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
     ]
   ],
   "tutelando": [
@@ -22191,6 +22269,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-21",
       "Artículo 21. Transporte de viajeros."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-27",
+      "Artículo 27. Vehículos del sector público."
     ]
   ],
   "turba": [
@@ -23317,6 +23413,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones específicas en los centros edu"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
     ]
   ],
   "tutoras": [
@@ -23991,6 +24093,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Condiciones de las zonas de recuperación d"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "tur": [
@@ -24145,6 +24265,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "tunidos": [
@@ -24773,6 +24899,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-56",
+      "Artículo 56. Turismo."
     ]
   ],
   "tundido": [
@@ -25163,6 +25295,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-112",
       "Artículo 112. Aplicación de las tasas en materia de ate"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ],
   "turnada": [
@@ -25313,6 +25451,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-17",
       "Artículo 17. Indemnizaciones por gastos de viaje."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-15",
+      "Artículo 15. Consideración general."
     ]
   ],
   "turia": [
@@ -26477,6 +26627,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title5",
+      "art-62",
+      "Artículo 62. Imprescriptibilidad de infracciones en esp"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-146",
+      "Artículo 146. Planes especiales de ordenación."
     ]
   ],
   "tutti": [
@@ -26653,6 +26815,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "tutelaje": [
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ]
 };

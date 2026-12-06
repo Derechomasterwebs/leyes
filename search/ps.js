@@ -805,6 +805,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/1997, de 4 de jul"
     ]
   ],
   "psicologicos": [
@@ -1919,6 +1925,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-41",
       "Artículo 41. Derechos de los padres y familiares."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title3",
+      "art-10",
+      "Artículo 10. Servicios de asesoramiento, información y "
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
     ]
   ],
   "psiquiatricos": [
@@ -3071,6 +3101,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4-septies",
       "Artículo 4 septies. Implementación de profesionales de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "psicologico": [
@@ -3889,6 +3925,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-32",
       "Artículo 32. Atención domiciliaria y servicios de apoyo"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-21",
+      "Artículo 21. Prestaciones económicas del sistema públic"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ],
   "psiquico": [
@@ -4663,6 +4723,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-137",
       "Artículo 137. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración pública d"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las personas profesionales del"
     ]
   ],
   "psiquicas": [
@@ -5061,6 +5157,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de las discapacidades y de su e"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-39",
+      "Artículo 39. Competencias de la Generalitat."
     ]
   ],
   "psiquicos": [
@@ -5539,6 +5641,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-65",
       "Artículo 65. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección."
     ]
   ],
   "ps40": [
@@ -5711,6 +5825,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos de los las personas con discapaci"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-21",
+      "Artículo 21. Actuaciones en materia de identidad de gén"
     ]
   ],
   "psicofisica": [
@@ -7867,6 +7987,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-38",
+      "Artículo 38. Atención integrada de carácter social y sa"
     ]
   ],
   "psicofisico": [
@@ -8565,6 +8697,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-48",
       "Artículo 48. Atención a la salud en el sistema sanitari"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos."
     ]
   ],
   "psicopedagogia": [
@@ -9403,6 +9547,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Derecho a la integridad física y moral."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-21",
+      "Artículo 21. Actuaciones en materia de identidad de gén"
     ]
   ],
   "psicoterapia": [
@@ -10565,6 +10715,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-65",
       "Artículo 65. Sistema de provisión."
+    ]
+  ],
+  "psicofamiliar": [
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-21",
+      "Artículo 21. Prestaciones económicas del sistema públic"
+    ]
+  ],
+  "psicoeducativa": [
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
+    ]
+  ],
+  "psicopedagogicas": [
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-21",
+      "Artículo 21. Actuaciones en materia de identidad de gén"
     ]
   ]
 };

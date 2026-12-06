@@ -4817,6 +4817,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-89",
       "Artículo 89. Concepto, clases y régimen jurídico de los"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-51",
+      "Artículo 51. Daños al dominio público viario."
     ]
   ],
   "bancarios": [
@@ -5479,6 +5485,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-91",
       "Artículo 91. Modificación de la Orden 2/2022 de la Cons"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-105",
+      "Artículo 105. Medios de pago."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title6",
+      "art-86",
+      "Artículo 86. Régimen de cobros y pagos."
     ]
   ],
   "baja": [
@@ -7779,6 +7797,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-74-ter",
       "Artículo 74 ter. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-145",
+      "Artículo 145. Sostenibilidad de las actividades recreat"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "balizadas": [
@@ -16947,6 +16995,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones específicas en los centros edu"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-133",
+      "Artículo 133. Planes técnicos de pesca."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-138",
+      "Artículo 138. Protección de los recursos genéticos pesq"
     ]
   ],
   "baremar": [
@@ -22073,6 +22139,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "bancaria": [
@@ -23427,6 +23511,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-74",
       "Artículo 74. Repercusión del canon DMA."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title6",
+      "art-86",
+      "Artículo 86. Régimen de cobros y pagos."
     ]
   ],
   "barras": [
@@ -25287,6 +25377,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-38",
       "Artículo 38. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-117",
+      "Artículo 117. Cebado de las aguas y uso de atrayentes."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-54",
+      "Artículo 54. Transporte marítimo y puertos."
     ]
   ],
   "basa": [
@@ -27713,6 +27815,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-123",
       "Artículo 123. Auditorías públicas específicas."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title8",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia, participación y sensibiliza"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-68",
+      "Artículo 68. Actualización de las aportaciones."
     ]
   ],
   "bancarias": [
@@ -30161,6 +30281,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-33",
       "Artículo 33. Seguridad alimentaria."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title6",
+      "art-23",
+      "Artículo 23. Principio de coherencia."
     ]
   ],
   "bastantes": [
@@ -31325,6 +31451,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-149",
       "Artículo 149. Procedimiento de otorgamiento de licencia"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-89",
+      "Artículo 89. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-320",
+      "Artículo 320. Ocupación: requisitos en caso de urgencia"
     ]
   ],
   "basen": [
@@ -31675,6 +31819,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-27",
       "Artículo 27. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-33",
+      "Artículo 33. Plan presupuestario a medio plazo."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-39",
+      "Artículo 39. Priorización de las energías renovables."
     ]
   ],
   "bandas": [
@@ -32547,6 +32703,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "banda": [
@@ -35149,6 +35317,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-31",
       "Artículo 31. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "bachillerato": [
@@ -37419,6 +37593,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-36",
       "Artículo 36. La participación ciudadana en el sistema e"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title3",
+      "art-38-quinquies",
+      "Artículo 38 quinquies. Expropiación en áreas de regener"
     ]
   ],
   "barrio": [
@@ -37861,6 +38041,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-22",
       "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title4",
+      "art-41",
+      "Artículo 41. Derecho de información."
     ]
   ],
   "bandos": [
@@ -38743,6 +38929,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines, finalidades y principios de la ley."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "baile": [
@@ -38853,6 +39057,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "bajos": [
@@ -39233,6 +39449,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-22",
       "Artículo 22. Ayudas para el pago de alquiler."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-69",
+      "Artículo 69. Educación y capacitación frente al cambio "
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-82",
+      "Artículo 82. Indicios de no habitación."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-45",
+      "Artículo 45. Programas de inspección ambiental integrad"
     ]
   ],
   "bateas": [
@@ -39371,6 +39611,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-195",
       "Artículo 195. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
     ]
   ],
   "balcones": [
@@ -39525,6 +39771,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "barracas": [
@@ -39607,6 +39865,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title26",
       "art-26-2",
       "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-62",
+      "Artículo 62. Tasas relativas al ejercicio de acciones c"
     ]
   ],
   "bastando": [
@@ -39957,6 +40227,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-102",
       "Artículo 102. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas especiales de compatibilidad urbanís"
     ]
   ],
   "baterias": [
@@ -40463,6 +40739,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-116",
+      "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "bajada": [
@@ -41181,6 +41469,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-50",
+      "Artículo 50. Conservación y administración."
     ]
   ],
   "basilea": [
@@ -41295,6 +41589,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
     ]
   ],
   "barata": [
@@ -41573,6 +41879,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-39",
       "Artículo 39. Méritos para las listas de empleo adiciona"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-47",
+      "Artículo 47. Adjudicación."
     ]
   ],
   "barrera": [
@@ -41797,6 +42121,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-59-quater",
       "Artículo 59 quater. Medidas del sistema público sanitar"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "basar": [
@@ -42293,6 +42623,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-118",
       "Artículo 118. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "ballenera": [
@@ -42959,6 +43295,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
     ]
   ],
   "bahia": [
@@ -43369,6 +43711,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a la calidad de los servicios."
     ]
   ],
   "bastare": [
@@ -45125,6 +45479,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "bajeles": [
@@ -45253,6 +45613,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Artículo 16. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-57",
+      "Artículo 57. Tasa por servicios administrativos prestad"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "batiduras": [
@@ -45375,6 +45747,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "balaguer": [
@@ -45943,6 +46321,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "balsas": [
@@ -46371,6 +46755,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-146",
       "Artículo 146. Licencia de obras de edificación, constru"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-87",
+      "Artículo 87. Supuestos previos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title9",
+      "art-106",
+      "Artículo 106. Modificación del Decreto 99/2012, de 22 d"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "banistas": [
@@ -47125,6 +47551,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-35",
+      "Artículo 35. Delimitación y ordenación del suelo rústic"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-80",
+      "Artículo 80. Autorización insular de eventos deportivos"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "barias": [
@@ -48083,6 +48539,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-63",
       "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "ballet": [
@@ -48231,6 +48693,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-146",
       "Artículo 146. Actos sujetos a licencia urbanística muni"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "barbara": [
@@ -48535,6 +49003,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "balizaje": [
@@ -48959,6 +49433,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-64",
       "Artículo 64. Bastanteos."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "batimetria": [
@@ -49825,6 +50305,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-50",
       "Artículo 50. Régimen especial de las actividades y espe"
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "banada": [
@@ -49959,6 +50445,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title26",
       "art-26-2",
       "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "bario": [
@@ -50005,6 +50503,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "batidores": [
@@ -50013,6 +50523,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "bagaje": [
@@ -50083,6 +50599,46 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ]
+  ],
+  "barbituricos": [
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-15",
+      "Artículo 15. Del sacrificio y eutanasia de los animales"
+    ]
+  ],
+  "balsamifera": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "batidor": [
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "batiendo": [
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ]
+  ],
+  "bai": [
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ]
 };

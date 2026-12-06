@@ -1621,6 +1621,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title8",
       "art-72",
       "Artículo 72. Departamentos y organismos de la Generalit"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-26",
+      "Artículo 26. Relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-29",
+      "Artículo 29. Formación."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-30",
+      "Artículo 30. Espacio de participación ciudadana."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-46",
+      "Artículo 46. Colaboración en la simplificación administ"
     ]
   ],
   "breve": [
@@ -4997,6 +5021,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-63",
       "Artículo 63. Base imponible."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del apartado 1 del artículo 3"
     ]
   ],
   "bruta": [
@@ -6305,6 +6335,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "brillantes": [
@@ -6855,6 +6891,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos frente a la Administración de la G"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-13",
+      "Artículo 13. Accesibilidad universal para las personas "
     ]
   ],
   "brea": [
@@ -9053,6 +9095,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "brazalete": [
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ]
 };

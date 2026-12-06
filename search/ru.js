@@ -439,6 +439,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-80",
+      "Artículo 80. Autorización insular de eventos deportivos"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
     ]
   ],
   "rural": [
@@ -1985,6 +2003,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title31",
       "art-31-4",
       "Artículo 31.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho a la seguridad y protección de la "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
     ]
   ],
   "ruct": [
@@ -2475,6 +2505,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-29",
       "Artículo 29. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-82",
+      "Artículo 82. Miembros."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-56",
+      "Artículo 56. Grupos políticos insulares."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title4",
+      "art-89",
+      "Artículo 89. Medios de control y fiscalización de los ó"
     ]
   ],
   "rubrica": [
@@ -3161,6 +3209,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-56",
       "Artículo 56. Modificación de la rúbrica de la sección t"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-66-bis",
+      "Artículo 66 bis. Fondo de contingencia."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "rurales": [
@@ -5405,6 +5471,78 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-170",
       "Artículo 170. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title3",
+      "art-38-quater",
+      "Artículo 38 quater. Declaración de inhabitabilidad."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-161",
+      "Artículo 161. Rehabilitación de edificaciones con valor"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-270",
+      "Artículo 270. Situación legal de ruina."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-271",
+      "Artículo 271. Ruina inminente."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-57",
+      "Artículo 57. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-59",
+      "Artículo 59. De la demolición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-61",
+      "Artículo 61. Régimen de los Monumentos declarados Bien "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-66",
+      "Artículo 66. Bienes de Interés Local."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-67",
+      "Artículo 67. Bienes Inventariados."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-31",
+      "Artículo 31. Prohibición de derribo y expedientes de ru"
     ]
   ],
   "ruptura": [
@@ -5887,6 +6025,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "ruinosas": [
@@ -5925,6 +6069,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-114",
       "Artículo 114. Obligación de edificar y rehabilitar."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "rustica": [
@@ -6605,6 +6755,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-25",
       "Artículo 25. Determinación del patrimonio."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-37",
+      "Artículo 37. Finalidad de la reestructuración parcelari"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-76",
+      "Artículo 76. Definición."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-77",
+      "Artículo 77. Indivisión."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-80",
+      "Artículo 80. Reducciones de la base imponible en adquis"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "rusticos": [
@@ -7225,6 +7411,72 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-71",
       "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 6/2009, de 6 de may"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-63",
+      "Artículo 63. Capital social."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-31",
+      "Artículo 31. Equivalencia a efectos de situación del su"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-64",
+      "Artículo 64. Suelo rústico de protección ambiental."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-65",
+      "Artículo 65. Usos admisibles."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-66",
+      "Artículo 66. Protección agraria."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-71",
+      "Artículo 71. Criterios generales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-139",
+      "Artículo 139. Límites de la potestad de planeamiento ur"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-163",
+      "Artículo 163. Causas de modificación sustancial."
     ]
   ],
   "ruedas": [
@@ -7953,6 +8205,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "rubi": [
@@ -7991,6 +8261,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "ruego": [
@@ -9567,6 +9849,78 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-148",
       "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-37",
+      "Artículo 37. Finalidad de la reestructuración parcelari"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-45",
+      "Artículo 45. Iniciativa de reestructuración parcelaria "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-71",
+      "Artículo 71. Procedimiento especial de reestructuración"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-75",
+      "Artículo 75. Incentivos fiscales durante los procesos d"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-78",
+      "Artículo 78. Excepciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-110",
+      "Artículo 110. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "ruinas": [
@@ -10269,6 +10623,60 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a la calidad de los servicios."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title5",
+      "art-65",
+      "Artículo 65. Servicio de vigilancia ambiental."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-392",
+      "Artículo 392. Actos en espacios naturales protegidos o "
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-37",
+      "Artículo 37. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-40",
+      "Artículo 40. Contenido de la autorización de comprobaci"
     ]
   ],
   "rumania": [
@@ -10389,6 +10797,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-57",
       "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-58",
+      "Artículo 58. Intervenciones arqueológicas."
     ]
   ],
   "ruralidad": [
@@ -11599,6 +12019,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-54",
       "Artículo 54. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-42",
+      "Artículo 42. Robotización de los procedimientos adminis"
     ]
   ],
   "ruices": [
@@ -11995,6 +12421,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "rute": [
@@ -12059,6 +12491,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-57",
       "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-130",
+      "Artículo 130. Infracciones graves."
     ]
   ],
   "ruderal": [
@@ -12075,6 +12519,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "rubicon": [
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ]
 };

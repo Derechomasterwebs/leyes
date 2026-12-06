@@ -365,6 +365,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición de la Subcomisión contra el Do"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "oleaginosos": [
@@ -867,6 +873,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por determinaciones analíticas y por "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "olimpicas": [
@@ -917,6 +935,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-123",
       "Artículo 123. Medidas para promover el deporte femenino"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-60",
+      "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "olimpicos": [
@@ -1413,6 +1443,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-58",
       "Artículo 58. Dictamen ambiental."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title5",
+      "art-65",
+      "Artículo 65. Servicio de vigilancia ambiental."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "olvido": [
@@ -1555,6 +1603,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-23",
       "Artículo 23. Salud."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-61",
+      "Artículo 61. Salud y servicios sociales."
     ]
   ],
   "oleoducto": [
@@ -1693,6 +1753,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-9",
       "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "olografa": [
@@ -2971,6 +3037,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "oligopolisticas": [
+    [
+      "BOE-A-1990-23087",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ]
 };

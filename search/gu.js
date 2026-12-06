@@ -1539,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-94",
       "Artículo 94. Facultades de la inspección de transportes"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "guias": [
@@ -4411,6 +4417,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-103",
       "Artículo 103. Sanciones."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title5",
+      "art-37",
+      "Artículo 37. Acta final de la mediación y contenido y v"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-61",
+      "Artículo 61. Colaboración de la Comunidad de Madrid."
     ]
   ],
   "guardadoras": [
@@ -5261,6 +5279,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-41",
       "Artículo 41. Derechos de los padres y familiares."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-102",
+      "Artículo 102. Infracciones graves."
     ]
   ],
   "guardador": [
@@ -8749,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-28",
       "Artículo 28. Comité de Asuntos Internos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-291",
+      "Artículo 291. Celebración y perfeccionamiento de los co"
     ]
   ],
   "guie": [
@@ -10809,6 +10839,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "guion": [
@@ -11255,6 +11291,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-1",
       "Artículo 1. El Presidente o Presidenta."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos."
     ]
   ],
   "guarderia": [
@@ -11473,6 +11527,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-100",
       "Artículo 100. Del personal de vigilancia."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title10",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "gubernamental": [
@@ -13513,6 +13579,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-93",
       "Artículo 93. Deber de reserva."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-24",
+      "Artículo 24. De las colonias felinas."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-37",
+      "Artículo 37. Gestor de expedientes común."
     ]
   ],
   "guiara": [
@@ -13655,6 +13733,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-4",
       "Artículo 4. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-15",
+      "Artículo 15. Portal único y servicios ofrecidos."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-24",
+      "Artículo 24. Procedimientos y servicios."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-43",
+      "Artículo 43. Uso de la inteligencia artificial."
     ]
   ],
   "guiar": [
@@ -14241,6 +14337,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-177",
       "Artículo 177. Colaboración con el ministerio fiscal."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-79",
+      "Artículo 79. Agentes de vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-80",
+      "Artículo 80. Vigilancia privada de la actividad cinegét"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title16",
+      "art-170",
+      "Artículo 170. Agentes de vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title16",
+      "art-171",
+      "Artículo 171. Vigilancia privada de la actividad pesque"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title5",
+      "art-48",
+      "Artículo 48. Competencias de la Administración pública "
     ]
   ],
   "guinovart": [
@@ -15571,6 +15697,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "guian": [
@@ -16341,6 +16473,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-83",
       "Artículo 83. Investigación e innovación deportivas."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-63",
+      "Artículo 63. Contenido del planeamiento de Conjuntos Hi"
     ]
   ],
   "guardados": [
@@ -16923,6 +17061,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-93",
       "Artículo 93. Derechos de los niños, niñas y adolescente"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-28",
+      "Artículo 28. Otros sistemas de asistencia."
     ]
   ],
   "guardada": [
@@ -17041,6 +17185,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "guinamets": [
@@ -17845,6 +17995,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "guarana": [
@@ -17877,6 +18033,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ]
+  ],
+  "guante": [
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
     ]
   ]
 };

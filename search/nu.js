@@ -8975,6 +8975,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-26",
       "Artículo 26. Transmisión."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-57",
+      "Artículo 57. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-156",
+      "Artículo 156. Efectos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-276",
+      "Artículo 276. Parcelación urbanística."
     ]
   ],
   "nulas": [
@@ -9775,6 +9793,84 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-54",
       "Artículo 54. Contravención de la ley en el ámbito contr"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-49",
+      "Artículo 49. Nulidad de licencias."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title5",
+      "art-61",
+      "Artículo 61. Condicionamiento de licencias."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-47",
+      "Artículo 47. Medidas en relación con el transporte y la"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-50",
+      "Artículo 50. Reservas de aparcamiento."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-52",
+      "Artículo 52. Plazos para la transición energética de pa"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-53",
+      "Artículo 53. Infraestructuras de carga de vehículos con"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-81",
+      "Artículo 81. Principios de la ordenación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-294",
+      "Artículo 294. Alcance y límites de los convenios."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-35",
+      "Artículo 35. Régimen autonómico de la evaluación de imp"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-37",
+      "Artículo 37. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza de las normas."
     ]
   ],
   "nulos": [
@@ -15749,6 +15845,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-68",
+      "Artículo 68. Régimen de objetos de arte, antigüedades y"
     ]
   ],
   "nueces": [
@@ -17245,6 +17353,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-37",
       "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-53",
+      "Artículo 53. Tasa por prestación de servicios relaciona"
     ]
   ],
   "numericas": [
@@ -19705,6 +19819,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-17",
       "Artículo 17. Informes finales de las intervenciones."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title4",
+      "art-64",
+      "Artículo 64. Principios generales."
     ]
   ],
   "nutren": [
@@ -20231,6 +20351,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-70",
       "Artículo 70. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 1/1991, de 28 de ene"
     ]
   ],
   "nuda": [
@@ -20793,6 +20919,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-14-ter",
       "Artículo 14 ter. Plazos de presentación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
     ]
   ],
   "numeral": [
@@ -21931,6 +22069,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los planes de integración."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-127",
+      "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
     ]
   ],
   "nube": [
@@ -22483,6 +22627,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-36",
+      "Artículo 36. Promoción de proyectos en IGC."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
     ]
   ],
   "numera": [
@@ -22565,6 +22739,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "numerar": [
@@ -23573,6 +23753,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "articulo-decimoquinto-adaptaciones-en-la-ley-general-de-la-s",
       "Artículo decimoquinto. Adaptaciones en la Ley General d"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-88",
+      "Artículo 88. Obligaciones."
     ]
   ],
   "numeraran": [

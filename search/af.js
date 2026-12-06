@@ -12477,6 +12477,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-25",
       "Artículo 25. Personas beneficiarias y usuarias del punt"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-120",
+      "Artículo 120. Objeto y finalidad social."
     ]
   ],
   "afinidad": [
@@ -15683,6 +15689,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-54",
       "Artículo 54. Modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-32",
+      "Artículo 32. Expulsión."
     ]
   ],
   "afiliado": [
@@ -16343,6 +16367,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title3",
+      "art-148",
+      "Artículo 148. Uniones, federaciones y confederaciones."
     ]
   ],
   "afirmativo": [
@@ -16729,6 +16765,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-35",
       "Artículo 35. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-172",
+      "Artículo 172. Evaluación estratégica de planes y progra"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-174",
+      "Artículo 174. Evaluación de impacto ambiental de proyec"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-85",
+      "Artículo 85. Actas."
     ]
   ],
   "afectarse": [
@@ -16863,6 +16917,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-191",
       "Artículo 191. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-80",
+      "Artículo 80. Reducciones de la base imponible en adquis"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-402",
+      "Artículo 402. Destino del importe de las sanciones."
     ]
   ],
   "afiliados": [
@@ -17755,6 +17821,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de los ciudadanos, las entidades o"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-104",
+      "Artículo 104. Del Inventario General de Bienes Document"
     ]
   ],
   "afronta": [
@@ -18505,6 +18583,48 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-80",
+      "Artículo 80. Reducciones de la base imponible en adquis"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-97",
+      "Artículo 97. Requisitos subjetivos del régimen especial"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de tramitación de los decret"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimiento de tramitación de los decret"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "afectaran": [
@@ -19233,6 +19353,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones específicas en relación con el "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-90",
+      "Artículo 90. Planes de obras, estrategias o planes dire"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-69",
+      "Artículo 69. Limitaciones en las transferencias de créd"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-33",
+      "Artículo 33. Objeto, naturaleza, finalidad y afectación"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-402",
+      "Artículo 402. Destino del importe de las sanciones."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitaciones de las transferencias de créd"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "afectiva": [
@@ -19689,6 +19845,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de los entes locales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-19",
+      "Artículo 19. Cooperación en actuaciones con relevancia "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-28",
+      "Artículo 28. Deberes de los titulares de bienes inscrit"
     ]
   ],
   "afectarlo": [
@@ -20109,6 +20277,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-83",
       "Artículo 83. Aprovechamientos en montes no gestionados "
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-47",
+      "Artículo 47. Ejercicio de la inspección ambiental."
     ]
   ],
   "afectividad": [
@@ -21385,6 +21559,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-61",
+      "Artículo 61. Usos, actividades y construcciones complem"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-108",
+      "Artículo 108. Zonificación."
     ]
   ],
   "afirmada": [
@@ -22309,6 +22495,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-30",
       "Artículo 30. Adopción y acogimiento familiar."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-104",
+      "Artículo 104. Operaciones susceptibles de ser avaladas."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-122",
+      "Artículo 122. Subvenciones a particulares, entidades lo"
     ]
   ],
   "afirmativos": [
@@ -23201,6 +23411,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-98",
+      "Artículo 98. Aguas de pesca controlada."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title4",
+      "art-8",
+      "Artículo 8. Instalación y ampliación de la superficie d"
     ]
   ],
   "aficiones": [
@@ -23679,6 +23919,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-106",
       "Artículo 106. Seguridad Social."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-105",
+      "Artículo 105. Jornada, descanso semanal, fiestas, vacac"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title3",
+      "art-148",
+      "Artículo 148. Uniones, federaciones y confederaciones."
     ]
   ],
   "afrontarse": [
@@ -23911,6 +24163,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-42",
+      "Artículo 42. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-43",
+      "Artículo 43. Cuota fija."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "afecciones": [
@@ -25345,6 +25627,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-261",
+      "Artículo 261. Presupuestos de la edificación."
     ]
   ],
   "afirma": [
@@ -25503,6 +25791,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-34",
       "Artículo 34. Comprobaciones registrales previas a la in"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
     ]
   ],
   "afectando": [
@@ -25985,6 +26279,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-179",
       "Artículo 179. Plazo para el ejercicio de la potestad de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-22",
+      "Artículo 22. Suspensión."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-361",
+      "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-24",
+      "Artículo 24. Las Comisiones Delegadas del Gobierno."
     ]
   ],
   "afianzar": [
@@ -26185,6 +26497,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-74",
       "Artículo 74. De los avales."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-122",
+      "Artículo 122. Objeto de los avales y límites."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-129",
+      "Artículo 129. Operaciones garantizadas por Sociedades d"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "afinidades": [
@@ -26705,6 +27035,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-37",
       "Artículo 37. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-21",
+      "Artículo 21. Prestaciones económicas del sistema públic"
     ]
   ],
   "afectivas": [
@@ -27401,6 +27737,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-22",
+      "Artículo 22. Protocolo de atención educativa a la ident"
     ]
   ],
   "afectaria": [
@@ -28463,6 +28805,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-31",
       "Artículo 31. Planificación conjunta."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-90",
+      "Artículo 90. Contenido del régimen especial de comercia"
     ]
   ],
   "afiliaran": [
@@ -28541,6 +28889,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title43",
       "art-24-12",
       "Artículo 24. Criterios para nuevos aprovechamientos y a"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-87",
+      "Artículo 87. Supuestos previos."
     ]
   ],
   "aficionada": [
@@ -28719,6 +29073,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-103",
       "Artículo 103. Del voluntariado."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "afd614": [
@@ -29447,6 +29807,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-25",
       "Artículo 25. Sujeción a evaluación de impacto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
     ]
   ],
   "afilado": [

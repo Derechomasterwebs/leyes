@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-06T03:32:15.675010+00:00",
+  "generado": "2026-12-06T04:03:06.421506+00:00",
   "desde": "2026-11-06",
   "hasta": "2026-12-06",
-  "total": 105,
+  "total": 106,
   "items": [
     {
       "idBoe": "BOE-A-2026-23176",
@@ -316,6 +316,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-23604/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-16356",
+      "titulo": "Ley Foral 11/2026, de 2 de julio, reguladora del arrendamiento de habitaciones.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 12,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-16356/indice.js"
     },
     {
       "idBoe": "BOE-A-2022-4972",

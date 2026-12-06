@@ -7107,6 +7107,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-4-7",
       "Artículo 4.1-7 Determinación de la carga contaminante d"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-86",
+      "Artículo 86. Evaluación ambiental estratégica."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "eqar": [
@@ -8535,6 +8547,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los planes de integración."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title6",
+      "art-69",
+      "Artículo 69. Formación profesional reglada y ocupaciona"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-194",
+      "Artículo 194. Colaborador con el medio físico."
     ]
   ],
   "equivalentes": [
@@ -9781,6 +9811,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-108",
       "Artículo 108. Procedimiento sancionador y medidas provi"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title2",
+      "art-3",
+      "Artículo 3. Conformidad de las solicitudes de autorizac"
     ]
   ],
   "equipajes": [
@@ -11887,6 +11923,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y naturaleza jurídica de las manco"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios presupuestarios."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-82",
+      "Artículo 82. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-31",
+      "Artículo 31. Contenido del Presupuesto."
     ]
   ],
   "equilibrio": [
@@ -12875,6 +12941,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-117",
       "Artículo 117. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-80",
+      "Artículo 80. Reducciones de la base imponible en adquis"
     ]
   ],
   "equipararan": [
@@ -14067,6 +14139,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-108",
       "Artículo 108. Financiación de prestaciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-8",
+      "Artículo 8. Función social del derecho de propiedad."
     ]
   ],
   "equiparada": [
@@ -14209,6 +14287,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-110",
       "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto de rehabilitación. Rehabilitación"
     ]
   ],
   "equipado": [
@@ -14427,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-122",
       "Artículo 122. Laboratorios de diagnóstico."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "equivalent": [
@@ -15611,6 +15701,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-35",
       "Artículo 35. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
     ]
   ],
   "equiparado": [
@@ -16509,6 +16605,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-52",
       "Artículo 52. Catálogo."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "equitativos": [
@@ -16637,6 +16739,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-18",
       "Artículo 18. Colaboración de la Comisión Nacional de lo"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-14",
+      "Artículo 14. Plan insular de cooperación en obras y ser"
     ]
   ],
   "equiparara": [
@@ -16771,6 +16879,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equiparados": [
@@ -17789,6 +17903,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "equipan": [
@@ -18169,6 +18289,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-32",
       "Artículo 32. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-64",
+      "Artículo 64. Participación local en proyectos de genera"
     ]
   ],
   "equiparar": [
@@ -18377,6 +18503,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equitativas": [
@@ -19129,6 +19261,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-14",
       "Artículo 14. Montes Protectores."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-33",
+      "Artículo 33. Plan presupuestario a medio plazo."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-37",
+      "Artículo 37. Escenarios presupuestarios plurianuales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios específicos."
     ]
   ],
   "equivalga": [
@@ -19203,6 +19353,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-38",
+      "Artículo 38. Canon por aprovechamiento en suelo rústico"
     ]
   ],
   "equiparaciones": [
@@ -19297,6 +19453,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Concepto y tipos."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title8",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-96",
+      "Artículo 96. Contenido."
     ]
   ],
   "equivalen": [
@@ -19567,6 +19735,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "equiparando": [
@@ -19847,6 +20021,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-46",
       "Artículo 46. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "equiparse": [
@@ -20025,6 +20205,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-12",
       "Artículo 12. Coproducciones financieras."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-93",
+      "Artículo 93. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-103",
+      "Artículo 103. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-144",
+      "Artículo 144. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-147",
+      "Artículo 147. Elaboración y aprobación."
     ]
   ],
   "equidos": [
@@ -20743,6 +20947,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-153",
       "Artículo 153. Licencias en supuestos de interés general"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-51",
+      "Artículo 51. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-208",
+      "Artículo 208. Porcentajes para el establecimiento de lo"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-216",
+      "Artículo 216. Bases de actuación del sistema y estatuto"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-217",
+      "Artículo 217. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-230",
+      "Artículo 230. Singularidades del proyecto de reparcelac"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-285",
+      "Artículo 285. Criterios para la reparcelación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title7",
+      "art-308",
+      "Artículo 308. Adjudicación de las actuaciones sobre el "
     ]
   ],
   "equitativamente": [
@@ -21887,6 +22133,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-32",
       "Artículo 32. Normas para el tratamiento de la actividad"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "equipamien": [
@@ -21943,6 +22195,20 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-24",
       "Artículo 24. Ámbito de influencia."
+    ]
+  ],
+  "equivocas": [
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a información veraz."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ]
 };

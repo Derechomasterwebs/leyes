@@ -11203,6 +11203,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-9",
       "Artículo 9. Derecho al buen trato y protección de la in"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -12251,6 +12263,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "negro": [
@@ -14103,6 +14121,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-75",
       "Artículo 75. Derecho de acceso de las personas profesio"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title3",
+      "art-25",
+      "Artículo 25. Prerrogativas de la Hacienda de la Comunid"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title7",
+      "art-102",
+      "Artículo 102. Autorización del Estado."
     ]
   ],
   "negociados": [
@@ -15643,6 +15673,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-40",
       "Artículo 40. Presencia de mujeres y hombres en la negoc"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-10",
+      "Artículo 10. Carácter presencial."
     ]
   ],
   "negociadoras": [
@@ -18609,6 +18645,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-99",
       "Artículo 99. Los inspectores e inspectoras deportivos."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title7",
+      "art-32",
+      "Artículo 32. Personal inspector."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-105",
+      "Artículo 105. Jornada, descanso semanal, fiestas, vacac"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-326",
+      "Artículo 326. De la inspección urbanística."
     ]
   ],
   "negociar": [
@@ -23243,6 +23297,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title7",
+      "art-146",
+      "Artículo 146. Remisión de información al Parlamento."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title1",
+      "art-13",
+      "Artículo 13. Consorcios."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-291",
+      "Artículo 291. Celebración y perfeccionamiento de los co"
     ]
   ],
   "negociaran": [
@@ -23813,6 +23885,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Planes municipales de movilidad."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-92",
+      "Artículo 92. Competencias en materia de convenios."
     ]
   ],
   "negociadores": [
@@ -23961,6 +24039,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "negara": [
@@ -24155,6 +24239,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-192",
       "Artículo 192. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-186",
+      "Artículo 186. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-189",
+      "Artículo 189. Decomisos y rescate de medios de captura "
     ]
   ],
   "necesitados": [
@@ -24355,6 +24451,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-76",
       "Artículo 76. Normas generales."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-39",
+      "Artículo 39. Competencias de la Generalitat."
     ]
   ],
   "negociara": [
@@ -24667,6 +24769,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-37",
       "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-7",
+      "Artículo 7. Neutralidad e imparcialidad de las personas"
     ]
   ],
   "negocian": [
@@ -25289,6 +25397,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-79",
       "Artículo 79. Obligaciones formales de las entidades de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "neta": [
@@ -29199,6 +29313,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Servicios de atención primaria."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-47",
+      "Artículo 47. Adjudicación."
     ]
   ],
   "negase": [
@@ -31319,6 +31439,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-37",
+      "Artículo 37. Finalidad de la reestructuración parcelari"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title7",
+      "art-34",
+      "Artículo 34. Competencias y obligaciones de la administ"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-28",
+      "Artículo 28. Examen del cazador."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "negar": [
@@ -31615,6 +31759,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-24",
+      "Artículo 24. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-17",
+      "Artículo 17. Deber de colaboración."
     ]
   ],
   "negociable": [
@@ -31713,6 +31875,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "negociadas": [
@@ -32581,6 +32749,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-43",
       "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
     ]
   ],
   "negros": [
@@ -32667,6 +32841,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Deberes de las personas propietarias de su"
     ]
   ],
   "negando": [
@@ -32693,6 +32879,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-88",
       "Artículo 88. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-68",
+      "Artículo 68. Infracciones graves."
     ]
   ],
   "negociando": [
@@ -32775,6 +32967,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title2",
+      "art-8",
+      "Artículo 8. Personas trans menores de edad."
     ]
   ],
   "negado": [
@@ -32969,6 +33167,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-26",
+      "Artículo 26. Baja voluntaria."
     ]
   ],
   "negrita": [
@@ -33167,6 +33371,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     [
       "BOE-A-2019-281",
       "title2",
+      "art-39",
+      "Artículo 39. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
       "art-39",
       "Artículo 39. Cooperación internacional al desarrollo."
     ]
@@ -33407,6 +33617,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "nervio": [
@@ -33644,6 +33860,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     ],
     [
       "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5118",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -34421,6 +34643,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-102",
       "Artículo 102. Creación de la tasa por el acceso a las i"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "necesitase": [
@@ -34817,6 +35045,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "net": [
@@ -34945,6 +35179,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-36",
       "Artículo 36. Colaboración y cooperación internacionales"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto y objeto."
     ]
   ],
   "neutrales": [
@@ -35751,6 +35991,168 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Encargos a entes instrumentales."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión de Planificación y Gobernanza de l"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-4",
+      "Artículo 4. Comité Director de Planes y Proyectos."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad responsable de los proyectos fina"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-6",
+      "Artículo 6. Control de los proyectos financiados con fo"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-7",
+      "Artículo 7. Rendición de cuentas al Gobierno y al Parla"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos de planificación estratégica p"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrucciones de gestión."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización de los recursos."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de personas."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-13",
+      "Artículo 13. Unidades administrativas de carácter provi"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación de los recursos humanos en los "
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de personal estatutario de ca"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación de urgencia y despacho prefere"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-29",
+      "Artículo 29. Exceptuación del trámite preceptivo de aut"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-31",
+      "Artículo 31. Asesoramiento y supervisión."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-33",
+      "Artículo 33. Exención de la exigencia de retención del "
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-43",
+      "Artículo 43. Bases reguladoras y convocatoria de las su"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones de concurrencia no competitiv"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-45",
+      "Artículo 45. Convocatoria abierta de subvenciones."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-46",
+      "Artículo 46. Otras medidas para la mejora de la gestión"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title5",
+      "art-48",
+      "Artículo 48. Convenios para la ejecución de proyectos c"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen jurídico de los convenios para la "
     ]
   ],
   "nep": [
@@ -36677,6 +37079,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-125",
       "Artículo 125. Atención a personas menores en riesgo o s"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-44",
+      "Artículo 44. Iniciación a solicitud de los interesados "
     ]
   ],
   "nerja": [
@@ -38095,6 +38503,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ]
+  ],
+  "nea": [
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-24",
+      "Artículo 24. Adaptación de las instalaciones a la econo"
     ]
   ]
 };

@@ -643,6 +643,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-569-41",
       "Artículo 569-41. Hipoteca en caso de sustitución fideic"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "historico": [
@@ -2601,6 +2607,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "hibrida": [
@@ -7855,6 +7867,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-165",
       "Artículo 165. Efectos y reingreso al servicio activo en"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-105",
+      "Artículo 105. Jornada, descanso semanal, fiestas, vacac"
     ]
   ],
   "historica": [
@@ -10977,6 +10995,108 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones en suelo no urbanizable con val"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-84",
+      "Artículo 84. Criterios competenciales."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-86",
+      "Artículo 86. Conformidad con la planificación hidrológi"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-92",
+      "Artículo 92. Entrega de obras."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-94",
+      "Artículo 94. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-144",
+      "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-147",
+      "Artículo 147. Mejora de la conectividad del hábitat."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-148",
+      "Artículo 148. Otras actuaciones sobre el dominio públic"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "hierbas": [
@@ -11309,6 +11429,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición de suelo agrario infrautilizado"
     ]
   ],
   "higiene": [
@@ -12480,6 +12606,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2007-1896",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-13622",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2003-13622",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-13622",
       "title1",
       "art-3",
       "Artículo 3."
@@ -16067,6 +16211,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-100",
+      "Artículo 100. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios generales de otras políticas se"
     ]
   ],
   "hidraulico": [
@@ -18755,6 +18923,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la Administración regional."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis."
     ]
   ],
   "hipotecarios": [
@@ -20777,6 +20957,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-50",
       "Artículo 50. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-6",
+      "Artículo 6. Publicaciones en la web corporativa."
     ]
   ],
   "hipotecaria": [
@@ -26269,6 +26455,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-22",
       "Artículo 22. Ayudas para el pago de alquiler."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la capacidad de disponer."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-44",
+      "Artículo 44. Modalidades."
     ]
   ],
   "hipotecado": [
@@ -27191,6 +27389,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-142",
       "Artículo 142. Residencias y hogares específicos para pr"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias para el ejercicio de la potes"
     ]
   ],
   "hicieran": [
@@ -27643,6 +27847,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-172",
       "Artículo 172. Reintegro de subvenciones."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Responsabilidad solidaria y subsidiari"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-45",
+      "Artículo 45. Expropiación."
     ]
   ],
   "hitos": [
@@ -28449,6 +28671,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/2015, de 23 de ab"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-56",
+      "Artículo 56. Decreto por el que se acuerda el inicio de"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-64",
+      "Artículo 64. Acuerdo de reordenación parcelaria."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "hidroelectricos": [
@@ -29335,6 +29575,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-57",
       "Artículo 57. Protección cautelar y suspensión de obras."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-108",
+      "Artículo 108. Sucesión de empresas, contratos y concesi"
     ]
   ],
   "hipocarbonicos": [
@@ -30201,6 +30447,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-140",
       "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
     ]
   ],
   "hidrologico": [
@@ -32535,6 +32787,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Zonas Protectoras."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-135",
+      "Artículo 135. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-10",
+      "Artículo 10. Asesoramiento técnico y entidades colabora"
     ]
   ],
   "hidrogeologicas": [
@@ -32761,6 +33025,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-29",
       "Artículo 29. Aguas subterráneas."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "hidrologicas": [
@@ -33063,6 +33333,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. Reservas hidrológicas por motivos ambienta"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "hidroelectricas": [
@@ -33275,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de los artículos 19 y 20 del "
     ]
   ],
   "hidroelectrico": [
@@ -33677,6 +34001,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
     ]
   ],
   "hidrocarburo": [
@@ -34777,6 +35107,84 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-86",
       "Artículo 86. La Normativa Básica de Instalaciones y Equ"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-8",
+      "Artículo 8. Transporte de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-22",
+      "Artículo 22. Destino de animales extraviados, abandonad"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-23",
+      "Artículo 23. De los centros y casas de acogida."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title7",
+      "art-34",
+      "Artículo 34. Competencias y obligaciones de la administ"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-36",
+      "Artículo 36. Control de poblaciones de animales en el e"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-72",
+      "Artículo 72. Granjas y explotaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-167",
+      "Artículo 167. Condiciones de funcionamiento de las expl"
     ]
   ],
   "hibridada": [
@@ -34991,6 +35399,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-149",
       "Artículo 149. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-16",
+      "Artículo 16. Información contenida en el Mapa Agronómic"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-138",
+      "Artículo 138. Protección de los recursos genéticos pesq"
     ]
   ],
   "hibridas": [
@@ -35263,6 +35683,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-53",
       "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-9",
+      "Artículo 9. Piezas de caza en cautividad."
     ]
   ],
   "hibridos": [
@@ -35763,6 +36189,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-13",
       "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "hibridaciones": [
@@ -36495,6 +36933,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-78",
       "Artículo 78. Bienes del patrimonio industrial."
+    ],
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 6/2002, de 12 de ju"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "higienica": [
@@ -37539,6 +38007,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-54",
       "Artículo 54. Puesta en valor de los servicios de los ec"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "hidromorfologicas": [
@@ -40219,6 +40693,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la Administración regional."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico: categorías y subcategorías."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "hidronivel": [
@@ -40887,6 +41373,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-69",
+      "Artículo 69. Usos admisibles en los asentamientos."
     ]
   ],
   "hidroabsorbentes": [
@@ -41465,6 +41957,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "hidrofugas": [
@@ -42507,6 +43005,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-32",
       "Artículo 32. Anticuario."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Assessor del Mecenatge."
     ]
   ],
   "hidrotratamiento": [
@@ -42809,6 +43313,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
     ]
   ],
   "hiera": [
@@ -42817,6 +43327,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [
@@ -43081,6 +43597,28 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ]
+  ],
+  "hidrobiologicos": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-120",
+      "Artículo 120. Práctica de la pesca extractiva."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-147",
+      "Artículo 147. Mejora de la conectividad del hábitat."
+    ]
+  ],
+  "hidrobombeo": [
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-43",
+      "Artículo 43. Integración en el sistema eléctrico de las"
     ]
   ]
 };

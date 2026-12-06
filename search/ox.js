@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-121",
+      "Artículo 121. Práctica de la pesca de captura y suelta."
     ]
   ],
   "oxodegradable": [
@@ -417,6 +423,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title4",
       "art-21",
       "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-54",
+      "Artículo 54. Transporte marítimo y puertos."
     ]
   ],
   "oxido": [
@@ -949,6 +961,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "oxidante": [
@@ -1137,6 +1155,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "oxofragmentable": [

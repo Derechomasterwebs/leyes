@@ -2647,6 +2647,48 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-14-ter",
       "Artículo 14 ter. Plazos de presentación."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-71",
+      "Artículo 71. Procedimiento especial de reestructuración"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-82",
+      "Artículo 82. Transmisiones y arrendamientos de terrenos"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-10",
+      "Artículo 10. Derecho de tanteo y retracto convencional."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-25",
+      "Artículo 25. Obligaciones y responsabilidad de las pers"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-26",
+      "Artículo 26. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title5",
+      "art-65",
+      "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-301",
+      "Artículo 301. Régimen de los derechos de tanteo y retra"
     ]
   ],
   "onzas": [
@@ -2673,6 +2715,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación y concepto de oro de "
     ]
   ],
   "onerosa": [
@@ -3269,6 +3317,54 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-77",
+      "Artículo 77. Obligaciones de los titulares de documento"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-89",
+      "Artículo 89. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title3",
+      "art-29",
+      "Artículo 29. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-208",
+      "Artículo 208. Porcentajes para el establecimiento de lo"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-129",
+      "Artículo 129. Infracciones leves."
     ]
   ],
   "onomastica": [
@@ -3363,6 +3459,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title12",
       "art-117",
       "Artículo 117. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-46",
+      "Artículo 46. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas provisionales urgentes."
     ]
   ],
   "onda": [
@@ -4783,6 +4891,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación y concepto de oro de "
     ]
   ],
   "onomastico": [
@@ -5163,6 +5277,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-26",
       "Artículo 26. Dotación de vestuario."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ]
 };

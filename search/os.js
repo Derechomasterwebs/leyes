@@ -4371,6 +4371,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-41",
       "Artículo 41. Personal funcionario de carrera."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-47",
+      "Artículo 47. Naturaleza y competencias del consejo rect"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-25",
+      "Artículo 25. Consorcios Insulares de Vivienda."
     ]
   ],
   "ostentada": [
@@ -6279,6 +6303,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. Desplazamientos a pie y en bicicleta."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-45",
+      "Artículo 45. Iniciativa de reestructuración parcelaria "
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-102",
+      "Artículo 102. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-90",
+      "Artículo 90. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-21",
+      "Artículo 21. Comisión de Valoraciones de Canarias."
     ]
   ],
   "ostentando": [
@@ -6851,6 +6899,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-61",
       "Artículo 61. Sistema de promoción."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-25",
+      "Artículo 25. Consorcios Insulares de Vivienda."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-194",
+      "Artículo 194. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-224",
+      "Artículo 224. Sociedad mercantil."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-24",
+      "Artículo 24. Señalización."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "ostentaria": [
@@ -6867,6 +6945,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-32",
       "Artículo 32. Encargos de los poderes adjudicadores a me"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title5",
+      "art-32",
+      "Artículo 32. Régimen jurídico de las encomiendas de ges"
     ]
   ],
   "ostentase": [
@@ -7191,6 +7275,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-85",
       "Artículo 85. Periodos de prueba."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title4",
+      "art-54",
+      "Artículo 54. Sujetos responsables."
     ]
   ],
   "oscilara": [
@@ -8013,6 +8103,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "ostentaba": [
@@ -8701,6 +8797,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
     ]
   ],
   "oseo": [
@@ -9067,6 +9169,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ostentosos": [
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-55",
+      "Artículo 55."
     ]
   ]
 };

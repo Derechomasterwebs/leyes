@@ -1675,6 +1675,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-34",
+      "Artículo 34. Autorizaciones en zonas de protección."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-79",
+      "Artículo 79. Servicios accesorios incluidos en el régim"
     ]
   ],
   "dragados": [
@@ -2137,6 +2161,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title14",
       "art-14-33",
       "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "drenajes": [
@@ -2723,6 +2753,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-169",
       "Artículo 169. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 9/1998, de 22 de ju"
     ]
   ],
   "drogodependientes": [
@@ -3003,6 +3039,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-31",
       "Artículo 31. Concepto de operaciones fuera de límites."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "drenados": [
@@ -3465,6 +3507,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "draco": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "drago": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "dracaena": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

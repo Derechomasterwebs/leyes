@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-37",
+      "Artículo 37. Promoción de una cultura inclusiva."
     ]
   ],
   "windsurfing": [

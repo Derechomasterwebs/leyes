@@ -37,6 +37,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-101",
       "Artículo 101. Clasificación y promoción de las ferias c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "ferroviarias": [
@@ -7503,6 +7521,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-36",
       "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-38",
+      "Artículo 38. Fondo de contingencia."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios generales de otras políticas se"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-58",
+      "Artículo 58. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-62",
+      "Artículo 62. Atención de emergencias y protección civil"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "fechadas": [
@@ -15989,6 +16043,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-71",
       "Artículo 71. Suscripción y transmisión de la Deuda de N"
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-95",
+      "Artículo 95. Normas generales aplicables al endeudamien"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "federal": [
@@ -16867,6 +16939,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-72",
       "Artículo 72. Estiércoles y purines."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "fermentada": [
@@ -17165,6 +17243,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones de la ley."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "feder": [
@@ -18537,6 +18627,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-165",
       "Artículo 165. Plazo de recepción de reclamaciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-124",
+      "Artículo 124. Organización de eventos deportivos y soci"
     ]
   ],
   "fes": [
@@ -19247,6 +19343,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-166",
       "Artículo 166. Órganos y plazos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
     ]
   ],
   "federada": [
@@ -19645,6 +19747,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-124",
       "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones de la ley."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-125",
+      "Artículo 125. Medidas específicas para los eventos depo"
     ]
   ],
   "federatario": [
@@ -20269,6 +20383,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-46",
       "Artículo 46. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-347",
+      "Artículo 347. Eficacia temporal de las licencias."
     ]
   ],
   "festivo": [
@@ -20741,6 +20861,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-50",
       "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-15",
+      "Artículo 15. Cotos de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-24",
+      "Artículo 24. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-41",
+      "Artículo 41. Distancias de seguridad y restricciones po"
     ]
   ],
   "ferrea": [
@@ -24261,6 +24399,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-90",
+      "Artículo 90. Planes de obras, estrategias o planes dire"
     ]
   ],
   "ferreteria": [
@@ -24363,6 +24507,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-22",
+      "Artículo 22. Funciones de representación del Gobierno d"
     ]
   ],
   "fecharlo": [
@@ -25119,6 +25269,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-127",
       "Artículo 127. Tarifas."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-28",
+      "Artículo 28. Organización de eventos, actos públicos y "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "fechando": [
@@ -25203,6 +25365,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ],
   "fenotipo": [
@@ -25243,6 +25411,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-10",
+      "Artículo 10. Animales sujetos a identificación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazos de identificación y cambio de titul"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "felinas": [
@@ -25305,6 +25509,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-24",
+      "Artículo 24. De las colonias felinas."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title5",
+      "art-25",
+      "Artículo 25. Entidades colaboradoras de protección anim"
     ]
   ],
   "feriados": [
@@ -26747,6 +26969,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "feminizacion": [
@@ -27421,6 +27649,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-58",
+      "Artículo 58. Determinaciones de ordenación de directa a"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-71",
+      "Artículo 71. Criterios generales."
     ]
   ],
   "ferreos": [
@@ -27435,6 +27675,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "fenotipica": [
@@ -27505,6 +27751,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-116",
+      "Artículo 116. Cebos y señuelos prohibidos."
     ]
   ],
   "felipe": [
@@ -28021,6 +28273,28 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "felinos": [
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ]
+  ],
+  "felino": [
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ]
 };

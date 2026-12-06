@@ -5663,6 +5663,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-114",
       "Artículo 114. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-71",
+      "Artículo 71. Procedimiento especial de reestructuración"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-75",
+      "Artículo 75. Incentivos fiscales durante los procesos d"
     ]
   ],
   "beneficioso": [
@@ -5827,6 +5839,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines, finalidades y principios de la ley."
     ]
   ],
   "bellas": [
@@ -6393,6 +6411,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos consultivos."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "beneficas": [
@@ -7051,6 +7075,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title33",
       "art-33-6",
       "Artículo 33.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del apartado 1 y de las letra"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-300",
+      "Artículo 300. Enajenación de los bienes."
     ]
   ],
   "becas": [
@@ -8759,6 +8795,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1-14",
       "Artículo 1.3-5 Responsables tributarios."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title7",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia, participación y sensibiliza"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-54",
+      "Artículo 54. Deberes de las personas propietarias en ac"
     ]
   ],
   "bebidas": [
@@ -11395,6 +11461,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title33",
       "art-33-28",
       "Artículo 33.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "beneficencia": [
@@ -11915,6 +11987,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-132",
       "Artículo 132. Plan de vigilancia."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "belico": [
@@ -12055,6 +12139,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-271",
       "Artículo 271. Procedimientos de adopción internacional."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title9",
+      "art-107",
+      "Artículo 107. Modificación del Decreto ley 10/2024, de "
     ]
   ],
   "beneficia": [
@@ -12185,6 +12275,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title12",
       "art-190",
       "Artículo 190. De la situación de estancia de larga dura"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "beneficiar": [
@@ -12547,6 +12643,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-67",
       "Artículo 67. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-39",
+      "Artículo 39. Archivos que integran la Red de Archivos d"
     ]
   ],
   "benefician": [
@@ -12863,6 +12965,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-76",
+      "Artículo 76. Efectos del reconocimiento voluntario de r"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-135",
+      "Artículo 135. Objeto y normas aplicables."
     ]
   ],
   "beber": [
@@ -13149,6 +13263,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-132",
       "Artículo 132. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title7",
+      "art-29",
+      "Artículo 29. Financiación."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title6",
+      "art-141",
+      "Artículo 141. Régimen general."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-259",
+      "Artículo 259. Actuaciones urbanísticas aisladas."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-319",
+      "Artículo 319. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title7",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "beneficiadas": [
@@ -13307,6 +13457,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-101",
       "Artículo 101. Actuación simplificada de nueva urbanizac"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title7",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
     ]
   ],
   "benefactores": [
@@ -13405,6 +13561,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-4",
       "Artículo 4. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-61",
+      "Artículo 61. Contenido de las bases de reestructuración"
     ]
   ],
   "beneficos": [
@@ -14901,6 +15063,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-113",
       "Artículo 113. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-339",
+      "Artículo 339. Objeto y normativa aplicable."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title6",
+      "art-51",
+      "Artículo 51. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -15107,6 +15281,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-91",
       "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "belleza": [
@@ -15259,6 +15439,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
     ]
   ],
   "becario": [
@@ -15505,6 +15691,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-68",
       "Artículo 68. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-385",
+      "Artículo 385. Atentados a bienes histórico-culturales"
     ]
   ],
   "beneficiaren": [
@@ -15895,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-196",
       "Artículo 196. Consecuencias de la asunción de la tutela"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title6",
+      "art-74",
+      "Artículo 74. Compra y contratación pública verde."
     ]
   ],
   "beneficiase": [
@@ -16919,6 +17123,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "beneficiarlos": [
@@ -17197,6 +17407,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "beps": [
@@ -18097,6 +18313,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-36",
       "Artículo 36. Apoyo económico por otras administraciones"
+    ]
+  ],
+  "beneficiocoste": [
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-147",
+      "Artículo 147. Mejora de la conectividad del hábitat."
     ]
   ]
 };

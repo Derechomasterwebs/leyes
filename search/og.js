@@ -56,5 +56,73 @@ window.BOE_SEARCH_SHARDS["og"] = {
       "art-20",
       "Artículo 20. Documentación para la tramitación del régi"
     ]
+  ],
+  "ogr": [
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-21",
+      "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones de la Red de Tierras."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-23",
+      "Artículo 23. Oficinas gestoras de la Red de Tierras (OG"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-24",
+      "Artículo 24. Registro de la OGR."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicios a prestar por las OGR."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-26",
+      "Artículo 26. Responsabilidades de gestión por las OGR."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-27",
+      "Artículo 27. Destino de las parcelas integrantes de las"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad de las parcelas integrantes de "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-29",
+      "Artículo 29. De la comprobación y control de parcelas."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-30",
+      "Artículo 30. Encargo de intermediación a la oficina ges"
+    ]
   ]
 };

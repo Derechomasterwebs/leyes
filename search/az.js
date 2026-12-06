@@ -1651,6 +1651,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54-bis",
+      "Artículo 54 bis. Tipo de gravamen reducido del 5 %."
     ]
   ],
   "azul": [
@@ -2127,6 +2133,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión Canaria de Acción Climática y "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina Canaria de Acción Climática."
     ]
   ],
   "azudes": [
@@ -2237,6 +2261,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-101",
+      "Artículo 101. Aguas no pescables por razón de sitio."
     ]
   ],
   "azucarado": [
@@ -3105,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-4-2",
       "Artículo 4.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
     ]
   ],
   "azuebar": [

@@ -637,6 +637,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title6",
+      "art-43",
+      "Artículo 43. De las infracciones de las entidades media"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title6",
+      "art-44",
+      "Artículo 44. De las infracciones de las personas mediad"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones administrativas."
     ]
   ],
   "vulnerar": [
@@ -1125,6 +1149,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-24",
       "Artículo 24. Actuaciones específicas en los centros edu"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title6",
+      "art-43",
+      "Artículo 43. De las infracciones de las entidades media"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title6",
+      "art-44",
+      "Artículo 44. De las infracciones de las personas mediad"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-47",
+      "Artículo 47. Inderogabilidad singular de los reglamento"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-48",
+      "Artículo 48. Principios de jerarquía y competencia."
     ]
   ],
   "vulnerado": [
@@ -1391,6 +1451,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-171",
       "Artículo 171. Faltas graves."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-395",
+      "Artículo 395. Personas responsables."
     ]
   ],
   "vuelva": [
@@ -4679,6 +4745,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1997, de 20 de may"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
     ]
   ],
   "vuelo": [
@@ -7433,6 +7505,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-53",
       "Artículo 53. Autorización de obras e intervenciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-324",
+      "Artículo 324. Alcance y principios."
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "vulneradas": [
@@ -7447,6 +7531,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-44",
       "Artículo 44. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-327",
+      "Artículo 327. De la legitimación para el ejercicio de a"
     ]
   ],
   "vulcanologica": [
@@ -7739,6 +7829,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-138",
       "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title5",
+      "art-134",
+      "Artículo 134. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-102",
+      "Artículo 102. Régimen jurídico."
     ]
   ],
   "vuelvan": [
@@ -7945,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "vuelen": [
@@ -8639,6 +8747,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-25",
       "Artículo 25. Espacios vulnerables."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ],
   "vui": [
@@ -9019,6 +9133,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Protección prioritaria de los derechos de p"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan Canario de Adaptación Climática (PCAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-57",
+      "Artículo 57. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-61",
+      "Artículo 61. Salud y servicios sociales."
     ]
   ],
   "vuelven": [
@@ -9291,6 +9423,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-53",
       "Artículo 53. Autorización de obras e intervenciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "vuelto": [

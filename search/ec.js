@@ -8201,6 +8201,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-25",
       "Artículo 25. Espacios vulnerables."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-60",
+      "Artículo 60. Recursos hídricos."
     ]
   ],
   "eco": [
@@ -8817,6 +8823,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-79",
       "Artículo 79. Promoción y protección de la calidad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-93",
+      "Artículo 93. Clasificación de las masas de agua por su "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-116",
+      "Artículo 116. Espacios incluidos en la Red Natura 2000."
     ]
   ],
   "ecologicos": [
@@ -9807,6 +9831,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantía del derecho al medio ambiente sal"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title4",
+      "art-56",
+      "Artículo 56. Programas y acciones de protección del med"
     ]
   ],
   "eclesiasticas": [
@@ -9989,6 +10019,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-10",
       "Artículo 10. Colaboración con la Iglesia Católica y otr"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-8",
+      "Artículo 8. Colaboración con la Iglesia Católica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-122",
+      "Artículo 122. Subvenciones a particulares, entidades lo"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-33",
+      "Artículo 33. Transmisión de bienes."
     ]
   ],
   "eclesiastica": [
@@ -10979,6 +11027,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "ecorregiones": [
@@ -11819,6 +11873,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios inspiradores y fines de la orden"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ecoinnovacion": [
@@ -11827,6 +11887,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-33",
       "Artículo 33. Medidas."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title6",
+      "art-74",
+      "Artículo 74. Compra y contratación pública verde."
     ]
   ],
   "ecoeficiente": [
@@ -12943,6 +13009,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "ecr": [
@@ -14567,6 +14657,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-71",
       "Artículo 71. Actuaciones de control ambiental periódico"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-45",
+      "Artículo 45. Programas de inspección ambiental integrad"
     ]
   ],
   "ecogestion": [
@@ -14605,6 +14701,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-71",
       "Artículo 71. Actuaciones de control ambiental periódico"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-45",
+      "Artículo 45. Programas de inspección ambiental integrad"
     ]
   ],
   "ecc": [
@@ -15813,6 +15915,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-113",
+      "Artículo 113. Artes auxiliares de pesca."
     ]
   ],
   "ecais": [
@@ -15861,6 +15969,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-23",
       "Artículo 23. Educación sobre cambio climático y transic"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title6",
+      "art-71",
+      "Artículo 71. Promoción de sistemas de gestión ambiental"
     ]
   ],
   "ecoeficiencia": [
@@ -16127,6 +16241,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title30",
       "art-30-13",
       "Artículo 30.3-3 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-46",
+      "Artículo 46. Calificación de las viviendas de protecció"
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas especiales en relación con la repara"
     ]
   ],
   "ecoculturales": [
@@ -16163,6 +16289,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-55",
       "Artículo 55. Planes Especiales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
     ]
   ],
   "ecn42": [
@@ -16267,6 +16399,46 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecuanime": [
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de simplificación administrativa."
+    ]
+  ],
+  "ecoeficientes": [
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ]
+  ],
+  "ecoembalajes": [
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 1/1999, de 29 de en"
+    ]
+  ],
+  "ecoembes": [
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 1/1999, de 29 de en"
+    ]
+  ],
+  "economizandolos": [
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ]
 };

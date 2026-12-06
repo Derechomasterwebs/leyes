@@ -4635,6 +4635,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-216",
       "Artículo 216. Delegación de guarda para estancias con f"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-265",
+      "Artículo 265. Incumplimiento de la persona adjudicatari"
     ]
   ],
   "oirle": [

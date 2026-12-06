@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "pholliota": [
@@ -123,6 +129,14 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "title1",
       "art-4",
       "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "phoenicea": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

@@ -415,6 +415,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Obras, instalaciones y demás actividades e"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "municipal": [
@@ -9279,6 +9285,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-151",
       "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de identificación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-149",
+      "Artículo 149. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-165",
+      "Artículo 165. Explotaciones de acuicultura."
     ]
   ],
   "muladares": [
@@ -9697,6 +9739,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-116",
+      "Artículo 116. Cebos y señuelos prohibidos."
     ]
   ],
   "muestreo": [
@@ -11039,6 +11087,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-23",
       "Artículo 23. Derecho de información."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-24",
+      "Artículo 24. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-108",
+      "Artículo 108. Reducción por pronto pago."
     ]
   ],
   "multidisciplinar": [
@@ -11689,6 +11749,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-40",
       "Artículo 40. Derechos de las personas con discapacidad "
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-9",
+      "Artículo 9. Oficina de Simplificación Administrativa y "
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-23",
+      "Artículo 23. Consejo de Archivos de la Comunidad de Mad"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-24",
+      "Artículo 24. Comisión de Acceso y Valoración de Documen"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-25",
+      "Artículo 25. Comisión de Archivo de la Asamblea de Madr"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos específicos de las personas usuar"
     ]
   ],
   "multilingues": [
@@ -12313,6 +12403,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-31",
       "Artículo 31. Información, Orientación y Asesoramiento."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
     ]
   ],
   "mundial": [
@@ -13787,6 +13883,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-34",
       "Artículo 34. Protección del menor."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "mutuo": [
@@ -23387,6 +23507,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-75",
       "Artículo 75. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-78",
+      "Artículo 78. Plazos."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-32",
+      "Artículo 32. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-333",
+      "Artículo 333. Actuaciones exentas."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-385",
+      "Artículo 385. Atentados a bienes histórico-culturales"
     ]
   ],
   "multilaterales": [
@@ -25859,6 +26015,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Estructura funcional del Sistema Público V"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-38",
+      "Artículo 38. Atención integrada de carácter social y sa"
     ]
   ],
   "mutua": [
@@ -30943,6 +31105,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-19",
       "Artículo 19. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-15",
+      "Artículo 15. Dación en pago de viviendas protegidas de "
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la capacidad de disponer."
     ]
   ],
   "multiplo": [
@@ -31125,6 +31299,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto y comunicación de participaciones"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-66",
+      "Artículo 66. Tasa por prestación de servicios administr"
     ]
   ],
   "multimedia": [
@@ -31313,6 +31493,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title6",
+      "art-92",
+      "Artículo 92. Documentación, informatización y divulgaci"
     ]
   ],
   "murales": [
@@ -33499,6 +33691,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2019-1794",
+      "title1",
+      "art-2",
+      "Artículo 2. Aplicación de las mejoras voluntarias del s"
+    ],
+    [
+      "BOE-A-2019-1794",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación de las mejoras voluntarias del s"
     ]
   ],
   "multisectoriales": [
@@ -35971,6 +36175,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Secciones museísticas de la Memoria Democrá"
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto, fines y funciones."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Assessor del Mecenatge."
     ]
   ],
   "mueble": [
@@ -36471,6 +36687,84 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-46",
       "Artículo 46. Normas específicas de protección y conserv"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-363",
+      "Artículo 363. Presupuesto, procedimiento y eficacia."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-11",
+      "Artículo 11. Órganos asesores."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-14",
+      "Artículo 14. Clasificación."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-45",
+      "Artículo 45. Expropiación."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-69",
+      "Artículo 69. Conservación y restauración."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-73",
+      "Artículo 73. Actuaciones de urgencia."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-85",
+      "Artículo 85. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-97",
+      "Artículo 97. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de declaración de Bienes mue"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-45",
+      "Artículo 45. Régimen específico de protección."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-47",
+      "Artículo 47. Criterios generales de intervención."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos de los titulares de bienes mueble"
     ]
   ],
   "mutualista": [
@@ -37653,6 +37947,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "muface": [
@@ -38891,6 +39197,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-24",
       "Artículo 24. Definición y determinación del aprovechami"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-42",
+      "Artículo 42. Cuota íntegra."
     ]
   ],
   "multiplicadores": [
@@ -40059,6 +40371,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-555-5",
       "Artículo 555-5. Gastos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "muelle": [
@@ -42705,6 +43023,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-68",
       "Artículo 68. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-63",
+      "Artículo 63. Descubrimiento de bienes arqueológicos."
     ]
   ],
   "museisticos": [
@@ -44737,6 +45061,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-72",
+      "Artículo 72. Granjas y explotaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-76",
+      "Artículo 76. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-137",
+      "Artículo 137. Cupos de captura."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-168",
+      "Artículo 168. Comercialización y transporte de los recu"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-186",
+      "Artículo 186. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-189",
+      "Artículo 189. Decomisos y rescate de medios de captura "
     ]
   ],
   "multidivisa": [
@@ -44999,6 +45365,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-110",
       "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "mudanzas": [
@@ -45165,6 +45537,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-28",
       "Artículo 28. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "multimodales": [
@@ -45877,6 +46255,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos legales."
     ]
   ],
   "muevan": [
@@ -46241,6 +46625,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-30",
       "Artículo 30. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "musculatura": [
@@ -46791,6 +47181,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "mutacion": [
@@ -46997,6 +47393,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-245",
+      "Artículo 245. Bienes de dominio público."
     ]
   ],
   "mutilado": [
@@ -47193,6 +47595,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
     ]
   ],
   "multipunto": [
@@ -48131,6 +48557,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-31",
       "Artículo 31. Clasificación de los servicios de interven"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title4",
+      "art-26",
+      "Artículo 26. De la formación de las personas mediadoras"
     ]
   ],
   "mucosas": [
@@ -48347,6 +48779,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "multicriterio": [
@@ -48491,6 +48929,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-73",
       "Artículo 73. Ocupación y comiso."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
     ]
   ],
   "muda": [
@@ -48853,6 +49297,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multiespecificas": [
@@ -49113,6 +49563,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Cauces de participación juvenil."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-24",
+      "Artículo 24. Niveles de atención del sistema público de"
     ]
   ],
   "multiprofesional": [
@@ -49353,6 +49809,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-75",
       "Artículo 75. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto, fines y funciones."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-84",
+      "Artículo 84. Concepto de museo y de colección museográf"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-85",
+      "Artículo 85. Acceso a los museos y a las colecciones mu"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-86",
+      "Artículo 86. Régimen jurídico."
     ]
   ],
   "muera": [
@@ -49985,6 +50471,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-72",
       "Artículo 72. Reproducción."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-84",
+      "Artículo 84. Concepto de museo y de colección museográf"
     ]
   ],
   "mutualizar": [
@@ -50129,6 +50621,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la política de desarrollo ru"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-18",
+      "Artículo 18. Delimitación y funciones del parque agrari"
     ]
   ],
   "multirriesgo": [
@@ -51637,6 +52135,56 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-32",
       "Artículo 32. Las campañas de promoción deportiva."
+    ]
+  ],
+  "mustelidos": [
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-10",
+      "Artículo 10. Animales sujetos a identificación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazos de identificación y cambio de titul"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ]
+  ],
+  "mullas": [
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-41",
+      "Artículo 41"
+    ]
+  ],
+  "munidopsis": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "municionado": [
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -1053,6 +1053,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-78",
+      "Artículo 78. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-85",
+      "Artículo 85. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-60",
+      "Artículo 60. Actuaciones ilícitas en el Patrimonio Arqu"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-64",
+      "Artículo 64. Premio por descubrimiento."
     ]
   ],
   "ilegal": [
@@ -2865,6 +2901,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-137",
+      "Artículo 137. Reparación y decomiso."
     ]
   ],
   "ilicito": [
@@ -4033,6 +4087,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-147",
       "Artículo 147. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title6",
+      "art-141",
+      "Artículo 141. Régimen general."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title7",
+      "art-156",
+      "Artículo 156. Responsabilidad de los Interventores y or"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por daños y perjuicios."
     ]
   ],
   "ilimitada": [
@@ -4221,6 +4293,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-9",
       "Artículo 9. Personalidad jurídica, responsabilidad cons"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "ilegalidades": [
@@ -4513,6 +4591,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-171",
       "Artículo 171. Actuación de la Administración."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-358",
+      "Artículo 358. Clasificación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-368",
+      "Artículo 368. Medidas de ejecución forzosa y causa expr"
     ]
   ],
   "ilicitos": [
@@ -5067,6 +5163,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho a la libre asociación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-176",
+      "Artículo 176. Graduación de sanciones."
     ]
   ],
   "ilustrisima": [
@@ -7673,6 +7775,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-41",
+      "Artículo 41. Órdenes de suspensión y paralización."
     ]
   ],
   "ilustrada": [
@@ -8491,6 +8605,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantía del derecho al honor, a la intimi"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Deberes de las personas propietarias de su"
     ]
   ],
   "ilegitimidad": [
@@ -8599,6 +8719,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "ilevadas": [
@@ -8811,6 +8937,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-48",
       "Artículo 48. Excepciones a los derechos conferidos por "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-70",
+      "Artículo 70. Protección del Patrimonio Industrial."
     ]
   ],
   "ilocalizable": [
@@ -9255,6 +9393,22 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ilegalizable": [
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-355",
+      "Artículo 355. Resolución."
+    ]
+  ],
+  "ilustran": [
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
     ]
   ]
 };

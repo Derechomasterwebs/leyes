@@ -67,6 +67,24 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad responsable de los proyectos fina"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación."
     ]
   ],
   "mrem": [

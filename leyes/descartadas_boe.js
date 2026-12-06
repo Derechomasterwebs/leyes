@@ -3211,5 +3211,41 @@ window.BOE_DESCARTADAS = {
   "BOE-A-1991-413": {
     "fechaAct": "20261009T091417Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-975": {
+    "fechaAct": "20260828T221003Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2012-2008": {
+    "fechaAct": "20260821T120345Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2006-14944": {
+    "fechaAct": "20260821T071651Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-15385": {
+    "fechaAct": "20260815T221002Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2025-11961": {
+    "fechaAct": "20260814T221003Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-14628": {
+    "fechaAct": "20260809T221002Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2015-4621": {
+    "fechaAct": "20260807T072524Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2015-1115": {
+    "fechaAct": "20260805T221003Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-9611": {
+    "fechaAct": "20260801T221003Z",
+    "motivo": "sin fecha informada"
   }
 };

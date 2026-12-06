@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-143",
       "Artículo 143. Reingreso al servicio activo desde la sit"
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-4",
+      "Artículo 4. Proyectos de reconstrucción local."
     ]
   ],
   "oceanografia": [
@@ -5503,6 +5509,60 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de las escrituras relativas a vi"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglamentación de las garantías."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-47",
+      "Artículo 47. Responsabilidad objetiva en las viviendas "
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-144",
+      "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title6",
+      "art-141",
+      "Artículo 141. Régimen general."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-37",
+      "Artículo 37. Responsabilidades por sobrecontratación."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-41",
+      "Artículo 41. Derechos de las personas propietarias de s"
     ]
   ],
   "ocasion": [
@@ -8203,6 +8263,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-18",
       "Artículo 18. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 6/2009, de 6 de may"
     ]
   ],
   "ocasione": [
@@ -9835,6 +9901,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-22",
       "Artículo 22. Formación profesional."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title6",
+      "art-69",
+      "Artículo 69. Formación profesional reglada y ocupaciona"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-96",
+      "Artículo 96. Difusión del Patrimonio Documental Madrile"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-67",
+      "Artículo 67. Reconversión ocupacional."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
     ]
   ],
   "ocupaciones": [
@@ -11621,6 +11711,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-107",
       "Artículo 107. La ocupación directa."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Apoyo a personas propietarias de vivien"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-186",
+      "Artículo 186. Decomisos y rescate de medios de captura "
     ]
   ],
   "octies": [
@@ -11989,6 +12097,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-158-octies",
       "Artículo 158 octies. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2025-5522",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 9/2001, de 17 de jul"
     ]
   ],
   "ocupados": [
@@ -14407,6 +14521,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-98",
       "Artículo 98. Estructura del Consejo Valenciano de Inclu"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-177",
+      "Artículo 177. Mesa de Contratación."
     ]
   ],
   "ocupe": [
@@ -15785,6 +15905,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-139",
       "Artículo 139. Programas de inspección."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-66",
+      "Artículo 66. Determinación del volumen de operaciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación del régimen especial"
     ]
   ],
   "ochenta": [
@@ -20275,6 +20407,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-17",
       "Artículo 17. Responsabilidades."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-107",
+      "Artículo 107. Baja obligatoria por causas económicas, t"
     ]
   ],
   "ocasionar": [
@@ -22103,6 +22241,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-151",
       "Artículo 151. Excedencia voluntaria automática por pres"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-11",
+      "Artículo 11. Sanciones."
     ]
   ],
   "ocupando": [
@@ -22711,6 +22867,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-87",
       "Artículo 87. Concepto, régimen general y principios de "
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-39",
+      "Artículo 39. Régimen de personal."
     ]
   ],
   "oculten": [
@@ -22877,6 +23039,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title6",
+      "art-141",
+      "Artículo 141. Régimen general."
     ]
   ],
   "ocio": [
@@ -25089,6 +25257,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-37",
       "Artículo 37. Centros de atención diurna o ambulatoria."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
     ]
   ],
   "occitano": [
@@ -25477,6 +25651,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-128",
       "Artículo 128. Adscripción temporal."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
     ]
   ],
   "ocde": [
@@ -26735,6 +26915,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "octiesdecies": [
@@ -27437,6 +27629,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
     ]
   ],
   "ocasionan": [
@@ -28003,6 +28207,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-85",
       "Artículo 85. Planes de protección del patrimonio cultur"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-22",
+      "Artículo 22. Protocolo de atención educativa a la ident"
     ]
   ],
   "ocuparen": [
@@ -29619,6 +29829,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-32",
       "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title3",
+      "art-7",
+      "Artículo 7. Incentivos y medidas de seguridad sanitaria"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title4",
+      "art-8",
+      "Artículo 8. Instalación y ampliación de la superficie d"
     ]
   ],
   "ocultando": [
@@ -30545,6 +30767,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-12",
       "Artículo 12. Conselleria competente en materia de prote"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-82",
+      "Artículo 82. Contabilidad y cuentas anuales."
     ]
   ],
   "ocean": [
@@ -30729,6 +30957,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-70",
       "Artículo 70. Medidas de aseguramiento."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantías."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-23",
+      "Artículo 23. Programas y contenidos educativos."
     ]
   ],
   "ocupaba": [
@@ -31877,6 +32117,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-102",
+      "Artículo 102. Infracciones graves."
     ]
   ],
   "ocasionara": [
@@ -32461,6 +32713,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Depósitos de sangre y servicios de transfus"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-2",
+      "Artículo 2. Destino, ocupación y limitaciones a la facu"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title4",
+      "art-8",
+      "Artículo 8. Instalación y ampliación de la superficie d"
     ]
   ],
   "ocvv": [
@@ -32653,6 +32917,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "octodecies": [
@@ -33073,6 +33343,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-31",
+      "Artículo 31. Horario de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-110",
+      "Artículo 110. Horario de pesca."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-123",
+      "Artículo 123. De la pesca nocturna."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "oceanografica": [
@@ -33215,6 +33509,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ocurran": [
@@ -33415,6 +33715,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-160",
       "Artículo 160. Deber de corresponsabilidad en la prevenc"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad medioambiental."
     ]
   ],
   "ocupandose": [
@@ -34299,6 +34605,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-40",
+      "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
     ]
   ],
   "oct": [
@@ -35065,6 +35383,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title2",
+      "art-143",
+      "Artículo 143. Infracciones."
     ]
   ],
   "ocasionase": [
@@ -35421,6 +35745,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "ocupables": [
@@ -35719,6 +36055,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-80",
       "Artículo 80. Permisos."
+    ]
+  ],
+  "ocupable": [
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-61",
+      "Artículo 61. Usos, actividades y construcciones complem"
     ]
   ]
 };

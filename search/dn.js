@@ -631,6 +631,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de autorización de la actividad de "
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-28",
+      "Artículo 28. Personal de la Generalitat."
     ]
   ],
   "dnsh": [

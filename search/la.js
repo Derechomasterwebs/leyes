@@ -5997,6 +5997,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "laboratorios": [
@@ -11753,6 +11759,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-118",
       "Artículo 118. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
     ]
   ],
   "laboratorio": [
@@ -13121,6 +13133,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-242",
       "Artículo 242. Tipología y aplicación de las medidas edu"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "laser": [
@@ -13269,6 +13293,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "laminas": [
@@ -13361,6 +13391,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación y concepto de oro de "
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "latas": [
@@ -13767,6 +13827,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-53",
       "Artículo 53. Las áreas territoriales."
+    ],
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "lanzamientos": [
@@ -14231,6 +14315,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-38",
       "Artículo 38. Fomento de la investigación y la innovació"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "lamina": [
@@ -14413,6 +14503,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-68-bis",
       "Artículo 68 bis. Medidas para la reducción del consumo "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
     ]
   ],
   "lateral": [
@@ -14853,6 +14949,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "laminados": [
@@ -15643,6 +15751,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-15",
+      "Artículo 15. Dación en pago de viviendas protegidas de "
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-119",
+      "Artículo 119. Personas socias expectantes."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la capacidad de disponer."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencia."
     ]
   ],
   "largas": [
@@ -15789,6 +15933,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-20",
       "Artículo 20. Uso de armas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "lados": [
@@ -16145,6 +16295,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-41",
+      "Artículo 41. Distancias de seguridad y restricciones po"
     ]
   ],
   "lapso": [
@@ -16409,6 +16583,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-101",
       "Artículo 101. Incumplimiento del deber de conservación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-48",
+      "Artículo 48. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-178",
+      "Artículo 178. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-100",
+      "Artículo 100. Ejecución forzosa."
     ]
   ],
   "laboratoriales": [
@@ -16803,6 +16995,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-101",
       "Artículo 101. Alzado de los rastrojos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición de suelo agrario infrautilizado"
     ]
   ],
   "laboreo": [
@@ -17389,6 +17587,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "largos": [
@@ -17561,6 +17765,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Cálculo del valor económico de la caja."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-89",
+      "Artículo 89. Figuras de protección."
     ]
   ],
   "latina": [
@@ -18277,6 +18487,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-81",
       "Artículo 81. Instalaciones especiales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-54",
+      "Artículo 54. Transporte marítimo y puertos."
     ]
   ],
   "largar": [
@@ -18777,6 +18999,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "lance": [
@@ -18815,6 +19043,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "lastres": [
@@ -18869,6 +19121,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "largados": [
@@ -19761,6 +20019,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de inscripción."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "lada": [
@@ -19921,6 +20185,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "lavense": [
@@ -19943,6 +20213,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen general."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "lat": [
@@ -20767,6 +21043,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "lavabos": [
@@ -20937,6 +21219,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-11",
       "Artículo 11. Transporte colectivo de personas."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ],
   "lava": [
@@ -21191,6 +21479,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-70",
       "Artículo 70. Modificación de la Ley 17/1994, de 8 de ju"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "lasanas": [
@@ -21199,6 +21493,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "lactuca": [
@@ -21501,6 +21801,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-64",
       "Artículo 64. Proyectos de Restauración Hidrológico-Fore"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
     ]
   ],
   "lagar": [
@@ -23059,6 +23365,72 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-103",
       "Artículo 103. Aprovechamientos en circunstancias especi"
+    ]
+  ],
+  "laminar": [
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas especiales de compatibilidad urbanís"
+    ]
+  ],
+  "lagarto": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "lamparillas": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-112",
+      "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-118",
+      "Artículo 118. Distancias de pesca."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
+    ]
+  ],
+  "laxantes": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-116",
+      "Artículo 116. Cebos y señuelos prohibidos."
+    ]
+  ],
+  "lanzado": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
+    ]
+  ],
+  "labradio": [
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-268",
+      "Artículo 268. Deber de conservación."
     ]
   ]
 };

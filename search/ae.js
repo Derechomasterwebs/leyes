@@ -2453,6 +2453,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-202",
       "Artículo 202. Modificación de la Ley 14/2009 (Aeropuert"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-137",
+      "Artículo 137. Ordenación urbanística pormenorizada."
     ]
   ],
   "aereas": [
@@ -5755,6 +5761,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1-10",
       "Artículo 1.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "aeroportuarias": [
@@ -13949,6 +13961,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-24",
+      "Artículo 24. Zonas de seguridad."
     ]
   ],
   "aeroespaciales": [
@@ -21019,6 +21037,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-10",
       "Artículo 10. Exenciones."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ]
 };

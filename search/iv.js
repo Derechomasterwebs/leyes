@@ -1109,6 +1109,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title5",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de los planes."
     ]
   ],
   "ivam": [
@@ -1225,6 +1231,108 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title22",
       "art-22-37",
       "Artículo 22.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto, fines y funciones."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-3",
+      "Artículo 3. Órganos rectores."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-4",
+      "Artículo 4. La Presidencia."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-7",
+      "Artículo 7. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Asesor."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento del Consejo Asesor."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de la Dirección y de la Gerencia"
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title3",
+      "art-13",
+      "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de personal."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title3",
+      "art-19",
+      "Artículo 19. Patrimonio."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title3",
+      "art-20",
+      "Artículo 20. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen jurídico de las resoluciones."
     ]
   ],
   "ivaspe": [

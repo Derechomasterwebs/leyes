@@ -2061,6 +2061,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-36",
+      "Artículo 36. Gobierno del dato."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "rodeado": [
@@ -3011,6 +3023,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-44",
       "Artículo 44. Fomento de la actividad asociativa."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-58",
+      "Artículo 58. Tasa por expedición de certificados y carn"
     ]
   ],
   "rodio": [
@@ -3031,6 +3055,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-74",
       "Artículo 74. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "ropa": [
@@ -3321,6 +3357,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "ropas": [
@@ -3897,6 +3945,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-37",
       "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-80",
+      "Artículo 80. Fondos de sostenibilidad."
     ]
   ],
   "rotulacion": [
@@ -4849,6 +4903,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-60",
+      "Artículo 60. Tipo de gravamen aplicable a las entregas,"
     ]
   ],
   "rogada": [
@@ -5329,6 +5389,48 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-33",
+      "Artículo 33. Zona de protección."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-272",
+      "Artículo 272. Órdenes de ejecución de obras de conserva"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-86",
+      "Artículo 86. Posesión de objetos arqueológicos."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-39",
+      "Artículo 39. Otras medidas de protección en determinada"
     ]
   ],
   "rodadura": [
@@ -6241,6 +6343,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y alcance."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación funcional."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-46",
+      "Artículo 46. Suelo urbano: definición."
     ]
   ],
   "rotulo": [
@@ -6757,6 +6889,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-68",
       "Artículo 68. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2024-281",
+      "title1",
+      "art-1",
+      "Artículo 1. Licencia urbanística previa para la destina"
+    ],
+    [
+      "BOE-A-2024-281",
+      "title1",
+      "art-2",
+      "Artículo 2. Municipios donde la vivienda de uso turísti"
+    ],
+    [
+      "BOE-A-2024-281",
+      "title1",
+      "art-3",
+      "Artículo 3. Revisión periódica."
     ]
   ],
   "rodea": [
@@ -7087,6 +7237,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-225",
       "Artículo 225. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "roj": [
@@ -7615,6 +7771,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-26",
       "Artículo 26. Corredores Ecoculturales."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title2",
+      "art-5",
+      "Artículo 5. Características de los distintos tipos de v"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title4",
+      "art-8",
+      "Artículo 8. Instalación y ampliación de la superficie d"
     ]
   ],
   "rodantes": [
@@ -8139,6 +8313,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-42",
+      "Artículo 42. Robotización de los procedimientos adminis"
     ]
   ],
   "roac": [
@@ -8239,6 +8419,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "rotara": [
@@ -8287,6 +8473,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-28",
+      "Artículo 28. Organización de eventos, actos públicos y "
     ]
   ],
   "roque": [
@@ -8319,6 +8511,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "roesb": [
@@ -8457,6 +8655,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-5",
       "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
     ]
   ],
   "rodenticida": [
@@ -8673,6 +8877,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-173",
       "Artículo 173. Reposición de la realidad física alterada"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-333",
+      "Artículo 333. Actuaciones exentas."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-358",
+      "Artículo 358. Clasificación."
     ]
   ],
   "romfea": [
@@ -9333,6 +9549,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-58",
       "Artículo 58. Protección del paisaje."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-385",
+      "Artículo 385. Atentados a bienes histórico-culturales"
     ]
   ],
   "rocodromos": [
@@ -11093,6 +11315,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-69",
       "Artículo 69. Otras determinaciones del Plan General de "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title6",
+      "art-71",
+      "Artículo 71. Acreditación administrativa."
     ]
   ],
   "robot": [
@@ -11141,6 +11369,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "rolece": [
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ]
 };

@@ -2525,6 +2525,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title12",
       "art-12-2",
       "Artículo 12.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-42",
+      "Artículo 42. Comunicación de actuaciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para la constitución."
     ]
   ],
   "edicto": [
@@ -2803,6 +2815,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-83",
       "Artículo 83. La Junta de Compensación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-40",
+      "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
     ]
   ],
   "editar": [
@@ -2937,6 +2955,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-51",
       "Artículo 51. Creación y funciones de la Escola de l’Esp"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos legales."
     ]
   ],
   "educacion": [
@@ -10211,6 +10235,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-52",
       "Artículo 52. Contenido del Plan Especial de Protección."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title5",
+      "art-62",
+      "Artículo 62. Imprescriptibilidad de infracciones en esp"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-138",
+      "Artículo 138. Estándares en suelo urbano no consolidado"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title3",
+      "art-7",
+      "Artículo 7. Incentivos y medidas de seguridad sanitaria"
     ]
   ],
   "edificar": [
@@ -10945,6 +10987,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-167",
       "Artículo 167. Deber de uso, conservación y rehabilitaci"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a la calidad de los servicios."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title6",
+      "art-74",
+      "Artículo 74. Contenido."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-9",
+      "Artículo 9. Compatibilidad de uso residencial y uso tur"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-49",
+      "Artículo 49. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-55",
+      "Artículo 55. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-56",
+      "Artículo 56. Deberes de las personas propietarias de su"
     ]
   ],
   "edificaciones": [
@@ -12221,6 +12299,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-148",
       "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title5",
+      "art-62",
+      "Artículo 62. Imprescriptibilidad de infracciones en esp"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Aprovechamiento urbanístico medio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-55",
+      "Artículo 55. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-150",
+      "Artículo 150. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-236",
+      "Artículo 236. Opciones frente al rechazo de la oferta d"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-237",
+      "Artículo 237. Entidad de tenencia de bienes."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-361",
+      "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-381",
+      "Artículo 381. Obras en parcelas y solares edificables."
     ]
   ],
   "editores": [
@@ -13235,6 +13367,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "edulcorantes": [
@@ -13351,6 +13489,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54-bis",
+      "Artículo 54 bis. Tipo de gravamen reducido del 5 %."
     ]
   ],
   "edicion": [
@@ -14525,6 +14669,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-82",
+      "Artículo 82. Patrimonio Audiovisual de Navarra."
     ]
   ],
   "edictal": [
@@ -15645,6 +15801,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Rehabilitaciones en materia de accesib"
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-4",
+      "Artículo 4. Proyectos de reconstrucción local."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title3",
+      "art-27",
+      "Artículo 27. De la afectación de suelo en el planeamien"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-9",
+      "Artículo 9. Compatibilidad de uso residencial y uso tur"
     ]
   ],
   "editoras": [
@@ -16489,6 +16669,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-76",
       "Artículo 76. Coeficientes de homogeneización de usos y "
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-10",
+      "Artículo 10. Cambio de uso de parcelas a residencial."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title4",
+      "art-34",
+      "Artículo 34. Cambio de uso de terciario a residencial."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Aprovechamiento urbanístico medio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-166",
+      "Artículo 166. Límites a las potestades de modificación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-254",
+      "Artículo 254. Contenido y efectos de la resolución que "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-255",
+      "Artículo 255. Ocupación y disposición de bienes y ejecu"
     ]
   ],
   "editando": [
@@ -16841,6 +17069,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-44",
       "Artículo 44. Entornos de protección."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios específicos."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-11",
+      "Artículo 11. Órganos asesores."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-50",
+      "Artículo 50. De los entornos. Definición."
     ]
   ],
   "edificatorio": [
@@ -16921,6 +17167,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12. Ordenación portuaria dentro de la zona de "
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title6",
+      "art-80",
+      "Artículo 80. Gestión de las actuaciones de rehabilitaci"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-35",
+      "Artículo 35. Delimitación y ordenación del suelo rústic"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-36",
+      "Artículo 36. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-99",
+      "Artículo 99. Determinaciones sobre régimen urbanístico "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-248",
+      "Artículo 248. Liberación de la expropiación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-253",
+      "Artículo 253. Declaración del incumplimiento y sustituc"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-299",
+      "Artículo 299. Destino de los bienes."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-363",
+      "Artículo 363. Presupuesto, procedimiento y eficacia."
     ]
   ],
   "editado": [
@@ -16965,6 +17265,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-14",
       "Artículo 14. Difusión de canales de operadores independ"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-88",
+      "Artículo 88. Obligaciones."
     ]
   ],
   "edafologicas": [
@@ -17107,6 +17413,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-82",
+      "Artículo 82. Patrimonio Audiovisual de Navarra."
     ]
   ],
   "educador": [
@@ -17763,6 +18075,84 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración pública d"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-22",
+      "Artículo 22. Registro General Turístico."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-35",
+      "Artículo 35. Estándares relativos a la urbanización tur"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-30",
+      "Artículo 30. Rendimiento energético de productos, servi"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Aprovechamiento urbanístico medio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-299",
+      "Artículo 299. Destino de los bienes."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title7",
+      "art-302",
+      "Artículo 302. Clases de actuaciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-349",
+      "Artículo 349. Requisitos y normativa aplicable."
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title3",
+      "art-7",
+      "Artículo 7. Incentivos y medidas de seguridad sanitaria"
     ]
   ],
   "editen": [
@@ -18023,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-52",
       "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-1",
+      "Artículo 1. Regímenes de viviendas protegidas."
     ]
   ],
   "edificaren": [
@@ -18327,6 +18723,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-125",
       "Artículo 125. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-10",
+      "Artículo 10. Cambio de uso de parcelas a residencial."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title4",
+      "art-34",
+      "Artículo 34. Cambio de uso de terciario a residencial."
     ]
   ],
   "edifica": [
@@ -18613,6 +19021,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-90",
       "Artículo 90. Especificidades aplicables al desarrollo d"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-36",
+      "Artículo 36. Renovación de edificios del sector público"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-39",
+      "Artículo 39. Suelo urbanizable: definición y criterios "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-54",
+      "Artículo 54. Deberes de las personas propietarias en ac"
     ]
   ],
   "edifico": [
@@ -18803,6 +19229,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-41",
+      "Artículo 41. Animales de producción y otros animales en"
     ]
   ],
   "edu": [
@@ -19047,6 +19479,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-6",
       "Artículo 6. Fomento de los desplazamientos peatonales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Aprovechamiento urbanístico medio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-137",
+      "Artículo 137. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-347",
+      "Artículo 347. Eficacia temporal de las licencias."
     ]
   ],
   "edafologia": [
@@ -19061,6 +19511,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-16",
+      "Artículo 16. Información contenida en el Mapa Agronómic"
     ]
   ],
   "edaficas": [
@@ -19455,6 +19911,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-236-17",
       "Artículo 236-17. Relaciones entre padres e hijos."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas responsables l"
     ]
   ],
   "educarlo": [
@@ -20171,6 +20633,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-80",
       "Artículo 80. Planificación."
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title3",
+      "art-7",
+      "Artículo 7. Incentivos y medidas de seguridad sanitaria"
     ]
   ],
   "educarla": [

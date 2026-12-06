@@ -3735,6 +3735,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-427-21",
       "Artículo 427-21. Extensión del legado."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "joyeria": [
@@ -3809,6 +3821,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "josep": [

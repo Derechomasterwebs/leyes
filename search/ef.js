@@ -23011,6 +23011,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title12",
       "art-12-5",
       "Artículo 12.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-67",
+      "Artículo 67. Control financiero mediante procedimientos"
     ]
   ],
   "efectuarla": [
@@ -24149,6 +24155,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-57",
       "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-58",
+      "Artículo 58. Pesca y acuicultura."
     ]
   ],
   "eficientes": [
@@ -25021,6 +25039,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-27",
       "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-45",
+      "Artículo 45. Implantación de la simplificación en la Ad"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación del modelo territorial y urba"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-57",
+      "Artículo 57. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-60",
+      "Artículo 60. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores del sistema público de "
     ]
   ],
   "efectuando": [
@@ -25551,6 +25599,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-41",
       "Artículo 41. Disposiciones comunes a los procedimientos"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-77-ter",
+      "Artículo 77 ter. Autorizaciones de actividades en cueva"
     ]
   ],
   "efectuarlas": [
@@ -25813,6 +25867,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-622-22",
       "Artículo 622-42. Resarcimiento e indemnización por la g"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "efectuo": [
@@ -26325,6 +26385,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-20",
       "Artículo 20. Personal eventual."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-67",
+      "Artículo 67. Régimen especial de los bienes usados."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-68",
+      "Artículo 68. Régimen de objetos de arte, antigüedades y"
     ]
   ],
   "efluente": [
@@ -26459,6 +26531,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "efluentes": [
@@ -26833,6 +26911,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-33",
       "Artículo 33. Inspección."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-87",
+      "Artículo 87. Supuestos previos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-333",
+      "Artículo 333. Actuaciones exentas."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "efectuarle": [
@@ -26971,6 +27067,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-44",
       "Artículo 44. Plan Estratégico de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-82",
+      "Artículo 82. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-96",
+      "Artículo 96. Contenido."
     ]
   ],
   "efe": [

@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-06T03:32:15.675010+00:00",
-  "total": 88,
+  "generado": "2026-12-06T04:03:06.421506+00:00",
+  "total": 94,
   "entradas": [
     {
       "fecha": "2026-12-03",
@@ -7138,6 +7138,204 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-18429/indice.js"
     },
     {
+      "fecha": "2026-08-29",
+      "idBoe": "BOE-A-2026-18283",
+      "titulo": "Ley 5/2026, de 7 de julio, de reconocimiento del concebido en la aplicación de las medidas de apoyo a la familia en la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-10",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-18283 (vigencia 2026-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asimilación del concebido no nacido al hijo ya nacido.",
+          "nota": "Ref. BOE-A-2026-18283 (vigencia 2026-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acreditación de la asimilación.",
+          "nota": "Ref. BOE-A-2026-18283 (vigencia 2026-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimiento de la condición de familia asimilada a familia numerosa.",
+          "nota": "Ref. BOE-A-2026-18283 (vigencia 2027-01-10)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18283/indice.js"
+    },
+    {
+      "fecha": "2026-08-29",
+      "idBoe": "BOE-A-2026-18282",
+      "titulo": "Ley 4/2026, de 2 de julio, de Caza y Pesca de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-07",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos y deberes.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Compatibilidad con otras actividades.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias administrativas.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-82",
+          "titulo": "Artículo 82. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-83",
+          "titulo": "Artículo 83. Definiciones.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-84",
+          "titulo": "Artículo 84. Principios generales.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-85",
+          "titulo": "Artículo 85. Derechos y deberes.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-86",
+          "titulo": "Artículo 86. Compatibilidad con otras actividades.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-87",
+          "titulo": "Artículo 87. Competencias administrativas.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Especies cinegéticas.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Propiedad de las piezas de caza.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Piezas de caza en cautividad.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Daños producidos por las piezas de caza.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Clasificación de los terrenos a efectos cinegéticos.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reservas regionales de caza.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ampliación, reducción o extinción.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Zonas de caza controlada.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cotos de caza.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos para la constitución.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Procedimiento de constitución.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Efectos del acotamiento.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ampliación, segregación y extinción.",
+          "nota": "Ref. BOE-A-2026-18282 (vigencia 2027-01-07)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18282/indice.js"
+    },
+    {
       "fecha": "2026-08-26",
       "idBoe": "BOE-A-2026-18203",
       "titulo": "Real Decreto 705/2026, de 26 de agosto, por el que se aprueba la Declaración de Recursos a emplear en la situación de interés para la Seguridad Nacional en la ciudad de Ceuta, en aplicación de lo dispuesto en el artículo 29 de la Ley 36/2015, de 28 de septiembre, de Seguridad Nacional.",
@@ -7388,6 +7586,330 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-17836/indice.js"
+    },
+    {
+      "fecha": "2026-08-08",
+      "idBoe": "BOE-A-2026-17287",
+      "titulo": "Ley de Cantabria 9/2026, de 23 de julio, de Control Ambiental.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Excepciones.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transparencia y Participación ciudadana. Consejo Asesor de Cambio Climático y Medio Ambiente.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Portal autonómico de información e interoperabilidad.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Capacidad técnica y responsabilidad de los autores de estudios ambientales.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Asesoramiento técnico y entidades colaboradoras de certificación.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Confidencialidad y protección de datos personales.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sistema de control ambiental.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes de transformación y planificación sectorial.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencias administrativas.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificaciones en instalaciones o actividades sometidas a autorización ambiental integrada.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificaciones de la actividad y/o las instalaciones.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cambio de titularidad.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cese temporal voluntario de la actividad.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cierre definitivo de la instalación.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Responsabilidad medioambiental.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Suelos contaminados.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Concepto y objeto.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen jurídico y de procedimiento de la autorización ambiental integrada.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Adaptación de las instalaciones a la economía circular, limpia y baja en carbono.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Particularidades autonómicas del procedimiento para otorgar la autorización ambiental integrada.",
+          "nota": "Ref. BOE-A-2026-17287 (vigencia 2026-08-29)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-17287/indice.js"
+    },
+    {
+      "fecha": "2026-08-07",
+      "idBoe": "BOE-A-2026-17189",
+      "titulo": "Ley 3/2026, de 16 de junio, de cabildos insulares.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza de los cabildos insulares.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Colaboración y cooperación entre cabildos insulares.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Audiencia de los cabildos insulares.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de los cabildos insulares.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbitos materiales de competencias de los cabildos insulares como instituciones de la Comunidad Autónoma de Canarias.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de los cabildos como corporaciones locales: propias y delegadas.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Delimitación de las competencias propias.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias de asistencia a los municipios.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Asistencia jurídica, técnica y administrativa.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Asistencia en la gestión de servicios municipales.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Prestación de servicios municipales por los cabildos insulares.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Plan insular de cooperación en obras y servicios municipales.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Asistencia en el ejercicio de las funciones públicas necesarias reservadas a los funcionarios o funcionarias de Administración local con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias como instituciones autonómicas.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen jurídico material de las competencias autonómicas ejercidas por los cabildos insulares.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Transferencia y delegación de funciones.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La iniciativa legislativa.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ejercicio de la iniciativa legislativa.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Iniciativa reglamentaria.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones de representación del Gobierno de Canarias.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ejecución de competencias autonómicas.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Atribución de competencias a los cabildos insulares.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Atribución de competencias por ley.",
+          "nota": "Ref. BOE-A-2026-17189 (vigencia 2026-06-30)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-17189/indice.js"
     },
     {
       "fecha": "2026-07-31",
@@ -7712,6 +8234,138 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-16550/indice.js"
+    },
+    {
+      "fecha": "2026-07-28",
+      "idBoe": "BOE-A-2026-16360",
+      "titulo": "Ley 2/2026, de 11 de junio, de medidas urgentes para el incremento de la Oferta de Vivienda con Protección Pública.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-3-2024-de-28-de-juni",
+          "titulo": "Artículo primero. Modificación de la Ley 3/2024, de 28 de junio, de medidas urbanísticas para la promoción de vivienda protegida.",
+          "nota": "3. La posibilidad de implantación de este uso residencial alternativo al terciario oficinas u hospedaje o al uso dotacional privado tendrá eficacia inmediata desde la entrada en vigor de esta Ley y no precisará modificación del planeamiento urbanístico, siempre que se den las condiciones previstas en el primer apartado. Al efecto, se aplicarán las condiciones de edificabilidad, altura y demás condiciones urbanísticas de ordenación de la parcela correspondiente, así como las condiciones establecidas en la normativa sectorial de vivienda protegida que corresponda. Se aplicarán a las nuevas viviendas las condiciones de habitabilidad y edificación que resulten aplicables para este uso. Como uso alternativo al terciario oficinas u hospedaje o al dotacional privado característico de la parcela, la implantación del uso residencial no supondrá un incremento ni una disminución del aprovechamiento reconocido por el planeamiento urbanístico, ni computará a efectos de densidad en aquellos supuestos en los que el planeamiento urbanístico establezca respecto al ámbito urbanístico de referencia un límite máximo de viviendas.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-9-2001-de-17-de-juli",
+          "titulo": "Artículo segundo. Modificación de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid.",
+          "nota": "«3.º En las viviendas de protección pública, será de una plaza de aparcamiento por vivienda.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-9-1995-de-28-de-marz",
+          "titulo": "Artículo tercero. Modificación de la Ley 9/1995, de 28 de marzo, de Medidas de Política Territorial, Suelo y Urbanismo.",
+          "nota": "«e) la cohesión y el equilibrio territorial en materia de alojamiento, vivienda, dotaciones y equipamientos de carácter supralocal.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-de-la-ley-3-1991-de-7-de-marzo-",
+          "titulo": "Artículo cuarto. Modificación de la Ley 3/1991, de 7 de marzo, de Carreteras de la Comunidad de Madrid.",
+          "nota": "«2. Con posterioridad a la aprobación inicial de los instrumentos de planeamiento urbanístico y de ordenación territorial, estos habrán de someterse a informe de la dirección general competente en materia de carreteras. Dicho informe se solicitará una sola vez y será vinculante en lo referido a posibles afecciones en esta materia, pudiendo continuarse con la tramitación del procedimiento si no es emitido en el plazo de tres meses desde la recepción de la documentación completa, salvo que afecte al dominio público. En caso de ser desfavorable, el informe expresará motivadamente las cuestiones respecto de las cuales dicho carácter desfavorable resulta vinculante.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-de-la-ley-8-1998-de-15-de-junio",
+          "titulo": "Artículo quinto. Modificación de la Ley 8/1998, de 15 de junio, de Vías Pecuarias de la Comunidad de Madrid.",
+          "nota": "«Los instrumentos de ordenación territorial y planeamiento urbanístico clasificarán como suelo no urbanizable protegido las vías pecuarias. Con posterioridad a la aprobación inicial de los instrumentos de planeamiento urbanístico y de ordenación territorial, estos habrán de someterse a informe de la dirección general competente en materia de vías pecuarias. Dicho informe, que será precedido de la consulta previa a los organismos y entidades que se especifican en el artículo 13.2 de esta ley, será vinculante en lo referido a posibles afecciones en esta materia, pudiendo continuarse con la tramitación del procedimiento si no es emitido en el plazo de tres meses desde la recepción de la documentación completa, salvo que afecte al dominio público. En caso de ser desfavorable, el informe expresará motivadamente las cuestiones respecto de las cuales dicho carácter desfavorable resulta vinculante.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-modificacion-de-la-ley-1-1999-de-12-de-marzo-",
+          "titulo": "Artículo sexto. Modificación de la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+          "nota": "«a) La planificación de la actividad turística. A tal fin, tras la aprobación inicial de instrumentos de ordenación territorial y planeamiento urbanístico será consultada, en el ámbito de sus competencias, la dirección general competente en materia de turismo.»",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16360/indice.js"
+    },
+    {
+      "fecha": "2026-07-28",
+      "idBoe": "BOE-A-2026-16356",
+      "titulo": "Ley Foral 11/2026, de 2 de julio, reguladora del arrendamiento de habitaciones.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-01",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro de Contratos de Arrendamientos de Vivienda de Navarra.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Renta.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunidades de ayuda mutua.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza de las normas.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Concepto.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-16356 (vigencia 2026-07-14)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16356/indice.js"
     },
     {
       "fecha": "2026-07-25",

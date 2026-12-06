@@ -440,5 +440,19 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "art-2",
       "Artículo 2. Definiciones y siglas."
     ]
+  ],
+  "uig": [
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-36",
+      "Artículo 36. Protección de las personas trans mayores."
+    ]
   ]
 };

@@ -155,6 +155,12 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "title1",
       "art-5",
       "Artículo 5. Valoración de las construcciones de los inm"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-4",
+      "Artículo 4. Módulo Básico Canario."
     ]
   ],
   "mbr": [

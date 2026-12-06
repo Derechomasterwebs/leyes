@@ -22471,6 +22471,54 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-23",
       "Artículo 23. Acciones de formación, participación y div"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title2",
+      "art-14",
+      "Artículo 14. De la actuación de la Generalitat."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-15",
+      "Artículo 15. Portal único y servicios ofrecidos."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad económi"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-133",
+      "Artículo 133. Fines de la contabilidad."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores de la actividad económi"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-34",
+      "Artículo 34. Registro único de entidades, centros y ser"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-189",
+      "Artículo 189. Administración de los parques rurales."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-132",
+      "Artículo 132. Desarrollo del principio de servicio a lo"
     ]
   ],
   "orientara": [
@@ -22869,6 +22917,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-42",
       "Artículo 42. Medidas para garantizar la igualdad de opo"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-185",
+      "Artículo 185. Áreas de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la Ley de Patrimonio Cultura"
     ]
   ],
   "ordenadora": [
@@ -23201,6 +23261,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-128",
       "Artículo 128. Cooperativas de seguros."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación."
     ]
   ],
   "ordenadas": [
@@ -24031,6 +24097,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-97",
       "Artículo 97. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-52",
+      "Artículo 52. Ejecución de los procedimientos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-272",
+      "Artículo 272. Órdenes de ejecución de obras de conserva"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title7",
+      "art-306",
+      "Artículo 306. Cobertura urbanística."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-355",
+      "Artículo 355. Resolución."
     ]
   ],
   "orientada": [
@@ -24867,6 +24957,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-15",
       "Artículo 15. Acuerdo de inclusión."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad económi"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-66",
+      "Artículo 66. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicios sociales de atención primaria y "
     ]
   ],
   "organolepticas": [
@@ -25717,6 +25837,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-18",
+      "Artículo 18. Delimitación y funciones del parque agrari"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-110",
+      "Artículo 110. Medidas de ejecución y multas coercitivas"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title3",
+      "art-27",
+      "Artículo 27. De la afectación de suelo en el planeamien"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "ordenados": [
@@ -26499,6 +26649,78 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-116",
       "Artículo 116. Remoción y cese en los puestos de trabajo"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos de la Administración de la comunida"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-108",
+      "Artículo 108. Plan de Disposición de Fondos de Tesorerí"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-35",
+      "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-33",
+      "Artículo 33. Definición y finalidades de los Subsistema"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-35",
+      "Artículo 35. Definición y finalidades de los Subsistema"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-9",
+      "Artículo 9. Compatibilidad de uso residencial y uso tur"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-69",
+      "Artículo 69. Usos admisibles en los asentamientos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-98",
+      "Artículo 98. Determinaciones sobre sistemas generales y"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-145",
+      "Artículo 145. Planes parciales de ordenación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-272",
+      "Artículo 272. Órdenes de ejecución de obras de conserva"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-61",
+      "Artículo 61. Administración General."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-63",
+      "Artículo 63. Órganos de la Administración General."
     ]
   ],
   "orientadores": [
@@ -26765,6 +26987,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-23",
       "Artículo 23. Acciones de formación, participación y div"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "ordenara": [
@@ -28233,6 +28461,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción sobre la imagen."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
     ]
   ],
   "organizativas": [
@@ -30471,6 +30711,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-154",
       "Artículo 154. Efectos de la excedencia voluntaria por c"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-60",
+      "Artículo 60. Órganos de gobierno y administración de lo"
     ]
   ],
   "organizarse": [
@@ -30851,6 +31103,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-125",
       "Artículo 125. Institut Valencià de Formació, Investigac"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-103",
+      "Artículo 103. Caja General de Depósitos."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-66",
+      "Artículo 66. Servicios, Secciones y Negociados."
     ]
   ],
   "organizan": [
@@ -31309,6 +31573,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-31",
       "Artículo 31. Medidas públicas culturales para la integr"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-21",
+      "Artículo 21. Actuaciones en materia de identidad de gén"
     ]
   ],
   "ordenando": [
@@ -31965,6 +32247,54 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones de la Presidencia y de la Dir"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-47",
+      "Artículo 47. Tramitación."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-50",
+      "Artículo 50. Conservación y administración."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-91",
+      "Artículo 91. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-92",
+      "Artículo 92. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-146",
+      "Artículo 146. Planes especiales de ordenación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-358",
+      "Artículo 358. Clasificación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-365",
+      "Artículo 365. En actuaciones en curso de ejecución sin "
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-13",
+      "Artículo 13. Delegación temporal."
     ]
   ],
   "ordenado": [
@@ -36115,6 +36445,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-177",
       "Artículo 177. Normas generales del procedimiento discip"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuación en materia energética."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-127",
+      "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "originado": [
@@ -36909,6 +37257,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-82",
       "Artículo 82. Vacaciones."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-77",
+      "Artículo 77. Pagos indebidos y otros reintegros."
     ]
   ],
   "organizados": [
@@ -39033,6 +39393,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de los menores."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-74",
+      "Artículo 74. Nombramiento de personal funcionario inter"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-79",
+      "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-57",
+      "Artículo 57. Avocación."
     ]
   ],
   "ordenarle": [
@@ -39841,6 +40219,78 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-103-bis",
       "Artículo 103 bis. Medidas accesorias y de reparación."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-72",
+      "Artículo 72. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-50",
+      "Artículo 50. Responsables."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-176",
+      "Artículo 176. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-132",
+      "Artículo 132. Subrogación en la posición jurídica del p"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-264",
+      "Artículo 264. Efectos de la aprobación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-272",
+      "Artículo 272. Órdenes de ejecución de obras de conserva"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-165",
+      "Artículo 165. Modificaciones y adendas."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title4",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones y reparación e"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-41",
+      "Artículo 41. Órdenes de suspensión y paralización."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-79",
+      "Artículo 79. Desplazamiento de estructuras arqueológica"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-63",
+      "Artículo 63. Descubrimiento de bienes arqueológicos."
     ]
   ],
   "origino": [
@@ -40281,6 +40731,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-43",
       "Artículo 43. Reintegro de prestaciones indebidas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-101",
+      "Artículo 101. Obligaciones específicas en el régimen es"
     ]
   ],
   "organiza": [
@@ -41063,6 +41519,48 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-21",
       "Artículo 21. Organización territorial."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title2",
+      "art-7",
+      "Artículo 7. Las consejerías."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-64",
+      "Artículo 64. Consejerías."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-54",
+      "Artículo 54. Comisiones del Pleno."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-71",
+      "Artículo 71. Áreas, departamentos o consejerías insular"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title6",
+      "art-110",
+      "Artículo 110. Archipiélago e islas."
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "organicas": [
@@ -43121,6 +43619,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Profesiones reguladas del deporte y la acti"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-9",
+      "Artículo 9. Relaciones entre planes y criterios de inte"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-111",
+      "Artículo 111. Definición."
     ]
   ],
   "organizaran": [
@@ -46471,6 +46981,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Habilitación y rehabilitación."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-36",
+      "Artículo 36. Gobierno del dato."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-27",
+      "Artículo 27. Homogeneización de las condiciones laboral"
     ]
   ],
   "orientar": [
@@ -47765,6 +48287,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Inicio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-285",
+      "Artículo 285. Criterios para la reparcelación."
     ]
   ],
   "oro": [
@@ -48391,6 +48919,84 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-121",
       "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-66",
+      "Artículo 66. Determinación del volumen de operaciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-68",
+      "Artículo 68. Régimen de objetos de arte, antigüedades y"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación y concepto de oro de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-92",
+      "Artículo 92. Exenciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-93",
+      "Artículo 93. Renuncia a la exención."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-94",
+      "Artículo 94. Deducciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-95",
+      "Artículo 95. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-96",
+      "Artículo 96. Conservación de las facturas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-104",
+      "Artículo 104. Requisitos objetivos de aplicación."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "originen": [
@@ -49433,6 +50039,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Preparador físico o preparadora física."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-36",
+      "Artículo 36. Plan de intervención social."
     ]
   ],
   "oralmente": [
@@ -51575,6 +52187,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-26",
       "Artículo 26. Los espectáculos deportivos."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-26",
+      "Artículo 26. Prevención de la contaminación y responsab"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-129",
+      "Artículo 129. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title5",
+      "art-58",
+      "Artículo 58. Partenariado, patrocinio y mecenazgo en el"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-22",
+      "Artículo 22. Protocolo de atención educativa a la ident"
     ]
   ],
   "organizativo": [
@@ -52767,6 +53403,48 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-150",
       "Artículo 150. Diligencias previas."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title6",
+      "art-141",
+      "Artículo 141. Régimen general."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-93",
+      "Artículo 93. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title7",
+      "art-156",
+      "Artículo 156. Responsabilidad de los Interventores y or"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title7",
+      "art-159",
+      "Artículo 159. Diligencias previas."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title8",
+      "art-108",
+      "Artículo 108. Actuaciones previas."
     ]
   ],
   "originar": [
@@ -53447,6 +54125,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de las discapacidades y de su e"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-37",
+      "Artículo 37. Concepto y objeto."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "organizado": [
@@ -56725,6 +57421,54 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-71",
       "Artículo 71. Criterios de ordenación del pago."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-73",
+      "Artículo 73. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-89",
+      "Artículo 89. Criterios para la ordenación de los pagos."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title6",
+      "art-141",
+      "Artículo 141. Régimen general."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-91",
+      "Artículo 91. Competencias en materia de gastos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-93",
+      "Artículo 93. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-108",
+      "Artículo 108. Plan de Disposición de Fondos de Tesorerí"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "ordenandose": [
@@ -56859,6 +57603,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-64",
       "Artículo 64. Productos clandestinos."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 2/2008, de 28 de ma"
     ]
   ],
   "originalidad": [
@@ -56969,6 +57719,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-72",
+      "Artículo 72. Requisitos de los documentos de titularida"
     ]
   ],
   "originara": [
@@ -57163,6 +57919,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-37",
       "Artículo 37. Deducciones autonómicas para adquisiciones"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title2",
+      "art-145",
+      "Artículo 145. Descalificación."
     ]
   ],
   "originariamente": [
@@ -57471,6 +58233,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-56",
       "Artículo 56. Inactividad municipal y subrogación de los"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-140",
+      "Artículo 140. Utilización de medios electrónicos, infor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-101",
+      "Artículo 101. Obligaciones específicas en el régimen es"
     ]
   ],
   "ordenaran": [
@@ -58019,6 +58793,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-71",
       "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-44",
+      "Artículo 44. Suspensión."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-140",
+      "Artículo 140. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-73",
+      "Artículo 73. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-65",
+      "Artículo 65. Régimen de los lugares declarados de Inter"
     ]
   ],
   "ornamentacion": [
@@ -58069,6 +58873,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-280",
       "Artículo 280. Viveros forestales públicos."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "origine": [
@@ -59435,6 +60245,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-82",
+      "Artículo 82. Régimen de deducciones y compensaciones."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores del sistema público de "
     ]
   ],
   "ortopedias": [
@@ -59449,6 +60271,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Información sobre prestación ortoprotésica"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "ornato": [
@@ -59667,6 +60495,54 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-269",
+      "Artículo 269. Inspección técnica de edificaciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-347",
+      "Artículo 347. Eficacia temporal de las licencias."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-361",
+      "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-362",
+      "Artículo 362. Régimen jurídico de la situación de fuera"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-408",
+      "Artículo 408. Inicio del cómputo de prescripción de inf"
     ]
   ],
   "ornamental": [
@@ -59795,6 +60671,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-83",
       "Artículo 83. Ordenanzas urbanísticas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "ortesis": [
@@ -62041,6 +62923,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-41",
       "Artículo 41. Visita pública."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "originarian": [
@@ -62327,6 +63215,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-12",
+      "Artículo 12. Municipios de preferente localización."
     ]
   ],
   "originadas": [
@@ -63971,6 +64865,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-29",
       "Artículo 29. Garantías y seguro de riesgos."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-26",
+      "Artículo 26. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-106",
+      "Artículo 106. Permisos de pesca."
     ]
   ],
   "ordenante": [
@@ -65251,6 +66181,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-118",
       "Artículo 118. Relación de la persona o entidad que oste"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-65",
+      "Artículo 65. Acta de reordenación de la propiedad."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-43",
+      "Artículo 43. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-49",
+      "Artículo 49. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-256",
+      "Artículo 256. Liquidación de la actuación."
     ]
   ],
   "ordenaciones": [
@@ -65403,6 +66357,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación de la Ley 6/2015, de 24 de mar"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-73",
+      "Artículo 73. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-89",
+      "Artículo 89. Criterios para la ordenación de los pagos."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-49",
+      "Artículo 49. Ordenación de pagos."
     ]
   ],
   "organizadoras": [
@@ -65711,6 +66683,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-100",
       "Artículo 100. Supervisión de las ferias comerciales."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-26",
+      "Artículo 26. Prevención de la contaminación y responsab"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
     ]
   ],
   "organizadora": [
@@ -66055,6 +67045,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas de protección a los deportistas."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
     ]
   ],
   "organizada": [
@@ -66915,6 +67917,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-28",
       "Artículo 28. Otros foros de participación."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "orense": [
@@ -67641,6 +68649,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39. Preservación y adquisición de documentos d"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-61",
+      "Artículo 61. Áreas Arqueológicas de Cautela."
     ]
   ],
   "originaron": [
@@ -67907,6 +68927,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-113",
       "Artículo 113. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-110",
+      "Artículo 110. Medidas de ejecución y multas coercitivas"
     ]
   ],
   "ordeno": [
@@ -68981,6 +70007,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-94",
       "Artículo 94. Facultades de la inspección de transportes"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-174",
+      "Artículo 174. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-113",
+      "Artículo 113. Tramitación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-295",
+      "Artículo 295. Proyectos de urbanización y de ejecución "
     ]
   ],
   "ordenare": [
@@ -70871,6 +71915,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-43",
       "Artículo 43. Protección de las otras clases de bienes i"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-110",
+      "Artículo 110. Medidas de ejecución y multas coercitivas"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-406",
+      "Artículo 406. Ejercicio de la potestad sancionadora."
     ]
   ],
   "orientativo": [
@@ -71425,6 +72481,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-53",
       "Artículo 53. Plan estratégico de recursos humanos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-90",
+      "Artículo 90. Planes de obras, estrategias o planes dire"
     ]
   ],
   "ornamentales": [
@@ -71745,6 +72807,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-55",
       "Artículo 55. Ordenanzas municipales de edificación y ur"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-68",
+      "Artículo 68. Régimen de objetos de arte, antigüedades y"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-77",
+      "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-61",
+      "Artículo 61. Usos, actividades y construcciones complem"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-272",
+      "Artículo 272. Órdenes de ejecución de obras de conserva"
     ]
   ],
   "orientarse": [
@@ -71969,6 +73055,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Preparador físico o preparadora física."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-85",
+      "Artículo 85. Gestión por objetivos."
     ]
   ],
   "ortogonal": [
@@ -72019,6 +73111,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-32",
+      "Artículo 32. Zona de dominio público."
     ]
   ],
   "orga": [
@@ -72379,6 +73477,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title29",
       "art-29-30",
       "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificaciones de la actividad y/o las ins"
     ]
   ],
   "oriente": [
@@ -72937,6 +74041,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-37",
       "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-45",
+      "Artículo 45. Planes territoriales de recursos cinegétic"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-46",
+      "Artículo 46. Planes de gestión de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-131",
+      "Artículo 131. Planes territoriales de recursos pesquero"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-132",
+      "Artículo 132. Planes de gestión de especies piscícolas."
     ]
   ],
   "orientadora": [
@@ -73211,6 +74339,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-198",
       "Artículo 198. Funcionamiento de las ECUs."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de la Dirección y de la Gerencia"
     ]
   ],
   "orquestas": [
@@ -73967,6 +75101,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-158",
       "Artículo 158. Derecho a conocer los orígenes biológicos"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-55",
+      "Artículo 55. Concepto."
     ]
   ],
   "orlada": [
@@ -74303,6 +75443,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-17",
       "Artículo 17. Cartografía inscribible."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-141",
+      "Artículo 141. Normas técnicas."
     ]
   ],
   "ortoimagenes": [
@@ -74903,6 +76049,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-31",
+      "Artículo 31. Horario de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-110",
+      "Artículo 110. Horario de pesca."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-123",
+      "Artículo 123. De la pesca nocturna."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "ortoprotesicos": [
@@ -75219,6 +76389,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-108",
       "Artículo 108. Régimen disciplinario del personal funcio"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "oran": [
@@ -75361,6 +76537,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-118",
+      "Artículo 118. Distancias de pesca."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "orotava": [
@@ -75435,6 +76623,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
     ]
   ],
   "orece": [
@@ -76347,6 +77541,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "ordenandolos": [
@@ -76996,6 +78196,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto, fines y funciones."
+    ],
+    [
+      "BOE-A-2019-4086",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -78603,6 +79815,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-97",
+      "Artículo 97. Funciones de las personas liquidadoras."
     ]
   ],
   "organologicas": [
@@ -78651,6 +79869,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por determinaciones analíticas y por "
     ]
   ],
   "orograficos": [
@@ -78679,6 +79903,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Delegaciones de Defensa."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores del sistema público de "
     ]
   ],
   "ordenarlas": [
@@ -78999,6 +80229,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-89",
       "Artículo 89. Proceso de liquidación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title2",
+      "art-14",
+      "Artículo 14. Racionalización y distribución de efectivo"
     ]
   ],
   "orofaringoscopia": [
@@ -79023,6 +80259,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-167",
       "Artículo 167. Actuaciones posteriores a la ejecución de"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-36",
+      "Artículo 36. Promoción de proyectos en IGC."
     ]
   ],
   "organizarlas": [
@@ -79031,6 +80273,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. La consellera o conseller competente en mat"
+    ]
+  ],
+  "orts": [
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-5",
+      "Artículo 5. Compromiso institucional de la Generalitat "
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ]
+  ],
+  "ornitologicas": [
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ]
+  ],
+  "orgnismo": [
+    [
+      "BOE-A-1991-12095",
+      "title8",
+      "art-45",
+      "Artículo 45."
     ]
   ]
 };

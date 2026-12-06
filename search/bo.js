@@ -3495,6 +3495,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-59",
+      "Artículo 59. Tasa por suministro de crotales."
     ]
   ],
   "bonos": [
@@ -5083,6 +5089,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-53",
       "Artículo 53. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-7",
+      "Artículo 7. Nombramiento y toma de posesión."
     ]
   ],
   "bolsa": [
@@ -5823,6 +5835,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-174",
       "Artículo 174. Relación entre las faltas y las sanciones"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-19",
+      "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
     ]
   ],
   "bolsas": [
@@ -8603,6 +8621,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-15",
+      "Artículo 15. Categorías de Bienes inmuebles de Interés "
     ]
   ],
   "botella": [
@@ -9339,6 +9381,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-98",
       "Artículo 98. Dimensiones del índice de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-68",
+      "Artículo 68. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-79",
+      "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-120",
+      "Artículo 120. Objeto y finalidad social."
     ]
   ],
   "botanica": [
@@ -10099,6 +10159,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-31",
       "Artículo 31. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones generales."
     ]
   ],
   "borrara": [
@@ -10673,6 +10739,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de coordinación intersectoria"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-92",
+      "Artículo 92. Iniciativa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-102",
+      "Artículo 102. Iniciativa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-143",
+      "Artículo 143. Iniciativa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-148",
+      "Artículo 148. Evaluación ambiental."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-30",
+      "Artículo 30. Especialidad de los planes generales de or"
     ]
   ],
   "bonificara": [
@@ -11277,6 +11379,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
     ]
   ],
   "bonald": [
@@ -11539,6 +11647,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-51",
       "Artículo 51. Atención farmacéutica veterinaria."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title7",
+      "art-101",
+      "Artículo 101. Modificación de la Orden de 1 de junio de"
     ]
   ],
   "bocas": [
@@ -11685,6 +11799,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-46",
       "Artículo 46. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "bonificada": [
@@ -12041,6 +12161,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-94",
       "Artículo 94. Sanciones."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "bomberos": [
@@ -13311,6 +13437,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-78",
       "Artículo 78. Limitaciones específicas a la edificación."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-32",
+      "Artículo 32. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "bombas": [
@@ -14467,6 +14629,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-17",
       "Artículo 17. Informes finales de las intervenciones."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-15",
+      "Artículo 15. Pagos anticipados del precio de la viviend"
     ]
   ],
   "bovino": [
@@ -14859,6 +15027,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-54",
       "Artículo 54. Distancias de seguridad sanitaria."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-59",
+      "Artículo 59. Tasa por suministro de crotales."
     ]
   ],
   "bonn": [
@@ -15237,6 +15411,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-63",
       "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-60",
+      "Artículo 60. Usos, actividades y construcciones ordinar"
     ]
   ],
   "bolsos": [
@@ -15655,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "botanico": [
@@ -15765,6 +15951,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-226",
       "Artículo 226. Tala y derribo de árboles."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-68",
+      "Artículo 68. Régimen de objetos de arte, antigüedades y"
     ]
   ],
   "botanicas": [
@@ -17051,6 +17243,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-12",
       "Artículo 12. Base de datos del sistema de redes."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-59",
+      "Artículo 59. Tasa por suministro de crotales."
     ]
   ],
   "boleto": [
@@ -17133,6 +17331,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-70",
       "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del apartado 1 del artículo 3"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "bocadillos": [
@@ -17381,6 +17597,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-71",
       "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "bordillo": [
@@ -17443,6 +17665,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "bordillos": [
@@ -17463,6 +17691,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-65",
       "Artículo 65. Planes parciales urbanísticos."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "bonificarse": [
@@ -18009,6 +18249,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-33",
       "Art. 33."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "botiquin": [
@@ -18311,6 +18557,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-39",
       "Artículo 39. Cierre de botiquines."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos y condiciones."
     ]
   ],
   "borrado": [
@@ -19175,6 +19427,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-12",
       "Artículo 12. Promoción."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "bonobo": [
@@ -20269,6 +20527,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-226",
       "Artículo 226. Tala y derribo de árboles."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
     ]
   ],
   "bombardeos": [
@@ -20481,6 +20745,44 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones."
+    ]
+  ],
+  "bosch": [
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-5",
+      "Artículo 5. Compromiso institucional de la Generalitat "
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ]
+  ],
+  "bondadosa": [
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines, finalidades y principios de la ley."
+    ]
+  ],
+  "boleras": [
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ]
+  ],
+  "boc": [
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-51",
+      "Artículo 51. Procedimiento de elaboración de normas con"
     ]
   ]
 };

@@ -313,6 +313,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-107",
       "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-104",
+      "Artículo 104. Clasificación de las infracciones adminis"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-130",
+      "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-43",
+      "Artículo 43. Suspensión, modificación y revocación de l"
     ]
   ],
   "iran": [
@@ -3221,6 +3239,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-171",
       "Artículo 171. Actuación de la Administración."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-20",
+      "Artículo 20. Principios de competencia."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-106",
+      "Artículo 106. Permisos de pesca."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de la competencia."
     ]
   ],
   "irretroactividad": [
@@ -3319,6 +3355,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-168",
       "Artículo 168. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-156",
+      "Artículo 156. Régimen de la potestad sancionadora y esp"
     ]
   ],
   "irregulares": [
@@ -3663,6 +3711,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-171",
       "Artículo 171. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
     ]
   ],
   "irregularidades": [
@@ -5573,6 +5627,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title7",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "irrevocable": [
@@ -6331,6 +6397,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-140",
       "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-146",
+      "Artículo 146. Principio general."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-131",
+      "Artículo 131. Infracciones muy graves."
     ]
   ],
   "irrelevante": [
@@ -6513,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title13",
       "art-13",
       "Artículo 13. 1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "irroguen": [
@@ -6599,6 +6683,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-149",
       "Artículo 149. Régimen jurídico de los perjuicios causad"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title7",
+      "art-158",
+      "Artículo 158. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title8",
+      "art-110",
+      "Artículo 110. Régimen de los perjuicios causados."
     ]
   ],
   "irregularmente": [
@@ -6781,6 +6877,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-312-5",
       "Artículo 312-5. Reunión."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-81",
+      "Artículo 81. Definición de viviendas deshabitadas."
     ]
   ],
   "irrecurribles": [
@@ -6857,6 +6959,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-124",
       "Artículo 124. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-59",
+      "Artículo 59. Responsabilidad."
     ]
   ],
   "irrespetuosas": [
@@ -7269,6 +7377,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-189",
       "Artículo 189. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title3",
+      "art-24",
+      "Artículo 24. Deberes de las partes en la mediación."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "irrogarian": [
@@ -7863,6 +7995,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-135",
       "Artículo 135. Régimen jurídico de los perjuicios irroga"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title7",
+      "art-158",
+      "Artículo 158. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-121",
+      "Artículo 121. Responsabilidad de los miembros de los co"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-128",
+      "Artículo 128. Estructura organizativa."
     ]
   ],
   "irresponsables": [
@@ -8401,6 +8551,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-3",
+      "Artículo 3. Desarrollo sostenible."
     ]
   ],
   "irrecuperable": [
@@ -8427,6 +8589,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos y efectos de la declaración de "
     ]
   ],
   "irr": [
@@ -9229,6 +9397,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-22",
       "Artículo 22. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title5",
+      "art-38",
+      "Artículo 38. Finalización del procedimiento."
     ]
   ],
   "iregua": [
@@ -9351,6 +9525,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-84",
       "Artículo 84. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-75",
+      "Artículo 75. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-77",
+      "Artículo 77. Fondo de reserva obligatorio."
     ]
   ],
   "iris": [
@@ -9463,6 +9649,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-139",
       "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-84",
+      "Artículo 84. Transformación de la sociedad cooperativa."
     ]
   ],
   "irreemplazable": [
@@ -9855,6 +10047,22 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-10-bis",
       "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ]
+  ],
+  "irreformable": [
+    [
+      "BOE-A-2019-966",
+      "title5",
+      "art-38",
+      "Artículo 38. Finalización del procedimiento."
+    ]
+  ],
+  "irracional": [
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ]
 };

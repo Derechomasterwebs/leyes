@@ -14251,6 +14251,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-72",
       "Artículo 72. Tarjeta de información personalizada."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-91",
+      "Artículo 91. Incoación del procedimiento."
     ]
   ],
   "ideas": [
@@ -16405,6 +16411,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-40",
       "Artículo 40. Derechos de las personas con discapacidad "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title6",
+      "art-66",
+      "Artículo 66. Motivación para la suscripción de los conc"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title7",
+      "art-76",
+      "Artículo 76. Mapa de servicios sociales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico: categorías y subcategorías."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-58",
+      "Artículo 58. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-91",
+      "Artículo 91. Medio propio y servicio técnico."
     ]
   ],
   "identica": [
@@ -18035,6 +18071,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de la ciudadanía y las empres"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-61",
+      "Artículo 61. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-10",
+      "Artículo 10. Animales sujetos a identificación."
     ]
   ],
   "identificativa": [
@@ -18643,6 +18691,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-52",
+      "Artículo 52. Salidas de documentos."
     ]
   ],
   "idoneo": [
@@ -19371,6 +19425,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-29",
       "Artículo 29. Actuaciones en materia de políticas de pro"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones de los servicios sociales de ate"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-58",
+      "Artículo 58. Determinaciones de ordenación de directa a"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-140",
+      "Artículo 140. Aportación de datos y documentos a los pr"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ideologicas": [
@@ -20811,6 +20889,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-150",
       "Artículo 150. Adopción abierta."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title7",
+      "art-74",
+      "Artículo 74. Plan estratégico de servicios sociales."
     ]
   ],
   "identifique": [
@@ -22165,6 +22255,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-174",
+      "Artículo 174. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "idiomas": [
@@ -23189,6 +23291,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-33",
       "Artículo 33. Formación inicial y permanente del profeso"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identidades": [
@@ -23389,6 +23503,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-25",
       "Artículo 25. Actuaciones en el ámbito universitario."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-22",
+      "Artículo 22. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-25",
+      "Artículo 25. Universidad."
     ]
   ],
   "identificadores": [
@@ -23787,6 +23913,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-158-2",
       "Artículo 158 nonies. Registro de entidades privadas de "
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-14",
+      "Artículo 14. Registro Supramunicipal de Identificación "
     ]
   ],
   "identificador": [
@@ -24799,6 +24931,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-32",
       "Artículo 32. Los créditos y programas de gasto."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-50",
+      "Artículo 50. Programas presupuestarios."
     ]
   ],
   "ida": [
@@ -25301,6 +25439,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-73",
       "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "identificando": [
@@ -26769,6 +26913,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-39",
       "Artículo 39. Cartera de prestaciones del Sistema Públic"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-395",
+      "Artículo 395. Personas responsables."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identificandose": [
@@ -26855,6 +27017,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-106",
       "Artículo 106. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "idiomaticos": [
@@ -27393,6 +27561,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 4/2003, de 28 de fe"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-77",
+      "Artículo 77. Autorizaciones."
     ]
   ],
   "ideales": [
@@ -27823,6 +28003,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-109",
       "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "identification": [
@@ -28033,6 +28225,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-151",
       "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-141",
+      "Artículo 141. Normas técnicas."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-25",
+      "Artículo 25. Características del Registro de Bienes del"
     ]
   ],
   "idi": [
@@ -28491,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title6",
+      "art-51",
+      "Artículo 51. Graduación de las sanciones."
     ]
   ],
   "identificarlas": [
@@ -28915,6 +29131,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-44",
+      "Artículo 44. Sanciones accesorias."
     ]
   ],
   "idem": [
@@ -29253,6 +29481,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-15",
       "Artículo 15. Derecho a la identidad y al nombre."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "identificaron": [
@@ -29491,6 +29725,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ]
+  ],
+  "identitario": [
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ]
 };

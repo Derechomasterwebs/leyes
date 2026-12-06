@@ -403,6 +403,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía de la prestación económica."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-65",
+      "Artículo 65. Aportaciones al capital de las nuevas pers"
     ]
   ],
   "iprem": [
@@ -999,6 +1005,42 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-1",
+      "Artículo 1. Regímenes de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-15",
+      "Artículo 15. Dación en pago de viviendas protegidas de "
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de adjudicación de las viviendas p"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-108",
+      "Artículo 108. Sanciones."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la capacidad de disponer."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title4",
+      "art-31",
+      "Artículo 31. Viviendas asequibles incentivadas."
     ]
   ],
   "ipeem": [

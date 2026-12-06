@@ -553,6 +553,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-45",
       "Artículo 45. Puestos de trabajo de naturaleza laboral."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-37",
+      "Artículo 37. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-52",
+      "Artículo 52. Estructura de los estados de gastos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-39",
+      "Artículo 39. Suelo urbanizable: definición y criterios "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-14",
+      "Artículo 14. Clasificación."
     ]
   ],
   "clasificacion": [
@@ -2635,6 +2659,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-41",
       "Artículo 41. Creación, modificación y supresión de pues"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-39",
+      "Artículo 39. Suelo urbanizable: definición y criterios "
     ]
   ],
   "clausulas": [
@@ -17417,6 +17459,180 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-72",
       "Artículo 72. Paradas de transporte público."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title11",
+      "art-122",
+      "Artículo 122. Modificación del Decreto ley 14/2020, del"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad y colaboración en la acción"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Gobierno de Canarias."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión Canaria de Acción Climática y "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina Canaria de Acción Climática."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-14",
+      "Artículo 14. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan Integrado de Energía y Clima de Canar"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan Canario de Adaptación Climática (PCAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-17",
+      "Artículo 17. Planes Insulares de Acción Climática (PIAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-19",
+      "Artículo 19. Proyectos de Acción Climática."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-23",
+      "Artículo 23. Disposiciones generales en materia presupu"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-24",
+      "Artículo 24. Disposiciones generales de contratación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-29",
+      "Artículo 29. Origen renovable del consumo eléctrico."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuación en materia energética."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-45",
+      "Artículo 45. Reducción de la generación eléctrica con c"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-62",
+      "Artículo 62. Atención de emergencias y protección civil"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia, participación y sensibiliza"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-65",
+      "Artículo 65. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-66",
+      "Artículo 66. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-68",
+      "Artículo 68. Promoción de investigación, desarrollo e i"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "claramente": [
@@ -18729,6 +18945,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-69",
+      "Artículo 69. Educación y capacitación frente al cambio "
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title6",
+      "art-86",
+      "Artículo 86. Régimen de cobros y pagos."
     ]
   ],
   "clave": [
@@ -20091,6 +20319,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantía del derecho al medio ambiente sal"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-14",
+      "Artículo 14. Viviendas en proyecto o en construcción."
     ]
   ],
   "clasificaciones": [
@@ -20813,6 +21047,72 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-57",
       "Artículo 57. Registro de Personal de la Administración "
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-37",
+      "Artículo 37. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-39",
+      "Artículo 39. Estructura de los estados de ingresos de l"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-41",
+      "Artículo 41. Creación de partidas presupuestarias."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-48",
+      "Artículo 48. Créditos presupuestarios y principio de es"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-52",
+      "Artículo 52. Estructura de los estados de gastos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-53",
+      "Artículo 53. Estructura de los estados de ingresos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-60",
+      "Artículo 60. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-141",
+      "Artículo 141. Normas técnicas."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-21",
+      "Artículo 21. Suelos contaminados."
     ]
   ],
   "clemencia": [
@@ -23073,6 +23373,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-35",
       "Artículo 35. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-30",
+      "Artículo 30. Clases, categorías y calificación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
     ]
   ],
   "claros": [
@@ -23693,6 +24005,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-46",
+      "Artículo 46. Principios de buena regulación aplicables "
     ]
   ],
   "claro": [
@@ -24565,6 +24883,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-147",
       "Artículo 147. El procedimiento general de otorgamiento "
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de simplificación administrativa."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-24",
+      "Artículo 24. Procedimientos y servicios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-93",
+      "Artículo 93. Clasificación de las masas de agua por su "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias del sist"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-46",
+      "Artículo 46. Principios de buena regulación aplicables "
     ]
   ],
   "clinicos": [
@@ -25865,6 +26213,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "clinicas": [
@@ -30113,6 +30473,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-66",
       "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina Canaria de Acción Climática."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-70",
+      "Artículo 70. Funciones de prevención, inspección y prot"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-81",
+      "Artículo 81. Principios de la ordenación."
     ]
   ],
   "climaticamente": [
@@ -30121,6 +30505,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-18",
       "Artículo 18. Cohesión social y territorial."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto y objeto."
     ]
   ],
   "claustro": [
@@ -31105,6 +31495,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Concepto y clases de personal empleado púb"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación de los terrenos a efectos ci"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-102",
+      "Artículo 102. Clasificación del pescador."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-162",
+      "Artículo 162. Aprovechamiento de los recursos pesqueros"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "clasifiquen": [
@@ -31305,6 +31719,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-31",
       "Artículo 31. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-110",
+      "Artículo 110. Conceptos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-120",
+      "Artículo 120. Endeudamiento de las entidades del Sector"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-131",
+      "Artículo 131. Avales concedidos por otras entidades del"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "clasifique": [
@@ -31505,6 +31943,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-32",
       "Artículo 32. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico: categorías y subcategorías."
     ]
   ],
   "climaticos": [
@@ -31999,6 +32443,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios para determinar las áreas de ate"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina Canaria de Acción Climática."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan Canario de Adaptación Climática (PCAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-57",
+      "Artículo 57. Agricultura y ganadería."
     ]
   ],
   "cloro": [
@@ -32581,6 +33043,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-70",
       "Artículo 70. Zonas de Actuación Urgente."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-8",
+      "Artículo 8. Transporte de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
     ]
   ],
   "clarificar": [
@@ -33051,6 +33531,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-30",
       "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "clasificando": [
@@ -33515,6 +34001,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-45",
       "Artículo 45. Bonificaciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición de suelo agrario infrautilizado"
     ]
   ],
   "cl2020m": [
@@ -33647,6 +34139,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-44",
       "Artículo 44. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-16",
+      "Artículo 16. Información contenida en el Mapa Agronómic"
     ]
   ],
   "climatizado": [
@@ -34537,6 +35035,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title9",
+      "art-107",
+      "Artículo 107. Modificación del Decreto ley 10/2024, de "
     ]
   ],
   "clasificarlo": [
@@ -34697,6 +35201,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-133",
       "Artículo 133. Comprobación."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "cl2006m": [
@@ -35195,6 +35705,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones y niveles de cualificación"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación de los terrenos a efectos ci"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-94",
+      "Artículo 94. Clasificación de las masas de agua por su "
     ]
   ],
   "cl2008m": [
@@ -35395,6 +35929,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "clonk": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ]
+  ],
+  "climatizada": [
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-36",
+      "Artículo 36. Renovación de edificios del sector público"
+    ]
+  ],
+  "clasificarla": [
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-125",
+      "Artículo 125. Objeto."
     ]
   ]
 };

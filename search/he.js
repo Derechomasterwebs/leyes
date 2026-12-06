@@ -6315,6 +6315,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-24",
+      "Artículo 24. Zonas de seguridad."
     ]
   ],
   "hemerotecas": [
@@ -9145,6 +9151,72 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-38",
       "Artículo 38. Análisis de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-15",
+      "Artículo 15. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-37",
+      "Artículo 37. Finalidad de la reestructuración parcelari"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-43",
+      "Artículo 43. Uso de la inteligencia artificial."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-64",
+      "Artículo 64. Divulgación, formación y sensibilización e"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title10",
+      "art-90",
+      "Artículo 90. Especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-98",
+      "Artículo 98. Aguas de pesca controlada."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-155",
+      "Artículo 155. Medidas de fomento de la actividad pesque"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-162",
+      "Artículo 162. Aprovechamiento de los recursos pesqueros"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-96",
+      "Artículo 96. Difusión del Patrimonio Documental Madrile"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistema Canario Unificado de Información."
     ]
   ],
   "herencia": [
@@ -10407,6 +10479,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10-bis",
       "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-8",
+      "Artículo 8. Transporte de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de identificación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-61",
+      "Artículo 61. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "herbicidas": [
@@ -10463,6 +10577,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-59",
       "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "heraldica": [
@@ -13275,6 +13395,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-463",
       "Artículo 463-1. Concurrencia de una pluralidad de hered"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-110",
+      "Artículo 110. Reparación del daño e indemnización."
     ]
   ],
   "hereditaria": [
@@ -16307,6 +16433,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 11/1986, de 11 de di"
     ]
   ],
   "heridas": [
@@ -16453,6 +16585,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-44",
       "Artículo 44. Condiciones generales de bienestar."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-35",
+      "Artículo 35. Empleo de perros durante la práctica cineg"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-121",
+      "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-186",
+      "Artículo 186. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-189",
+      "Artículo 189. Decomisos y rescate de medios de captura "
     ]
   ],
   "heladas": [
@@ -17369,6 +17537,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 11/1986, de 11 de di"
     ]
   ],
   "he1": [
@@ -17597,6 +17771,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "herido": [
@@ -17665,6 +17851,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida de animales de compañía perdidos,"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-35",
+      "Artículo 35. Empleo de perros durante la práctica cineg"
     ]
   ],
   "helio": [
@@ -18415,6 +18613,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-73",
+      "Artículo 73. Créditos ampliables."
     ]
   ],
   "helsinki": [
@@ -18727,6 +18931,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-431-20",
       "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "heredades": [
@@ -19173,6 +19389,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-16",
+      "Artículo 16. Información contenida en el Mapa Agronómic"
     ]
   ],
   "henificado": [
@@ -19603,6 +19825,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "hectometricas": [
@@ -19997,6 +20225,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-80",
       "Artículo 80. Archivos y bibliotecas."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-109",
+      "Artículo 109. Deber de conservación y protección."
     ]
   ],
   "hematologicos": [

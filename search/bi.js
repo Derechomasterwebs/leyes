@@ -5351,6 +5351,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-87",
       "Artículo 87. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-88",
+      "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-98",
+      "Artículo 98. Apoyo a las energías renovables."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-120",
+      "Artículo 120. Práctica de la pesca extractiva."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de los artículos 19 y 20 del "
     ]
   ],
   "biologica": [
@@ -9423,6 +9453,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-66",
       "Artículo 66. Reducción del precio de los billetes."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del apartado 1 del artículo 3"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "bienal": [
@@ -13555,6 +13609,96 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-34",
       "Artículo 34. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de la Ley de Patrimonio Cultural de "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-11",
+      "Artículo 11. Órganos asesores."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-68",
+      "Artículo 68. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-106",
+      "Artículo 106. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-107",
+      "Artículo 107. Figuras de protección."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-109",
+      "Artículo 109. Deber de conservación y protección."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-110",
+      "Artículo 110. Del Catálogo Colectivo de Patrimonio Bibl"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-111",
+      "Artículo 111. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-113",
+      "Artículo 113. Del Sistema Regional de Bibliotecas."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-127",
+      "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-37",
+      "Artículo 37. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title1",
+      "art-2",
+      "Artículo 2. Bienes que integran el Patrimonio Cultural "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-18",
+      "Artículo 18. Bienes inmuebles, muebles e inmateriales."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-81",
+      "Artículo 81. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-83",
+      "Artículo 83. Régimen jurídico."
     ]
   ],
   "bibliograficos": [
@@ -13797,6 +13941,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-38",
       "Artículo 38. Espai de la Memòria i Llibertat."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-106",
+      "Artículo 106. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-109",
+      "Artículo 109. Deber de conservación y protección."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-110",
+      "Artículo 110. Del Catálogo Colectivo de Patrimonio Bibl"
     ]
   ],
   "biometricos": [
@@ -14493,6 +14655,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "bingo": [
@@ -14639,6 +14807,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-34",
       "Artículo 34. Protección del menor."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la letra b) del apartado 1"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-66",
+      "Artículo 66. Tasa por prestación de servicios administr"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title10",
+      "art-49",
+      "Artículo 49. Tributación de la modalidad de juego relat"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "bisuteria": [
@@ -16631,6 +16835,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-82",
       "Artículo 82. Definición, catálogo y depósito de bienes "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-81",
+      "Artículo 81. Patrimonio Bibliográfico."
     ]
   ],
   "bibliotecarios": [
@@ -17125,6 +17335,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "biodiesel": [
@@ -17241,6 +17463,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "biocombustibles": [
@@ -17405,6 +17639,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-70",
       "Artículo 70. Fomento de las energías renovables en el m"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-46",
+      "Artículo 46. Producción de biocombustibles."
     ]
   ],
   "bioetanol": [
@@ -17569,6 +17809,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "biogas": [
@@ -17955,6 +18207,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-28",
       "Artículo 28. Verificación formal y admisión a trámite."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-98",
+      "Artículo 98. Apoyo a las energías renovables."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de los artículos 19 y 20 del "
     ]
   ],
   "biodegradable": [
@@ -19797,6 +20061,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-58",
+      "Artículo 58. Tasa por expedición de certificados y carn"
     ]
   ],
   "biomedica": [
@@ -20473,6 +20743,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-33",
+      "Artículo 33. Zona de protección."
     ]
   ],
   "bilingues": [
@@ -20895,6 +21171,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-3-31",
       "Artículo 3.7-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
     ]
   ],
   "biopsicosocial": [
@@ -21005,6 +21287,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-58",
       "Artículo 58. Fomento de la investigación, desarrollo e "
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-7",
+      "Artículo 7. Transparencia y Participación ciudadana. Co"
     ]
   ],
   "bicicleta": [
@@ -21211,6 +21499,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-80",
       "Artículo 80. Planificación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bianualmente": [
@@ -21249,6 +21543,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-39",
       "Artículo 39. Instalaciones de eliminación de los residu"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-92",
+      "Artículo 92. Inventario Arqueológico Regional."
     ]
   ],
   "bioetica": [
@@ -22159,6 +22459,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-24",
       "Artículo 24. El juego patológico."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "bioenergia": [
@@ -22625,6 +22937,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-102",
       "Artículo 102. Otras infracciones."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-47",
+      "Artículo 47. Medidas en relación con el transporte y la"
     ]
   ],
   "biosfera": [
@@ -23387,6 +23723,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-37",
       "Art. 37. Servicios de apoyo a la lectura pública."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-91",
+      "Artículo 91. Documentación arqueológica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-106",
+      "Artículo 106. Definición."
     ]
   ],
   "bibliometria": [
@@ -24181,6 +24529,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-29",
       "Artículo 29. De la salud alimentaria."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-108",
+      "Artículo 108. Zonificación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
     ]
   ],
   "bioticas": [
@@ -24597,6 +24957,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-65",
       "Artículo 65. Medidas para la mejora de la eficiencia en"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-22",
+      "Artículo 22. Arquitectura y vivienda."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-25",
+      "Artículo 25. Contratación en materia de redacción de pr"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "bici": [
@@ -25369,6 +25753,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-147",
+      "Artículo 147. Mejora de la conectividad del hábitat."
     ]
   ],
   "biera": [
@@ -25941,6 +26331,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-53",
       "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-26",
+      "Artículo 26. Arrendamiento o adquisición de inmuebles."
     ]
   ],
   "bigote": [
@@ -27305,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "bicombustibles": [
@@ -27313,6 +27715,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "bitrex": [
@@ -27461,6 +27869,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-46",
       "Artículo 46. Visibilidad y sensibilización."
+    ]
+  ],
+  "biofiltros": [
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "biotopo": [
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ]
+  ],
+  "bicheros": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ]
 };

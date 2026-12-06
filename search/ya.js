@@ -727,6 +727,54 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title7",
       "art-62",
       "Artículo 62. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico: categorías y subcategorías."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-89",
+      "Artículo 89. Figuras de protección."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-92",
+      "Artículo 92. Inventario Arqueológico Regional."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-57",
+      "Artículo 57. Inventario Arqueológico de Navarra."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
     ]
   ],
   "yacentes": [
@@ -885,6 +933,36 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-1-13",
       "Artículo 1.3-4 Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-110",
+      "Artículo 110. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Responsabilidad solidaria y subsidiari"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por determinaciones analíticas y por "
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-107",
+      "Artículo 107. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-108",
+      "Artículo 108. Responsables solidarios."
     ]
   ],
   "yacente": [
@@ -983,6 +1061,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title9",
       "art-88",
       "Artículo 88. Mecenazgo y entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19-quinquies",
+      "Artículo 19 quinquies. Procedimiento de recaudación fre"
     ]
   ],
   "yacimiento": [
@@ -1255,6 +1339,42 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-11",
       "Artículo 11. Solicitud, procedimiento administrativo y "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-81",
+      "Artículo 81. Conservación y restauración."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-82",
+      "Artículo 82. Dominio público."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-89",
+      "Artículo 89. Figuras de protección."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-95",
+      "Artículo 95. Patrimonio Arqueológico Sumergido."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-130",
+      "Artículo 130. Infracciones graves."
     ]
   ],
   "yacijas": [
@@ -1463,6 +1583,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "yacija": [

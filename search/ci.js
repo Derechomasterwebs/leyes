@@ -22913,6 +22913,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-127",
       "Artículo 127. Principios contables públicos."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title5",
+      "art-134",
+      "Artículo 134. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title4",
+      "art-11",
+      "Artículo 11. Concepto."
     ]
   ],
   "citara": [
@@ -23701,6 +23719,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-116",
       "Artículo 116. Información y actuaciones previas."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title5",
+      "art-34",
+      "Artículo 34. Información y sesiones informativas."
     ]
   ],
   "ciertas": [
@@ -24435,6 +24459,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-142",
       "Artículo 142. Condiciones mínimas."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias del consejero competente en ma"
     ]
   ],
   "circunscrita": [
@@ -24545,6 +24575,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-151",
       "Artículo 151. Propuesta de adopción sin ofrecimiento pr"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-159",
+      "Artículo 159. Clases de situaciones legales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-163",
+      "Artículo 163. Causas de modificación sustancial."
     ]
   ],
   "ciclica": [
@@ -25491,6 +25533,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title6",
+      "art-76",
+      "Artículo 76. Comunicación con los órganos judiciales."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-83",
+      "Artículo 83. Cometidos de la inspección turística."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-83",
+      "Artículo 83. Secretario."
     ]
   ],
   "ciencia": [
@@ -28301,6 +28367,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-86",
       "Artículo 86. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-31",
+      "Artículo 31. Zonas establecidas."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-33",
+      "Artículo 33. Zona de protección."
     ]
   ],
   "cine": [
@@ -28885,6 +28963,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-71",
       "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
     ]
   ],
   "cigarritos": [
@@ -29079,6 +29163,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
       "Artículo tercero. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-57",
+      "Artículo 57. Tipo de gravamen especial del 20 por cient"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "cigarros": [
@@ -29339,6 +29435,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-57",
+      "Artículo 57. Tipo de gravamen especial del 20 por cient"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "circunscripciones": [
@@ -31153,6 +31267,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la integración."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines, finalidades y principios de la ley."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "cinegeticos": [
@@ -31647,6 +31773,216 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-9",
+      "Artículo 9. Piezas de caza en cautividad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-10",
+      "Artículo 10. Daños producidos por las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-11",
+      "Artículo 11. Clasificación de los terrenos a efectos ci"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-20",
+      "Artículo 20. Vigencia de los derechos cinegéticos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-25",
+      "Artículo 25. Vedados."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-30",
+      "Artículo 30. Temporada, periodos y días hábiles de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-31",
+      "Artículo 31. Horario de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-42",
+      "Artículo 42. Planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-43",
+      "Artículo 43. Instrumentos de planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-44",
+      "Artículo 44. Vigencia, revisión y prórroga de los instr"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-45",
+      "Artículo 45. Planes territoriales de recursos cinegétic"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-56",
+      "Artículo 56. Zonas de reserva."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-59",
+      "Artículo 59. Censos, estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-60",
+      "Artículo 60. Sistema de seguimiento de las poblaciones "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-64",
+      "Artículo 64. Divulgación, formación y sensibilización e"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-65",
+      "Artículo 65. Competiciones y exhibiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-66",
+      "Artículo 66. Entidades colaboradoras en materia de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-68",
+      "Artículo 68. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-71",
+      "Artículo 71. Emergencia cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-73",
+      "Artículo 73. Caza comercial y caza intensiva de especie"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-78",
+      "Artículo 78. Órganos consultivos y asesores en materia "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-80",
+      "Artículo 80. Vigilancia privada de la actividad cinegét"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-177",
+      "Artículo 177. Indemnizaciones y restauración del daño."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title20",
+      "art-190",
+      "Artículo 190. Fondo de mejoras."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-61",
+      "Artículo 61. Usos, actividades y construcciones complem"
     ]
   ],
   "cinematografica": [
@@ -32185,6 +32521,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "cibir": [
@@ -32507,6 +32849,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-131",
       "Artículo 131. Actuación de la Inspección."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title7",
+      "art-87",
+      "Artículo 87. Configuración y facultades del personal in"
     ]
   ],
   "circular": [
@@ -33657,6 +34005,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "circulares": [
@@ -34723,6 +35077,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-183",
       "Artículo 183. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-78",
+      "Artículo 78. Plazos."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "citacion": [
@@ -36559,6 +36949,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Tipología y definición."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "cinematograficas": [
@@ -37335,6 +37731,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-82",
+      "Artículo 82. Patrimonio Audiovisual de Navarra."
     ]
   ],
   "ciegos": [
@@ -37523,6 +37949,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "circuitos": [
@@ -38083,6 +38521,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-69",
+      "Artículo 69. Régimen especial de las agencias de viajes"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title3",
+      "art-7",
+      "Artículo 7. Incentivos y medidas de seguridad sanitaria"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
     ]
   ],
   "cigarrillos": [
@@ -38595,6 +39051,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-57",
+      "Artículo 57. Tipo de gravamen especial del 20 por cient"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "cientificos": [
@@ -39601,6 +40069,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "cientificas": [
@@ -41243,6 +41717,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-58",
       "Artículo 58. Fases de ejecución del presupuesto de gast"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-70",
+      "Artículo 70. Procedimiento de gestión de gastos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-88",
+      "Artículo 88. Aprobación del gasto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-47",
+      "Artículo 47. Fases de la gestión económica y financiera"
     ]
   ],
   "circos": [
@@ -41299,6 +41797,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
     ]
   ],
   "ciclomotores": [
@@ -42659,6 +43163,240 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-21",
       "Artículo 21. Coordinación de registros."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones de la ley."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-10",
+      "Artículo 10. Daños producidos por las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-12",
+      "Artículo 12. Reservas regionales de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-14",
+      "Artículo 14. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-18",
+      "Artículo 18. Efectos del acotamiento."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-30",
+      "Artículo 30. Temporada, periodos y días hábiles de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-42",
+      "Artículo 42. Planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-43",
+      "Artículo 43. Instrumentos de planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-44",
+      "Artículo 44. Vigencia, revisión y prórroga de los instr"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-46",
+      "Artículo 46. Planes de gestión de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-48",
+      "Artículo 48. Planes técnicos de caza de las reservas re"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-53",
+      "Artículo 53. Repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la pureza genética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-59",
+      "Artículo 59. Censos, estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-60",
+      "Artículo 60. Sistema de seguimiento de las poblaciones "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-61",
+      "Artículo 61. Anillamiento de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-64",
+      "Artículo 64. Divulgación, formación y sensibilización e"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-66",
+      "Artículo 66. Entidades colaboradoras en materia de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-67",
+      "Artículo 67. Cotos colaboradores."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-68",
+      "Artículo 68. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-69",
+      "Artículo 69. Control de especies cinegéticas predadoras"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-70",
+      "Artículo 70. Control de especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-72",
+      "Artículo 72. Granjas y explotaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-73",
+      "Artículo 73. Caza comercial y caza intensiva de especie"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-75",
+      "Artículo 75. Especies comercializables."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-76",
+      "Artículo 76. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-77",
+      "Artículo 77. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-81",
+      "Artículo 81. Acciones de caza por el personal de vigila"
     ]
   ],
   "cines": [
@@ -43035,6 +43773,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-42-quater",
       "Artículo 42 quáter. Obligaciones y contenido de la info"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-84",
+      "Artículo 84. Alcance y contenido de las comunicaciones "
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-85",
+      "Artículo 85. Alcance y contenido de las comunicaciones "
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-86",
+      "Artículo 86. Alcance y contenido de las comunicaciones "
     ]
   ],
   "cios": [
@@ -43225,6 +43981,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-36",
       "Artículo 36. La participación ciudadana en el sistema e"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 4/2003, de 28 de fe"
     ]
   ],
   "circuito": [
@@ -44763,6 +45525,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios generales de otras políticas se"
     ]
   ],
   "cifrada": [
@@ -44861,6 +45629,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-37",
       "Artículo 37. Presupuesto de la mancomunidad."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-35",
+      "Artículo 35. Contenido."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-44",
+      "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-29",
+      "Artículo 29. Definición."
     ]
   ],
   "circulo": [
@@ -45765,6 +46551,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "circunscriban": [
@@ -46325,6 +47117,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title31",
       "art-31-31",
       "Artículo 31.7-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "circunscribiran": [
@@ -47193,6 +47997,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-60",
       "Artículo 60. Objeto."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "circenses": [
@@ -47249,6 +48065,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "cinematicas": [
@@ -47433,6 +48261,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "cisternas": [
@@ -50127,6 +50961,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-cuarto-inicio-de-las-obras-preparatorias-de-acondic",
       "Artículo cuarto. Inicio de las obras preparatorias de a"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "cictiap": [
@@ -51059,6 +51899,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ],
   "circunscriba": [
@@ -51151,6 +51997,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de autorización administrati"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-163",
+      "Artículo 163. Causas de modificación sustancial."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-27",
+      "Artículo 27. Simultaneidad y aceptación de la transfere"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title6",
+      "art-119",
+      "Artículo 119. Consejo de Colaboración Insular."
     ]
   ],
   "circulados": [
@@ -51615,6 +52479,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-31",
       "Artículo 31. Descalificación de Áreas Protegidas de Ext"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-62",
+      "Artículo 62. Desmontado y desplazamiento de estructuras"
     ]
   ],
   "cin": [
@@ -52489,6 +53359,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-41",
+      "Artículo 41. La delegación legislativa."
     ]
   ],
   "cierres": [
@@ -52815,6 +53691,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Locales y alojamientos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-385",
+      "Artículo 385. Atentados a bienes histórico-culturales"
     ]
   ],
   "ciemat": [
@@ -53301,6 +54183,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
     ]
   ],
   "ciberbullying": [
@@ -53541,6 +54429,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "ciomc": [
@@ -53635,6 +54529,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-28",
       "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "cibelina": [
@@ -53643,6 +54543,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "cibeta": [
@@ -54635,6 +55541,198 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras actividades."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-12",
+      "Artículo 12. Reservas regionales de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-14",
+      "Artículo 14. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-15",
+      "Artículo 15. Cotos de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-18",
+      "Artículo 18. Efectos del acotamiento."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación, segregación y extinción."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-20",
+      "Artículo 20. Vigencia de los derechos cinegéticos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-23",
+      "Artículo 23. Registro de Cotos de Caza de la Comunidad "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-26",
+      "Artículo 26. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-30",
+      "Artículo 30. Temporada, periodos y días hábiles de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-35",
+      "Artículo 35. Empleo de perros durante la práctica cineg"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-42",
+      "Artículo 42. Planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-56",
+      "Artículo 56. Zonas de reserva."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-62",
+      "Artículo 62. Registro de capturas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-66",
+      "Artículo 66. Entidades colaboradoras en materia de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-67",
+      "Artículo 67. Cotos colaboradores."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-68",
+      "Artículo 68. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-73",
+      "Artículo 73. Caza comercial y caza intensiva de especie"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-77",
+      "Artículo 77. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-186",
+      "Artículo 186. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-59",
+      "Artículo 59. Usos, actividades y construcciones ordinar"
     ]
   ],
   "citandoles": [
@@ -54941,6 +56039,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-544",
       "Artículo 544. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-82",
+      "Artículo 82. Patrimonio Audiovisual de Navarra."
     ]
   ],
   "circunscritos": [
@@ -55649,6 +56753,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-73",
       "Artículo 73. Jubilación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ],
   "ciprian": [
@@ -55835,6 +56945,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-120",
       "Artículo 120. Prevención y detección del fracaso escola"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-108",
+      "Artículo 108. Facilidad de acceso, inspección e investi"
     ]
   ],
   "cinturones": [
@@ -55909,6 +57025,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-122",
       "Artículo 122. Comercialización de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "circulara": [
@@ -57097,6 +58219,246 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-148",
       "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title2",
+      "art-9",
+      "Artículo 9. Piezas de caza en cautividad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-12",
+      "Artículo 12. Reservas regionales de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-14",
+      "Artículo 14. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-18",
+      "Artículo 18. Efectos del acotamiento."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación, segregación y extinción."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-24",
+      "Artículo 24. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-26",
+      "Artículo 26. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-27",
+      "Artículo 27. Licencia de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-30",
+      "Artículo 30. Temporada, periodos y días hábiles de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-31",
+      "Artículo 31. Horario de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-35",
+      "Artículo 35. Empleo de perros durante la práctica cineg"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-42",
+      "Artículo 42. Planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-43",
+      "Artículo 43. Instrumentos de planificación cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-44",
+      "Artículo 44. Vigencia, revisión y prórroga de los instr"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-45",
+      "Artículo 45. Planes territoriales de recursos cinegétic"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-46",
+      "Artículo 46. Planes de gestión de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-48",
+      "Artículo 48. Planes técnicos de caza de las reservas re"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-49",
+      "Artículo 49. Cupos de extracción."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-52",
+      "Artículo 52. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-53",
+      "Artículo 53. Repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-59",
+      "Artículo 59. Censos, estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-64",
+      "Artículo 64. Divulgación, formación y sensibilización e"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-66",
+      "Artículo 66. Entidades colaboradoras en materia de caza"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title7",
+      "art-71",
+      "Artículo 71. Emergencia cinegética."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-72",
+      "Artículo 72. Granjas y explotaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-77",
+      "Artículo 77. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-79",
+      "Artículo 79. Agentes de vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-80",
+      "Artículo 80. Vigilancia privada de la actividad cinegét"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-185",
+      "Artículo 185. Sanciones y medidas accesorias."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title20",
+      "art-190",
+      "Artículo 190. Fondo de mejoras."
     ]
   ],
   "ciclismo": [
@@ -57211,6 +58573,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones."
     ]
   ],
   "ciclologistica": [
@@ -57275,6 +58643,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "circunvalaciones": [
@@ -58663,6 +60037,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "cinemometros": [
@@ -59075,6 +60461,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circense": [
@@ -59971,6 +61369,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
       "Artículo cincuenta y dos ter. Régimen específico aplica"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-48",
+      "Artículo 48. Solar."
     ]
   ],
   "circunstanciadas": [
@@ -61259,6 +62663,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-78",
       "Artículo 78. Modificación del capítulo IV del título XV"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-93",
+      "Artículo 93. Clasificación de las masas de agua por su "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "ciri": [
@@ -61335,6 +62751,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "circunscribiendo": [
@@ -61579,6 +63001,62 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas de funcionamiento y régimen interio"
+    ]
+  ],
+  "ciego": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "cimbel": [
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ]
+  ],
+  "ciprinicolas": [
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-93",
+      "Artículo 93. Clasificación de las masas de agua por su "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-101",
+      "Artículo 101. Aguas no pescables por razón de sitio."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-112",
+      "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-117",
+      "Artículo 117. Cebado de las aguas y uso de atrayentes."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-118",
+      "Artículo 118. Distancias de pesca."
+    ]
+  ],
+  "civeta": [
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ]
 };

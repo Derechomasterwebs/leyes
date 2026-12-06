@@ -6943,6 +6943,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos frente a la Administración de la G"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-112",
+      "Artículo 112. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title6",
+      "art-122",
+      "Artículo 122. Coordinación de la actividad de los cabil"
     ]
   ],
   "otorgue": [
@@ -10331,6 +10343,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-17",
       "Artículo 17. Licencias de apertura para instalaciones e"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-96",
+      "Artículo 96. Medidas de restablecimiento de la legalida"
     ]
   ],
   "otorgaron": [
@@ -11761,6 +11779,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-16",
       "Artículo 16. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-90",
+      "Artículo 90. Derecho de oposición de las personas acree"
     ]
   ],
   "otorgaran": [
@@ -14455,6 +14485,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-110",
       "Artículo 110. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-212",
+      "Artículo 212. Procedimiento para el establecimiento y a"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-365",
+      "Artículo 365. En actuaciones en curso de ejecución sin "
     ]
   ],
   "otorgaren": [

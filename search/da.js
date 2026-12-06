@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-16",
       "Artículo 16. Obras, instalaciones y demás actividades e"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "dara": [
@@ -11213,6 +11219,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-137",
       "Artículo 137. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title7",
+      "art-93",
+      "Artículo 93. Operaciones de crédito por plazo inferior "
     ]
   ],
   "dada": [
@@ -13369,6 +13387,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "darsele": [
@@ -13395,6 +13425,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-10",
       "Artículo 10. Enajenación de especímenes CITES."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-94",
+      "Artículo 94. Propuesta de resolución."
     ]
   ],
   "daria": [
@@ -13739,6 +13775,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-249",
       "Artículo 249. Registros personales y materiales."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-79",
+      "Artículo 79. Servicios accesorios incluidos en el régim"
     ]
   ],
   "dados": [
@@ -14919,6 +14967,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-52",
       "Artículo 52. Deberes del personal de los centros, servi"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-33",
+      "Artículo 33. Transmisión de bienes."
     ]
   ],
   "dacion": [
@@ -15269,6 +15323,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-80",
       "Artículo 80. Pago con bienes culturales."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-1",
+      "Artículo 1. Regímenes de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-15",
+      "Artículo 15. Dación en pago de viviendas protegidas de "
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la capacidad de disponer."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-38",
+      "Artículo 38. Canon por aprovechamiento en suelo rústico"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title4",
+      "art-89",
+      "Artículo 89. Medios de control y fiscalización de los ó"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title6",
+      "art-89",
+      "Artículo 89. Pagos con bienes culturales."
     ]
   ],
   "danosa": [
@@ -15387,6 +15477,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-546-14",
       "Artículo 546-14. Inmisiones legítimas."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
     ]
   ],
   "dane": [
@@ -15859,6 +15955,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-46",
       "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-187",
+      "Artículo 187. Infracciones."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-102",
+      "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-48",
+      "Artículo 48. Traslados."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-60",
+      "Artículo 60. Actuaciones ilícitas en el Patrimonio Arqu"
     ]
   ],
   "danando": [
@@ -16703,6 +16835,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-126",
       "Artículo 126. Modificación del Decreto-ley 19/2024, de "
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-2",
+      "Artículo 2. Plan especial urbanístico de reconstrucción"
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones de planeamiento municipal en"
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-4",
+      "Artículo 4. Proyectos de reconstrucción local."
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas especiales de compatibilidad urbanís"
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas especiales en relación con la repara"
     ]
   ],
   "dandoseles": [
@@ -17031,6 +17199,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-82",
       "Artículo 82. Aplicación de oficio."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "danen": [
@@ -17129,6 +17303,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-102",
       "Artículo 102. Otras infracciones."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "danada": [
@@ -17369,6 +17555,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "dab": [
@@ -17699,6 +17897,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-70",
       "Artículo 70. Zonas de Actuación Urgente."
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas especiales en relación con la repara"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones."
     ]
   ],
   "data": [
@@ -18515,6 +18725,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-55",
       "Artículo 55. Derecho a conocer el entorno."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-22",
+      "Artículo 22. Destino de animales extraviados, abandonad"
     ]
   ],
   "datado": [
@@ -18543,6 +18765,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-61",
       "Artículo 61. Autorización de obras o actuaciones en yac"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-59",
+      "Artículo 59. Medidas cautelares en la ejecución de obra"
     ]
   ],
   "danan": [
@@ -19847,6 +20081,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-70",
       "Artículo 70. Protección frente a prácticas deportivas d"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "dasometricas": [
@@ -19863,6 +20103,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-421-14",
       "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-30",
+      "Artículo 30. Protección de la imagen de Canarias."
     ]
   ],
   "daba": [
@@ -19879,6 +20125,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-36",
       "Artículo 36. Acceso a la información."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title4",
+      "art-66",
+      "Artículo 66. Formalización del acceso."
     ]
   ],
   "danzas": [
@@ -19893,6 +20145,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "darlas": [

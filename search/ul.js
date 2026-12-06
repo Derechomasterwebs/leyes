@@ -3675,6 +3675,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-101",
       "Artículo 101. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-106",
+      "Artículo 106. Alcance de la ordenación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-254",
+      "Artículo 254. Contenido y efectos de la resolución que "
     ]
   ],
   "ultimada": [
@@ -3755,6 +3767,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-51",
       "Artículo 51. Aprobación y vigencia."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan Integrado de Energía y Clima de Canar"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan Canario de Adaptación Climática (PCAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-17",
+      "Artículo 17. Planes Insulares de Acción Climática (PIAC"
     ]
   ],
   "ultimas": [
@@ -4719,6 +4749,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-45",
       "Artículo 45. Actos de suscripción de acciones y de apor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title5",
+      "art-32",
+      "Artículo 32. Régimen jurídico de las encomiendas de ges"
     ]
   ],
   "ulteriores": [
@@ -6113,6 +6149,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-139",
       "Artículo 139. Edificación de parcelas y solares."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "ultimen": [
@@ -6343,6 +6385,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ultimados": [
@@ -6655,6 +6703,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "ultraperiferica": [
@@ -6987,6 +7041,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "ultrarrapida": [
@@ -8321,6 +8387,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "ulcera": [

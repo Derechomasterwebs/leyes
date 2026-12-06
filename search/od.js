@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-14",
       "Artículo 14. Creación y regulación de la Oficina de Sal"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "odio": [
@@ -771,6 +777,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-41",
+      "Artículo 41. Atención a las víctimas y formación de los"
     ]
   ],
   "odontologo": [

@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title35",
       "art-35-2",
       "Artículo 35.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-56",
+      "Artículo 56. Tasa por derechos de examen."
     ]
   ],
   "sms": [

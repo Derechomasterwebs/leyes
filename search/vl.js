@@ -243,6 +243,12 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de la exposición."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "vldl": [

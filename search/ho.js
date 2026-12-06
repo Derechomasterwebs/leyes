@@ -499,6 +499,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-71",
       "Artículo 71. Instrumentos técnicos."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-27",
+      "Artículo 27. Homogeneización de las condiciones laboral"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-24",
+      "Artículo 24. Niveles de atención del sistema público de"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Aprovechamiento urbanístico medio."
     ]
   ],
   "horizonte": [
@@ -1191,6 +1209,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de Simplificación."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-34",
+      "Artículo 34. Actuación en materia energética."
     ]
   ],
   "homologaciones": [
@@ -7213,6 +7249,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-58",
       "Artículo 58. Sistema de Información Agregada en materia"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-163",
+      "Artículo 163. Causas de modificación sustancial."
     ]
   ],
   "homogeneidad": [
@@ -8723,6 +8765,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios específicos."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-15",
+      "Artículo 15. Categorías de Bienes inmuebles de Interés "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-55",
+      "Artículo 55. Concepto."
     ]
   ],
   "homologado": [
@@ -9657,6 +9735,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-76",
       "Artículo 76. Homologación de la formación."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title2",
+      "art-14",
+      "Artículo 14. De la actuación de la Generalitat."
     ]
   ],
   "horarios": [
@@ -16483,6 +16567,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-36",
       "Artículo 36. Derecho al disfrute del más alto nivel pos"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "hospitalizados": [
@@ -18351,6 +18441,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones de la atención primaria."
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-4",
+      "Artículo 4. Proyectos de reconstrucción local."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title2",
+      "art-15",
+      "Artículo 15. De los directores generales."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-64",
+      "Artículo 64. Órganos de contratación."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-38",
+      "Artículo 38. Objeto."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title2",
+      "art-18",
+      "Artículo 18. Retribuciones del personal informático."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-39",
+      "Artículo 39. Suelo urbanizable: definición y criterios "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-96",
+      "Artículo 96. Contenido."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-175",
+      "Artículo 175. Contratación centralizada."
     ]
   ],
   "homogenea": [
@@ -19465,6 +19609,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-13",
       "Artículo 13. Homogeneidad, comparabilidad y especialida"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-27",
+      "Artículo 27. Homogeneización de las condiciones laboral"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-36",
+      "Artículo 36. Modelos de pliegos de cláusulas administra"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-96",
+      "Artículo 96. Contenido."
     ]
   ],
   "hoteles": [
@@ -19761,6 +19923,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-45",
+      "Artículo 45. Capacitación del personal."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title6",
+      "art-68",
+      "Artículo 68. Hoteles-Escuela."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "hostales": [
@@ -20509,6 +20695,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-40",
       "Artículo 40. Protección frente al consumo de alcohol, t"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-65",
+      "Artículo 65. Contenido del régimen simplificado."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-69",
+      "Artículo 69. Régimen especial de las agencias de viajes"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-28",
+      "Artículo 28. Organización de eventos, actos públicos y "
     ]
   ],
   "homofobia": [
@@ -21155,6 +21365,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-39",
       "Artículo 39. Viviendas tuteladas."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-21",
+      "Artículo 21. Prestaciones económicas del sistema públic"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title5",
+      "art-37",
+      "Artículo 37. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas para la inserción social de las pe"
     ]
   ],
   "honorabilidad": [
@@ -26959,6 +27187,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "horticolas": [
@@ -27397,6 +27637,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios generales de otras políticas se"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title6",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "hologramas": [
@@ -28199,6 +28451,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "hospedaje": [
@@ -28471,6 +28729,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-24",
       "Artículo 24. Definición."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-69",
+      "Artículo 69. Régimen especial de las agencias de viajes"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-146",
+      "Artículo 146. Planes especiales de ordenación."
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de Contratos de Arrendamientos de "
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title4",
+      "art-11",
+      "Artículo 11. Concepto."
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
     ]
   ],
   "homologables": [
@@ -29555,6 +29855,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-31",
       "Artículo 31. Sustitución."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-33",
+      "Artículo 33. Derechos."
     ]
   ],
   "horarias": [
@@ -30381,6 +30693,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-93",
       "Artículo 93. Normas generales y tipos de medidas."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración de los particulares."
     ]
   ],
   "honradez": [
@@ -30943,6 +31261,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-50",
+      "Artículo 50. Programas presupuestarios."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-31",
+      "Artículo 31. Asesoramiento y supervisión."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-36",
+      "Artículo 36. Modelos de pliegos de cláusulas administra"
     ]
   ],
   "honorario": [
@@ -33229,6 +33565,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan integral de residuos de la Comunitat "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Estrategias o planes directores de reg"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina Canaria de Acción Climática."
     ]
   ],
   "how": [
@@ -33329,6 +33677,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title2",
+      "art-19",
+      "Artículo 19. El Registro de Personas y Entidades Mediad"
     ]
   ],
   "homologar": [
@@ -33755,6 +34109,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "hormigon": [
@@ -34087,6 +34453,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-227",
       "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "homopolar": [
@@ -34513,6 +34885,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-76",
       "Artículo 76. Derechos individuales."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title6",
+      "art-75",
+      "Artículo 75. Medidas de reconocimiento público."
     ]
   ],
   "horquillas": [
@@ -34557,6 +34935,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "honorarias": [
@@ -34937,6 +35321,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hostiles": [
@@ -35043,6 +35433,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-55",
       "Artículo 55. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-16",
+      "Artículo 16. Atención sanitaria de menores."
     ]
   ],
   "horticola": [
@@ -35665,6 +36067,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-32",
       "Artículo 32. Agencias de viajes."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title4",
+      "art-55",
+      "Artículo 55. Acciones sobre actividades."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "homogeneizados": [
@@ -36211,6 +36625,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-97",
       "Artículo 97. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
     ]
   ],
   "hormona": [
@@ -37031,6 +37451,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-66",
       "Artículo 66. Utilización de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "homeopatico": [
@@ -37233,6 +37659,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-128",
       "Artículo 128. Modificación de la Ley 15/2018, de 7 de j"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title11",
+      "art-125",
+      "Artículo 125. Modificación de la Ley 15/2018, de 7 de j"
     ]
   ],
   "hondas": [
@@ -38839,6 +39271,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-54",
       "Artículo 54. Derechos específicos de las personas inter"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "honra": [
@@ -38905,6 +39343,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-116",
+      "Artículo 116. Cebos y señuelos prohibidos."
     ]
   ],
   "homocisteina": [

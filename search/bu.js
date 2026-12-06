@@ -7375,6 +7375,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "bursatil": [
@@ -7745,6 +7751,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de los poderes públicos."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title2",
+      "art-8",
+      "Artículo 8. Personas trans menores de edad."
     ]
   ],
   "buscador": [
@@ -7963,6 +7975,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "bultos": [
@@ -9163,6 +9181,48 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-158-ter-2",
       "Artículo 158 terdecies. Fijación de precios."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-21",
+      "Artículo 21. Instrucciones, circulares y órdenes de ser"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-27",
+      "Artículo 27. Publicidad y eficacia."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-30",
+      "Artículo 30. La encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-32",
+      "Artículo 32. La suplencia."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-56",
+      "Artículo 56. Revocación y rectificación."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title7",
+      "art-83",
+      "Artículo 83. Planes de actuación conjunta."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title7",
+      "art-85",
+      "Artículo 85. Consorcios."
     ]
   ],
   "busquedas": [
@@ -10199,6 +10259,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4-quater",
       "Artículo 4 quater."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones prioritarias."
     ]
   ],
   "buscaran": [
@@ -10303,6 +10369,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas educativas."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos."
     ]
   ],
   "burunduky": [
@@ -10607,6 +10679,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4-quinquies",
       "Artículo 4 quinquies. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "burgos": [
@@ -11121,6 +11199,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-11-5",
       "Artículo 11.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-95",
+      "Artículo 95. Patrimonio Arqueológico Sumergido."
     ]
   ],
   "bucle": [
@@ -11521,6 +11605,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-9",
       "Artículo 9. Buzón en materia regulatoria."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "buscadores": [
@@ -12005,6 +12095,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-9",
       "Artículo 9. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "bup": [
@@ -12561,6 +12657,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-20",
       "Artículo 20. Limitaciones a la promoción."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title7",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "bubalus": [
@@ -12987,6 +13095,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "butlletin": [
@@ -13027,6 +13141,44 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-68",
       "Artículo 68. Destrucción de cadáveres y subproductos."
+    ]
+  ],
+  "buldo": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-112",
+      "Artículo 112. Artes de pesca permitidas."
+    ]
+  ],
+  "butrones": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ]
+  ],
+  "burundiky": [
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ]
+  ],
+  "bunkering": [
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-54",
+      "Artículo 54. Transporte marítimo y puertos."
     ]
   ]
 };

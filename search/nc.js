@@ -101,6 +101,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title7",
       "art-118",
       "Artículo 118. Modificación de la Ley 5/2018, de 6 de ma"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-53-ter",
+      "Artículo 53 ter. Cesión de los derechos de adquisición "
     ]
   ],
   "nca": [

@@ -2923,6 +2923,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "gozar": [
@@ -3621,6 +3627,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-29",
       "Artículo 29. Actuaciones en materia de políticas de pro"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-11",
+      "Artículo 11. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-104",
+      "Artículo 104. Tipos de sanciones."
     ]
   ],
   "gobiernos": [
@@ -5221,6 +5251,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-70-quater",
       "Artículo 70 quáter."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-361",
+      "Artículo 361. Plazos para su ejercicio."
     ]
   ],
   "gozara": [
@@ -7019,6 +7085,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Sector público de la Generalitat."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title2",
+      "art-21",
+      "Artículo 21. Sello de calidad mediadora."
     ]
   ],
   "goza": [
@@ -7555,6 +7627,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-114",
       "Artículo 114. Servicio activo."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-20",
+      "Artículo 20. Prerrogativas."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-17",
+      "Artículo 17. Facultades y beneficios."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen económico."
     ]
   ],
   "gocen": [
@@ -10369,6 +10465,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-10",
       "Artículo 10. Limitación temporal de la declaración resp"
+    ],
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 6/2002, de 12 de ju"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "gondola": [
@@ -11029,6 +11149,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-4",
+      "Artículo 4. La Presidencia."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title3",
+      "art-22",
+      "Artículo 22. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-1998-2987",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "gobernadores": [
@@ -11843,6 +12011,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "gonzalo": [
@@ -12327,6 +12501,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-45",
       "Artículo 45. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "gorda": [
@@ -12593,6 +12773,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "gobernarlos": [
@@ -12623,6 +12809,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-16",
+      "Artículo 16. Atención sanitaria de menores."
     ]
   ],
   "goldenberg": [
@@ -12663,6 +12855,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ]
+  ],
+  "gorra": [
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ]
+  ],
+  "gofio": [
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ]
+  ],
+  "gorros": [
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ]
 };

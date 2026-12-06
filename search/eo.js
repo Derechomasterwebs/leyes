@@ -199,6 +199,24 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de los artículos 19 y 20 del "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-67",
+      "Artículo 67. Protección minera."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-72",
+      "Artículo 72. Instalaciones de energías renovables."
     ]
   ],
   "eolicidad": [
@@ -409,6 +427,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-26",
       "Artículo 26. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title2",
+      "art-2",
+      "Artículo 2. Reducción de plazos en los procedimientos d"
+    ],
+    [
+      "BOE-A-2022-2543",
+      "title2",
+      "art-3",
+      "Artículo 3. Conformidad de las solicitudes de autorizac"
     ]
   ],
   "eolicas": [
@@ -661,6 +691,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-23",
       "Artículo 23. Base imponible."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-96",
+      "Artículo 96. Contenido."
     ]
   ],
   "eot": [

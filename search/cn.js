@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-21",
+      "Artículo 21. Suelos contaminados."
     ]
   ],
   "cnig": [

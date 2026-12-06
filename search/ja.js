@@ -1229,6 +1229,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title7",
       "art-74-ter",
       "Artículo 74 ter. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-23",
+      "Artículo 23. De los centros y casas de acogida."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-77",
+      "Artículo 77. Transporte y comercialización de piezas de"
     ]
   ],
   "jardin": [
@@ -1393,6 +1405,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-14",
       "Artículo 14. Categorías de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-15",
+      "Artículo 15. Categorías de Bienes inmuebles de Interés "
     ]
   ],
   "jardineria": [
@@ -2001,6 +2025,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "japon": [
@@ -2021,6 +2051,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General para América del Norte, E"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "jai": [
@@ -2315,6 +2351,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-22",
       "Artículo 22. Establecimientos acuícolas."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
     ]
   ],
   "jarcia": [
@@ -2835,6 +2877,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title26",
       "art-26-2",
       "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
     ]
   ],
   "jamas": [
@@ -3027,6 +3075,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
     ]
   ],
   "jabugo": [
@@ -3235,6 +3289,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-18",
       "Artículo 18. Proporcionalidad y graduación de las medid"
+    ]
+  ],
+  "jandia": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

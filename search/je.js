@@ -2537,6 +2537,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title11",
       "art-188",
       "Artículo 188. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title2",
+      "art-18",
+      "Artículo 18. El Centro de Mediación de la Comunitat Val"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title2",
+      "art-18",
+      "Artículo 18. Requisitos generales de creación."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-74",
+      "Artículo 74. Creación, modificación y supresión."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-77",
+      "Artículo 77. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-78",
+      "Artículo 78. Requisitos de creación."
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "jerarquicamente": [
@@ -3253,6 +3289,84 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-24",
       "Artículo 24. Departamentos de servicios sociales."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos de la Administración de la comunida"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-21",
+      "Artículo 21. Instrucciones, circulares y órdenes de ser"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-24",
+      "Artículo 24. La desconcentración."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-25",
+      "Artículo 25. La delegación interorgánica."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-28",
+      "Artículo 28. La avocación."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-113",
+      "Artículo 113. Principios aplicables al ejercicio del co"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-9",
+      "Artículo 9. Relaciones entre planes y criterios de inte"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-55",
+      "Artículo 55. Ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-56",
+      "Artículo 56. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-57",
+      "Artículo 57. Avocación."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-61",
+      "Artículo 61. Administración General."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-63",
+      "Artículo 63. Órganos de la Administración General."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-76",
+      "Artículo 76. Instrucciones y órdenes de servicio."
     ]
   ],
   "jerarquico": [
@@ -6339,6 +6453,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title10",
       "art-171",
       "Artículo 171. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-22",
+      "Artículo 22. La abstención."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-86",
+      "Artículo 86. Evaluación ambiental estratégica."
     ]
   ],
   "jefa": [
@@ -7457,6 +7583,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-143",
       "Artículo 143. Carácter, función y composición de la Com"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-59",
+      "Artículo 59. Sustitución de los recursos administrativo"
     ]
   ],
   "jeringuillas": [

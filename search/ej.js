@@ -9353,6 +9353,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-159",
       "Artículo 159. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-52",
+      "Artículo 52. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-113",
+      "Artículo 113. Prescripción de infracciones y sanciones "
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title2",
+      "art-144",
+      "Artículo 144. Sanciones."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title4",
+      "art-63",
+      "Artículo 63. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title6",
+      "art-52",
+      "Artículo 52. Prescripción."
     ]
   ],
   "ejercitar": [
@@ -13601,6 +13631,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-134",
       "Artículo 134. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-121",
+      "Artículo 121. Ejecutividad."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-156",
+      "Artículo 156. Efectos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-359",
+      "Artículo 359. Ejecutividad de las órdenes de restableci"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-360",
+      "Artículo 360. Ejecutividad de las órdenes de restableci"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-361",
+      "Artículo 361. Plazos para su ejercicio."
     ]
   ],
   "ejes": [
@@ -14131,6 +14191,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-76",
       "Artículo 76. Calidad, investigación y formación."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-90",
+      "Artículo 90. Planes de obras, estrategias o planes dire"
     ]
   ],
   "eje": [
@@ -14721,6 +14787,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-40",
       "Artículo 40. Medidas de participación en la infancia, a"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-65",
+      "Artículo 65. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-58",
+      "Artículo 58. Determinaciones de ordenación de directa a"
     ]
   ],
   "ejecutiva": [
@@ -18203,6 +18281,78 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-47",
       "Artículo 47. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title7",
+      "art-146",
+      "Artículo 146. Remisión de información al Parlamento."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-51",
+      "Artículo 51. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-55",
+      "Artículo 55. Tipo de gravamen incrementado del 9,5 por "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-60",
+      "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-61",
+      "Artículo 61. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-44",
+      "Artículo 44. Modalidades."
     ]
   ],
   "ejercido": [
@@ -22671,6 +22821,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-51",
+      "Artículo 51. Ejercicio del derecho de tanteo."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-89",
+      "Artículo 89. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-90",
+      "Artículo 90. Contenido del régimen especial de comercia"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-105",
+      "Artículo 105. Contenido del régimen especial del criter"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-84",
+      "Artículo 84. Transformación de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-89",
+      "Artículo 89. Derecho de separación."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-116",
+      "Artículo 116. Transmisión de derechos."
     ]
   ],
   "ejercitarse": [
@@ -23743,6 +23935,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-109",
       "Artículo 109. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-23",
+      "Artículo 23. Ejecución de competencias autonómicas."
     ]
   ],
   "ejercerlos": [
@@ -23895,6 +24093,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-169",
       "Artículo 169. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-53-ter",
+      "Artículo 53 ter. Cesión de los derechos de adquisición "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-301",
+      "Artículo 301. Régimen de los derechos de tanteo y retra"
     ]
   ],
   "ejercerla": [
@@ -24143,6 +24353,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-180",
       "Artículo 180. Entidades colaboradoras en la ejecución d"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-20",
+      "Artículo 20. Principios de competencia."
     ]
   ],
   "ejecutarse": [
@@ -27697,6 +27913,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-142",
       "Artículo 142. Efectos de la situación administrativa de"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Ejercicio de los derechos de adquisici"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-53-ter",
+      "Artículo 53 ter. Cesión de los derechos de adquisición "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-100",
+      "Artículo 100. Contenido del régimen especial del grupo "
     ]
   ],
   "ejemplo": [
@@ -29875,6 +30109,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantía del derecho al honor, a la intimi"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-50",
+      "Artículo 50. Derechos de adquisición preferente de la A"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-51",
+      "Artículo 51. Ejercicio del derecho de tanteo."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-52",
+      "Artículo 52. Ejercicio del derecho de retracto."
     ]
   ],
   "ejecutoriedad": [
@@ -29985,6 +30237,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-50",
       "Artículo 50. Efectos, vigencia, modificación y revisión"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-62",
+      "Artículo 62. Potestades y privilegios de la Administrac"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-158",
+      "Artículo 158. Ejecutoriedad de las resoluciones sancion"
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "ejecutan": [
@@ -30305,6 +30575,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. Planes de igualdad y actuación transversal"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 1/1991, de 28 de ene"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-295",
+      "Artículo 295. Proyectos de urbanización y de ejecución "
     ]
   ],
   "ejercerse": [
@@ -34749,6 +35031,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-127",
       "Artículo 127. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción sobre la imagen."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-238",
+      "Artículo 238. Concepto."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos y efectos de la declaración de "
     ]
   ],
   "ejecutarla": [
@@ -34925,6 +35231,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-74",
       "Artículo 74. Ejecución forzosa de las medidas corrector"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho subjetivo a los servicios sociales."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-103",
+      "Artículo 103. Sujetos responsables."
     ]
   ],
   "ejecutando": [
@@ -36029,6 +36353,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Coordinación de las políticas LGTBI."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-197",
+      "Artículo 197. Contenido y desarrollo de la actividad de"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ejecutarlas": [
@@ -38373,6 +38715,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-327",
+      "Artículo 327. De la legitimación para el ejercicio de a"
     ]
   ],
   "ejercio": [
@@ -38911,6 +39259,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-51",
       "Artículo 51. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-121",
+      "Artículo 121. Práctica de la pesca de captura y suelta."
     ]
   ],
   "ejerciten": [
@@ -39567,6 +39921,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-94",
       "Artículo 94. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-100",
+      "Artículo 100. Contenido del régimen especial del grupo "
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-91",
+      "Artículo 91. Fusión de sociedades cooperativas con otra"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-109",
+      "Artículo 109. Régimen jurídico."
     ]
   ],
   "ejercerlo": [
@@ -40431,6 +40803,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-77",
       "Artículo 77. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19-ter",
+      "Artículo 19 ter. Procedimiento de derivación de la resp"
     ]
   ],
   "ejemplaridad": [
@@ -40607,6 +40985,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-97",
       "Artículo 97. Deberes del personal empleado público."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title7",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "ejercientes": [
@@ -41353,6 +41737,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-23",
       "Artículo 23. Aseguramiento de la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-19",
+      "Artículo 19. Designación y publicación."
     ]
   ],
   "ejerciente": [
@@ -42029,6 +42419,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Prevención."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias administrativas."
     ]
   ],
   "ejercitasen": [
@@ -42165,6 +42567,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-51",
       "Artículo 51. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-90",
+      "Artículo 90. Derecho de oposición de las personas acree"
     ]
   ],
   "ejercitase": [
@@ -43541,6 +43949,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-107",
+      "Artículo 107. Embargo de derechos de cobro."
     ]
   ],
   "ejerciera": [
@@ -43663,6 +44077,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-13",
       "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
     ]
   ],
   "ejercitados": [
@@ -43763,6 +44183,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos de la acumulación objetiva y su"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "ejecutare": [
@@ -44443,6 +44869,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-24",
       "Artículo 24. Programas de prevención."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-68",
+      "Artículo 68. Inventario Etnológico de Navarra."
     ]
   ],
   "ejercerian": [
@@ -44579,6 +45017,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-108",
+      "Artículo 108. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-10",
+      "Artículo 10. Potestades públicas."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-47",
+      "Artículo 47. Formalización de la encomienda."
     ]
   ],
   "ejecutor": [
@@ -45251,6 +45707,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-166",
       "Artículo 166. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ejercitos": [
@@ -46383,6 +46845,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-174",
+      "Artículo 174. Sujetos responsables de las infracciones."
     ]
   ],
   "ejercito": [
@@ -47355,6 +47823,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-53-ter",
+      "Artículo 53 ter. Cesión de los derechos de adquisición "
     ]
   ],
   "ejercitante": [
@@ -47377,6 +47851,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-58",
+      "Artículo 58. Promoción pública para la adecuación de en"
     ]
   ],
   "ejercieron": [
@@ -47507,6 +47987,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-199",
       "Artículo 199. Obligados a dar cumplimiento al deber de "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-224",
+      "Artículo 224. Sociedad mercantil."
     ]
   ],
   "ejercieran": [
@@ -47619,6 +48105,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-18",
       "Artículo 18. Disposiciones comunes al desarrollo de pro"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-73",
+      "Artículo 73. Actuaciones de urgencia."
     ]
   ],
   "ejercitan": [
@@ -47823,6 +48315,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-42",
+      "Artículo 42. Disposiciones comunes a los impuestos crea"
     ]
   ],
   "ejemplarmente": [
@@ -47919,6 +48417,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-23",
       "Artículo 23. El deporte y la actividad física."
+    ]
+  ],
+  "ejemplarizantes": [
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-38",
+      "Artículo 38. Eficiencia energética y rehabilitación de "
     ]
   ]
 };

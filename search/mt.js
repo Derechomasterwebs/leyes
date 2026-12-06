@@ -139,6 +139,36 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorización ambiental integrada."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes de transformación y planificación s"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones en instalaciones o activida"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-22",
+      "Artículo 22. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-24",
+      "Artículo 24. Adaptación de las instalaciones a la econo"
     ]
   ],
   "mtds": [

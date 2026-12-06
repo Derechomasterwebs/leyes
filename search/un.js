@@ -2297,6 +2297,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-12",
       "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-91",
+      "Artículo 91. Cuentas de la Tesorería y otras normas de "
     ]
   ],
   "uniformes": [
@@ -5209,6 +5215,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-151",
       "Artículo 151. Licencia de actividad."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-15",
+      "Artículo 15. Portal único y servicios ofrecidos."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-43",
+      "Artículo 43. Uso de la inteligencia artificial."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-14",
+      "Artículo 14. Plan insular de cooperación en obras y ser"
     ]
   ],
   "universal": [
@@ -14321,6 +14357,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-39",
       "Artículo 39. Contabilidad."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Responsabilidad solidaria y subsidiari"
     ]
   ],
   "unilateral": [
@@ -15121,6 +15163,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-104",
+      "Artículo 104. Período de prueba para nuevas personas so"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-253",
+      "Artículo 253. Declaración del incumplimiento y sustituc"
     ]
   ],
   "unilaterales": [
@@ -15675,6 +15735,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-9",
       "Artículo 9. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-85",
+      "Artículo 85. Actas."
     ]
   ],
   "uniones": [
@@ -17831,6 +17897,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestación profesional para la inclusión s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios específicos."
     ]
   ],
   "unanimidad": [
@@ -18391,6 +18463,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-130",
       "Artículo 130. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-51",
+      "Artículo 51. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-285",
+      "Artículo 285. Criterios para la reparcelación."
     ]
   ],
   "unidas": [
@@ -20503,6 +20593,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title5",
+      "art-55",
+      "Artículo 55. Aportación económica de las personas usuar"
     ]
   ],
   "unificacion": [
@@ -21051,6 +21153,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-35",
       "Artículo 35. Extinción de los contratos de servicio púb"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de simplificación administrativa."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title6",
+      "art-72",
+      "Artículo 72. Coordinación."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title6",
+      "art-69",
+      "Artículo 69. Formación profesional reglada y ocupaciona"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title6",
+      "art-92",
+      "Artículo 92. Documentación, informatización y divulgaci"
     ]
   ],
   "unitario": [
@@ -22153,6 +22285,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title4",
+      "art-12",
+      "Artículo 12. Declaración de interés social a instancia "
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-22",
+      "Artículo 22. Órgano de armonización y coordinación del "
     ]
   ],
   "univocamente": [
@@ -24447,6 +24591,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-48",
+      "Artículo 48. Promoción de iniciativas de gestión en com"
     ]
   ],
   "unido": [
@@ -25043,6 +25193,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-119",
       "Artículo 119. Relaciones con familiares y personas alle"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-117",
+      "Artículo 117. Cebado de las aguas y uso de atrayentes."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-88",
+      "Artículo 88. Obligaciones."
     ]
   ],
   "unipersonales": [
@@ -27451,6 +27613,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-99",
       "Artículo 99. Faltas leves."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-17",
+      "Artículo 17. Definición y finalidades del Sistema de Ar"
     ]
   ],
   "univoca": [
@@ -28279,6 +28447,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-50",
       "Artículo 50. Régimen del suelo rústico de protección or"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-53",
+      "Artículo 53. Infraestructuras de carga de vehículos con"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-16",
+      "Artículo 16. División de viviendas existentes."
     ]
   ],
   "unir": [
@@ -28449,6 +28641,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-24",
       "Artículo 24. Ámbito de influencia."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title4",
+      "art-12",
+      "Artículo 12. Declaración de interés social a instancia "
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación funcional."
     ]
   ],
   "undecies": [
@@ -28589,6 +28793,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-158-undecies",
       "Artículo 158 undecies. Suspensión de la autorización de"
+    ],
+    [
+      "BOE-A-2025-5522",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 9/2001, de 17 de jul"
     ]
   ],
   "unvicies": [
@@ -29171,6 +29381,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-35",
       "Artículo 35. Registro de entidades, centros y servicios"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-16",
+      "Artículo 16. Supuestos."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-32",
+      "Artículo 32. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistema Canario Unificado de Información."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title5",
+      "art-48",
+      "Artículo 48. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title5",
+      "art-50",
+      "Artículo 50. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title7",
+      "art-83",
+      "Artículo 83. Funciones del Observatorio Canario de los "
     ]
   ],
   "unit": [
@@ -30365,6 +30611,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title6",
+      "art-73",
+      "Artículo 73. Régimen general."
     ]
   ],
   "uniran": [
@@ -30613,6 +30865,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de las escrituras relativas a vi"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-60",
+      "Artículo 60. Tramitación."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-82",
+      "Artículo 82. Formación y aprobación de la Cuenta Genera"
     ]
   ],
   "uniforme": [
@@ -31583,6 +31853,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "unicas": [
@@ -32715,6 +32991,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-38",
       "Artículo 38. Análisis de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-10",
+      "Artículo 10. Memoria del Análisis de Impacto Normativo."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-21",
+      "Artículo 21. Instrucciones, circulares y órdenes de ser"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-24",
+      "Artículo 24. Comisión de Acceso y Valoración de Documen"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistema Canario Unificado de Información."
     ]
   ],
   "unira": [
@@ -33281,6 +33581,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-111",
       "Artículo 111. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de las escrituras relativas a vi"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-81",
+      "Artículo 81. Contenido de la Cuenta General."
     ]
   ],
   "unidos": [
@@ -33901,6 +34213,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-115",
       "Artículo 115. Grupos de hermanos y hermanas."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-48",
+      "Artículo 48. Traslados."
     ]
   ],
   "unificadas": [
@@ -34293,6 +34611,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-58",
       "Artículo 58. Del Tesorero."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-72",
+      "Artículo 72. Terminación."
     ]
   ],
   "unipersonal": [
@@ -34913,6 +35237,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-58",
       "Artículo 58. Competencias para la aprobación de los pla"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-46",
+      "Artículo 46. Administración única."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-153",
+      "Artículo 153. Revisión de oficio de actos y disposicion"
     ]
   ],
   "unifican": [
@@ -36137,6 +36479,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title21",
       "art-21-5",
       "Artículo 21.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-60",
+      "Artículo 60. Usos, actividades y construcciones ordinar"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-69",
+      "Artículo 69. Usos admisibles en los asentamientos."
     ]
   ],
   "uniformados": [
@@ -36459,6 +36819,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "undimotriz": [
@@ -36829,6 +37195,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-28",
       "Artículo 28. El Decano."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-15",
+      "Artículo 15. Portal único y servicios ofrecidos."
     ]
   ],
   "unipersonalidad": [
@@ -37291,6 +37663,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-55",
       "Artículo 55. Derechos relacionados con el nacimiento y "
+    ]
+  ],
+  "undulata": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

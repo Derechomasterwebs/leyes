@@ -8761,6 +8761,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-24",
       "Artículo 24. Red de puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-26",
+      "Artículo 26. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de la Administración Autonómica de "
     ]
   ],
   "llevan": [
@@ -10427,6 +10445,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-23",
       "Artículo 23. Pleno de la mancomunidad."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-96",
+      "Artículo 96. Régimen jurídico de la deuda pública."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-118",
+      "Artículo 118. Prescripción."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title7",
+      "art-103",
+      "Artículo 103. Régimen jurídico de los títulos de la Deu"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-53",
+      "Artículo 53. Atribuciones del Pleno."
     ]
   ],
   "llegue": [
@@ -13627,6 +13675,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Cartera de servicios del Sistema Valenciano"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title7",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 1/2010, de 26 de fe"
     ]
   ],
   "llegasen": [
@@ -15007,6 +15067,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-88",
       "Artículo 88. Reactivación de la sociedad."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-57",
+      "Artículo 57. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "llegado": [
@@ -15879,6 +15945,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-95",
       "Artículo 95. Reducción y devengo."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title5",
+      "art-65",
+      "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title6",
+      "art-74",
+      "Artículo 74. Contenido."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title7",
+      "art-308",
+      "Artículo 308. Adjudicación de las actuaciones sobre el "
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-16",
+      "Artículo 16. Atención sanitaria de menores."
     ]
   ],
   "llevaron": [
@@ -16729,6 +16819,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-123",
       "Artículo 123. Personas menores de edad extranjeras no a"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-166",
+      "Artículo 166. Autorizaciones de explotaciones de acuicu"
     ]
   ],
   "llegaren": [
@@ -17081,6 +17177,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-165",
       "Artículo 165. Efectos y reingreso al servicio activo en"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-31",
+      "Artículo 31. Prohibición de derribo y expedientes de ru"
     ]
   ],
   "llengua": [
@@ -17343,6 +17451,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-132",
       "Artículo 132. Compensación económica."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
     ]
   ],
   "llamada": [
@@ -18101,6 +18215,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-55",
       "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-118",
+      "Artículo 118. Prescripción."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-69",
+      "Artículo 69. Educación y capacitación frente al cambio "
     ]
   ],
   "llamamientos": [
@@ -19137,6 +19269,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-262",
       "Artículo 262. Subrogación de la Comunidad Autónoma en l"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistema Canario Unificado de Información."
     ]
   ],
   "llamados": [
@@ -19703,6 +19841,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Procesos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-96",
+      "Artículo 96. Régimen jurídico de la deuda pública."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-118",
+      "Artículo 118. Prescripción."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title7",
+      "art-103",
+      "Artículo 103. Régimen jurídico de los títulos de la Deu"
     ]
   ],
   "llamando": [
@@ -20909,6 +21077,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-14",
       "Artículo 14. Aplicación y eficacia de los instrumentos "
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title3",
+      "art-30",
+      "Artículo 30. La encomienda de gestión."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "llevare": [
@@ -21877,6 +22057,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-87",
+      "Artículo 87. Supuestos previos."
     ]
   ],
   "llull": [
@@ -22363,6 +22549,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-21",
       "Artículo 21. Personas socias de trabajo."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-21",
+      "Artículo 21. Personas socias de trabajo."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-400",
+      "Artículo 400. Reducción de la sanción."
     ]
   ],
   "llano": [
@@ -22621,6 +22819,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title6",
+      "art-82",
+      "Artículo 82. Concepto y funciones del agente de la reha"
     ]
   ],
   "llaves": [
@@ -22911,6 +23115,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-531-4",
       "Artículo 531-4. Clases de tradición."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-45",
+      "Artículo 45. Capacitación del personal."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento."
     ]
   ],
   "llevo": [
@@ -23647,6 +23869,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ],
   "llubi": [
@@ -23899,6 +24127,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-103",
       "Artículo 103. Aprovechamientos en circunstancias especi"
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
     ]
   ],
   "llego": [
@@ -24995,6 +25235,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la construcción y reconst"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-9",
+      "Artículo 9. Personas beneficiarias."
     ]
   ],
   "llenador": [
@@ -25095,6 +25353,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-27",
+      "Artículo 27. Tramitación anticipada de expedientes de g"
     ]
   ],
   "llevaba": [

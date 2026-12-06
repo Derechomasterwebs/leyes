@@ -12555,6 +12555,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-92",
       "Artículo 92. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-187",
+      "Artículo 187. Infracciones."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-91",
+      "Artículo 91. Concurrencia de infracciones y delitos."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-117",
+      "Artículo 117. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title4",
+      "art-57",
+      "Artículo 57. Concurrencia de sanciones."
     ]
   ],
   "tiempos": [
@@ -14065,6 +14107,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-143",
       "Artículo 143. Contenido mínimo de las disposiciones dis"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-394",
+      "Artículo 394. Concurrencia de tipos."
     ]
   ],
   "titulados": [
@@ -16105,6 +16165,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-143",
       "Artículo 143. Contenido mínimo de las disposiciones dis"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-64",
+      "Artículo 64. Finalidad."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-65",
+      "Artículo 65. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-103",
+      "Artículo 103. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-37",
+      "Artículo 37. Salvaguarda del régimen de bienestar anima"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-38",
+      "Artículo 38. Salvaguarda del régimen de bienestar anima"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-15",
+      "Artículo 15. Contenido de los estatutos sociales."
     ]
   ],
   "tipicidad": [
@@ -16251,6 +16347,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-168",
       "Artículo 168. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-51",
+      "Artículo 51. Tipicidad."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-28",
+      "Artículo 28. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-156",
+      "Artículo 156. Régimen de la potestad sancionadora y esp"
     ]
   ],
   "tipificar": [
@@ -16379,6 +16499,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-20",
       "Artículo 20. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-48",
+      "Artículo 48. Ámbito sancionador."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-120",
+      "Artículo 120. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-126",
+      "Artículo 126. Objeto y finalidad social."
     ]
   ],
   "tir": [
@@ -17019,6 +17157,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-43",
       "Artículo 43. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "tiendas": [
@@ -17345,6 +17489,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
     ]
   ],
   "tiendan": [
@@ -17731,6 +17881,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-94",
       "Artículo 94. Facultades de la inspección de transportes"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto de rehabilitación. Rehabilitación"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title4",
+      "art-52",
+      "Artículo 52. Programas de fomento y apoyo técnico."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 4/2003, de 28 de fe"
     ]
   ],
   "ticu": [
@@ -18581,6 +18749,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-112",
+      "Artículo 112. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-119",
+      "Artículo 119. Personas socias expectantes."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Aprovechamiento urbanístico medio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-69",
+      "Artículo 69. Usos admisibles en los asentamientos."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-136",
+      "Artículo 136. Ordenación urbanística estructural."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-137",
+      "Artículo 137. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-29",
+      "Artículo 29. Resolución del procedimiento."
     ]
   ],
   "tipologia": [
@@ -19825,6 +20041,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-58",
       "Artículo 58. Protección del paisaje."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-385",
+      "Artículo 385. Atentados a bienes histórico-culturales"
     ]
   ],
   "tipicos": [
@@ -19905,6 +20127,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-68",
       "Artículo 68. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-58",
+      "Artículo 58. Determinaciones de ordenación de directa a"
     ]
   ],
   "tic": [
@@ -21607,6 +21835,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-31",
       "Artículo 31. Administración."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "tierras": [
@@ -22583,6 +22817,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-461-12",
       "Artículo 461-12. Delación e interpelación al llamado."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title8",
+      "art-74",
+      "Artículo 74. Sueltas para tirada."
     ]
   ],
   "tiradas": [
@@ -22615,6 +22855,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras actividades."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "timbres": [
@@ -24485,6 +24743,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-19",
       "Artículo 19. Composición."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias del sist"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-21",
+      "Artículo 21. Comisión de Valoraciones de Canarias."
     ]
   ],
   "tintas": [
@@ -25477,6 +25747,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-37",
       "Artículo 37. Director. Nombramiento y funciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-188",
+      "Artículo 188. Administración de parques naturales y res"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-397",
+      "Artículo 397. De las circunstancias agravantes, atenuan"
     ]
   ],
   "ticket": [
@@ -25777,6 +26059,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-55",
+      "Artículo 55. Tasa por tramitación de solicitud de certi"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title2",
+      "art-141",
+      "Artículo 141. Otras medidas de promoción."
     ]
   ],
   "tipologicas": [
@@ -25863,6 +26157,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-45",
       "Artículo 45. Determinaciones de los instrumentos de ord"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-58",
+      "Artículo 58. Determinaciones de ordenación de directa a"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-152",
+      "Artículo 152. Catálogos de impactos."
     ]
   ],
   "tipifican": [
@@ -26105,6 +26411,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-64",
       "Artículo 64. Clasificación."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title8",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-99",
+      "Artículo 99. Finalidad."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-374",
+      "Artículo 374. Aplicación del régimen especial."
     ]
   ],
   "titularidades": [
@@ -26629,6 +26953,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-61",
+      "Artículo 61. Contenido de las bases de reestructuración"
     ]
   ],
   "tireostatico": [
@@ -26729,6 +27059,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "tivo": [
@@ -26847,6 +27183,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-68",
       "Artículo 68. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-385",
+      "Artículo 385. Atentados a bienes histórico-culturales"
     ]
   ],
   "tipifi": [
@@ -27295,6 +27637,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "titeres": [
@@ -27489,6 +27849,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "titulizada": [
@@ -28005,6 +28371,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "tipografica": [
@@ -29321,6 +29693,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-40",
       "Artículo 40. Determinaciones sobre las zonas urbanístic"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "times": [
@@ -29609,6 +29993,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-129",
       "Artículo 129. Personal inspector."
+    ]
+  ],
+  "tipografia": [
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-22",
+      "Artículo 22. Protocolo de atención educativa a la ident"
     ]
   ]
 };

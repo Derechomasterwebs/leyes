@@ -9503,6 +9503,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-34",
       "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-35",
+      "Artículo 35. Delimitación y ordenación del suelo rústic"
     ]
   ],
   "cruce": [
@@ -10159,6 +10165,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-79",
       "Artículo 79. Integración de las infraestructuras de tra"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-46",
+      "Artículo 46. Suelo urbano: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-48",
+      "Artículo 48. Solar."
     ]
   ],
   "cruces": [
@@ -11049,6 +11073,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-79",
       "Artículo 79. Integración de las infraestructuras de tra"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-38",
+      "Artículo 38. Accesos y cruces."
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones."
     ]
   ],
   "cria": [
@@ -12541,6 +12577,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-75",
       "Artículo 75. Derecho a una protección especial como per"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title6",
+      "art-152",
+      "Artículo 152. Control financiero."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-77",
+      "Artículo 77. Competencias de la Intervención General co"
     ]
   ],
   "criticos": [
@@ -14821,6 +14869,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-44",
+      "Artículo 44. Modalidades."
     ]
   ],
   "criterio": [
@@ -16349,6 +16403,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-16",
       "Artículo 16. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-38",
+      "Artículo 38. Objeto de la reestructuración parcelaria."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title5",
+      "art-67",
+      "Artículo 67. Centros de información turística."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-11",
+      "Artículo 11. Órganos asesores."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title4",
+      "art-94",
+      "Artículo 94. Portal de transparencia insular."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
     ]
   ],
   "crearse": [
@@ -18893,6 +18977,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-31",
       "Artículo 31. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title7",
+      "art-78",
+      "Artículo 78. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-214",
+      "Artículo 214. Datos a consignar en la solicitud."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-223",
+      "Artículo 223. Forma de gestión del sistema."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-78",
+      "Artículo 78. Requisitos de creación."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-122",
+      "Artículo 122. Tutela de las sociedades mercantiles auto"
     ]
   ],
   "creados": [
@@ -21149,6 +21275,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "creencias": [
@@ -21751,6 +21883,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-97",
+      "Artículo 97. Definición."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "creatividad": [
@@ -22299,6 +22449,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-119",
       "Artículo 119. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-60",
+      "Artículo 60. Incorporaciones de crédito."
     ]
   ],
   "crimen": [
@@ -24329,6 +24485,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-24",
+      "Artículo 24. Comisión de Acceso y Valoración de Documen"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina Canaria de Acción Climática."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-62",
+      "Artículo 62. Atención de emergencias y protección civil"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones."
     ]
   ],
   "criados": [
@@ -24577,6 +24757,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-39",
       "Artículo 39. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "crudos": [
@@ -26295,6 +26493,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "criminales": [
@@ -27669,6 +27879,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-63",
       "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-15",
+      "Artículo 15. Categorías de Bienes inmuebles de Interés "
     ]
   ],
   "creibles": [
@@ -28113,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-121",
       "Artículo 121. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title5",
+      "art-48",
+      "Artículo 48. Actuaciones y documentación de los expedie"
     ]
   ],
   "creciente": [
@@ -28531,6 +28753,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del apartado 1 del artículo 3"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del apartado 2 del artículo 3"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de las dis"
     ]
   ],
   "creadores": [
@@ -29279,6 +29519,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-98",
       "Artículo 98. Principios de actuación."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title6",
+      "art-147",
+      "Artículo 147. Contenido de la función interventora."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-65",
+      "Artículo 65. Función interventora."
     ]
   ],
   "crecidas": [
@@ -29979,6 +30231,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios del sistema público de servicios"
     ]
   ],
   "criaderos": [
@@ -30035,6 +30293,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-77",
+      "Artículo 77. Ámbito objetivo de aplicación."
     ]
   ],
   "crie": [
@@ -30283,6 +30547,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-76",
       "Artículo 76. Iniciación."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-16",
+      "Artículo 16. Atención sanitaria de menores."
     ]
   ],
   "crucetas": [
@@ -30575,6 +30845,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
     ]
   ],
   "croacia": [
@@ -31229,6 +31505,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Planes municipales de movilidad."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-35",
+      "Artículo 35. Delimitación y ordenación del suelo rústic"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-39",
+      "Artículo 39. Suelo urbanizable: definición y criterios "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-100",
+      "Artículo 100. Determinaciones sobre uso turístico."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-110",
+      "Artículo 110. Determinaciones específicas de ordenación"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-141",
+      "Artículo 141. Normas técnicas."
     ]
   ],
   "crecimientoyalamejora": [
@@ -31503,6 +31815,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios específicos."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones."
     ]
   ],
   "creativa": [
@@ -32527,6 +32851,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-101",
       "Artículo 101. Intervención en la situación de riesgo."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-35",
+      "Artículo 35. Empleo de perros durante la práctica cineg"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-67",
+      "Artículo 67. Cotos colaboradores."
     ]
   ],
   "criminalizacion": [
@@ -32835,6 +33171,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-16",
+      "Artículo 16. Información contenida en el Mapa Agronómic"
     ]
   ],
   "cronologica": [
@@ -32879,6 +33221,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-66",
       "Artículo 66. Resultados de la actividad arqueológica y "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
     ]
   ],
   "cre": [
@@ -33847,6 +34195,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-12",
       "Artículo 12. Clubes de razas y asociaciones de criadore"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas responsables l"
     ]
   ],
   "criadoras": [
@@ -34067,6 +34421,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Clases."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-77",
+      "Artículo 77. Ámbito objetivo de aplicación."
     ]
   ],
   "cruciales": [
@@ -34429,6 +34789,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-36",
       "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamientos obligatorios de los animales d"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida de animales de compañía perdidos,"
     ]
   ],
   "cronograma": [
@@ -34665,6 +35043,54 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-53",
       "Artículo 53. Plan estratégico de recursos humanos."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de Simplificación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-17",
+      "Artículo 17. Planes Insulares de Acción Climática (PIAC"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-18",
+      "Artículo 18. Planes de Acción para el Clima y la Energí"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-36",
+      "Artículo 36. Renovación de edificios del sector público"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title7",
+      "art-74",
+      "Artículo 74. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title5",
+      "art-37",
+      "Artículo 37. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-102",
+      "Artículo 102. Iniciativa."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-143",
+      "Artículo 143. Iniciativa."
     ]
   ],
   "creador": [
@@ -35263,6 +35689,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "creyese": [
@@ -35521,6 +35953,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-98",
       "Artículo 98. Contenido de las ordenanzas."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-116",
+      "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-127",
+      "Artículo 127. De la pesca con fines científicos y de ge"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-168",
+      "Artículo 168. Comercialización y transporte de los recu"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
     ]
   ],
   "criadora": [
@@ -35553,6 +36027,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-55",
       "Artículo 55. Venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
     ]
   ],
   "credulidad": [
@@ -35981,6 +36461,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-22",
       "Artículo 22. Establecimientos acuícolas."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "credibilidad": [
@@ -37247,6 +37739,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-37",
       "Artículo 37. Centros de atención diurna o ambulatoria."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
     ]
   ],
   "cristianas": [
@@ -37293,6 +37791,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-101",
       "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-59",
+      "Artículo 59. Tasa por suministro de crotales."
     ]
   ],
   "crotal": [
@@ -37373,6 +37877,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-30",
       "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-59",
+      "Artículo 59. Tasa por suministro de crotales."
     ]
   ],
   "crioscopico": [
@@ -37661,6 +38171,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-50",
       "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "cruzandola": [
@@ -38237,6 +38753,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "cruza": [
@@ -38451,6 +38973,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-58",
       "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-89",
+      "Artículo 89. Figuras de protección."
     ]
   ],
   "crt": [
@@ -38629,6 +39169,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-58",
       "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
     ]
   ],
   "criosfericas": [
@@ -39387,6 +39933,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-37",
       "Artículo 37. Centros de atención diurna o ambulatoria."
+    ]
+  ],
+  "cribas": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ]
+  ],
+  "crecido": [
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-12",
+      "Artículo 12. Municipios de preferente localización."
     ]
   ]
 };

@@ -373,6 +373,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-74",
       "Artículo 74. Ingresos y medios de pago."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-105",
+      "Artículo 105. Medios de pago."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title6",
+      "art-86",
+      "Artículo 86. Régimen de cobros y pagos."
     ]
   ],
   "cheques": [
@@ -717,6 +729,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-231",
       "Artículo 231."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-93",
+      "Artículo 93. Instrumentos de pago y de ingreso de la Te"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "chipre": [
@@ -793,6 +817,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-99",
+      "Artículo 99. Aguas de pesca privada."
     ]
   ],
   "champinon": [
@@ -1061,6 +1097,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "champinones": [
@@ -1081,6 +1129,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-77",
+      "Artículo 77. Ámbito objetivo de aplicación."
     ]
   ],
   "chinchillas": [
@@ -1089,6 +1143,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "chapado": [
@@ -1123,6 +1183,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General para América del Norte, E"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "chinchillonas": [
@@ -1647,6 +1713,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "children": [
@@ -1857,6 +1935,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-14",
       "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-24",
+      "Artículo 24. La Comisión de Vivienda."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-43",
+      "Artículo 43. Objetivos."
     ]
   ],
   "chabolas": [
@@ -3195,6 +3285,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "charters": [
@@ -4139,6 +4235,22 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "chlamydotis": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "chantear": [
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
     ]
   ]
 };

@@ -420,5 +420,19 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "art-61",
       "Artículo 61. El Puesto de Mando Avanzado (PMA)."
     ]
+  ],
+  "pmv": [
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57-bis",
+      "Artículo 57 bis. Recuperación de viviendas del parque p"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57-ter",
+      "Artículo 57 ter. Resolución de mutuo acuerdo de contrat"
+    ]
   ]
 };

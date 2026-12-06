@@ -12823,6 +12823,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-171",
       "Artículo 171. Régimen de abonos a cuenta, pagos anticip"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-66",
+      "Artículo 66. Competencia en materia de gastos plurianua"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-107",
+      "Artículo 107. Sanciones administrativas."
     ]
   ],
   "mientras": [
@@ -16087,6 +16099,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-34",
       "Artículo 34. Objetivos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title10",
+      "art-89",
+      "Artículo 89. Especies de interés preferente."
     ]
   ],
   "micromodulos": [
@@ -23059,6 +23077,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-78",
       "Artículo 78. Bienes del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-57",
+      "Artículo 57. Perímetro de la reestructuración."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-96",
+      "Artículo 96. Contenido."
     ]
   ],
   "minerales": [
@@ -25935,6 +25971,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de la Ley de Patrimonio Cultural de "
     ]
   ],
   "mixtos": [
@@ -26603,6 +26645,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-40",
       "Artículo 40. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-63",
+      "Artículo 63. Compromisos de gastos de carácter plurianu"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "mixta": [
@@ -28113,6 +28173,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Glosario de términos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title7",
+      "art-78",
+      "Artículo 78. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-72",
+      "Artículo 72. Otras financiaciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-127",
+      "Artículo 127. Objeto."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-9",
+      "Artículo 9. Compatibilidad de uso residencial y uso tur"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-241",
+      "Artículo 241. Forma de gestión del sistema."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-252",
+      "Artículo 252. Forma de gestión."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-57",
+      "Artículo 57. Constitución de los grupos políticos insul"
     ]
   ],
   "minoraran": [
@@ -28535,6 +28649,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-49",
       "Artículo 49. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-69",
+      "Artículo 69. Limitaciones en las transferencias de créd"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-185",
+      "Artículo 185. Áreas de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitaciones de las transferencias de créd"
     ]
   ],
   "minusvalias": [
@@ -31345,6 +31477,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-146",
       "Artículo 146. Licencia de obras de edificación, constru"
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-62",
+      "Artículo 62. Usos, actividades y construcciones de inte"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-367",
+      "Artículo 367. En actuaciones constructivas o transforma"
     ]
   ],
   "minusvalia": [
@@ -32055,6 +32211,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-33",
       "Artículo 33. La formación profesional."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Orden de 19 de noviembr"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title4",
+      "art-83",
+      "Artículo 83. Modificación de la Orden de 21 de noviembr"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "minorias": [
@@ -32339,6 +32531,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-61",
       "Artículo 61. Minorías culturales."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title4",
+      "art-86",
+      "Artículo 86. Régimen general de funcionamiento."
     ]
   ],
   "microfilmes": [
@@ -32899,6 +33109,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-69",
+      "Artículo 69. Limitaciones en las transferencias de créd"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-80",
+      "Artículo 80. Competencias del titular de la Consejería "
     ]
   ],
   "milesimas": [
@@ -32961,6 +33183,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación y concepto de oro de "
     ]
   ],
   "minorado": [
@@ -33527,6 +33755,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-12-ter",
       "Artículo 12 ter. Deducción por adquisición o rehabilita"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-63",
+      "Artículo 63. Compromisos de gastos de carácter plurianu"
     ]
   ],
   "mineralogia": [
@@ -37121,6 +37355,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones de la atención primaria."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-101",
+      "Artículo 101. Aguas no pescables por razón de sitio."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-144",
+      "Artículo 144. Gestión de caudales y volúmenes hidráulic"
     ]
   ],
   "minoria": [
@@ -37717,6 +37963,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17. Pago de las prestaciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-82",
+      "Artículo 82. Contabilidad y cuentas anuales."
     ]
   ],
   "miras": [
@@ -40293,6 +40545,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-158",
       "Artículo 158. Derecho a conocer los orígenes biológicos"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-3",
+      "Artículo 3. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title6",
+      "art-73",
+      "Artículo 73. Fomento de la inscripción en el registro d"
     ]
   ],
   "minimamente": [
@@ -40331,6 +40607,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-85",
       "Artículo 85. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-74",
+      "Artículo 74. Transferencia de documentos por traspaso d"
     ]
   ],
   "microempresa": [
@@ -40989,6 +41271,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-70",
       "Artículo 70. Medidas de aseguramiento."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-125",
+      "Artículo 125. Determinaciones."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-24",
+      "Artículo 24. Adaptación de las instalaciones a la econo"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title8",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "microrredes": [
@@ -41761,6 +42067,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Coordinación para la autorización de activ"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
     ]
   ],
   "minoritarios": [
@@ -42097,6 +42409,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "minore": [
@@ -42165,6 +42483,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-35",
       "Artículo 35. Cuantía de la reclamación."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-98",
+      "Artículo 98. Políticas y actuaciones de fomento para pr"
     ]
   ],
   "minusvalido": [
@@ -42647,6 +42971,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. Ambientación y amenización musical."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-57",
+      "Artículo 57. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-69",
+      "Artículo 69. Limitaciones en las transferencias de créd"
     ]
   ],
   "microbuses": [
@@ -42867,6 +43203,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-50",
       "Artículo 50. Disposiciones comunes a las modificaciones"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-138",
+      "Artículo 138. Estándares en suelo urbano no consolidado"
     ]
   ],
   "mililitros": [
@@ -44391,6 +44733,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "mililitro": [
@@ -44557,6 +44917,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Infracciones muy graves específicas en"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "mineralogicos": [
@@ -45359,6 +45725,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía de la prestación económica."
+    ],
+    [
+      "BOE-A-2025-9743",
+      "title1",
+      "art-2",
+      "Artículo 2. Plan especial urbanístico de reconstrucción"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-58",
+      "Artículo 58. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-61",
+      "Artículo 61. Rectificaciones de crédito."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-55",
+      "Artículo 55. Cierre del ejercicio del sector público in"
     ]
   ],
   "miercoles": [
@@ -46381,6 +46771,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-88",
       "Artículo 88. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-98",
+      "Artículo 98. Apoyo a las energías renovables."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-143",
+      "Artículo 143. Protección de frezaderos y zonas de alevi"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
     ]
   ],
   "minimizados": [
@@ -46831,6 +47245,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-51",
       "Artículo 51. La política de juventud como pieza clave d"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
     ]
   ],
   "micro": [
@@ -47035,6 +47455,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "minimizando": [
@@ -47235,6 +47661,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-50",
       "Artículo 50. Buenas prácticas en la gestión sanitaria, "
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-125",
+      "Artículo 125. Medidas específicas para los eventos depo"
     ]
   ],
   "mimeticas": [
@@ -47261,6 +47693,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-63",
+      "Artículo 63. Contenido del planeamiento de Conjuntos Hi"
     ]
   ],
   "mitades": [
@@ -47867,6 +48311,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-40",
       "Artículo 40. Atención a las personas LGTBI refugiadas y"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title11",
+      "art-93",
+      "Artículo 93. Clasificación de las masas de agua por su "
     ]
   ],
   "mitos": [
@@ -48351,6 +48801,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-54",
+      "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Suelo rústico: categorías y subcategorías."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-67",
+      "Artículo 67. Protección minera."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-331",
+      "Artículo 331. Actuaciones amparadas por otro título hab"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-75",
+      "Artículo 75. Concepto."
     ]
   ],
   "mino": [
@@ -48673,6 +49153,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-127",
       "Artículo 127. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title5",
+      "art-134",
+      "Artículo 134. Principios contables públicos."
     ]
   ],
   "mitigarlos": [
@@ -50175,6 +50661,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-57",
       "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-49",
+      "Artículo 49. Cupos de extracción."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-59",
+      "Artículo 59. Censos, estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-150",
+      "Artículo 150. Censos, estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-176",
+      "Artículo 176. Protección de espacios naturales y declar"
     ]
   ],
   "minos": [
@@ -51139,6 +51661,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Identificación de los animales potencialmen"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-24",
+      "Artículo 24. De las colonias felinas."
     ]
   ],
   "mimos": [
@@ -51725,6 +52253,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-6",
       "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-121",
+      "Artículo 121. Práctica de la pesca de captura y suelta."
     ]
   ],
   "mitocondrial": [
@@ -52539,6 +53073,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "minorandose": [
@@ -53723,6 +54263,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-43",
+      "Artículo 43. Iniciación de oficio de la reestructuració"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-81",
+      "Artículo 81. Principios de la ordenación."
     ]
   ],
   "minutara": [
@@ -54623,6 +55175,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-538",
       "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-109",
+      "Artículo 109. Deber de conservación y protección."
     ]
   ],
   "milloraments": [
@@ -54911,6 +55469,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-41-bis",
       "Artículo 41 bis. Simplificación de las obligaciones for"
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos legales."
     ]
   ],
   "misoginos": [
@@ -54983,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-68",
+      "Artículo 68. Régimen de objetos de arte, antigüedades y"
     ]
   ],
   "minante": [
@@ -55295,6 +55865,46 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "minorables": [
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-73",
+      "Artículo 73. Créditos ampliables."
+    ]
+  ],
+  "microturbinas": [
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-60",
+      "Artículo 60. Recursos hídricos."
+    ]
+  ],
+  "mixticidad": [
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-17",
+      "Artículo 17. Reglas comunes sobre cambio de uso, increm"
+    ]
+  ],
+  "miscibles": [
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-62",
+      "Artículo 62."
+    ]
+  ],
+  "miscelanea": [
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-52",
+      "Artículo 52. Colecciones."
     ]
   ]
 };

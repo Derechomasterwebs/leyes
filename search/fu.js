@@ -6993,6 +6993,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-33",
+      "Artículo 33. Registro electrónico de información de per"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-341",
+      "Artículo 341. Contenido y efectos."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-45",
+      "Artículo 45. Programas de inspección ambiental integrad"
     ]
   ],
   "futuro": [
@@ -23249,6 +23267,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-135",
       "Artículo 135. Responsabilidades."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-93",
+      "Artículo 93. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-103",
+      "Artículo 103. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-144",
+      "Artículo 144. Elaboración y aprobación."
     ]
   ],
   "fundamentada": [
@@ -23707,6 +23743,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-124",
       "Artículo 124. Otros supuestos de adscripción por motivo"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title3",
+      "art-149",
+      "Artículo 149. Constitución e inscripción."
     ]
   ],
   "fundamento": [
@@ -27971,6 +28013,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-21",
       "Artículo 21. Sesiones de los órganos colegiados."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title5",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "fundacion": [
@@ -30177,6 +30225,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-63",
       "Artículo 63. Constitución de nuevas federaciones."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-86",
+      "Artículo 86. Modalidades y efectos."
     ]
   ],
   "futuros": [
@@ -33235,6 +33289,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-33",
       "Artículo 33. Las Escoles de la Mar de la Generalitat."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-63",
+      "Artículo 63. Capital social."
     ]
   ],
   "fumando": [
@@ -34235,6 +34301,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-32",
       "Artículo 32. Fuero procesal."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-18",
+      "Artículo 18. Bienes inmuebles, muebles e inmateriales."
     ]
   ],
   "funcionara": [
@@ -35029,6 +35101,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas de funcionamiento y régimen interio"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title2",
+      "art-4",
+      "Artículo 4. Comité Director de Planes y Proyectos."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-4",
+      "Artículo 4. El sistema público de servicios sociales."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Dirección."
     ]
   ],
   "fuesen": [
@@ -36263,6 +36359,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales y fines de la ordenaci"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title4",
+      "art-64",
+      "Artículo 64. Principios generales."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "funciona": [
@@ -36511,6 +36619,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-1990-23140",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "fundacional": [
@@ -37751,6 +37865,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-16",
       "Artículo 16. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-236",
+      "Artículo 236. Opciones frente al rechazo de la oferta d"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-146",
+      "Artículo 146. Principio general."
     ]
   ],
   "funcionaria": [
@@ -39371,6 +39497,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-24",
       "Artículo 24. Red de puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-123",
+      "Artículo 123. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-124",
+      "Artículo 124. Facultades de los equipos de control."
     ]
   ],
   "funde": [
@@ -40377,6 +40515,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-61",
       "Artículo 61. Autorización de obras o actuaciones en yac"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-59",
+      "Artículo 59. Medidas cautelares en la ejecución de obra"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-61",
+      "Artículo 61. Áreas Arqueológicas de Cautela."
     ]
   ],
   "fundamente": [
@@ -41371,6 +41521,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-123-bis",
       "Artículo 123 bis. Auditorías públicas específicas de fu"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-83",
+      "Artículo 83. Tramitación."
     ]
   ],
   "fusionadas": [
@@ -41505,6 +41661,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-24",
       "Artículo 24. Fusión."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-90",
+      "Artículo 90. Derecho de oposición de las personas acree"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "fundados": [
@@ -44255,6 +44423,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-79",
+      "Artículo 79. Servicios accesorios incluidos en el régim"
     ]
   ],
   "fueros": [
@@ -45383,6 +45557,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-40",
       "Artículo 40. Medidas de participación en la infancia, a"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-24",
+      "Artículo 24. Niveles de atención del sistema público de"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones y estructura del Consejo General"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-21",
+      "Artículo 21. Comisión de Valoraciones de Canarias."
     ]
   ],
   "fundamentaran": [
@@ -45457,6 +45649,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Empleo con apoyo y enclaves laborales."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-33",
+      "Artículo 33. Plan presupuestario a medio plazo."
     ]
   ],
   "fundamenten": [
@@ -46239,6 +46437,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-215",
+      "Artículo 215. Contenido de la memoria de gestión."
     ]
   ],
   "funcionarias": [
@@ -46949,6 +47153,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-170",
       "Artículo 170. Composición."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-15",
+      "Artículo 15. Asistencia en el ejercicio de las funcione"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-53",
+      "Artículo 53. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-69",
+      "Artículo 69. Atribuciones del Consejo de Gobierno Insul"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejercicio de las funciones necesarias en c"
     ]
   ],
   "funcionarial": [
@@ -47767,6 +48001,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-163",
       "Artículo 163. Efectos y reingreso al servicio activo en"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title6",
+      "art-30",
+      "Artículo 30. Formación."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title3",
+      "art-19",
+      "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
     ]
   ],
   "fundarse": [
@@ -48279,6 +48525,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-22",
       "Artículo 22. Exclusión."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-31",
+      "Artículo 31. Sentido del silencio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-298",
+      "Artículo 298. Reservas de terreno."
     ]
   ],
   "funcionado": [
@@ -48517,6 +48775,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-29",
       "Artículo 29. Apoyo en el ejercicio de las responsabilid"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-173",
+      "Artículo 173. Concurrencia de razones imperiosas de int"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-328",
+      "Artículo 328. Cédula urbanística."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title4",
+      "art-54",
+      "Artículo 54. Sujetos responsables."
     ]
   ],
   "fusionado": [
@@ -48683,6 +48959,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-78",
       "Artículo 78. Requisitos para el acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-86",
+      "Artículo 86. Modalidades y efectos."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-87",
+      "Artículo 87. Proyecto de fusión y derecho de informació"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-88",
+      "Artículo 88. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-89",
+      "Artículo 89. Derecho de separación."
     ]
   ],
   "funcionen": [
@@ -49009,6 +49309,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho de los municipios a mancomunarse."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-148",
+      "Artículo 148. Otras actuaciones sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-29",
+      "Artículo 29. Origen renovable del consumo eléctrico."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos, centros y servicios del sistema p"
     ]
   ],
   "funerarias": [
@@ -49095,6 +49419,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-62",
+      "Artículo 62. Usos, actividades y construcciones de inte"
     ]
   ],
   "funcionariales": [
@@ -49249,6 +49585,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-341",
+      "Artículo 341. Contenido y efectos."
     ]
   ],
   "futbol": [
@@ -50287,6 +50629,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-29",
       "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 1/1991, de 28 de ene"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-91",
+      "Artículo 91. Fusión de sociedades cooperativas con otra"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "funcionariado": [
@@ -50415,6 +50787,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-197",
       "Artículo 197. Procedimiento para ejercer la potestad sa"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-79",
+      "Artículo 79. Titulares de las direcciones y coordinacio"
     ]
   ],
   "fundo": [
@@ -51125,6 +51503,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "fueloleo": [
@@ -51239,6 +51623,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
     ]
   ],
   "fumarse": [
@@ -52013,6 +52403,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "fuertes": [
@@ -53129,6 +53525,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-120",
       "Artículo 120. Del régimen patrimonial."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-18",
+      "Artículo 18. Patrimonio."
     ]
   ],
   "fumadoras": [
@@ -53265,6 +53667,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-27",
+      "Artículo 27. Vehículos del sector público."
     ]
   ],
   "fuerteventura": [
@@ -53573,6 +53981,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "fundador": [
@@ -54275,6 +54707,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de los núcleos zoológ"
     ]
   ],
   "fuerte": [
@@ -56109,6 +56547,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-27",
+      "Artículo 27. Vehículos del sector público."
     ]
   ],
   "fumat": [
@@ -56905,6 +57349,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-42-ter",
       "Artículo 42 ter. Indicios de no habitación."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-82",
+      "Artículo 82. Indicios de no habitación."
     ]
   ],
   "fua": [
@@ -57099,6 +57549,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title33",
       "art-522",
       "Artículo 522."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title6",
+      "art-141",
+      "Artículo 141. Régimen general."
     ]
   ],
   "fundarlos": [
@@ -57173,6 +57629,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-20",
       "Artículo 20. Solicitud de adopción de medidas cautelare"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-62",
+      "Artículo 62. Desmontado y desplazamiento de estructuras"
     ]
   ],
   "fuet": [
@@ -57245,6 +57707,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-36",
       "Artículo 36. Fusión, integración, transformación y exti"
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-36",
+      "Artículo 36. Competencias."
     ]
   ],
   "fundido": [
@@ -57541,6 +58015,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
     ]
   ],
   "fueloil": [
@@ -57753,6 +58233,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fuerteventurae": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

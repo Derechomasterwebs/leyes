@@ -23633,6 +23633,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "jugadores": [
@@ -24049,6 +24055,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-126",
       "Artículo 126. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del apartado 1 del artículo 3"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "jugada": [
@@ -24063,6 +24093,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "jugadas": [
@@ -24143,6 +24179,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-63",
       "Artículo 63. Base imponible."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "justo": [
@@ -25027,6 +25069,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-80",
       "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-21",
+      "Artículo 21. Comisión de Valoraciones de Canarias."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-321",
+      "Artículo 321. Fijación definitiva en vía administrativa"
     ]
   ],
   "justifican": [
@@ -29689,6 +29749,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-123-ter",
       "Artículo 123 ter. Supervisión continua."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-21",
+      "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title6",
+      "art-152-quater",
+      "Artículo 152 quater. Sistema de supervisión continua."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title9",
+      "art-30",
+      "Artículo 30. Tratamiento de datos de salud en el ámbito"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-172",
+      "Artículo 172. Evaluación estratégica de planes y progra"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-87",
+      "Artículo 87. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-89",
+      "Artículo 89. Control de eficacia y supervisión continua"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title8",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "justificado": [
@@ -31175,6 +31277,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-103",
       "Artículo 103. Fiscalización previa e intervención de pa"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-116",
+      "Artículo 116. Extensión de la función interventora."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-97",
+      "Artículo 97. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-286",
+      "Artículo 286. Reparcelación económica."
     ]
   ],
   "juntas": [
@@ -33101,6 +33227,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-90",
       "Artículo 90. Especificidades aplicables al desarrollo d"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-99",
+      "Artículo 99. Determinaciones sobre régimen urbanístico "
     ]
   ],
   "jueza": [
@@ -34769,6 +34901,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-53",
       "Artículo 53. Jóvenes, empleo y emprendimiento."
+    ],
+    [
+      "BOE-A-2021-4399",
+      "title1",
+      "art-16",
+      "Artículo 16. Cesión temporal de uso a terceros de vivie"
     ]
   ],
   "justificando": [
@@ -35635,6 +35773,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de designación del personal "
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "justificados": [
@@ -37085,6 +37247,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Persona socia inactiva."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-41",
+      "Artículo 41. Colaboración entre administraciones."
     ]
   ],
   "jueces": [
@@ -39719,6 +39887,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-121",
       "Artículo 121. Instrucción del expediente."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-100",
+      "Artículo 100. Funciones de la Inspección de Archivos."
     ]
   ],
   "juvenil": [
@@ -44101,6 +44275,132 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-66",
       "Artículo 66. Proyecto básico y constructivo."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title3",
+      "art-38-ter",
+      "Artículo 38 ter. La expropiación o la ocupación tempora"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title7",
+      "art-30",
+      "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-21",
+      "Artículo 21. Comisión de Valoraciones de Canarias."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-43",
+      "Artículo 43. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-45",
+      "Artículo 45. Derechos y deberes de la persona promotora"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-184",
+      "Artículo 184. Interés social a efectos expropiatorios y"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-229",
+      "Artículo 229. Expropiación en el sistema de compensació"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-236",
+      "Artículo 236. Opciones frente al rechazo de la oferta d"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-247",
+      "Artículo 247. Justiprecio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-249",
+      "Artículo 249. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-258",
+      "Artículo 258. Expropiación por demora en el deber de ad"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-320",
+      "Artículo 320. Ocupación: requisitos en caso de urgencia"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-321",
+      "Artículo 321. Fijación definitiva en vía administrativa"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-322",
+      "Artículo 322. Mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title8",
+      "art-323",
+      "Artículo 323. Inactividad administrativa en la expropia"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-362",
+      "Artículo 362. Régimen jurídico de la situación de fuera"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-368",
+      "Artículo 368. Medidas de ejecución forzosa y causa expr"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "judicialmente": [
@@ -45761,6 +46061,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-91",
+      "Artículo 91. Incoación del procedimiento."
     ]
   ],
   "justificandose": [
@@ -45853,6 +46159,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-64",
+      "Artículo 64. Suelo rústico de protección ambiental."
     ]
   ],
   "justificarlo": [
@@ -46349,6 +46661,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-58",
       "Artículo 58. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-213",
+      "Artículo 213. Documentación."
     ]
   ],
   "justificante": [
@@ -48229,6 +48547,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title6",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "justificadamente": [
@@ -48807,6 +49131,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-81",
       "Artículo 81. Modalidades de la actividad de ejecución."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-64",
+      "Artículo 64. Aportaciones obligatorias al capital."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-56",
+      "Artículo 56. La protección de los bienes y el planeamie"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "jurado": [
@@ -49451,6 +49793,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-104",
       "Artículo 104. Obtención del suelo y ejecución de los si"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title10",
+      "art-115",
+      "Artículo 115. Modificación del Decreto 188/2014, de 7 d"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-80",
+      "Artículo 80. Vigilancia privada de la actividad cinegét"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title16",
+      "art-171",
+      "Artículo 171. Vigilancia privada de la actividad pesque"
     ]
   ],
   "justifica": [
@@ -50281,6 +50641,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title1",
+      "art-2",
+      "Artículo 2. Emergencia habitacional."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-146",
+      "Artículo 146. Planes especiales de ordenación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-300",
+      "Artículo 300. Enajenación de los bienes."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title5",
+      "art-104",
+      "Artículo 104. Habilitación para la adaptación normativa"
     ]
   ],
   "justificaciones": [
@@ -52325,6 +52709,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección de las personas jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-24",
+      "Artículo 24. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title6",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 7/2007, de 13 de ab"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-35",
+      "Artículo 35. Protección de las personas jóvenes trans."
     ]
   ],
   "juridic": [
@@ -52473,6 +52887,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-255",
       "Artículo 255. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title6",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-383",
+      "Artículo 383. Alteración de usos."
     ]
   ],
   "juezas": [
@@ -53277,6 +53703,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-57",
       "Artículo 57. El Síndic de Greuges."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-54",
+      "Artículo 54. Transporte marítimo y puertos."
     ]
   ],
   "juicios": [
@@ -54655,6 +55087,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-52",
       "Artículo 52. El profesorado emérito."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title8",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "jurista": [
@@ -55129,6 +55567,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-124",
       "Artículo 124. Personas menores de edad embarazadas o co"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-86",
+      "Artículo 86. Posesión de objetos arqueológicos."
     ]
   ],
   "juzgar": [
@@ -55807,6 +56251,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-11",
       "Artículo 11. Inicio."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-136",
+      "Artículo 136. Cuenta general."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title6",
+      "art-147",
+      "Artículo 147. Contenido de la función interventora."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-68",
+      "Artículo 68. Inventario Etnológico de Navarra."
     ]
   ],
   "juzguen": [
@@ -56169,6 +56637,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-121",
       "Artículo 121. Instrucción del expediente."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura de constitución."
     ]
   ],
   "jurados": [
@@ -56543,6 +57017,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-24",
       "Artículo 24. Manifestaciones culturales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-79",
+      "Artículo 79. Agentes de vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title9",
+      "art-80",
+      "Artículo 80. Vigilancia privada de la actividad cinegét"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title16",
+      "art-170",
+      "Artículo 170. Agentes de vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title16",
+      "art-171",
+      "Artículo 171. Vigilancia privada de la actividad pesque"
     ]
   ],
   "juan": [
@@ -56677,6 +57175,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-36",
+      "Artículo 36. Archivos que integran los Subsistemas de A"
     ]
   ],
   "jubilaciones": [
@@ -57385,6 +57889,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-91",
+      "Artículo 91. Incoación del procedimiento."
     ]
   ],
   "justipreciados": [
@@ -58425,6 +58935,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-189",
       "Artículo 189. Observatorio de precios inmobiliarios."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title2",
+      "art-18",
+      "Artículo 18. Patrimonio."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-44",
+      "Artículo 44. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-50",
+      "Artículo 50. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-207",
+      "Artículo 207. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-213",
+      "Artículo 213. Documentación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-217",
+      "Artículo 217. Proyecto de reparcelación."
     ]
   ],
   "justificare": [
@@ -58989,6 +59535,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-60",
       "Artículo 60. Base imponible."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del apartado 1 del artículo 3"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de las dis"
     ]
   ],
   "justrficar": [
@@ -59869,6 +60427,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-10",
+      "Artículo 10. Clases de cooperativas."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-132",
+      "Artículo 132. Cooperativas junior."
     ]
   ],
   "jurais": [
@@ -60105,6 +60675,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Mensajes específicos de autoevaluación."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "justiciable": [
@@ -60595,6 +61171,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "junoniae": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "juniperus": [
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

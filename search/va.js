@@ -12197,6 +12197,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-192",
       "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de identificación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazos de identificación y cambio de titul"
     ]
   ],
   "vayan": [
@@ -14351,6 +14363,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-98",
       "Artículo 98. Convenios municipales de planeamiento y de"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación de los expedientes de modifica"
     ]
   ],
   "valorada": [
@@ -14941,6 +14959,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-123",
       "Artículo 123. Cambio de puesto por motivos de salud, de"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-96",
+      "Artículo 96. Mejora de las infraestructuras municipales"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-69",
+      "Artículo 69. Gastos en inversiones nuevas y gastos recu"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-124",
+      "Artículo 124. Régimen económico."
     ]
   ],
   "validaciones": [
@@ -15335,6 +15371,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-162",
       "Artículo 162. Comunicaciones previas de obras, instalac"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-58",
+      "Artículo 58. Determinaciones de ordenación de directa a"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "valores": [
@@ -19729,6 +19783,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Participación pública, difusión y acceso a "
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-36",
+      "Artículo 36. Declaración de núcleos y zonas a rehabilit"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title5",
+      "art-37",
+      "Artículo 37. Procedimiento."
     ]
   ],
   "variables": [
@@ -26681,6 +26753,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-73",
       "Artículo 73. Jubilación."
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-53",
+      "Artículo 53. Del presupuesto de los procesos de reestru"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-28",
+      "Artículo 28. Iniciativa privada sobre suelo público."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-92",
+      "Artículo 92. Transformación de las entidades integrante"
     ]
   ],
   "valorando": [
@@ -30315,6 +30411,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-90",
       "Artículo 90. Derechos específicos de niños, niñas y ado"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-44",
+      "Artículo 44. Sistemas de identificación y firma."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title6",
+      "art-134",
+      "Artículo 134. Sanciones."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title7",
+      "art-104",
+      "Artículo 104. Tipos de sanciones."
     ]
   ],
   "valoren": [
@@ -31279,6 +31393,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-113",
       "Artículo 113. Atención inmediata y guarda provisional."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-164",
+      "Artículo 164. Causas de modificación menor."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "valorativas": [
@@ -32769,6 +32901,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title13",
+      "art-133",
+      "Artículo 133. Planes técnicos de pesca."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-363",
+      "Artículo 363. Presupuesto, procedimiento y eficacia."
     ]
   ],
   "validas": [
@@ -34117,6 +34267,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-127",
+      "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "variaran": [
@@ -34185,6 +34365,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-140",
       "Artículo 140. Servicio activo."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title5",
+      "art-134",
+      "Artículo 134. Principios contables públicos."
     ]
   ],
   "valorarse": [
@@ -35707,6 +35893,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-124",
       "Artículo 124. Personas menores de edad embarazadas o co"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-54",
+      "Artículo 54. Valoración y selección de los documentos."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-56",
+      "Artículo 56. Procedimiento básico de valoración y de el"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title5",
+      "art-80",
+      "Artículo 80. Concepto y composición."
     ]
   ],
   "valorizacion": [
@@ -37081,6 +37285,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-51",
+      "Artículo 51. Transición energética en el transporte de "
     ]
   ],
   "valencia": [
@@ -39885,6 +40101,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Estrategias o planes directores de reg"
     ]
   ],
   "valencianidad": [
@@ -40291,6 +40513,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Información."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Assessor del Mecenatge."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-25",
+      "Artículo 25. Universidad."
     ]
   ],
   "valencianes": [
@@ -40383,6 +40617,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Iniciativa ciudadana en el ámbito de la Ge"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejo Consultivo de la Ley 8/2017."
     ]
   ],
   "valldigna": [
@@ -40603,6 +40843,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-97",
       "Artículo 97. Aspectos generales."
+    ],
+    [
+      "BOE-A-2026-16356",
+      "title3",
+      "art-9",
+      "Artículo 9. Concepto."
     ]
   ],
   "valorarlo": [
@@ -41367,6 +41613,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-137",
       "Artículo 137. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
     ]
   ],
   "vacacional": [
@@ -41525,6 +41777,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-82",
       "Artículo 82. Vacaciones."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-17",
+      "Artículo 17. Reglas comunes sobre cambio de uso, increm"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title4",
+      "art-31",
+      "Artículo 31. Viviendas asequibles incentivadas."
     ]
   ],
   "validado": [
@@ -41803,6 +42067,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-19",
       "Artículo 19. Obligaciones de los usuarios y usuarias de"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de identificación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title5",
+      "art-47",
+      "Artículo 47. Plan técnico de caza de los cotos."
     ]
   ],
   "variabilidad": [
@@ -42087,6 +42363,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4-quinquies",
       "Artículo 4 quinquies. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "valuable": [
@@ -44875,6 +45157,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "variante": [
@@ -45051,6 +45339,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "vaselina": [
@@ -45399,6 +45693,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-54",
+      "Artículo 54. Deberes de las personas propietarias en ac"
     ]
   ],
   "valle": [
@@ -45641,6 +45941,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-9",
+      "Artículo 9. Personas beneficiarias."
     ]
   ],
   "vallado": [
@@ -45931,6 +46237,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-58",
       "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-272",
+      "Artículo 272. Órdenes de ejecución de obras de conserva"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición de actuación arqueológica."
     ]
   ],
   "valorizar": [
@@ -47181,6 +47505,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas especiales aplicables a la entrega "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "valorizables": [
@@ -48803,6 +49133,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-115",
       "Artículo 115. Campañas de control y erradicación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
     ]
   ],
   "variados": [
@@ -49897,6 +50233,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de las discapacidades y de su e"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-46",
+      "Artículo 46. Medidas provisionales."
     ]
   ],
   "varsovia": [
@@ -50325,6 +50667,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "valorador": [
@@ -51913,6 +52267,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-184",
+      "Artículo 184. Infracciones."
     ]
   ],
   "vandalismo": [
@@ -52075,6 +52441,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-66",
       "Artículo 66. Infraestructuras científico-técnicas singu"
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto, fines y funciones."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title6",
+      "art-71",
+      "Artículo 71. Otros apoyos a la formación turística."
     ]
   ],
   "varia": [
@@ -52651,6 +53029,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-20",
       "Artículo 20. Cultura e identidad regional."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "valijas": [
@@ -54119,6 +54503,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamientos obligatorios de los animales d"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazos de identificación y cambio de titul"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-44",
+      "Artículo 44. Sanciones accesorias."
     ]
   ],
   "vaga": [
@@ -54705,6 +55113,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-41",
       "Artículo 41. Subsanación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-112",
+      "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "vallados": [
@@ -54851,6 +55271,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Autorizaciones competencia de la Administra"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-330",
+      "Artículo 330. Actuaciones sujetas a licencia."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-358",
+      "Artículo 358. Clasificación."
     ]
   ],
   "valiosa": [
@@ -54945,6 +55377,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-118",
       "Artículo 118. Modificación de la Ley 5/2018, de 6 de ma"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-53-ter",
+      "Artículo 53 ter. Cesión de los derechos de adquisición "
     ]
   ],
   "vacas": [
@@ -55195,6 +55633,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-144",
+      "Artículo 144. Gestión de caudales y volúmenes hidráulic"
     ]
   ],
   "vaciarse": [
@@ -55935,6 +56379,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de los centros de cría y de los"
     ]
   ],
   "valiosas": [
@@ -55973,6 +56423,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-91",
       "Artículo 91. Catálogo de hábitats y elementos geomorfol"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-60",
+      "Artículo 60. Usos, actividades y construcciones ordinar"
     ]
   ],
   "vacunal": [
@@ -57553,6 +58009,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-175",
       "Artículo 175. La Junta de Mediación y Arbitraje Deporti"
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-12519",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Assessor del Mecenatge."
     ]
   ],
   "valorizaran": [
@@ -58419,6 +58887,44 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de apertura mediante declarac"
+    ]
+  ],
+  "vagan": [
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ]
+  ],
+  "valorizando": [
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ]
+  ],
+  "valladas": [
+    [
+      "BOE-A-2026-18282",
+      "title3",
+      "art-24",
+      "Artículo 24. Zonas de seguridad."
+    ]
+  ],
+  "varal": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-112",
+      "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ]
 };

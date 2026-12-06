@@ -6361,6 +6361,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Reserva de denominación y símbolo distintiv"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "lotes": [
@@ -7831,6 +7837,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-52",
       "Artículo 52. Obligaciones de coordinación de los servic"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción sobre la imagen."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title2",
+      "art-24",
+      "Artículo 24. Señalización."
     ]
   ],
   "localizara": [
@@ -8227,6 +8245,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-19",
       "Artículo 19. Potestad de inspección."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
     ]
   ],
   "logico": [
@@ -9467,6 +9497,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title5",
+      "art-38",
+      "Artículo 38. Finalización del procedimiento."
     ]
   ],
   "lograrlos": [
@@ -10891,6 +10927,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-23",
       "Artículo 23. Bases de la regulación de los instrumentos"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title2",
+      "art-9",
+      "Artículo 9. Excepciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos de los establecimientos para el"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-71",
+      "Artículo 71. Criterios generales."
     ]
   ],
   "lonjas": [
@@ -11555,6 +11609,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-137",
+      "Artículo 137. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title5",
+      "art-184",
+      "Artículo 184. Interés social a efectos expropiatorios y"
     ]
   ],
   "localizadas": [
@@ -12947,6 +13013,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "logopedas": [
@@ -12973,6 +13051,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "log": [
@@ -14151,6 +14235,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-85",
       "Artículo 85. Instalaciones ferroviarias privadas de mer"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-143",
+      "Artículo 143. Protección de frezaderos y zonas de alevi"
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho de adquisición preferente sobre la"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-60",
+      "Artículo 60. Usos, actividades y construcciones ordinar"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-89",
+      "Artículo 89. Figuras de protección."
     ]
   ],
   "lograre": [
@@ -16487,6 +16595,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-134",
       "Artículo 134. Bienes y recursos integrantes."
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de interés general."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-353",
+      "Artículo 353. Incoación."
     ]
   ],
   "losas": [
@@ -17631,6 +17751,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-11",
       "Artículo 11. Solicitud, procedimiento administrativo y "
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de identificación."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title4",
+      "art-22",
+      "Artículo 22. Destino de animales extraviados, abandonad"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title4",
+      "art-63",
+      "Artículo 63. Instrumentos archivísticos para el acceso "
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title4",
+      "art-32",
+      "Artículo 32. Beneficios de las viviendas asequibles inc"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-70",
+      "Artículo 70. Usos admisibles."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-254",
+      "Artículo 254. Contenido y efectos de la resolución que "
     ]
   ],
   "logo": [
@@ -17949,6 +18105,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
     ]
   ],
   "lograda": [
@@ -18031,6 +18193,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-91",
       "Artículo 91. Obtención de los terrenos destinados para "
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de interés general."
     ]
   ],
   "lonja": [
@@ -18595,6 +18763,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "localmente": [
@@ -18723,6 +18897,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-64",
       "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-53",
+      "Artículo 53. Repoblaciones cinegéticas."
     ]
   ],
   "locomotores": [
@@ -19403,6 +19583,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "locutorios": [
@@ -19519,6 +19705,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-71",
+      "Artículo 71. Criterios generales."
     ]
   ],
   "logias": [
@@ -19631,6 +19823,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-98",
       "Artículo 98. Ferias comerciales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios específicos."
     ]
   ],
   "localizables": [
@@ -21251,6 +21449,22 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Estatuto jurídico-administrativo de los mo"
+    ]
+  ],
+  "logaritmicas": [
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
+    ]
+  ],
+  "localizandose": [
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-138",
+      "Artículo 138. Estándares en suelo urbano no consolidado"
     ]
   ]
 };

@@ -352,5 +352,13 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "art-32",
       "Artículo 32. Relaciones científicas y culturales."
     ]
+  ],
+  "yoga": [
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ]
   ]
 };

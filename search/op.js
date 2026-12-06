@@ -3321,6 +3321,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-32",
       "Artículo 32. Recogida, transporte y destino final de re"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "optimizacion": [
@@ -11807,6 +11813,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-56",
       "Artículo 56. Aportaciones voluntarias."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title5",
+      "art-64",
+      "Artículo 64. Participación local en proyectos de genera"
     ]
   ],
   "operadores": [
@@ -18271,6 +18283,66 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-187",
       "Artículo 187. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-2",
+      "Artículo 2. Asimilación del concebido no nacido al hijo"
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de familia a"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación del régimen especial"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-13",
+      "Artículo 13. Cabildos insulares."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y obras provisionales."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-328",
+      "Artículo 328. Cédula urbanística."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-331",
+      "Artículo 331. Actuaciones amparadas por otro título hab"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-404",
+      "Artículo 404. Responsabilidad patrimonial por la infrac"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-175",
+      "Artículo 175. Contratación centralizada."
     ]
   ],
   "optara": [
@@ -18543,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de viviendas terminadas."
     ]
   ],
   "optar": [
@@ -21923,6 +22001,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-130",
       "Artículo 130. Ejecución de sanción pecuniaria."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-15",
+      "Artículo 15. Pagos anticipados del precio de la viviend"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-100",
+      "Artículo 100. Adjudicación del haber social."
     ]
   ],
   "opte": [
@@ -31141,6 +31231,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-197",
       "Artículo 197. Ejercicio de la tutela por la diputación "
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-38",
+      "Artículo 38. Solvencias de los licitadores."
     ]
   ],
   "opera": [
@@ -31665,6 +31761,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-112",
       "Artículo 112. Tasa municipal."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "operarse": [
@@ -32139,6 +32241,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-48",
       "Artículo 48. Plan General Detallado."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-119",
+      "Artículo 119. Modalidades y técnicas de pesca."
     ]
   ],
   "oponer": [
@@ -32459,6 +32567,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-74",
       "Artículo 74. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-90",
+      "Artículo 90. Derecho de oposición de las personas acree"
     ]
   ],
   "oportunamente": [
@@ -33199,6 +33313,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-55",
       "Artículo 55. Auditoría externa."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-10",
+      "Artículo 10. Memoria del Análisis de Impacto Normativo."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-83",
+      "Artículo 83. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title4",
+      "art-58",
+      "Artículo 58. Elaboración de los programas de actuación,"
     ]
   ],
   "optase": [
@@ -33303,6 +33435,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-24",
       "Artículo 24. Definición y contenido esencial."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-249",
+      "Artículo 249. Procedimiento."
     ]
   ],
   "opticos": [
@@ -33677,6 +33815,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "optico": [
@@ -33837,6 +33987,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "opusieran": [
@@ -33947,6 +34109,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-12",
       "Artículo 12. Providencia de apremio y suspensión del pr"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title3",
+      "art-21",
+      "Artículo 21. Recaudación de ingresos de derecho público"
     ]
   ],
   "opongan": [
@@ -34783,6 +34951,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Naturaleza de los estatutos de la mancomun"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-28",
+      "Artículo 28. Archivo de la Cámara de Cuentas de la Comu"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-36",
+      "Artículo 36. Archivos que integran los Subsistemas de A"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 12/2011, de 29 de d"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title2",
+      "art-18",
+      "Artículo 18. Retribuciones del personal informático."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-15",
+      "Artículo 15. Contenido de los estatutos sociales."
     ]
   ],
   "oponga": [
@@ -35807,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-531-25",
       "Artículo 531-25. Interrupción."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-38",
+      "Artículo 38. Constitución y funcionamiento de la asambl"
     ]
   ],
   "opusiere": [
@@ -35947,6 +36157,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-24",
       "Artículo 24. Normas generales sobre usos."
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "optaran": [
@@ -38005,6 +38221,60 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-61",
       "Artículo 61. Infraestructuras de transporte."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title7",
+      "art-34",
+      "Artículo 34. Competencias y obligaciones de la administ"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-27",
+      "Artículo 27. Licencia de caza."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-104",
+      "Artículo 104. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-62",
+      "Artículo 62. Atención de emergencias y protección civil"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-111",
+      "Artículo 111. Condición y operatividad."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-78",
+      "Artículo 78. Procedimiento con cobertura en el planeami"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-127",
+      "Artículo 127. Documentación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-400",
+      "Artículo 400. Reducción de la sanción."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-11",
+      "Artículo 11. Órganos asesores."
     ]
   ],
   "optimicen": [
@@ -38345,6 +38615,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-90",
       "Artículo 90. Declaración sobre la red."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "operadora": [
@@ -39231,6 +39507,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-51",
       "Artículo 51. Objetivos de la planificación y ordenación"
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones generales."
     ]
   ],
   "oponible": [
@@ -39545,6 +39833,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-27",
       "Artículo 27. Régimen del acto presunto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-345",
+      "Artículo 345. Silencio administrativo positivo."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-355",
+      "Artículo 355. Resolución."
     ]
   ],
   "opis": [
@@ -40083,6 +40383,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-46",
       "Artículo 46. Fomento de la participación ciudadana a tr"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title5",
+      "art-57",
+      "Artículo 57. Perímetro de la reestructuración."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title4",
+      "art-47",
+      "Artículo 47. Criterios generales de intervención."
     ]
   ],
   "opusieron": [
@@ -40517,6 +40829,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title5",
+      "art-140",
+      "Artículo 140. Aportación de datos y documentos a los pr"
     ]
   ],
   "opuesto": [
@@ -42563,6 +42881,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-288",
       "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-348",
+      "Artículo 348. Transmisión de licencias."
     ]
   ],
   "operantes": [
@@ -43291,6 +43615,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title4",
+      "art-26",
+      "Artículo 26. Arrendamiento o adquisición de inmuebles."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-28",
+      "Artículo 28. Iniciativa privada sobre suelo público."
     ]
   ],
   "opiaceos": [
@@ -44819,6 +45155,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "opa": [

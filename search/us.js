@@ -2159,6 +2159,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-90",
       "Artículo 90. Competencias en el otorgamiento de avales."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-95",
+      "Artículo 95. Normas generales aplicables al endeudamien"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-117",
+      "Artículo 117. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title4",
+      "art-124",
+      "Artículo 124. Formalización de los avales."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "uso": [
@@ -5311,6 +5335,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-71",
       "Artículo 71. Adecuación del viario para su uso por el t"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-45",
+      "Artículo 45. Extensión de la protección pública."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-59",
+      "Artículo 59. Objeto."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-81",
+      "Artículo 81. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title3",
+      "art-47",
+      "Artículo 47. Ejercicio de la inspección ambiental."
     ]
   ],
   "usados": [
@@ -7501,6 +7549,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-99",
       "Artículo 99. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "usando": [
@@ -10859,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-14-ter",
       "Artículo 14 ter. Plazos de presentación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-58",
+      "Artículo 58. Tipos de gravamen aplicables a las operaci"
     ]
   ],
   "usufructos": [
@@ -11779,6 +11839,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-143",
       "Artículo 143. Contenido documental del proyecto de repa"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-124",
+      "Artículo 124. Régimen económico."
     ]
   ],
   "usura": [
@@ -12025,6 +12091,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-45",
       "Artículo 45. Sujetos pasivos y otros obligados tributar"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-82",
+      "Artículo 82. Criterios de ordenación."
     ]
   ],
   "usa": [
@@ -12329,6 +12401,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-14",
       "Artículo 14. Naturaleza de los dictámenes."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-15",
+      "Artículo 15. Del sacrificio y eutanasia de los animales"
     ]
   ],
   "usurarios": [
@@ -12569,6 +12647,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-42",
       "Artículo 42. Notificación de situaciones de desprotecci"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-40",
+      "Artículo 40. Viviendas de protección pública y demás ac"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-62",
+      "Artículo 62. Objeto."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title2",
+      "art-38",
+      "Artículo 38. Estimación directa de la base imponible."
     ]
   ],
   "usb": [
@@ -12673,6 +12769,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones de accesibilidad de los edific"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "usarla": [
@@ -13051,6 +13153,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-197",
       "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "usufructuarias": [
@@ -13365,6 +13473,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-124",
       "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-57",
+      "Artículo 57. Adjudicación y gestión del patrimonio públ"
     ]
   ],
   "usurpados": [

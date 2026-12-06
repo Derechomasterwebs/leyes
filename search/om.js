@@ -2461,6 +2461,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-342",
+      "Artículo 342. Procedimiento para el otorgamiento de lic"
     ]
   ],
   "omitir": [
@@ -2937,6 +2943,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-140",
       "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "omitido": [
@@ -3479,6 +3491,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-106",
       "Artículo 106. Omisión de la fiscalización."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title4",
+      "art-52",
+      "Artículo 52. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title5",
+      "art-120",
+      "Artículo 120. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title6",
+      "art-151-bis",
+      "Artículo 151 bis. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
     ]
   ],
   "omitida": [
@@ -3577,6 +3613,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-25",
       "Artículo 25. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-101",
+      "Artículo 101. Obligaciones específicas en el régimen es"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-167",
+      "Artículo 167. Adaptación a los instrumentos de ordenaci"
     ]
   ],
   "omite": [
@@ -3927,6 +3975,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-48",
       "Artículo 48. Declaración de consumos propios."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title17",
+      "art-174",
+      "Artículo 174. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-372",
+      "Artículo 372. Tipos generales de infracciones."
     ]
   ],
   "omitirse": [
@@ -4409,6 +4469,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-98",
       "Artículo 98. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-341",
+      "Artículo 341. Contenido y efectos."
     ]
   ],
   "omitiesen": [
@@ -4591,6 +4657,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos y efectos de la declaración de "
     ]
   ],
   "omnivoros": [
@@ -4847,6 +4919,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-102",
       "Artículo 102. Oficinas Municipales de Información de Co"
+    ]
+  ],
+  "omnicanal": [
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-24",
+      "Artículo 24. Procedimientos y servicios."
     ]
   ]
 };

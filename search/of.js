@@ -4041,6 +4041,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-87",
       "Artículo 87. Protección al usuario."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-15",
+      "Artículo 15. Consideración general."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a información veraz."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
     ]
   ],
   "ofrecer": [
@@ -6737,6 +6767,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Compromiso de integración"
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-92",
+      "Artículo 92. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-231",
+      "Artículo 231. Oferta de compra previa o de incorporació"
     ]
   ],
   "oficiales": [
@@ -11085,6 +11127,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-18",
       "Artículo 18. Guías de recomendaciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-163",
+      "Artículo 163. Del aprovechamiento de los recursos pesqu"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-19",
+      "Artículo 19. Guías de recomendaciones."
     ]
   ],
   "oficina": [
@@ -14071,6 +14143,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
     ]
   ],
   "ofertada": [
@@ -14307,6 +14385,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-15",
       "Artículo 15. Indicios de falta de uso habitacional."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-37",
+      "Artículo 37. Responsabilidades por sobrecontratación."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "ofertar": [
@@ -19399,6 +19489,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección de las personas jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-24",
+      "Artículo 24. Procedimientos y servicios."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title4",
+      "art-52",
+      "Artículo 52. Programas de fomento y apoyo técnico."
     ]
   ],
   "ofertado": [
@@ -19845,6 +19947,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-21",
       "Artículo 21. Transporte de viajeros."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-1990-23087",
+      "title6",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "ofreceran": [
@@ -20375,6 +20489,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-24",
+      "Artículo 24. Procedimientos y servicios."
     ]
   ],
   "ofreciera": [
@@ -20487,6 +20613,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-231",
       "Artículo 231. Seguimiento del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title8",
+      "art-94",
+      "Artículo 94. Propuesta de resolución."
     ]
   ],
   "ofrecidas": [
@@ -21655,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-64",
       "Artículo 64. Clasificación."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "oferte": [
@@ -21789,6 +21927,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-80",
       "Artículo 80. Protección y fomento de la lactancia mater"
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-31",
+      "Artículo 31. Definiciones."
     ]
   ],
   "ofendida": [
@@ -22129,6 +22273,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-48",
       "Artículo 48. Deporte popular y deporte para todos."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación."
     ]
   ],
   "ofendido": [
@@ -23175,6 +23325,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-85",
       "Artículo 85. Protección y salvaguarda del patrimonio cu"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de la Administración Autonómica de "
     ]
   ],
   "ofimaticos": [
@@ -24309,6 +24465,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-44",
       "Artículo 44. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-22",
+      "Artículo 22. Prestaciones tecnológicas del sistema públ"
     ]
   ],
   "ofrecerla": [
@@ -24535,6 +24697,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-33",
       "Artículo 33. Modificación de la Ley 24/2002, de 5 de di"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-14",
+      "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "ofrecerles": [
@@ -24645,6 +24819,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-43",
       "Artículo 43. La atención y el cuidado de las personas m"
+    ],
+    [
+      "BOE-A-2003-8438",
+      "title4",
+      "art-34",
+      "Artículo 34. Principios generales."
     ]
   ],
   "ofenda": [
@@ -24821,6 +25001,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones."
     ]
   ],
   "off": [

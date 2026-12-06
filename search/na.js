@@ -4181,6 +4181,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-33",
       "Artículo 33. Las Escoles de la Mar de la Generalitat."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-60",
+      "Artículo 60. Tipo de gravamen aplicable a las entregas,"
     ]
   ],
   "navegaciones": [
@@ -7353,6 +7359,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de inspectores."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-60",
+      "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "naturaleza": [
@@ -10437,6 +10455,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-11-22",
       "Artículo 11.4-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-60",
+      "Artículo 60. Tipo de gravamen aplicable a las entregas,"
     ]
   ],
   "naval": [
@@ -15423,6 +15447,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-179",
       "Artículo 179. Plazo para el ejercicio de la potestad de"
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-13",
+      "Artículo 13. Cabildos insulares."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title1",
+      "art-23",
+      "Artículo 23. Registro del planeamiento de Canarias."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title3",
+      "art-64",
+      "Artículo 64. Suelo rústico de protección ambiental."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-84",
+      "Artículo 84. Planeamiento insular."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-104",
+      "Artículo 104. Tipología."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-107",
+      "Artículo 107. Contenido."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-113",
+      "Artículo 113. Tramitación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-116",
+      "Artículo 116. Espacios incluidos en la Red Natura 2000."
     ]
   ],
   "nacera": [
@@ -15881,6 +15959,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-82",
+      "Artículo 82. Régimen de deducciones y compensaciones."
     ]
   ],
   "navidad": [
@@ -17023,6 +17107,66 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-102",
+      "Artículo 102. Clasificación del pescador."
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-2",
+      "Artículo 2. Asimilación del concebido no nacido al hijo"
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la asimilación."
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de la condición de familia a"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-90",
+      "Artículo 90. Contenido del régimen especial de comercia"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-105",
+      "Artículo 105. Contenido del régimen especial del criter"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-90",
+      "Artículo 90. Derecho de oposición de las personas acree"
     ]
   ],
   "nacion": [
@@ -18581,6 +18725,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición del Consell Assessor de la Fun"
+    ],
+    [
+      "BOE-A-2018-3438",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
     ]
   ],
   "nauticos": [
@@ -18913,6 +19063,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-32",
       "Artículo 32. Las campañas de promoción deportiva."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-60",
+      "Artículo 60. Tipo de gravamen aplicable a las entregas,"
     ]
   ],
   "naciones": [
@@ -21261,6 +21417,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Técnica de Tejidos."
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title2",
+      "art-9",
+      "Artículo 9. Departamento competente en materia de Patri"
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-15",
+      "Artículo 15. Categorías de Bienes inmuebles de Interés "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento de declaración de Bienes de "
+    ],
+    [
+      "BOE-A-2005-20981",
+      "title5",
+      "art-65",
+      "Artículo 65. Patrimonio Etnológico."
     ]
   ],
   "nacionalidades": [
@@ -22299,6 +22479,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-67",
       "Artículo 67. Órganos técnicos de selección."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines, finalidades y principios de la ley."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title3",
+      "art-30",
+      "Artículo 30. Protección de la imagen de Canarias."
     ]
   ],
   "nace": [
@@ -22655,6 +22847,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-122-5",
       "Artículo 122-5. Cómputo del plazo y preclusión."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-90",
+      "Artículo 90. Contenido del régimen especial de comercia"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-105",
+      "Artículo 105. Contenido del régimen especial del criter"
     ]
   ],
   "navegado": [
@@ -23061,6 +23271,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-168",
       "Artículo 168. Medidas de apoyo a las funciones de crian"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-82",
+      "Artículo 82. Régimen de deducciones y compensaciones."
     ]
   ],
   "nave": [
@@ -24013,6 +24229,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-158",
       "Artículo 158. Derecho a conocer los orígenes biológicos"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title8",
+      "art-35",
+      "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-2",
+      "Artículo 2. Asimilación del concebido no nacido al hijo"
     ]
   ],
   "nacionalizado": [
@@ -24575,6 +24809,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-412",
       "Artículo 412-1. Personas físicas."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title2",
+      "art-30",
+      "Artículo 30. Prescripción de las obligaciones."
     ]
   ],
   "nacionalizacion": [
@@ -24915,6 +25155,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-621-59",
       "Artículo 621-60. Régimen general."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title5",
+      "art-135",
+      "Artículo 135. Competencias del titular de la Consejería"
     ]
   ],
   "narraran": [
@@ -25013,6 +25259,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-54",
+      "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
     ]
   ],
   "nalgas": [
@@ -25367,6 +25619,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-18",
       "Artículo 18. Fuentes de las obligaciones."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de las obligaciones."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas generales."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-30",
+      "Artículo 30. Nacimiento y extinción de las obligaciones"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title3",
+      "art-24",
+      "Artículo 24. Fuentes y exigibilidad de las obligaciones"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "naceran": [
@@ -25925,6 +26207,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-35",
       "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ],
   "naranja": [
@@ -27667,6 +27955,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-2",
+      "Artículo 2. Asimilación del concebido no nacido al hijo"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "naufragada": [
@@ -28065,6 +28371,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Prestaciones económicas y ayudas."
+    ],
+    [
+      "BOE-A-2026-18283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "naoh": [

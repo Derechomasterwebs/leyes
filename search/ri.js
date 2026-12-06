@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-7",
       "Artículo 7. Configuración del Sistema Valenciano de Sal"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-142",
+      "Artículo 142. Conservación y mejora del hábitat."
     ]
   ],
   "rias": [
@@ -3307,6 +3313,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-44",
+      "Artículo 44. Archivo electrónico único y custodia de do"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-361",
+      "Artículo 361. Plazos para su ejercicio."
     ]
   ],
   "rinones": [
@@ -5019,6 +5037,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-171",
       "Artículo 171. Régimen de abonos a cuenta, pagos anticip"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan de tesorería."
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title4",
+      "art-89",
+      "Artículo 89. Criterios para la ordenación de los pagos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title3",
+      "art-93",
+      "Artículo 93. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "rigen": [
@@ -7617,6 +7659,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-90",
       "Artículo 90. Declaración sobre la red."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title4",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title16",
+      "art-171",
+      "Artículo 171. Vigilancia privada de la actividad pesque"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title7",
+      "art-97",
+      "Artículo 97. Requisitos de las operaciones de endeudami"
     ]
   ],
   "riego": [
@@ -9111,6 +9171,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-97",
       "Artículo 97. Los espacios deportivos en el medio natura"
+    ],
+    [
+      "BOE-A-2015-6017",
+      "title3",
+      "art-66",
+      "Artículo 66. Competencia en materia de gastos plurianua"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Responsabilidad solidaria y subsidiari"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-235",
+      "Artículo 235. Incorporación a la gestión y liberación d"
     ]
   ],
   "rite": [
@@ -9775,6 +9859,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-4-2",
       "Artículo 4.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title7",
+      "art-91",
+      "Artículo 91. Riegos de apoyo a cultivos por razones soc"
     ]
   ],
   "rigiendo": [
@@ -10735,6 +10825,66 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos frente a la Administración de la G"
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-12",
+      "Artículo 12. Proyectos de Interés Autonómico."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-84",
+      "Artículo 84. Principios generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-135",
+      "Artículo 135. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-138",
+      "Artículo 138. Protección de los recursos genéticos pesq"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title19",
+      "art-187",
+      "Artículo 187. Infracciones."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title1",
+      "art-3",
+      "Artículo 3. Sector público administrativo, empresarial "
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos del sistema público de servicios "
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title5",
+      "art-127",
+      "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
     ]
   ],
   "riadas": [
@@ -11023,6 +11173,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-43",
       "Artículo 43. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title2",
+      "art-40",
+      "Artículo 40. Contenido de la autorización de comprobaci"
     ]
   ],
   "riberas": [
@@ -11151,6 +11307,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-66",
       "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-84",
+      "Artículo 84. Principios generales."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title14",
+      "art-142",
+      "Artículo 142. Conservación y mejora del hábitat."
     ]
   ],
   "rio": [
@@ -12023,6 +12203,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-83",
+      "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-166",
+      "Artículo 166. Autorizaciones de explotaciones de acuicu"
     ]
   ],
   "riberenos": [
@@ -12997,6 +13189,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-85",
       "Artículo 85. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-116",
+      "Artículo 116. Transmisión de derechos."
     ]
   ],
   "ritmos": [
@@ -13211,6 +13409,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-122",
       "Artículo 122. Ámbito de la auditoría de cuentas anuales"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
     ]
   ],
   "rinv": [
@@ -13761,6 +13965,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title23",
       "art-23-4",
       "Artículo 23.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del apartado 1 del artículo 3"
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Texto Refundido de las dis"
     ]
   ],
   "rinda": [
@@ -14975,6 +15197,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-92",
+      "Artículo 92. Inventario Arqueológico Regional."
     ]
   ],
   "riquezas": [
@@ -15037,6 +15271,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios inspiradores y fines de la orden"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title2",
+      "art-33",
+      "Artículo 33. Suelo rústico: definición."
     ]
   ],
   "rioseco": [
@@ -15615,6 +15855,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-17",
       "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-98",
+      "Artículo 98. Deber de protección y conservación."
     ]
   ],
   "riola": [
@@ -16377,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-70-quinquies",
       "Artículo 70 quinquies. Reconocimiento contractual de la"
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "riores": [
@@ -16487,6 +16739,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la zona establecida en el a"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-102",
+      "Artículo 102. Clasificación del pescador."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title15",
+      "art-163",
+      "Artículo 163. Del aprovechamiento de los recursos pesqu"
     ]
   ],
   "risk": [

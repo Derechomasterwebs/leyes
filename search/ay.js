@@ -2917,6 +2917,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-11",
       "Artículo 11. Recursos humanos."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "ayudar": [
@@ -3573,6 +3591,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-15",
       "Artículo 15. Consulta pública previa."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
     ]
   ],
   "ayuntamiento": [
@@ -4993,6 +5017,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-285",
       "Artículo 285. Costes por suplidos."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title3",
+      "art-57",
+      "Artículo 57. Personal de los archivos que integran el S"
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title6",
+      "art-99",
+      "Artículo 99. Actividad inspectora."
     ]
   ],
   "ayudarse": [
@@ -5491,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-80",
       "Artículo 80. Cualidades en el apoyo al mando."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-84",
+      "Artículo 84. Suspensión de obras."
     ]
   ],
   "ayudarles": [
@@ -5585,6 +5627,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-105",
       "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-7",
+      "Artículo 7. Neutralidad e imparcialidad de las personas"
+    ],
+    [
+      "BOE-A-2019-966",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones de las personas mediadoras."
     ]
   ],
   "ayamonte": [
@@ -5657,6 +5711,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-67",
       "Artículo 67. Derecho al juego."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-27",
+      "Artículo 27. Asistencia a través del personal funcionar"
     ]
   ],
   "ayudantia": [
@@ -5705,6 +5765,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title3",
+      "art-21",
+      "Artículo 21. Prestaciones económicas del sistema públic"
     ]
   ],
   "ayuno": [

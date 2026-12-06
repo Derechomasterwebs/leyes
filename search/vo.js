@@ -11997,6 +11997,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-85",
+      "Artículo 85. Actas."
     ]
   ],
   "volviendo": [
@@ -12473,6 +12479,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-55",
       "Artículo 55. Prescripción."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title5",
+      "art-78",
+      "Artículo 78. Plazos."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title2",
+      "art-144",
+      "Artículo 144. Sanciones."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-408",
+      "Artículo 408. Inicio del cómputo de prescripción de inf"
     ]
   ],
   "votado": [
@@ -13243,6 +13267,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-185",
       "Artículo 185. Personas y entidades responsables."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-59",
+      "Artículo 59. Responsabilidad."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-84",
+      "Artículo 84. Transformación de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-89",
+      "Artículo 89. Derecho de separación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-395",
+      "Artículo 395. Personas responsables."
     ]
   ],
   "vote": [
@@ -13541,6 +13589,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-322-12",
       "Artículo 322-12. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "voluntariado": [
@@ -15727,6 +15787,78 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-13",
       "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title3",
+      "art-18",
+      "Artículo 18. Delimitación y funciones del parque agrari"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-21",
+      "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones de la Red de Tierras."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-23",
+      "Artículo 23. Oficinas gestoras de la Red de Tierras (OG"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-25",
+      "Artículo 25. Servicios a prestar por las OGR."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title4",
+      "art-32",
+      "Artículo 32. Bonificaciones fiscales de las transmision"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-79",
+      "Artículo 79. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-81",
+      "Artículo 81. Reducciones en la base imponible en adquis"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-82",
+      "Artículo 82. Transmisiones y arrendamientos de terrenos"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title6",
+      "art-83",
+      "Artículo 83. Agrupaciones de parcelas con vocación agra"
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-102",
+      "Artículo 102. Inspección."
     ]
   ],
   "volcanicas": [
@@ -16331,6 +16463,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-49",
       "Artículo 49. Principio de igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title1",
+      "art-5",
+      "Artículo 5. Voluntariedad."
     ]
   ],
   "volado": [
@@ -17009,6 +17147,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-140",
       "Artículo 140. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title9",
+      "art-52",
+      "Artículo 52. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-14312",
+      "title2",
+      "art-11",
+      "Artículo 11. Recuperación de suelo urbanizable residenc"
     ]
   ],
   "voluntarios": [
@@ -18635,6 +18785,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-36",
       "Artículo 36. Derecho de voto."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-24",
+      "Artículo 24. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-104",
+      "Artículo 104. Período de prueba para nuevas personas so"
     ]
   ],
   "votarse": [
@@ -18709,6 +18877,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title4",
+      "art-91",
+      "Artículo 91. Debates sobre la actuación política insula"
     ]
   ],
   "votaran": [
@@ -19399,6 +19573,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "volcanologia": [
@@ -19643,6 +19823,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la construcción y reconst"
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-9",
+      "Artículo 9. Personas beneficiarias."
     ]
   ],
   "volumenes": [
@@ -21731,6 +21923,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consell Interdepartamental de Retribucio"
+    ],
+    [
+      "BOE-A-2021-14237",
+      "title4",
+      "art-40",
+      "Artículo 40. Mesas de contratación en los procedimiento"
     ]
   ],
   "voluminosos": [
@@ -22363,6 +22561,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-45",
       "Artículo 45. Derecho a las voluntades anticipadas o ins"
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos específicos de las personas usuar"
     ]
   ],
   "volviesen": [
@@ -22883,6 +23087,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-45",
       "Artículo 45. Plazo de resolución y caducidad."
+    ],
+    [
+      "BOE-A-1991-10111",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "volframio": [
@@ -23253,6 +23463,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-162",
       "Artículo 162. Comunicaciones previas de obras, instalac"
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title10",
+      "art-362",
+      "Artículo 362. Régimen jurídico de la situación de fuera"
     ]
   ],
   "voladizos": [
@@ -23387,6 +23603,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16",
       "Artículo 16. Consejo para la Recuperación Económica y S"
+    ],
+    [
+      "BOE-A-2025-4912",
+      "title1",
+      "art-9",
+      "Artículo 9. Personas beneficiarias."
     ]
   ],
   "volcanico": [
@@ -23875,6 +24097,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title4",
+      "art-36",
+      "Artículo 36. Empleo de aves de cetrería, hurones y otro"
     ]
   ],
   "volitiva": [
@@ -24163,6 +24391,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-47",
       "Artículo 47. Normas específicas de intervención en bien"
+    ],
+    [
+      "BOE-A-1999-652",
+      "title3",
+      "art-53",
+      "Artículo 53. De las actuaciones e intervenciones sobre "
     ]
   ],
   "volumetrias": [
@@ -24215,6 +24449,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "volcar": [
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ]
 };

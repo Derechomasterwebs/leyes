@@ -6513,6 +6513,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-13",
       "Artículo 13. Aplazamiento o fraccionamiento de deudas d"
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title2",
+      "art-25",
+      "Artículo 25. Aplazamiento o fraccionamiento."
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title6",
+      "art-92",
+      "Artículo 92. Contabilización y quebranto de la garantía"
     ]
   ],
   "quedara": [
@@ -8993,6 +9005,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-43",
       "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "quinientos": [
@@ -9379,6 +9397,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-48",
       "Artículo 48. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-40",
+      "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2026-17287",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-2019-1794",
+      "title1",
+      "art-1",
+      "Artículo 1. Aplicación de las mejoras voluntarias del s"
     ]
   ],
   "quorum": [
@@ -14355,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Cese."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-41",
+      "Artículo 41. Adopción de acuerdos."
     ]
   ],
   "queja": [
@@ -16741,6 +16789,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-33",
       "Artículo 33. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1991-12095",
+      "title8",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión Canaria de Acción Climática y "
     ]
   ],
   "quieran": [
@@ -17753,6 +17813,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-101",
       "Artículo 101. Reparos."
+    ],
+    [
+      "BOE-A-2007-10666",
+      "title6",
+      "art-150",
+      "Artículo 150. Efectos del reparo sobre la tramitación d"
+    ],
+    [
+      "BOE-A-2023-14052",
+      "title5",
+      "art-70",
+      "Artículo 70. Reparos de la Intervención."
     ]
   ],
   "quebrados": [
@@ -17791,6 +17863,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-21",
       "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
     ]
   ],
   "quedase": [
@@ -18099,6 +18177,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-120",
       "Artículo 120. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-347",
+      "Artículo 347. Eficacia temporal de las licencias."
     ]
   ],
   "quedado": [
@@ -19425,6 +19509,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-177",
       "Artículo 177. Devengo."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
     ]
   ],
   "quirofano": [
@@ -19457,6 +19547,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-43",
       "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-50",
+      "Artículo 50. Exenciones en operaciones interiores."
     ]
   ],
   "quimicamente": [
@@ -20615,6 +20711,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-52",
+      "Artículo 52. Tipo de gravamen cero."
     ]
   ],
   "quinque": [
@@ -20817,6 +20919,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-81",
       "Artículo 81. Liquidación, nombramiento y atribuciones d"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-37",
+      "Artículo 37. Convocatoria."
     ]
   ],
   "quepa": [
@@ -22707,6 +22815,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-45",
       "Artículo 45. Del retorno de las personas inmigrantes."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-26",
+      "Artículo 26. Baja voluntaria."
     ]
   ],
   "quisiera": [
@@ -22817,6 +22937,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title5",
+      "art-37",
+      "Artículo 37. Acta final de la mediación y contenido y v"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-96",
+      "Artículo 96. Liquidación, nombramiento y atribuciones d"
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-116",
+      "Artículo 116. Transmisión de derechos."
     ]
   ],
   "querella": [
@@ -23347,6 +23485,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title5",
+      "art-41",
+      "Artículo 41. Supuestos de mediación gratuita."
     ]
   ],
   "quebrantamiento": [
@@ -24351,6 +24495,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title3",
+      "art-53",
+      "Artículo 53. Atribuciones del Pleno."
     ]
   ],
   "quimica": [
@@ -27481,6 +27631,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Atención sanitaria a las personas trans."
     ]
   ],
   "quirurgicas": [
@@ -27699,6 +27855,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibiciones en cuanto a los animales de c"
     ]
   ],
   "queriendo": [
@@ -28013,6 +28175,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-59",
+      "Artículo 59. Tipos de gravamen aplicables a las entrega"
     ]
   ],
   "quisieran": [
@@ -28181,6 +28349,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-422-10",
       "Artículo 422-10. Revocación material del testamento hol"
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title2",
+      "art-20",
+      "Artículo 20. Actualización de la fianza."
     ]
   ],
   "quedare": [
@@ -28735,6 +28909,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-77",
       "Artículo 77. Limitaciones de uso."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "quieren": [
@@ -29195,6 +29375,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-11",
       "Artículo 11. Garantía de no demora en la asistencia."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-17",
+      "Artículo 17. Unidades de referencia para la identidad d"
     ]
   ],
   "quedaria": [
@@ -29385,6 +29571,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-101",
       "Artículo 101. Alzado de los rastrojos."
+    ],
+    [
+      "BOE-A-2019-4086",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones en materia de reestructuraci"
     ]
   ],
   "quebrante": [
@@ -29717,6 +29909,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2023-2941",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan Integrado de Energía y Clima de Canar"
     ]
   ],
   "quinquenio": [
@@ -30465,6 +30663,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-54",
       "Artículo 54. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-76",
+      "Artículo 76. Imputación de las pérdidas."
     ]
   ],
   "queso": [
@@ -30533,6 +30737,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-objeto-de-la-norma",
       "Artículo único. Objeto de la norma."
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title4",
+      "art-11",
+      "Artículo 11. Naturaleza jurídica de los consejos regula"
     ]
   ],
   "quebranten": [
@@ -30565,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-224",
       "Artículo 224. Obras en edificios catalogados."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title11",
+      "art-385",
+      "Artículo 385. Atentados a bienes histórico-culturales"
     ]
   ],
   "quitaran": [
@@ -30747,6 +30963,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-39",
       "Artículo 39. Aprobación y compromiso de gasto."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title6",
+      "art-217",
+      "Artículo 217. Proyecto de reparcelación."
     ]
   ],
   "quo": [
@@ -30871,6 +31093,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-264",
       "Artículo 264. Actuaciones sujetas a control administrat"
+    ],
+    [
+      "BOE-A-1991-10362",
+      "title8",
+      "art-33",
+      "Artículo 33. Zona de protección."
     ]
   ],
   "quehaceres": [
@@ -31777,6 +32005,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-12",
       "Artículo 12. La Secretaría General de la Mutualidad."
+    ],
+    [
+      "BOE-A-2023-15468",
+      "title2",
+      "art-17",
+      "Artículo 17. Definición y finalidades del Sistema de Ar"
     ]
   ],
   "quisiesen": [
@@ -31793,6 +32027,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de voto."
     ]
   ],
   "quijote": [
@@ -32213,6 +32453,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-141",
       "Artículo 141. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2019-966",
+      "title6",
+      "art-47",
+      "Artículo 47. De la prescripción de las infracciones y d"
     ]
   ],
   "quinques": [
@@ -32241,6 +32487,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-16",
       "Artículo 16. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title2",
+      "art-21",
+      "Artículo 21. Atribuciones."
     ]
   ],
   "quem": [
@@ -32793,6 +33045,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-126",
       "Artículo 126. Colaboración institucional."
+    ]
+  ],
+  "quelonios": [
+    [
+      "BOE-A-2023-7421",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones a efectos de esta ley."
+    ]
+  ],
+  "querencias": [
+    [
+      "BOE-A-2026-18282",
+      "title6",
+      "art-50",
+      "Artículo 50. Otras medidas de protección."
     ]
   ]
 };

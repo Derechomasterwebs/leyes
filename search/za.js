@@ -31,6 +31,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title11",
+      "art-56",
+      "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
     ]
   ],
   "zaragoza": [
@@ -431,6 +443,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title9",
+      "art-332",
+      "Artículo 332. Actuaciones sujetas a comunicación previa"
     ]
   ],
   "zanja": [
@@ -1045,6 +1063,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-55",
       "Artículo 55. Prescripción de sanciones."
+    ]
+  ],
+  "zahorra": [
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-61",
+      "Artículo 61. Tasa sobre el dominio público de las vías "
     ]
   ]
 };

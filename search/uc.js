@@ -673,6 +673,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title14",
       "art-462",
       "Artículo 462. Protección de los acreedores."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title9",
+      "art-107",
+      "Artículo 107. Modificación del Decreto ley 10/2024, de "
     ]
   ],
   "ucranianas": [

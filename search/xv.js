@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ],
   "xvi": [
@@ -525,6 +531,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title2",
       "art-101",
       "Artículo 101. Creación de la tasa por la tramitación de"
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ],
   "xviii": [
@@ -731,6 +743,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title6",
       "art-45",
       "Artículo 45. Bonificaciones."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de las di"
     ]
   ]
 };

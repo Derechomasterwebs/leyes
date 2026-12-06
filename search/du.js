@@ -2807,6 +2807,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-3-18",
       "Artículo 3.5-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title3",
+      "art-74",
+      "Artículo 74. Creación, modificación y supresión."
     ]
   ],
   "duplicidad": [
@@ -3217,6 +3223,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-91",
       "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-10295",
+      "title4",
+      "art-86",
+      "Artículo 86. Evaluación ambiental estratégica."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-98",
+      "Artículo 98. Contenido y efectos del plan de actuación."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-120",
+      "Artículo 120. Creación y extinción."
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los cabildos como corporaci"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-25",
+      "Artículo 25. Atribución de competencias por ley."
     ]
   ],
   "duplicidades": [
@@ -3663,6 +3699,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Medios."
+    ],
+    [
+      "BOE-A-2019-8794",
+      "title4",
+      "art-33",
+      "Artículo 33. Sistema Canario Unificado de Información."
+    ],
+    [
+      "BOE-A-2018-17138",
+      "title4",
+      "art-92",
+      "Artículo 92. Transformación de las entidades integrante"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los cabildos como corporaci"
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-24",
+      "Artículo 24. Atribución de competencias a los cabildos "
+    ],
+    [
+      "BOE-A-2026-17189",
+      "title2",
+      "art-34",
+      "Artículo 34. Delegación de competencias autonómicas."
     ]
   ],
   "duplo": [
@@ -3929,6 +3995,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-153",
       "Artículo 153. Cuantía de las multas."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title9",
+      "art-112",
+      "Artículo 112. Sanciones pecuniarias."
     ]
   ],
   "dudas": [
@@ -5049,6 +5121,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-43",
       "Artículo 43. Consulta pública previa."
+    ],
+    [
+      "BOE-A-2003-4607",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la capacidad de disponer."
+    ],
+    [
+      "BOE-A-1999-652",
+      "title4",
+      "art-85",
+      "Artículo 85. Hallazgos casuales."
     ]
   ],
   "duradero": [
@@ -6541,6 +6625,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title31",
       "art-31-26",
       "Artículo 31.6-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-12102",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9283",
+      "title3",
+      "art-59",
+      "Artículo 59. Tasa por suministro de crotales."
     ]
   ],
   "duda": [
@@ -7287,6 +7383,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-65",
       "Artículo 65. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2025-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "duren": [
@@ -7463,6 +7565,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-57",
       "Artículo 57. Delitos e infracciones administrativas."
+    ],
+    [
+      "BOE-A-2004-19752",
+      "title3",
+      "art-38-ter",
+      "Artículo 38 ter. La expropiación o la ocupación tempora"
     ]
   ],
   "dueno": [
@@ -8531,6 +8639,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-158-duodecies",
       "Artículo 158 duodecies. Extinción de la autorización de"
+    ],
+    [
+      "BOE-A-2025-5522",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 9/2001, de 17 de jul"
     ]
   ],
   "duotricies": [
@@ -10451,6 +10565,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación del Decreto Legislativo 1/20"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title5",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title8",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
     ]
   ],
   "duplicadas": [
@@ -11379,6 +11505,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1991-16276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2012-9282",
+      "title13",
+      "art-77",
+      "Artículo 77. Ámbito objetivo de aplicación."
     ]
   ],
   "duchas": [
@@ -11531,6 +11669,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-119",
       "Artículo 119. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-21",
+      "Artículo 21. Actuaciones en materia de identidad de gén"
+    ],
+    [
+      "BOE-A-2017-5118",
+      "title4",
+      "art-22",
+      "Artículo 22. Protocolo de atención educativa a la ident"
     ]
   ],
   "duenos": [
@@ -12031,6 +12181,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-94",
       "Artículo 94. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2026-18282",
+      "title18",
+      "art-186",
+      "Artículo 186. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de las dis"
     ]
   ],
   "duplicaran": [
@@ -12081,6 +12243,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-17",
       "Artículo 17. Infracciones y sanciones. Régimen especial"
+    ],
+    [
+      "BOE-A-2014-11996",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
     ]
   ],
   "dudosos": [
@@ -12689,6 +12857,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2022-19625",
+      "title1",
+      "art-106",
+      "Artículo 106. Suspensión y excedencias."
     ]
   ],
   "dura": [
@@ -13681,6 +13855,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-16277",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "duros": [
@@ -14101,6 +14281,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-173",
       "Artículo 173. Expediente administrativo."
+    ],
+    [
+      "BOE-A-2023-7421",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de identificación."
     ]
   ],
   "duque": [
@@ -15273,6 +15459,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "durmientes": [
+    [
+      "BOE-A-2026-18282",
+      "title12",
+      "art-114",
+      "Artículo 114. Artes de pesca prohibidas."
     ]
   ]
 };
