@@ -6777,6 +6777,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-36",
       "Artículo 36. Órganos competentes para la resolución del"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-71",
+      "Artículo 71. Legalidad y responsabilidad."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-195",
+      "Artículo 195. Diligencias previas."
     ]
   ],
   "jefa": [
@@ -6965,6 +6983,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title11",
       "art-97",
       "Artículo 97. Del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza y dependencia orgánica."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-18",
+      "Artículo 18. Armamento reglamentario."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-29",
+      "Artículo 29. El Jefe o Jefa de Policía."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-83",
+      "Artículo 83. Procedimiento para la imposición de sancio"
     ]
   ],
   "jergas": [
@@ -7053,6 +7113,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza Jurídica."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "jeep": [
@@ -7747,6 +7813,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-128",
       "Artículo 128. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-8",
+      "Artículo 8. Baremo para la valoración del desarrollo y "
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-51",
+      "Artículo 51. Permuta de empleos."
     ]
   ],
   "jerez": [
@@ -8163,6 +8253,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza y dependencia orgánica."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-20",
+      "Artículo 20. Definición y creación de Policías Locales."
     ]
   ],
   "jers": [

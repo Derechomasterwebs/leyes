@@ -7603,6 +7603,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-56",
+      "Artículo 56. Agentes de la autoridad."
     ]
   ],
   "ateniendose": [
@@ -9181,6 +9187,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-72",
       "Artículo 72. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-219",
+      "Artículo 219. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title10",
+      "art-70",
+      "Artículo 70. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-79",
+      "Artículo 79. Graduación de las sanciones."
     ]
   ],
   "atender": [
@@ -13067,6 +13091,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-153",
       "Artículo 153. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title1",
+      "art-1",
+      "Artículo 1. Enumeración."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-31",
+      "Artículo 31. Concesión de subvenciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-22",
+      "Artículo 22. Estrategia de detección y atención sanitar"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-28",
+      "Artículo 28. Estrategia de detección y atención social."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-36",
+      "Artículo 36. Atención y recuperación psicosocial integr"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-6",
+      "Artículo 6. Planificación y evaluación en materia subve"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-29",
+      "Artículo 29. Del público en la recepción escénica."
     ]
   ],
   "atribucion": [
@@ -15377,6 +15443,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Estrategia demográfica."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title2",
+      "art-3",
+      "Artículo 3. Ayuda social de protección a los trabajador"
     ]
   ],
   "atribuir": [
@@ -16793,6 +16871,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación de las Administraci"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title4",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-20",
+      "Artículo 20. Atribución específica de los impuestos cub"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
     ]
   ],
   "atribuira": [
@@ -17653,6 +17749,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-38",
       "Artículo 38. Órgano competente en materia de transparen"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title4",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "atribuyen": [
@@ -19241,6 +19343,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-29",
       "Artículo 29. Personal."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejecución de la urbanización."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-13",
+      "Artículo 13. Atribución de las ganancias o pérdidas adm"
     ]
   ],
   "atendera": [
@@ -21911,6 +22031,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-69",
       "Artículo 69. Bases jurídicas para el tratamiento de dat"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-73",
+      "Artículo 73. Limitación de los créditos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos."
     ]
   ],
   "atribuirle": [
@@ -22045,6 +22177,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-36",
       "Artículo 36. Funciones del Consejo Asesor de Bienestar "
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-19",
+      "Artículo 19. Eliminación de cadáveres de animales muert"
     ]
   ],
   "atendidas": [
@@ -23651,6 +23789,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-106",
       "Artículo 106. Condiciones especiales de ejecución del c"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title1",
+      "art-7",
+      "Artículo 7. Sociedades mercantiles."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-13",
+      "Artículo 13. Delegación, apoderamientos y otros órganos"
     ]
   ],
   "atmosfera": [
@@ -25927,6 +26077,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a realizar la planificación antici"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-62",
+      "Artículo 62. Entidades colaboradoras de la Administraci"
     ]
   ],
   "atribuibles": [
@@ -26403,6 +26559,84 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Venta de mercancías y prestación de servic"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-12",
+      "Artículo 12. Reparto de las ganancias o pérdidas admisi"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-26",
+      "Artículo 26. Atribución del impuesto complementario pri"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-36",
+      "Artículo 36. Inclusión o exclusión de entidades constit"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-37",
+      "Artículo 37. Transmisión de elementos patrimoniales."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-40",
+      "Artículo 40. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-45",
+      "Artículo 45. Régimen de distribución imponible."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias de administración de los recu"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-7",
+      "Artículo 7. Alojamientos dotacionales."
     ]
   ],
   "atenuantes": [
@@ -26885,6 +27119,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-50",
       "Artículo 50. Graduación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-219",
+      "Artículo 219. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-117",
+      "Artículo 117. Sanciones."
     ]
   ],
   "atribuible": [
@@ -27649,6 +27901,78 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-133",
       "Artículo 133. Sujetos responsables administrativamente."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-19",
+      "Artículo 19. Elección de pérdidas admisibles."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-26",
+      "Artículo 26. Atribución del impuesto complementario pri"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-36",
+      "Artículo 36. Inclusión o exclusión de entidades constit"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-38",
+      "Artículo 38. Negocios conjuntos."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-43",
+      "Artículo 43. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title14",
+      "art-54",
+      "Artículo 54. Evaluación de la equivalencia."
     ]
   ],
   "atribuyera": [
@@ -28385,6 +28709,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Fomento de la participación de la ciudadaní"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title6",
+      "art-51",
+      "Artículo 51. Ayudas de emergencia."
     ]
   ],
   "atraido": [
@@ -29001,6 +29331,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-31",
       "Artículo 31. Creación de ficheros."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-9",
+      "Artículo 9. Certámenes y otras concertaciones."
     ]
   ],
   "atribuyendola": [
@@ -33275,6 +33611,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas en el ámbito de los medios de comu"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la publicidad."
     ]
   ],
   "atendran": [
@@ -33871,6 +34219,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-34",
       "Artículo 34. El voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de la actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-94",
+      "Artículo 94. Convenios urbanísticos."
     ]
   ],
   "atenuando": [
@@ -34493,6 +34853,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-60",
       "Artículo 60. Criterios determinantes para la autorizaci"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title6",
+      "art-21",
+      "Artículo 21. Objetivos de la Estrategia Plurianual de C"
     ]
   ],
   "atlas": [
@@ -36287,6 +36665,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "atane": [
@@ -36781,6 +37165,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de fomento y apoyo a la difusión y"
     ]
   ],
   "atraviesen": [
@@ -37463,6 +37853,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "atarjeas": [
@@ -37665,6 +38067,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-52",
       "Artículo 52. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-57",
+      "Artículo 57. Ámbito temporal."
     ]
   ],
   "atipicas": [
@@ -37705,6 +38113,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de cría en las explotaciones de"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y mantenimiento de animales."
     ]
   ],
   "atracadas": [
@@ -38205,6 +38619,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-158",
       "Artículo 158. Requerimiento de anulación."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-26",
+      "Artículo 26. Aprobación y presentación de las cuentas."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-28",
+      "Artículo 28. Plan de Actuación."
     ]
   ],
   "atrasadas": [
@@ -38909,6 +39335,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-61",
       "Artículo 61. Atracción de inversiones y desarrollo de n"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
     ]
   ],
   "atraer": [
@@ -39271,6 +39703,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "atenuacion": [
@@ -39783,6 +40227,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-68",
       "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-27",
+      "Artículo 27. De la recepción de la propuesta escénica p"
     ]
   ],
   "atributos": [
@@ -40377,6 +40833,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-42",
       "Artículo 42. De los espacios protegidos Red Natura 2000"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-10",
+      "Artículo 10. Órganos competentes para la concesión de s"
     ]
   ],
   "ataque": [
@@ -42767,6 +43229,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-59",
       "Artículo 59. Alturas y volúmenes."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "atenua": [
@@ -42995,6 +43463,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y mantenimiento de animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "atacados": [
@@ -44139,6 +44625,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-34",
       "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "atestados": [
@@ -44219,6 +44723,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-79",
       "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "atenuara": [
@@ -45661,6 +46177,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-97",
+      "Artículo 97. Actos sujetos a licencia."
     ]
   ],
   "atestiguara": [
@@ -45773,6 +46295,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-54",
       "Artículo 54. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del patronato."
     ]
   ],
   "atiene": [
@@ -46609,6 +47137,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-108",
       "Artículo 108. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
     ]
   ],
   "atunes": [
@@ -46947,6 +47481,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title5",
+      "art-27",
+      "Artículo 27. Captura y acogida de animales abandonados "
     ]
   ],
   "atmb": [

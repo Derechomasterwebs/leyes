@@ -6585,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-60",
       "Artículo 60. Apoyo a la actividad industrial y a la tra"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "tutorizado": [
@@ -7255,6 +7261,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Modalidades de impartición de las enseñanz"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-26-bis",
+      "Artículo 26 bis."
     ]
   ],
   "tutora": [
@@ -7773,6 +7785,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-171",
       "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-26-bis",
+      "Artículo 26 bis."
     ]
   ],
   "tutor": [
@@ -18387,6 +18405,54 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio informativo o anteproyecto: defini"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de los estudios informativos "
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación de los proyectos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-21",
+      "Artículo 21. Trámite específico para determinadas obras"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-26",
+      "Artículo 26. Supervisión continua."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-27",
+      "Artículo 27. Auditoría técnica."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-45",
+      "Artículo 45. Control y seguimiento de la ejecución de o"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title6",
+      "art-52",
+      "Artículo 52. El consejo asesor de túneles y otras obras"
     ]
   ],
   "turisticas": [
@@ -20673,6 +20739,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "tutelando": [
@@ -23869,6 +23941,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-13",
+      "Artículo 13. Directrices en planes y proyectos educativ"
     ]
   ],
   "tutoras": [
@@ -25085,6 +25163,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-18",
+      "Artículo 18. De la asistencia sanitaria pública."
     ]
   ],
   "tuberosum": [
@@ -26771,6 +26855,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title31",
       "art-29-3",
       "Artículo 29. Recipientes."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "turnicidad": [
@@ -26803,6 +26893,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-21",
       "Artículo 21. Persona socia de trabajo."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
     ]
   ],
   "turnandolos": [
@@ -27413,6 +27509,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2017-11003",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del artículo 49 de la Ley 8/20"
+    ],
+    [
+      "BOE-A-2017-11003",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de emergencia en materia de viv"
     ]
   ],
   "tutti": [

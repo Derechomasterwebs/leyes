@@ -9843,6 +9843,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "laborable": [
@@ -10001,6 +10007,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-162",
       "Artículo 162. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "labores": [
@@ -11535,6 +11553,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-113",
       "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
     ]
   ],
   "lagunas": [
@@ -11981,6 +12005,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-57",
       "Artículo 57. Cursos y masas de agua continental."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
     ]
   ],
   "laboratorio": [
@@ -13515,6 +13545,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "laminas": [
@@ -14473,6 +14509,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-84",
       "Artículo 84. Los gestores, la recogida, el tratamiento,"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-63",
+      "Artículo 63. Declaración de utilidad pública."
     ]
   ],
   "laicos": [
@@ -18405,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-195",
       "Artículo 195. Ejecución subsidiaria por incumplimiento "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "latentes": [
@@ -19265,6 +19313,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias propias."
     ]
   ],
   "lambert": [
@@ -20867,6 +20921,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-ter",
+      "Artículo 5 ter."
     ]
   ],
   "lavados": [
@@ -22665,6 +22725,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-310",
       "Artículo 310. Circunstancias de la inscripción de la em"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
     ]
   ],
   "labradores": [
@@ -23471,6 +23537,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "latino": [

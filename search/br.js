@@ -1247,6 +1247,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-10",
       "Artículo 10. El patrimonio hidráulico y el agua."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "brecha": [
@@ -1807,6 +1813,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
     ]
   ],
   "breve": [
@@ -2735,6 +2747,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Aval del Estado al Banco de España para res"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "brazo": [
@@ -5243,6 +5261,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-26",
+      "Artículo 26. Personas beneficiarias."
     ]
   ],
   "bruta": [
@@ -6287,6 +6311,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-12",
       "Artículo 12. Información sobre planificación y evaluaci"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
     ]
   ],
   "brillo": [
@@ -6525,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-58",
       "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
     ]
   ],
   "brinden": [
@@ -7735,6 +7771,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Información de Salud Pública."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-48",
+      "Artículo 48. Actuaciones en salud laboral."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento para la adopción de medi"
     ]
   ],
   "bromo": [
@@ -9571,6 +9631,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title11",
       "art-170",
       "Artículo 170. Cooperativismo agrario y sociedades agrar"
+    ]
+  ],
+  "bronceado": [
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
     ]
   ]
 };

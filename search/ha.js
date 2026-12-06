@@ -24537,6 +24537,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-84",
       "Artículo 84. Ejercicio del derecho de tanteo y retracto"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
     ]
   ],
   "habilitadas": [
@@ -27437,6 +27443,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36",
+      "Artículo 36. Sostenibilidad y protección del medio ambi"
     ]
   ],
   "habilitantes": [
@@ -32203,6 +32221,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de planificación y ejecución "
     ]
   ],
   "habilita": [
@@ -33715,6 +33739,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-55",
       "Artículo 55. Justificación de los requisitos para contr"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-213",
+      "Artículo 213. Personas responsables."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-1",
+      "Artículo 1. Prolongación de la permanencia en el servic"
     ]
   ],
   "habil": [
@@ -39131,6 +39173,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-72",
+      "Artículo 72. Tramitación de Planes Parciales, Planes Es"
     ]
   ],
   "habidas": [
@@ -39529,6 +39577,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-115",
       "Artículo 115. Contenido de las cuentas anuales del sect"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-156",
+      "Artículo 156. Contenido de las cuentas anuales de las e"
     ]
   ],
   "haberle": [
@@ -40651,6 +40705,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-50",
       "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases reguladoras de la concesión de las su"
     ]
   ],
   "habilitado": [
@@ -41723,6 +41783,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "hallados": [
@@ -42019,6 +42085,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-55",
       "Artículo 55. Revocación de autorizaciones. Responsabili"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-19",
+      "Artículo 19. Eliminación de cadáveres de animales muert"
     ]
   ],
   "habilitada": [
@@ -44047,6 +44119,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-172",
       "Artículo 172. Recepción de las obras."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-40",
+      "Artículo 40. Información a los ciudadanos y usuarios."
     ]
   ],
   "habitaciones": [
@@ -44391,6 +44469,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Faltas graves."
     ]
   ],
   "haciendas": [
@@ -49955,6 +50045,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-116",
       "Artículo 116. Causas de invalidez de los contratos Públ"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "habersela": [
@@ -51613,6 +51709,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-135",
       "Artículo 135. Continuidad de los socios trabajadores en"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-9",
+      "Artículo 9. Resultado contable. Estándares contables."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-12",
+      "Artículo 12. Reparto de las ganancias o pérdidas admisi"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-38",
+      "Artículo 38. Negocios conjuntos."
     ]
   ],
   "habida": [
@@ -53051,6 +53171,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-22",
       "Artículo 22. Venta de saldos."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones en materia de residuos."
     ]
   ],
   "hayanse": [
@@ -53925,6 +54051,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-236-17",
       "Artículo 236-17. Relaciones entre padres e hijos."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases reguladoras de la concesión de las su"
     ]
   ],
   "habidos": [
@@ -54335,6 +54467,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. El Plan Andaluz de Vivienda y Suelo."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-156",
+      "Artículo 156. Contenido de las cuentas anuales de las e"
     ]
   ],
   "habria": [
@@ -55797,6 +55935,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-57",
       "Artículo 57. Distribución."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title2",
+      "art-8",
+      "Artículo 8. Recogida de información y encuestas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-21",
+      "Artículo 21. Ratios por habitante."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-41",
+      "Artículo 41. Determinaciones de ordenación general."
     ]
   ],
   "hallada": [
@@ -57093,6 +57255,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-27",
       "Artículo 27. Del voluntariado."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-60",
+      "Artículo 60. Planes Parciales."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-4",
+      "Artículo 4. Suscripción y modificación de los concierto"
     ]
   ],
   "habilitaran": [
@@ -57821,6 +57995,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de gestión."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento de admisión del alumnado a la"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title3",
+      "art-32",
+      "Artículo 32. Programas Anuales de Actuación Estadística"
     ]
   ],
   "habilitaba": [
@@ -60355,6 +60541,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hacerla": [
@@ -61005,6 +61197,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-38",
       "Artículo 38. Áreas para la regeneración y renovación ur"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title9",
+      "art-62",
+      "Artículo 62. Procedimiento para la determinación de los"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de los proyectos."
     ]
   ],
   "hablantes": [
@@ -61701,6 +61905,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Carácter subsidiario y complementario."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
     ]
   ],
   "habilito": [
@@ -64389,6 +64599,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Naturaleza, contenido y principios informa"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-52",
+      "Artículo 52. Los servicios mínimos de los entes locales"
     ]
   ],
   "hallaba": [
@@ -64927,6 +65143,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-103",
       "Artículo 103. Plan de Inspección en materia de vivienda"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title6",
+      "art-125",
+      "Artículo 125. Destino."
     ]
   ],
   "hacerlos": [
@@ -65199,6 +65421,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title7",
+      "art-57",
+      "Artículo 57. Contenido y finalidad del derecho."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "habilitarla": [
@@ -67193,6 +67439,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio y eutanasia de los animales."
     ]
   ],
   "hablado": [
@@ -68067,6 +68319,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-17",
+      "Artículo 17. Tratamiento sanitario y esterilización."
     ]
   ],
   "haciendolas": [
@@ -69069,6 +69327,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-222",
       "Artículo 222. Características del sistema de expropiaci"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-74",
+      "Artículo 74. Sistemas de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-89",
+      "Artículo 89. Características del sistema."
     ]
   ],
   "hasten": [
@@ -69109,6 +69379,20 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-76",
       "Artículo 76. Cambio de uso de locales a vivienda."
+    ]
+  ],
+  "happy": [
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ]
 };

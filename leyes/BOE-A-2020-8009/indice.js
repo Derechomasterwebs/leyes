@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2020-8009 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2020-8009"] = {
+  "idBoe": "BOE-A-2020-8009",
+  "titulo": "Decreto-ley 6/2020, de 1 de abril, por el que se establecen medidas sociales urgentes para paliar los efectos de la situación creada por el COVID-19 y de fomento de la investigación sanitaria.",
+  "rango": "Decreto-ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20200401",
+  "fechaPublicacion": "20200717",
+  "fechaVigencia": "20200401",
+  "fechaActualizacionBoe": "20260223T113916Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ib/dl/2020/04/01/6",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 4,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Mantenimiento de los servicios sociales incluidos en la Cartera básica de servicios sociales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-8009/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas relativas a los servicios sociales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Mantenimiento de los conciertos sociales y de los módulos económicos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-8009/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas relativas a los servicios sociales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Medidas extraordinarias en materia de gestión de la renta social garantizada.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-8009/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas relativas a los servicios sociales",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Medidas extraordinarias en materia de selección de personal temporal para atender las necesidades urgentes de servicios esenciales derivadas de la emergencia de salud pública.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2020-8009/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Medidas relativas a la selección de personal para atender servicios esenciales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Medidas relativas a las ayudas para el alquiler de vivienda gestionadas o establecidas por la Administración de la Comunidad Autónoma de las Illes Balears.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2020-8009/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Medidas relativas a las ayudas para el alquiler de vivienda",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Reglas relativas a las aportaciones dinerarias efectuadas por la Fundación Instituto de Investigación Sanitaria de las Illes Balears para la investigación científica y técnica derivada de la emergencia sanitaria causada por el coronavirus COVID-19.",
+      "bloque": "title4",
+      "archivo": "leyes/BOE-A-2020-8009/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Medidas relativas al fomento de la investigación sanitaria",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

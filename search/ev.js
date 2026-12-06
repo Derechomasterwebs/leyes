@@ -865,6 +865,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-71",
+      "Artículo 71. Tramitación del Plan General Municipal."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-194",
+      "Artículo 194. Competencia y procedimiento para el otorg"
     ]
   ],
   "evaluacion": [
@@ -7991,6 +8003,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-59",
       "Artículo 59. Promoción de la actividad económica e impu"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la publicidad."
     ]
   ],
   "evaluara": [
@@ -13811,6 +13829,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-27",
       "Artículo 27. Igualdad de género."
+    ],
+    [
+      "BOE-A-2021-4805",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción excepcional y temporal del tipo d"
     ]
   ],
   "evidencia": [
@@ -17775,6 +17799,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-26",
       "Artículo 26. El principio de igualdad entre mujeres y h"
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-7",
+      "Artículo 7. Baremo y determinación de objetivos."
     ]
   ],
   "evita": [
@@ -17867,6 +17897,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Control municipal de las instalaciones"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
     ]
   ],
   "evidentes": [
@@ -19213,6 +19249,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-27",
       "Artículo 27. Régimen de autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
     ]
   ],
   "evaluadas": [
@@ -19737,6 +19785,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-64",
       "Artículo 64. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión."
     ]
   ],
   "evaluables": [
@@ -20425,6 +20479,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de elaboración de los reglam"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-71",
+      "Artículo 71. Tramitación del Plan General Municipal."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-16",
+      "Artículo 16. Efectos de la aprobación de los planes esp"
     ]
   ],
   "evacuara": [
@@ -20589,6 +20655,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de modificación."
     ]
   ],
   "evidente": [
@@ -21257,6 +21329,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
     ]
   ],
   "evaporada": [
@@ -23713,6 +23791,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-24",
       "Artículo 24. Intervenciones de emergencia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-24",
+      "Artículo 24. Evaluación climática estratégica de planes"
     ]
   ],
   "evaluarle": [
@@ -24533,6 +24617,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-57",
       "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "evidencias": [
@@ -28549,6 +28639,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-37",
       "Artículo 37. Comisión técnica de memoria democrática."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-53",
+      "Artículo 53. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-110",
+      "Artículo 110. Inspección técnica de edicifios."
     ]
   ],
   "evaluadoras": [
@@ -29241,6 +29349,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-36",
       "Artículo 36. Compromiso con el trabajo digno e igualita"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title5",
+      "art-28",
+      "Artículo 28. Control de poblaciones de animales en zona"
     ]
   ],
   "eventualidad": [
@@ -30507,6 +30621,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-34",
+      "Artículo 34. Pruebas selectivas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-48",
+      "Artículo 48. Concurso específico."
     ]
   ],
   "evaporacion": [
@@ -30765,6 +30897,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evaluan": [
@@ -30881,6 +31019,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evidenciales": [
@@ -31511,6 +31655,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-107",
       "Artículo 107. Principios generales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
     ]
   ],
   "evaporaciones": [
@@ -32325,6 +32475,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-26",
+      "Artículo 26. Centros para alojamiento temporal."
     ]
   ],
   "evolucione": [

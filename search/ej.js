@@ -9473,6 +9473,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-136",
       "Artículo 136. Prescripción."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-49",
+      "Artículo 49. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-61",
+      "Artículo 61. Prescripción."
     ]
   ],
   "ejercitar": [
@@ -11429,6 +11447,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-69",
       "Artículo 69. Cumplimiento de los actos y resoluciones d"
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas en materia de subvenciones."
     ]
   ],
   "ejecuta": [
@@ -13889,6 +13913,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-68",
       "Artículo 68. Potestades de la comarca."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-29",
+      "Artículo 29. Naturaleza y primacía de las determinacion"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-60",
+      "Artículo 60. Ejecutividad."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades y competencias."
     ]
   ],
   "ejes": [
@@ -14569,6 +14611,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-17",
       "Artículo 17. El Plan Andaluz de Vivienda y Suelo."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-32",
+      "Artículo 32. Contenido de la Estrategia Territorial de "
     ]
   ],
   "eje": [
@@ -15291,6 +15345,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Censo de memoria democrática de Aragón."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ejecutiva": [
@@ -24505,6 +24577,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-19",
+      "Artículo 19. Elección de pérdidas admisibles."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title10",
+      "art-33",
+      "Artículo 33. Exclusión de minimis."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-45",
+      "Artículo 45. Régimen de distribución imponible."
     ]
   ],
   "ejercerlos": [
@@ -25007,6 +25097,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-61",
+      "Artículo 61. Autorizaciones y registros sanitarios."
     ]
   ],
   "ejecutarse": [
@@ -30847,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-54",
       "Artículo 54. Calificación."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "ejecutoriedad": [
@@ -31355,6 +31457,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-27",
       "Artículo 27. Municipios."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-160",
+      "Artículo 160. Reglas generales."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-32",
+      "Artículo 32. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "ejercerse": [
@@ -36289,6 +36409,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones especiales de ejecución."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-202",
+      "Artículo 202. Actividades ilegales en curso de ejecució"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-41",
+      "Artículo 41. Procedimiento de restitución o restauració"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-48",
+      "Artículo 48. Ejecución de modificaciones o mejoras."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes de uso y conservación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-113",
+      "Artículo 113. Protección de la legalidad frente a actos"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-119",
+      "Artículo 119. Suspensión y revisión de licencias."
     ]
   ],
   "ejecutase": [
@@ -39657,6 +39813,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-51",
       "Artículo 51. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title12",
+      "art-47",
+      "Artículo 47. Obligación de información."
     ]
   ],
   "ejercio": [
@@ -40225,6 +40387,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-144",
       "Artículo 144. Régimen especial de fiscalización e inter"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-18",
+      "Artículo 18. Importe total del ajuste por impuestos dif"
     ]
   ],
   "ejerciten": [
@@ -40929,6 +41097,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-81",
       "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title12",
+      "art-49",
+      "Artículo 49. Ejercicio de las opciones."
     ]
   ],
   "ejercerlo": [
@@ -41883,6 +42057,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición del patronato."
     ]
   ],
   "ejemplaridad": [
@@ -43347,6 +43527,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-213",
+      "Artículo 213. Personas responsables."
     ]
   ],
   "ejercitando": [
@@ -44107,6 +44293,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-65",
       "Artículo 65. Competencias para el ejercicio de las pote"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title12",
+      "art-49",
+      "Artículo 49. Ejercicio de las opciones."
     ]
   ],
   "ejecutoriados": [
@@ -44237,6 +44429,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-68",
       "Artículo 68. Criterios para sancionar."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-126",
+      "Artículo 126. El Jurado de Expropiación de Navarra."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title7",
+      "art-139",
+      "Artículo 139. Comisiones Territoriales de Valoración."
     ]
   ],
   "ejecutaba": [
@@ -44307,6 +44511,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-45",
       "Artículo 45. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-17",
+      "Artículo 17. Sanción accesoria."
     ]
   ],
   "ejecutante": [
@@ -45963,6 +46173,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ejecutorio": [
@@ -46343,6 +46559,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-146",
       "Artículo 146. Defensa de los bienes."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-111",
+      "Artículo 111. Competencias."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title7",
+      "art-136",
+      "Artículo 136. Organización urbanística de la Comunidad "
     ]
   ],
   "ejecutor": [
@@ -47997,6 +48225,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-quater",
+      "Artículo 5 quáter."
     ]
   ],
   "ejercitare": [
@@ -49289,6 +49523,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-14",
       "Artículo 14. Programas operativos presentados por organ"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Remanentes no invertidos."
     ]
   ],
   "ejercian": [
@@ -49297,6 +49537,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias que las entidades locales ejer"
     ]
   ],
   "ejecutabilidad": [

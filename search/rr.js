@@ -208,5 +208,13 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "art-75",
       "Artículo 75. Objeto y determinaciones."
     ]
+  ],
+  "rrespondiente": [
+    [
+      "BOE-A-1999-12599",
+      "title6",
+      "art-124",
+      "Artículo 124. Bienes integrantes."
+    ]
   ]
 };

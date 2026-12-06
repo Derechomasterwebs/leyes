@@ -23403,6 +23403,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-142",
       "Artículo 142. Interpretación de los contratos administr"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-66",
+      "Artículo 66. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-27",
+      "Artículo 27. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-32",
+      "Artículo 32. Justificación de las subvenciones públicas"
     ]
   ],
   "domingos": [
@@ -23813,6 +23831,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Se modifica la Ley 6/2009, de 9 de octubre,"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-54",
+      "Artículo 54. Jornadas y horarios."
     ]
   ],
   "domingo": [
@@ -24067,6 +24097,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-32",
+      "Artículo 32. Convocatoria."
     ]
   ],
   "domiciliario": [
@@ -27641,6 +27683,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación y naturaleza del Centro de Atenció"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-45",
+      "Artículo 45. Control y seguimiento de la ejecución de o"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de elaboración y aprobación "
     ]
   ],
   "dolor": [
@@ -27979,6 +28033,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-12",
       "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title5",
+      "art-27",
+      "Artículo 27. Captura y acogida de animales abandonados "
     ]
   ],
   "domestico": [
@@ -31121,6 +31193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión Técnica de Atención y Gestión de "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
     ]
   ],
   "documentar": [
@@ -31915,6 +31993,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-70",
       "Artículo 70. Régimen jurídico y obligaciones legales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-232",
+      "Artículo 232. Control."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-238",
+      "Artículo 238. Control."
     ]
   ],
   "domiciliado": [
@@ -33717,6 +33807,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas sociales y sanitarias."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
     ]
   ],
   "domiciliada": [
@@ -35167,6 +35269,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-141",
       "Artículo 141. Informes de control financiero permanente"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-128",
+      "Artículo 128. Informes de control financiero."
     ]
   ],
   "doloso": [
@@ -39663,6 +39771,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de gravamen en la modalidad de Transm"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title6",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "dolosa": [
@@ -40259,6 +40379,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-45",
       "Artículo 45. Responsables."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-254",
+      "Artículo 254. Infracciones de las entidades privadas co"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones de los informantes."
     ]
   ],
   "dotandola": [
@@ -44753,6 +44885,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-112",
+      "Artículo 112. Inspección urbanística."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title8",
+      "art-46",
+      "Artículo 46. Efectos."
     ]
   ],
   "doctrinal": [
@@ -48991,6 +49135,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de la Administración portuaria."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-96",
+      "Artículo 96. Canon y garantía de urbanización."
     ]
   ],
   "donatario": [
@@ -53147,6 +53297,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "donantes": [
@@ -54459,6 +54615,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la participación institucional"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "dor": [
@@ -55047,6 +55209,102 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-90",
       "Artículo 90. Concesión para construir y/o gestionar viv"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-50",
+      "Artículo 50. División del territorio ordenado en sector"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-58",
+      "Artículo 58. Plan General Municipal."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-98",
+      "Artículo 98. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-189",
+      "Artículo 189. Ocupación directa."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-236",
+      "Artículo 236. Destino."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237",
+      "Artículo 237. Gestión."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237-ter",
+      "Artículo 237 ter. De la concesión administrativa."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-242",
+      "Artículo 242. Delimitación de zonas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-38",
+      "Artículo 38. Calidad urbana y cohesión social."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-44",
+      "Artículo 44. Determinaciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificaciones."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de viviendas de titularidad pública."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-7",
+      "Artículo 7. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de actuaciones compatibles con e"
     ]
   ],
   "doctoradas": [
@@ -55713,6 +55971,66 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-86",
       "Artículo 86. Infraestructura residencial para la funció"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines de la actuación pública de carácter u"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para el desarrollo del Plan Gene"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-101",
+      "Artículo 101. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-38",
+      "Artículo 38. Calidad urbana y cohesión social."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de viviendas de titularidad pública."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-7",
+      "Artículo 7. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen aplicable a las actuaciones de tra"
     ]
   ],
   "dorado": [
@@ -56949,6 +57267,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-45",
       "Artículo 45. Valoración de los recursos."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Régimen aplicable y percepciones de los"
     ]
   ],
   "donadas": [
@@ -57939,6 +58263,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-111",
       "Artículo 111. Transparencia."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title2",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "dominios": [
@@ -59103,6 +59433,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38",
       "Artículo 38. Pago mediante domiciliación bancaria."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title6",
+      "art-185",
+      "Artículo 185. Medios de recaudación y pago."
     ]
   ],
   "domiciliar": [
@@ -59617,6 +59953,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-12",
+      "Artículo 12. Adiestramiento de animales de compañía."
     ]
   ],
   "dotarlo": [
@@ -59837,6 +60179,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-36",
       "Artículo 36. Determinaciones comunes a todas las clases"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-85",
+      "Artículo 85. Deberes legales de uso, conservación y reh"
     ]
   ],
   "domesticadas": [
@@ -61405,6 +61753,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "donador": [
@@ -62273,6 +62633,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Reducción en la donación a descendientes d"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-25",
+      "Artículo 25. Centros de acogida y mantenimiento de anim"
     ]
   ],
   "dotales": [
@@ -62967,6 +63333,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de la Administración Autonómica de "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-35",
+      "Artículo 35. Del fomento de la animación escénica."
     ]
   ],
   "dolphin": [

@@ -415,6 +415,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-34",
       "Artículo 34. Acreditación y Registro de entidades colab"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-251",
+      "Artículo 251. Acreditación de las entidades privadas co"
     ]
   ],
   "iet": [

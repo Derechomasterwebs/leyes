@@ -5755,6 +5755,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "libremente": [
@@ -17603,6 +17609,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-40",
       "Artículo 40. Declaración como prioritarios de proyectos"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbanizable."
     ]
   ],
   "libertades": [
@@ -18945,6 +18963,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-74",
       "Artículo 74. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-54",
+      "Artículo 54. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-109",
+      "Artículo 109. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-6",
+      "Artículo 6. Libramiento de fondos para la dotación de l"
     ]
   ],
   "listado": [
@@ -21827,6 +21863,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-57",
       "Artículo 57. Igualdad entre mujeres y hombres."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-4",
+      "Artículo 4. El Plan interdepartamental de salud pública"
     ]
   ],
   "ligados": [
@@ -30031,6 +30079,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-27",
       "Artículo 27. Abstención y recusación de los Síndicos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-189",
+      "Artículo 189. Ocupación directa."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-93",
+      "Artículo 93. Ocupación directa."
     ]
   ],
   "licenciados": [
@@ -32669,6 +32729,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-111",
       "Artículo 111. Procedimiento de revisión."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-31",
+      "Artículo 31. Concesión de subvenciones."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-108",
+      "Artículo 108. Los presupuestos de las universidades púb"
     ]
   ],
   "limitativo": [
@@ -37225,6 +37297,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Función de prevención."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-34",
+      "Artículo 34. Pruebas selectivas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
     ]
   ],
   "linguistica": [
@@ -38621,6 +38705,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas beneficiarias"
     ]
   ],
   "libres": [
@@ -41191,6 +41287,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación en la vida cultural de Castil"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "licuados": [
@@ -41883,6 +41985,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Comercialización de los gases licuados del "
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title5",
+      "art-10",
+      "Artículo 10. Suspensión de facturas de electricidad, ga"
     ]
   ],
   "liquidarlos": [
@@ -46649,6 +46757,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-39",
       "Artículo 39. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "liquidativo": [
@@ -49429,6 +49543,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-119",
       "Artículo 119. Junta de Contratación Pública."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-26",
+      "Artículo 26. Integración de criterios climáticos en la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-29",
+      "Artículo 29. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title4",
+      "art-39",
+      "Artículo 39. Publicidad y transparencia."
     ]
   ],
   "licitadores": [
@@ -50663,6 +50807,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-26",
       "Artículo 26. Incompatibilidades de los Síndicos."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title2",
+      "art-6",
+      "Artículo 6. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-ter",
+      "Artículo 5 ter."
     ]
   ],
   "litigiosas": [
@@ -51021,6 +51183,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-121",
       "Artículo 121. Tribunal Administrativo de Contratos Públ"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-28",
+      "Artículo 28. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-29",
+      "Artículo 29. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificidades relativas a la admisibilid"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos de los contratistas."
     ]
   ],
   "licite": [
@@ -51921,6 +52107,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title8",
+      "art-55",
+      "Artículo 55. Listados e inventarios en relación con la "
     ]
   ],
   "licitante": [
@@ -52003,6 +52195,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-98",
       "Artículo 98. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-29",
+      "Artículo 29. Utilización de la huella de carbono en la "
     ]
   ],
   "liberatorios": [
@@ -52391,6 +52589,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-234",
       "Artículo 234. Adjudicación conjunta de contratos de ser"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-29",
+      "Artículo 29. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title2",
+      "art-7",
+      "Artículo 7. Programación anual de la Generalidad."
     ]
   ],
   "liberada": [
@@ -58273,6 +58483,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-104",
+      "Artículo 104. Liquidación de los presupuestos."
     ]
   ],
   "liquidadas": [
@@ -58845,6 +59061,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-25",
       "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title5",
+      "art-45",
+      "Artículo 45. Responsabilidades."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de responsabilidades."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-47",
+      "Artículo 47. Prescripción de las obligaciones."
     ]
   ],
   "literatura": [
@@ -59625,6 +59865,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-19",
       "Artículo 19. Intereses de demora."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-36",
+      "Artículo 36. Intereses de demora en cuantías adeudadas "
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-26",
+      "Artículo 26. Aprobación y presentación de las cuentas."
     ]
   ],
   "limitrofe": [
@@ -60733,6 +60985,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-71",
       "Artículo 71. Acceso a la información contenida en la HS"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-106",
+      "Artículo 106. Límites y modificaciones de presupuestos "
     ]
   ],
   "limitativas": [
@@ -63507,6 +63765,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "librara": [
@@ -64741,6 +65005,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios financieros, presupuestarios y "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-80",
+      "Artículo 80. No disponibilidad de transferencias intern"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-88",
+      "Artículo 88. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-99",
+      "Artículo 99. Proceso del pago."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title6",
+      "art-187",
+      "Artículo 187. Retención y compensación."
     ]
   ],
   "liberado": [
@@ -65181,6 +65469,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos sindicales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-91",
+      "Artículo 91. Liberación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-157",
+      "Artículo 157. Reglas especiales para la gestión de las "
     ]
   ],
   "libramientos": [
@@ -65927,6 +66233,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-74",
       "Artículo 74. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Retención de pagos."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-40",
+      "Artículo 40. Procedimiento de reintegro."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-54",
+      "Artículo 54. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-101",
+      "Artículo 101. Pagos a Justificar."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-109",
+      "Artículo 109. Obligaciones de información."
     ]
   ],
   "librados": [
@@ -66169,6 +66505,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-74",
       "Artículo 74. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-16",
+      "Artículo 16. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-16",
+      "Artículo 16. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-32",
+      "Artículo 32. Justificación de las subvenciones públicas"
     ]
   ],
   "limita": [
@@ -66855,6 +67209,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-182",
       "Artículo 182. Aprovechamiento de los bienes de uso y de"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title5",
+      "art-45",
+      "Artículo 45. Responsabilidades."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos en suelo urbano o urbanizable con"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes de la promoción de las actuaciones"
     ]
   ],
   "limpias": [
@@ -68815,6 +69187,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title4",
+      "art-14",
+      "Artículo 14. Consejo de Política Científica, Tecnológic"
     ]
   ],
   "liquidan": [
@@ -70755,6 +71133,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-17",
       "Artículo 17. Gestión del impuesto."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
     ]
   ],
   "litigiosos": [
@@ -71349,6 +71733,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "lisboa": [
@@ -71871,6 +72261,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Investigación y recuperación posesoria de "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-137",
+      "Artículo 137. Modalidades de gestión urbanística."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-155",
+      "Artículo 155. Normalización de fincas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-75",
+      "Artículo 75. Proyectos de actuación."
     ]
   ],
   "limitativos": [
@@ -72997,6 +73423,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-143",
       "Artículo 143. No sujeción a la fiscalización previa."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Junta Vecinal."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de Concejo."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-80",
+      "Artículo 80. No disponibilidad de transferencias intern"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-101",
+      "Artículo 101. Pagos a Justificar."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-120",
+      "Artículo 120. Exención de fiscalización."
     ]
   ],
   "limitante": [
@@ -73415,6 +73871,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-25",
       "Artículo 25. Transparencia organizativa e institucional"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "limito": [
@@ -77053,6 +77515,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Participación pública, difusión y acceso a "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación ciudadana."
     ]
   ],
   "liberalizadas": [
@@ -77135,6 +77603,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas en materia de contratación."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-18",
+      "Artículo 18. Especificidades de la contratación de proy"
     ]
   ],
   "licencien": [
@@ -78115,6 +78595,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte en ferrocarril metropolitano."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
     ]
   ],
   "limitarlo": [
@@ -78913,6 +79399,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines generales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-92",
+      "Artículo 92. Suelo no urbanizable."
     ]
   ],
   "licenciatario": [
@@ -79581,6 +80073,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "libranza": [
@@ -79979,6 +80477,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Del Programa de Mitigación de Emisiones pa"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "licitadas": [
@@ -80197,6 +80701,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-36",
       "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
     ]
   ],
   "libera": [
@@ -80577,6 +81087,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-269-quater",
       "Artículo 269 quater. Habilitación como entidad colabora"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-251",
+      "Artículo 251. Acreditación de las entidades privadas co"
     ]
   ],
   "li2i": [
@@ -84267,6 +84783,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
     ]
   ],
   "limpiara": [
@@ -86305,6 +86827,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de bolsas de plástico, de prod"
     ]
   ],
   "liechtenstein": [
@@ -87877,6 +88405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-248",
       "Artículo 248. Liberación de la expropiación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "limones": [

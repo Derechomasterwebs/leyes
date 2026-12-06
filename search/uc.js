@@ -697,6 +697,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title4",
       "art-34",
       "Artículo 34. Resolución de la autorización administrati"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-25",
+      "Artículo 25. Subvenciones en materia de conciliación de"
     ]
   ],
   "ucranianas": [

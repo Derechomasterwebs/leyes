@@ -4957,6 +4957,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-132",
       "Artículo 132. Acta de inspección."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title9",
+      "art-60",
+      "Artículo 60. Ejecución forzosa de las medidas corrector"
     ]
   ],
   "ninos": [
@@ -8593,6 +8599,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2020-8010",
+      "title2",
+      "art-3",
+      "Artículo 3. Características generales."
     ]
   ],
   "nietos": [
@@ -10689,6 +10701,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-32",
       "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
     ]
   ],
   "nitratos": [
@@ -12825,6 +12843,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title12",
       "art-185",
       "Artículo 185. Infracciones en materia de estiércol."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "niif": [
@@ -12845,6 +12869,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-34",
       "Artículo 34. No exigibilidad del Impuesto Complementari"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-9",
+      "Artículo 9. Resultado contable. Estándares contables."
     ]
   ],
   "nitroso": [
@@ -12865,6 +12901,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-27",
       "Artículo 27. Inhalantes y colas."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nib": [

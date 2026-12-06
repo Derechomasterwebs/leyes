@@ -2917,6 +2917,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Atención social."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-27",
+      "Artículo 27. Uniformes, distintivos, armas y credencial"
     ]
   ],
   "unicamente": [
@@ -16063,6 +16075,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-82",
+      "Artículo 82. Especialidades del proyecto de actuación."
     ]
   ],
   "uniendose": [
@@ -19069,6 +19087,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-128",
       "Artículo 128. Orden del día."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento del patronato."
     ]
   ],
   "unidas": [
@@ -21379,6 +21409,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-191",
       "Artículo 191. Obligaciones del concesionario."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios del Sistema de Ciencia, Tecnolog"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title1",
+      "art-13",
+      "Artículo 13. Principios de la actividad económico-finan"
     ]
   ],
   "unificacion": [
@@ -26261,6 +26303,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-32",
       "Artículo 32. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "unipersonales": [
@@ -28825,6 +28879,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-52",
       "Artículo 52. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-27",
+      "Artículo 27. Uniformes, distintivos, armas y credencial"
     ]
   ],
   "univoca": [
@@ -29291,6 +29357,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-33",
+      "Artículo 33. Representantes."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "unifamiliares": [
@@ -29761,6 +29839,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-115",
+      "Artículo 115. Vivienda unifamiliar en suelo no urbaniza"
     ]
   ],
   "unir": [
@@ -32135,6 +32219,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-40",
       "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "uniran": [
@@ -35213,6 +35303,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-81",
       "Artículo 81. Contenido de la Cuenta General."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-160",
+      "Artículo 160. Contenido de la Cuenta General de la Comu"
     ]
   ],
   "unidos": [
@@ -35869,6 +35965,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "unificadas": [
@@ -37001,6 +37103,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-80",
       "Artículo 80. Organización."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Junta Vecinal."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title5",
+      "art-9",
+      "Artículo 9. Medidas en materia de suspensión de plazos "
     ]
   ],
   "unifican": [
@@ -37875,6 +37989,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-44",
       "Artículo 44. Bienes del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unificador": [
@@ -37959,6 +38079,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-12",
       "Artículo 12. Mediciones de las concentraciones de amoni"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "unen": [
@@ -38435,6 +38561,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-31",
       "Artículo 31. Libro del Edificio y Manual del Usuario de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-115",
+      "Artículo 115. Vivienda unifamiliar en suelo no urbaniza"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
     ]
   ],
   "uniformados": [
@@ -39763,6 +39907,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-33",
       "Artículo 33. Control de la cadena agraria y agroaliment"
+    ]
+  ],
+  "universos": [
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-21",
+      "Artículo 21. Criterios a tener en cuenta en las medidas"
     ]
   ]
 };

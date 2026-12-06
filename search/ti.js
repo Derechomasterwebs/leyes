@@ -14245,6 +14245,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title5",
+      "art-47",
+      "Artículo 47. Órganos competentes para el ejercicio de l"
     ]
   ],
   "titulados": [
@@ -16817,6 +16823,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-18",
+      "Artículo 18. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-8",
+      "Artículo 8. Graduación de las sanciones."
     ]
   ],
   "tir": [
@@ -18391,6 +18409,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-5",
+      "Artículo 5. Salud laboral."
     ]
   ],
   "ticu": [
@@ -20691,6 +20721,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-135",
       "Artículo 135. Los alimentos tradicionales de las Illes "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-86",
+      "Artículo 86. Deber de adaptación al ambiente."
     ]
   ],
   "tic": [
@@ -21151,6 +21187,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios fundamentales de seguridad ferro"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "titulizar": [
@@ -23789,6 +23831,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Sanciones."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-ter",
+      "Artículo 5 ter."
     ]
   ],
   "tinta": [
@@ -26497,6 +26545,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-34",
       "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-194",
+      "Artículo 194. Competencia y procedimiento para el otorg"
     ]
   ],
   "ticket": [
@@ -28275,6 +28329,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-185",
       "Artículo 185. Utilización de los bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-86",
+      "Artículo 86. Deber de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-217",
+      "Artículo 217. Demolición de edificaciones protegidas."
     ]
   ],
   "tipifi": [
@@ -30109,6 +30181,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-33",
       "Artículo 33. Baja disciplinaria por expulsión."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-254",
+      "Artículo 254. Infracciones de las entidades privadas co"
     ]
   ],
   "tiflotecnico": [
@@ -31561,6 +31639,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la actividad en materia de o"
+    ]
+  ],
+  "tis": [
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ]
 };

@@ -3139,6 +3139,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines generales."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-4",
+      "Artículo 4. Suscripción y modificación de los concierto"
     ]
   ],
   "flexibilidad": [
@@ -4889,6 +4895,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
     ]
   ],
   "flora": [
@@ -8319,6 +8331,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-23",
       "Artículo 23. Cauces fluviales."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36",
+      "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "fletamento": [
@@ -8555,6 +8579,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
     ]
   ],
   "fluidos": [
@@ -10443,6 +10473,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-127",
       "Artículo 127. Objetivos de la calidad universitaria."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
     ]
   ],
   "fluye": [
@@ -11889,6 +11925,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-93",
       "Artículo 93. Operaciones a largo plazo."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-169",
+      "Artículo 169. Competencia para la formalización de las "
     ]
   ],
   "fluctuacion": [
@@ -12516,6 +12564,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
   "fletado": [
     [
       "BOE-A-2024-26694",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2026-3911",
       "title5",
       "art-11",
       "Artículo 11. Exclusión de la renta derivada del transpo"

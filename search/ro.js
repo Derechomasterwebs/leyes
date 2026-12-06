@@ -2343,6 +2343,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-15",
       "Artículo 15. La integración del principio de igualdad e"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-28",
+      "Artículo 28. Campañas de sensibilización, acompañamient"
     ]
   ],
   "rodeado": [
@@ -3717,6 +3723,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-7",
+      "Artículo 7. Prácticas denigrantes."
     ]
   ],
   "ropas": [
@@ -4035,6 +4047,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-110",
       "Artículo 110. Procedimiento de clausura de actividades."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-86",
+      "Artículo 86. Deber de adaptación al ambiente."
     ]
   ],
   "rollet": [
@@ -4505,6 +4523,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-27",
+      "Artículo 27. Uniformes, distintivos, armas y credencial"
     ]
   ],
   "roca": [
@@ -6147,6 +6177,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "rodante": [
@@ -7165,6 +7207,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-32",
       "Artículo 32. Deducciones en parcelas únicas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-91",
+      "Artículo 91. Solar."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-119",
+      "Artículo 119. Documentación técnica para la solicitud d"
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención temporal en el pago de las tasas p"
     ]
   ],
   "rotulo": [
@@ -8131,6 +8191,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
     ]
   ],
   "roj": [
@@ -11391,6 +11457,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-171",
       "Artículo 171. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "roturadas": [

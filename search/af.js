@@ -12567,6 +12567,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-31",
+      "Artículo 31. Régimen del suelo urbano."
     ]
   ],
   "afinidad": [
@@ -15827,6 +15839,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-199",
       "Artículo 199. Modificación de la obra pública."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-117",
+      "Artículo 117. Procedimiento de autorización de activida"
     ]
   ],
   "afiliado": [
@@ -18991,6 +19009,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/1995, de 15 de mar"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de la actuación."
     ]
   ],
   "afectaran": [
@@ -19863,6 +19887,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-22",
       "Artículo 22. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-86",
+      "Artículo 86. Transferencias de crédito."
     ]
   ],
   "afectiva": [
@@ -20165,6 +20201,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-22",
       "Artículo 22. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-253",
+      "Artículo 253. Incompatibilidades de las entidades priva"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-ter",
+      "Artículo 5 ter."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
     ]
   ],
   "afloren": [
@@ -20439,6 +20493,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de los estudios informativos "
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-40",
+      "Artículo 40. Información a los ciudadanos y usuarios."
     ]
   ],
   "afectarlo": [
@@ -20729,6 +20795,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del artículo 74 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Extremeño de las Artes Escénicas."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de fomento de la exhibición en iti"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-36",
+      "Artículo 36. Del fomento de las Artes Escénicas no prof"
     ]
   ],
   "aforamiento": [
@@ -20919,6 +21003,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-142",
+      "Artículo 142. Reglas para la información pública."
     ]
   ],
   "afectividad": [
@@ -24867,6 +24957,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-168",
       "Artículo 168. Federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen general y especialidades."
     ]
   ],
   "afrontarse": [
@@ -25177,6 +25273,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-87",
       "Artículo 87. Cuota variable."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-27",
+      "Artículo 27. Eventos públicos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "afecciones": [
@@ -27679,6 +27787,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-101",
       "Artículo 101. Objeto de los avales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-174",
+      "Artículo 174. Objeto."
     ]
   ],
   "afinidades": [
@@ -28307,6 +28421,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-15",
       "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas de prevención en el ámbito educati"
     ]
   ],
   "afectivas": [
@@ -28543,6 +28663,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-12",
+      "Artículo 12. Currículos educativos y materiales."
     ]
   ],
   "afianzando": [
@@ -30425,6 +30551,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-18",
       "Artículo 18. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-143",
+      "Artículo 143. Actuaciones que comprende el control fina"
     ]
   ],
   "afd612": [

@@ -1241,6 +1241,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title6",
       "art-112",
       "Artículo 112. Informe de la administración pública comp"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido."
     ]
   ],
   "ibc": [
@@ -2653,6 +2659,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de viviendas de titularidad públi"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de planificación y ejecución "
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de elaboración y aprobación "
     ]
   ],
   "ibritumomab": [

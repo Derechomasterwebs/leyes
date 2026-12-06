@@ -5547,6 +5547,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Extremeño de las Artes Escénicas."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-28",
+      "Artículo 28. Acceso a la actividad escénica por parte d"
     ]
   ],
   "ayude": [
@@ -5729,6 +5747,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-32",
       "Artículo 32. Objetivos del Plan de ciencia, tecnología "
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de fomento de Redes y circuitos. F"
     ]
   ],
   "ayudara": [

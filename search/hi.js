@@ -2951,6 +2951,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-62",
       "Artículo 62. Autorización de aumentos de potencia insta"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-13",
+      "Artículo 13. Atribución de las ganancias o pérdidas adm"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-20",
+      "Artículo 20. Atribución específica de los impuestos cub"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
     ]
   ],
   "higher": [
@@ -8113,6 +8137,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-29",
       "Artículo 29. Facultades de comprobación."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-26",
+      "Artículo 26. Personas beneficiarias."
     ]
   ],
   "historica": [
@@ -10525,6 +10555,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-121",
+      "Artículo 121. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-10",
+      "Artículo 10. Comunicación y tratamiento de la informaci"
     ]
   ],
   "hidraulicos": [
@@ -21353,6 +21395,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-168",
       "Artículo 168. Muerte o extinción de los responsables."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los patronos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
     ]
   ],
   "hipotecaria": [
@@ -23945,6 +23999,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-52",
       "Artículo 52. Autorizaciones de actividades arqueológica"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hipotecados": [
@@ -26573,6 +26639,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-213",
       "Artículo 213. Falta de entrega de contraprestaciones ec"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-19",
+      "Artículo 19. Iniciación."
     ]
   ],
   "hipotecarias": [
@@ -28441,6 +28513,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-42",
       "Artículo 42. Responsables de la obligación de reintegro"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de responsabilidades."
     ]
   ],
   "hitos": [
@@ -30307,6 +30391,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-18",
       "Artículo 18. Tramitación del expediente."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-180",
+      "Artículo 180. Ocupación de terrenos."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-20",
+      "Artículo 20. Iniciación."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-29",
+      "Artículo 29. Sistema electoral."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-31",
+      "Artículo 31. Fallecimiento, incapacidad o renuncia."
     ]
   ],
   "hipocarbonicos": [
@@ -31299,6 +31407,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención administrativa en protección "
     ]
   ],
   "hidrologico": [
@@ -33195,6 +33309,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-85",
       "Artículo 85. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "hidrogeologica": [
@@ -33911,6 +34031,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "hidrogeologico": [
@@ -38925,6 +39051,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-71",
       "Artículo 71. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-10",
+      "Artículo 10. Comunicación y tratamiento de la informaci"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hincapie": [
@@ -39059,6 +39197,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title5",
+      "art-39",
+      "Artículo 39. Campañas de información sobre el cambio cl"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title6",
+      "art-30",
+      "Artículo 30. Información."
     ]
   ],
   "hito": [
@@ -39891,6 +40041,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-26",
+      "Artículo 26. Atribución del impuesto complementario pri"
     ]
   ],
   "hipoteticamente": [
@@ -41535,6 +41691,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "higienizarse": [
@@ -42435,6 +42597,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "hidrodinamicas": [
@@ -45375,6 +45543,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-63",
       "Artículo 63. Determinaciones generales."
+    ]
+  ],
+  "hidrofluorocarbonos": [
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "hipersexualice": [
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-7",
+      "Artículo 7. Prácticas denigrantes."
     ]
   ]
 };

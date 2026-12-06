@@ -12495,6 +12495,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-35",
       "Artículo 35. Plazos para el pago a los proveedores."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-18",
+      "Artículo 18. Enajenación y gravamen."
     ]
   ],
   "efectuara": [
@@ -23625,6 +23631,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-32",
       "Artículo 32. Procedimiento para su eliminación."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión."
     ]
   ],
   "eficazmente": [
@@ -25973,6 +25985,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-18",
       "Artículo 18. Los equipamientos comunitarios de alojamie"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
     ]
   ],
   "efectuaron": [
@@ -26661,6 +26679,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
     ]
   ],
   "efluente": [

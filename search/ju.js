@@ -27463,6 +27463,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-26",
       "Artículo 26. Personal emérito."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Buenas Prácticas y Transparencia "
     ]
   ],
   "justifique": [
@@ -30061,6 +30067,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-151-bis",
       "Artículo 151 bis. Ámbito de aplicación, finalidad y pri"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento para la adopción de medi"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title1",
+      "art-23",
+      "Artículo 23. Control de eficacia y supervisión continua"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-138",
+      "Artículo 138. Supervisión continua del sector público i"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones de terceros que consultan o a"
     ]
   ],
   "justificado": [
@@ -31619,6 +31649,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title4",
+      "art-34",
+      "Artículo 34. Uniones temporales de empresas."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-102",
+      "Artículo 102. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-121",
+      "Artículo 121. Fiscalización e intervención previa de pa"
     ]
   ],
   "juntas": [
@@ -33551,6 +33599,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-99",
       "Artículo 99. Determinaciones sobre régimen urbanístico "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-38",
+      "Artículo 38. Calidad urbana y cohesión social."
     ]
   ],
   "jueza": [
@@ -37787,6 +37841,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-69",
       "Artículo 69. Bases jurídicas para el tratamiento de dat"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-141",
+      "Artículo 141. Derecho a la información urbanística."
     ]
   ],
   "jueces": [
@@ -44205,6 +44265,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "jurisdiccionalmente": [
@@ -46871,6 +46937,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13-bis",
       "Artículo 13 Bis. Deducción por aportaciones a proyectos"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-45",
+      "Artículo 45. Estudios de detalle."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-46",
+      "Artículo 46. Planes parciales."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-47",
+      "Artículo 47. Planes especiales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-102",
+      "Artículo 102. Anticipos de caja fija."
     ]
   ],
   "justificandose": [
@@ -50199,6 +50289,78 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-74",
       "Artículo 74. Procedimiento negociado."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-61",
+      "Artículo 61. Planes Especiales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-92",
+      "Artículo 92. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-101",
+      "Artículo 101. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237-bis",
+      "Artículo 237 bis. Derecho de superficie sobre bienes de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237-ter",
+      "Artículo 237 ter. De la concesión administrativa."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-49",
+      "Artículo 49. Planes especiales de reforma interior."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-73",
+      "Artículo 73. Unidades de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-101",
+      "Artículo 101. Efectos."
     ]
   ],
   "jurado": [
@@ -50945,6 +51107,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-79",
       "Artículo 79. Concurso de proyectos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-125",
+      "Artículo 125. Determinación y pago del justiprecio."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-126",
+      "Artículo 126. El Jurado de Expropiación de Navarra."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-18",
+      "Artículo 18. Especificidades de la contratación de proy"
     ]
   ],
   "justifica": [
@@ -53265,6 +53451,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-84",
       "Artículo 84. Deducciones de la cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-8",
+      "Artículo 8. Localización de las entidades constitutivas"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-19",
+      "Artículo 19. Elección de pérdidas admisibles."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-24",
+      "Artículo 24. Cuota del Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title10",
+      "art-34",
+      "Artículo 34. No exigibilidad del Impuesto Complementari"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title12",
+      "art-47",
+      "Artículo 47. Obligación de información."
     ]
   ],
   "juveniles": [
@@ -56845,6 +57091,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen general y especialidades."
     ]
   ],
   "justificarla": [
@@ -57363,6 +57615,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-174",
       "Artículo 174. Efectos de la declaración de asimilado a "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-33",
+      "Artículo 33. Convocatorias."
     ]
   ],
   "jurisprudencial": [
@@ -57907,6 +58165,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios financieros, presupuestarios y "
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title4",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-12",
+      "Artículo 12. Funcionamiento."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-88",
+      "Artículo 88. Generaciones de crédito."
     ]
   ],
   "juzguen": [
@@ -58763,6 +59039,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición y reglas de funcionamiento de "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-15",
+      "Artículo 15. Transparencia y publicidad de la contratac"
     ]
   ],
   "juan": [
@@ -60565,6 +60853,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-66",
+      "Artículo 66. Especialización del personal funcionario y"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-67",
+      "Artículo 67. Colaboración en la formación de la fiscalí"
     ]
   ],
   "justificable": [
@@ -60727,6 +61027,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-145",
       "Artículo 145. Reparcelación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-149",
+      "Artículo 149. Reparcelación."
     ]
   ],
   "justipreciada": [
@@ -61021,6 +61327,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "jugo": [
@@ -62075,6 +62399,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1990-2732",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "jurasico": [

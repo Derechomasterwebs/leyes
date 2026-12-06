@@ -8649,6 +8649,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8",
       "Artículo 8. Elección y escrutinio."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-71",
+      "Artículo 71. Actuaciones de normalización."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-72",
+      "Artículo 72. Actuaciones integradas."
     ]
   ],
   "utilizan": [
@@ -15833,6 +15845,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-150",
       "Artículo 150. Suspensión de los contratos de las Admini"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-8",
+      "Artículo 8. Del patrimonio escénico."
     ]
   ],
   "utensilios": [
@@ -16751,6 +16769,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-40",
       "Artículo 40. Patrimonio."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "utiliza": [
@@ -18411,6 +18435,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-70",
       "Artículo 70. Proyecto de delimitación de fases de urban"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-134",
+      "Artículo 134. Proyectos de Urbanización."
     ]
   ],
   "utilizaciones": [
@@ -18803,6 +18833,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "uti": [

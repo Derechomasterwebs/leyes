@@ -313,6 +313,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title9",
       "art-63",
       "Artículo 63. Criterios para la comunicación al gestor d"
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title4",
+      "art-6",
+      "Artículo 6. Autorización excepcional de instalación de "
     ]
   ],
   "eolicidad": [

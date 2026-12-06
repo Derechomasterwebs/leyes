@@ -10343,6 +10343,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-31",
       "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title4",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "motor": [
@@ -11889,6 +11895,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-36",
       "Artículo 36. Contratos reservados por motivos sociales."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title4",
+      "art-6",
+      "Artículo 6. Reglas relativas a las aportaciones dinerar"
     ]
   ],
   "motivo": [
@@ -21485,6 +21497,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-23",
       "Artículo 23. Criterios para la zonificación demográfica"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-27",
+      "Artículo 27. Sistema de información."
     ]
   ],
   "monitorizacion": [
@@ -22159,6 +22183,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-103",
       "Artículo 103. Instalaciones o construcciones indispensa"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
     ]
   ],
   "modulos": [
@@ -32915,6 +32945,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-221",
       "Artículo 221. Entrega y recepción."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
     ]
   ],
   "motivaran": [
@@ -38465,6 +38501,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-67",
       "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "montante": [
@@ -40949,6 +40991,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-180",
       "Artículo 180. Desafectación de bienes comunales para su"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-8",
+      "Artículo 8. Beneficiarios."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-11",
+      "Artículo 11. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-56",
+      "Artículo 56. Principios informadores de la intervención"
     ]
   ],
   "motivarlo": [
@@ -43887,6 +43947,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-48",
       "Artículo 48. Régimen especial."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-217",
+      "Artículo 217. Demolición de edificaciones protegidas."
     ]
   ],
   "montana": [
@@ -52069,6 +52141,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-63",
       "Artículo 63. Régimen de personal."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
     ]
   ],
   "motivara": [
@@ -52647,6 +52725,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-75",
       "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-22",
+      "Artículo 22. Resolución y notificación."
     ]
   ],
   "movilizarlo": [
@@ -55463,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-217",
       "Artículo 217. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Gastos subvencionables."
     ]
   ],
   "motiven": [
@@ -56203,6 +56293,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-37",
       "Artículo 37. Personal inspector."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-112",
+      "Artículo 112. Inspección urbanística."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de las subvenciones concedida"
     ]
   ],
   "motivando": [
@@ -59233,6 +59335,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "mobiliario": [
@@ -61357,6 +61465,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones administrativas respecto de o"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-53",
+      "Artículo 53. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. Movilidad sostenible."
     ]
   ],
   "moldes": [
@@ -61627,6 +61753,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-38",
       "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-197",
+      "Artículo 197. Eficacia de las licencias."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-45",
+      "Artículo 45. Estudios de detalle."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-101",
+      "Artículo 101. Efectos."
     ]
   ],
   "motocicletas": [
@@ -62549,6 +62693,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-ter",
+      "Artículo 5 ter."
     ]
   ],
   "modular": [
@@ -64919,6 +65069,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Remanentes no invertidos."
     ]
   ],
   "motivaciones": [
@@ -65137,6 +65293,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-14",
       "Artículo 14. Procesos de deliberación participativa."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-15",
+      "Artículo 15. Transparencia y publicidad de la contratac"
     ]
   ],
   "mojones": [
@@ -68081,6 +68243,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "modernizar": [
@@ -68523,6 +68691,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-20",
       "Artículo 20. Situaciones excepcionales de daño o riesgo"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-31",
+      "Artículo 31. Límites de la disposición de los derechos."
     ]
   ],
   "mobiliarias": [
@@ -68925,6 +69099,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-150",
       "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-1",
+      "Artículo 1. Prolongación de la permanencia en el servic"
     ]
   ],
   "modificandola": [
@@ -69463,6 +69643,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Solicitud y fecha de efectos."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-26",
+      "Artículo 26. Personas beneficiarias."
     ]
   ],
   "morbilidad": [
@@ -70675,6 +70861,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-107",
+      "Artículo 107. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-108",
+      "Artículo 108. Ruina inminente."
     ]
   ],
   "modularse": [
@@ -72589,6 +72787,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Admisión a trámite y traslado a los acreed"
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-2",
+      "Artículo 2. Inexigibilidad de intereses moratorios en a"
     ]
   ],
   "mostrare": [
@@ -74037,6 +74241,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-13",
       "Artículo 13. Control de las plagas ocasionadas por la f"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-6",
+      "Artículo 6. Transporte de animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title5",
+      "art-28",
+      "Artículo 28. Control de poblaciones de animales en zona"
     ]
   ],
   "mostrar": [
@@ -74891,6 +75113,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-37",
       "Artículo 37. Proyectos de absorción de emisiones."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-144",
+      "Artículo 144. El sistema contable del sector público de"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-147",
+      "Artículo 147. Fines."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-149",
+      "Artículo 149. El control contable y los principios cont"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-25",
+      "Artículo 25. Contabilidad."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso a transportes y establecimientos."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title4",
+      "art-39",
+      "Artículo 39. Residencias artísticas."
     ]
   ],
   "monodosis": [
@@ -74935,6 +75199,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de bolsas de plástico, de prod"
     ]
   ],
   "monoxido": [
@@ -75667,6 +75937,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de aplicación a los sistemas de"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido."
     ]
   ],
   "montera": [
@@ -76713,6 +76989,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los servicios de justicia próxima"
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "modulados": [
@@ -77147,6 +77429,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-63",
       "Artículo 63. Principios del sistema retributivo."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-44",
+      "Artículo 44. Determinaciones."
     ]
   ],
   "moralidad": [
@@ -78911,6 +79205,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-60",
       "Artículo 60. Promoción de la movilidad sostenible."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "modificandolas": [
@@ -79043,6 +79343,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
     ]
   ],
   "mostraren": [
@@ -79581,6 +79887,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1990-2732",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "monitoreo": [
@@ -80275,6 +80587,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-37",
       "Artículo 37. Concepto de paisaje y criterios de integra"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-49",
+      "Artículo 49. Determinaciones que constituyen la ordenac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
     ]
   ],
   "modificarlas": [
@@ -80427,6 +80751,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Establecimiento y regulación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-61",
+      "Artículo 61. Planes Especiales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-144",
+      "Artículo 144. Compensación en determinadas actuaciones."
     ]
   ],
   "motorizadas": [
@@ -81097,6 +81433,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "monofonicos": [
@@ -81705,6 +82047,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Día de recuerdo y homenaje a la democracia."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title6",
+      "art-55",
+      "Artículo 55. Otras ayudas."
     ]
   ],
   "monomarentales": [
@@ -82301,6 +82649,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-80",
       "Artículo 80. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-52",
+      "Artículo 52. Los servicios mínimos de los entes locales"
     ]
   ],
   "moderado": [
@@ -83375,6 +83735,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-5",
+      "Artículo 5. Exposición de bebidas alcohólicas."
     ]
   ],
   "motorizado": [
@@ -85767,6 +86133,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-65",
+      "Artículo 65. Ordenanzas municipales de edificación y de"
     ]
   ],
   "molienda": [
@@ -88491,6 +88863,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-149",
+      "Artículo 149. El control contable y los principios cont"
     ]
   ],
   "motoricas": [
@@ -88715,6 +89093,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Fines del sistema."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-27",
+      "Artículo 27. Sistema de información."
     ]
   ],
   "movible": [

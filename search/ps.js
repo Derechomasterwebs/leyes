@@ -877,6 +877,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
     ]
   ],
   "psicologicos": [
@@ -1281,6 +1287,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas sociales y sanitarias."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-34",
+      "Artículo 34. Línea telefónica de información y emergenc"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-45",
+      "Artículo 45. Recursos de acogida."
     ]
   ],
   "psicologica": [
@@ -4779,6 +4797,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
     ]
   ],
   "psiquicamente": [
@@ -5197,6 +5221,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-45",
       "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-66",
+      "Artículo 66. Especialización del personal funcionario y"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-48",
+      "Artículo 48. Actuaciones en salud laboral."
     ]
   ],
   "psiquicas": [
@@ -5709,6 +5745,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-69",
+      "Artículo 69. Situación administrativa de segunda activi"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-18",
+      "Artículo 18. De la asistencia sanitaria pública."
     ]
   ],
   "psiquicos": [
@@ -6313,6 +6373,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-30",
       "Artículo 30. Pruebas selectivas para el acceso al Cuerp"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-24",
+      "Artículo 24. Auxiliares de Policía Local."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-34",
+      "Artículo 34. Pruebas selectivas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-38",
+      "Artículo 38. Acceso al empleo de Agente Primero o Agent"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-40",
+      "Artículo 40. Acceso al empleo de Inspector o Inspectora"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-42",
+      "Artículo 42. Acceso al empleo de Comisario o Comisaria "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
     ]
   ],
   "ps40": [
@@ -8833,6 +8929,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-17",
       "Artículo 17. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-23",
+      "Artículo 23. Atención psicológica."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-33",
+      "Artículo 33. Definición y estructura."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-36",
+      "Artículo 36. Atención y recuperación psicosocial integr"
     ]
   ],
   "psicofisico": [
@@ -9271,6 +9385,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
     ]
   ],
   "psicologicas": [
@@ -9609,6 +9729,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas en el ámbito del empleo público."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "psicopedagogia": [
@@ -10113,6 +10239,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Buenas Prácticas y Transparencia "
     ]
   ],
   "psicofarmacos": [
@@ -11911,6 +12043,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Prestación psicopedagógica."
+    ]
+  ],
+  "psicofisiologico": [
+    [
+      "BOE-A-1996-14650",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
     ]
   ]
 };

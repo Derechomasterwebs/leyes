@@ -5459,6 +5459,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-21",
+      "Artículo 21. Personas responsables."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas responsables."
     ]
   ],
   "guardador": [
@@ -6275,6 +6287,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-12",
+      "Artículo 12. Adiestramiento de animales de compañía."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-25",
+      "Artículo 25. Centros de acogida y mantenimiento de anim"
     ]
   ],
   "guardar": [
@@ -9067,6 +9097,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title17",
       "art-254",
       "Artículo 254. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-63",
+      "Artículo 63. Escalas retributivas."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title6",
+      "art-49",
+      "Artículo 49. Deslocalización empresarial."
     ]
   ],
   "guie": [
@@ -14195,6 +14237,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y marco de la actuación"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
     ]
   ],
   "guiar": [
@@ -14491,6 +14539,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "guardas": [
@@ -15271,6 +15331,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-107",
       "Artículo 107. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-25",
+      "Artículo 25. Deber de reserva."
     ]
   ],
   "guardadas": [
@@ -16263,6 +16329,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-68",
       "Artículo 68. Contenido."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Gastos subvencionables."
     ]
   ],
   "guiarse": [
@@ -17127,6 +17199,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-20",
+      "Artículo 20. Principios de actuación."
     ]
   ],
   "guardados": [
@@ -17757,6 +17835,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-94",
       "Artículo 94. Concepto."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-94",
+      "Artículo 94. Convenios urbanísticos."
     ]
   ],
   "guardada": [
@@ -18169,6 +18253,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
     ]
   ],
   "gules": [
@@ -18829,6 +18919,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligados a mantener el secreto estadístic"
     ]
   ],
   "guiran": [
@@ -18891,6 +18987,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ]
+  ],
+  "guarnecida": [
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

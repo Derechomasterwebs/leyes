@@ -999,6 +999,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación objetivo."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
     ]
   ],
   "oneroso": [
@@ -3659,6 +3665,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-86",
       "Artículo 86. Infraestructura residencial para la funció"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title6",
+      "art-127",
+      "Artículo 127. Transmisión."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "onomastica": [
@@ -4277,6 +4295,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-53",
       "Artículo 53. Fomento del retorno y atención a los emigr"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de bolsas de plástico, de prod"
     ]
   ],
   "ondas": [
@@ -4753,6 +4777,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-76",
       "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "ondeara": [
@@ -4811,6 +4841,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-19",
       "Artículo 19. Composición."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
     ]
   ],
   "onoro": [
@@ -5725,6 +5761,22 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ]
+  ],
+  "ondear": [
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "ondeasen": [
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

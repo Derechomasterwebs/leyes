@@ -2181,6 +2181,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "azudes": [
@@ -2757,6 +2769,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-115",
       "Artículo 115. Objeto, finalidad y definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "azulejos": [

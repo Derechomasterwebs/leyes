@@ -5007,6 +5007,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title10",
       "art-114",
       "Artículo 114. Modificación de la Ley 2/2023, de 13 de m"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio y eutanasia de los animales."
     ]
   ],
   "euro": [
@@ -8385,6 +8403,120 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-68-bis",
       "Artículo 68 bis."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de subvención."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-6",
+      "Artículo 6. Planificación y evaluación en materia subve"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases reguladoras de la concesión de las su"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-10",
+      "Artículo 10. Órganos competentes para la concesión de s"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-12",
+      "Artículo 12. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-15",
+      "Artículo 15. Registro general de subvenciones de la Com"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-26",
+      "Artículo 26. Publicidad de las subvenciones concedidas."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-28",
+      "Artículo 28. Concesión nominativa."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-38",
+      "Artículo 38. Naturaleza de los créditos a reintegrar y "
+    ],
+    [
+      "BOE-A-2024-994",
+      "title5",
+      "art-45",
+      "Artículo 45. Sanciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title6",
+      "art-48",
+      "Artículo 48. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title6",
+      "art-49",
+      "Artículo 49. Deslocalización empresarial."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title6",
+      "art-51",
+      "Artículo 51. Reintegro de la ayuda recibida."
     ]
   ],
   "europe": [
@@ -8841,6 +8973,78 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-8",
+      "Artículo 8. Baremo para la valoración del desarrollo y "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-27",
+      "Artículo 27. Uniformes, distintivos, armas y credencial"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-34",
+      "Artículo 34. Pruebas selectivas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-46",
+      "Artículo 46. Carácter de la formación."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases reguladoras de la concesión de las su"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-12",
+      "Artículo 12. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title6",
+      "art-48",
+      "Artículo 48. Ámbito de aplicación."
     ]
   ],
   "euskaltzaindia": [
@@ -9489,6 +9693,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio y eutanasia de los animales."
     ]
   ],
   "eudel": [

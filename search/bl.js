@@ -2525,6 +2525,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-127",
       "Artículo 127. Auditoría externa."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-8",
+      "Artículo 8. Baremo para la valoración del desarrollo y "
     ]
   ],
   "bloqueada": [
@@ -4917,6 +4923,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title18",
       "art-261",
       "Artículo 261. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "blandas": [

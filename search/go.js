@@ -2977,6 +2977,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-51",
       "Artículo 51. Ejercicio de funciones de la inspección en"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "gozar": [
@@ -8023,6 +8029,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-38",
       "Artículo 38. Régimen económico, financiero y presupuest"
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones de las personas que realizan "
     ]
   ],
   "gocen": [
@@ -12527,6 +12545,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Suspensión de los instrumentos de ordenació"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "gonzalo": [

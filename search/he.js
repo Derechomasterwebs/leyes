@@ -7533,6 +7533,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-47",
       "Artículo 47. Documentos administrativos."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de fomento y apoyo a la difusión y"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-29",
+      "Artículo 29. Del público en la recepción escénica."
     ]
   ],
   "hechas": [
@@ -10647,6 +10659,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-29",
       "Artículo 29. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "herbicidas": [
@@ -11723,6 +11747,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-19",
       "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-18",
+      "Artículo 18. De la asistencia sanitaria pública."
     ]
   ],
   "hemofilia": [
@@ -13955,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-43",
       "Artículo 43. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "hereditario": [
@@ -14703,6 +14739,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "helados": [
@@ -16903,6 +16945,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-70",
+      "Artículo 70. Reconocimientos, honores y recompensas."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "heladas": [
@@ -17811,6 +17877,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-78",
       "Art. 78. Emergencias. Clase 6.2."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "hemodonacion": [
@@ -17967,6 +18039,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "hermeticas": [
@@ -18063,6 +18141,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "herida": [
@@ -21173,6 +21257,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-63",
+      "Artículo 63. Derecho a la asistencia jurídica especiali"
     ]
   ],
   "heniles": [

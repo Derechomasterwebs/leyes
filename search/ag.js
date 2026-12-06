@@ -3597,6 +3597,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-41",
       "Artículo 41. Reducción de ratios por agrupamientos de a"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "agente": [
@@ -6539,6 +6551,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-85",
       "Artículo 85. Retirada de armas o medios y ocupación de "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-219",
+      "Artículo 219. Graduación de las sanciones."
     ]
   ],
   "agencias": [
@@ -11017,6 +11035,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-66",
       "Artículo 66. Dinamización de los sistemas agroecológico"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
     ]
   ],
   "agregados": [
@@ -11679,6 +11709,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-26",
       "Artículo 26. Emisiones difusas."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos de instrumentos."
     ]
   ],
   "agroalimentario": [
@@ -17177,6 +17213,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-43",
       "Artículo 43. Normas específicas para proyectos declarad"
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
     ]
   ],
   "agrupen": [
@@ -22647,6 +22689,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes locales de residuos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de acción local por el clima."
     ]
   ],
   "agregada": [
@@ -23665,6 +23719,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-130",
       "Artículo 130. Movilidad temporal y estructural."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-60",
+      "Artículo 60. Clasificación orgánica de los créditos par"
     ]
   ],
   "agregado": [
@@ -24213,6 +24273,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas de transparencia, acceso a la info"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-40",
+      "Artículo 40. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-41",
+      "Artículo 41. Entidad matriz última sujeta a un régimen "
     ]
   ],
   "agravamiento": [
@@ -24479,6 +24551,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-54",
       "Artículo 54. Atención a las personas refugiadas, solici"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-214",
+      "Artículo 214. Infracciones leves."
     ]
   ],
   "agrupados": [
@@ -25841,6 +25919,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-112",
       "Artículo 112. Competencias del consejero competente en "
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-15",
+      "Artículo 15. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-24",
+      "Artículo 24. Cuota del Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
     ]
   ],
   "agilizacion": [
@@ -26275,6 +26371,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-39",
       "Artículo 39. Efectos de la declaración del carácter pri"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-4",
+      "Artículo 4. Agilización de procedimientos administrativ"
     ]
   ],
   "agrupa": [
@@ -26523,6 +26625,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-100",
       "Artículo 100. Cuerpos, escalas y especialidades de la A"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agenda": [
@@ -28575,6 +28683,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. El Plan de ordenación de fincas de especia"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "agraria": [
@@ -31107,6 +31227,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-115",
       "Artículo 115. Selección de personal funcionario interin"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento para la adopción de medi"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio y eutanasia de los animales."
     ]
   ],
   "agraviado": [
@@ -31243,6 +31375,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-79",
       "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-15",
+      "Artículo 15. Escolarización en caso de violencia contra"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-36",
+      "Artículo 36. Atención y recuperación psicosocial integr"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-44",
+      "Artículo 44. Centro de urgencia."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-45",
+      "Artículo 45. Recursos de acogida."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title7",
+      "art-59",
+      "Artículo 59. Calidad de los espacios de atención."
     ]
   ],
   "agresiones": [
@@ -31785,6 +31953,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "agotaren": [
@@ -32817,6 +32991,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-57",
       "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-56",
+      "Artículo 56. Agentes de la autoridad."
     ]
   ],
   "agrupado": [
@@ -33181,6 +33367,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-84",
       "Artículo 84. Proceso negociador."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
     ]
   ],
   "agregarla": [
@@ -33727,6 +33925,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-42-bis",
       "Artículo 42 bis. Infracciones graves en materia de salu"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-43",
+      "Artículo 43. La Red de calidad del aire de Galicia."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-8",
+      "Artículo 8. Graduación de las sanciones."
     ]
   ],
   "agregar": [
@@ -34109,6 +34343,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-32",
       "Artículo 32. Deberes."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-48",
+      "Artículo 48. Actuaciones en salud laboral."
     ]
   ],
   "agilizar": [
@@ -34861,6 +35107,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-39",
       "Artículo 39. Efectos de la declaración del carácter pri"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-101",
+      "Artículo 101. Pagos a Justificar."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas relativas a las ayudas para el alqu"
     ]
   ],
   "agregaciones": [
@@ -35591,6 +35849,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-43",
       "Artículo 43. Normas específicas para proyectos declarad"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-7",
+      "Artículo 7. Cartera de servicios de salud pública."
     ]
   ],
   "agotamiento": [
@@ -37943,6 +38213,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-30",
       "Artículo 30. Régimen de recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso a la información territorial y urban"
     ]
   ],
   "agruparan": [
@@ -42775,6 +43051,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title13",
       "art-178",
       "Artículo 178. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
     ]
   ],
   "agrifish": [
@@ -43115,6 +43403,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-111",
       "Artículo 111. Entidad de Urbanización."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-117",
+      "Artículo 117. Procedimiento de autorización de activida"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-126",
+      "Artículo 126. El Jurado de Expropiación de Navarra."
     ]
   ],
   "agotasen": [
@@ -43703,6 +44003,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-43",
       "Artículo 43. Estructura de los estados de ingresos del "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-12",
+      "Artículo 12. Categorías de suelo urbano."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-61",
+      "Artículo 61. Clasificación funcional de los créditos pa"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-62",
+      "Artículo 62. Clasificación económica de los créditos pa"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-63",
+      "Artículo 63. Estructura de los estados de ingresos."
     ]
   ],
   "age": [
@@ -44291,6 +44621,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-62",
       "Artículo 62. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-219",
+      "Artículo 219. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-117",
+      "Artículo 117. Sanciones."
     ]
   ],
   "agonistas": [
@@ -45225,6 +45573,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-207",
       "Artículo 207. Indivisibilidad de parcelas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-147",
+      "Artículo 147. Parcelas indivisibles."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-104",
+      "Artículo 104. Limitaciones a las licencias de parcelaci"
     ]
   ],
   "agroindustriales": [
@@ -45587,6 +45947,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-67",
       "Artículo 67. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
     ]
   ],
   "aguilas": [
@@ -47615,6 +47981,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "aglutinarse": [
@@ -47917,6 +48295,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-91",
       "Artículo 91. Asistencia a niños, niñas y adolescentes."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title9",
+      "art-71",
+      "Artículo 71. Ayudas para la completa recuperación y gar"
     ]
   ],
   "agroclimaticas": [
@@ -48835,6 +49219,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento."
     ]
   ],
   "aglomerados": [
@@ -50395,6 +50785,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-115",
       "Artículo 115. Programa REDAREX Plus."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "agrologicos": [
@@ -50635,6 +51031,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. El suelo de alta capacidad agrológica."
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title4",
+      "art-6",
+      "Artículo 6. Autorización excepcional de instalación de "
     ]
   ],
   "agrologicas": [
@@ -51237,6 +51639,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-123",
       "Artículo 123. Parques agrarios."
+    ]
+  ],
+  "agilicen": [
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-23",
+      "Artículo 23. Atención psicológica."
     ]
   ]
 };

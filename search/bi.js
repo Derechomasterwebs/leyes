@@ -10193,6 +10193,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-63",
+      "Artículo 63. Revisión."
     ]
   ],
   "biblioteca": [
@@ -20193,6 +20199,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-30",
       "Artículo 30. Compostaje doméstico y comunitario."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida selectiva para la preparación par"
     ]
   ],
   "bisfenol": [
@@ -23643,6 +23655,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-149",
       "Artículo 149. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "bifobico": [
@@ -26523,6 +26541,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-37",
       "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-157",
+      "Artículo 157. Reglas especiales para la gestión de las "
     ]
   ],
   "bici": [
@@ -27121,6 +27157,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-115",
       "Artículo 115. Selección y provisión de plazas."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Consejo de la Xunta de Galici"
     ]
   ],
   "bisabuelo": [
@@ -29453,6 +29495,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-15",
       "Artículo 15. Funciones de la Secretaría General."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
     ]
   ],
   "biofisico": [
@@ -29469,6 +29517,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguros."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "bicombustible": [
@@ -29791,6 +29845,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas en el ámbito del deporte."
+    ]
+  ],
+  "bipolaridad": [
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ]
+  ],
+  "bit": [
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-74",
+      "Artículo 74."
+    ]
+  ],
+  "biometanizacion": [
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-20",
+      "Artículo 20. Recogida selectiva de la materia orgánica "
     ]
   ]
 };

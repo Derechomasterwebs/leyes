@@ -12575,6 +12575,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-56",
       "Artículo 56. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title10",
+      "art-68",
+      "Artículo 68. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-49",
+      "Artículo 49. Prescripción de infracciones y sanciones."
     ]
   ],
   "votado": [
@@ -16363,6 +16375,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases reguladoras de la concesión de las su"
     ]
   ],
   "volcanicas": [
@@ -16635,6 +16653,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "voluntariedad": [
@@ -17783,6 +17807,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-67",
       "Artículo 67. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-18",
+      "Artículo 18. Importe total del ajuste por impuestos dif"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-21",
+      "Artículo 21. Ajustes posteriores a la declaración y var"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-42",
+      "Artículo 42. Sistemas tributarios de distribución admis"
     ]
   ],
   "voluntarios": [
@@ -19559,6 +19601,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-135-bis",
       "Artículo 135 bis. Votación telemática."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del patronato."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "votarse": [
@@ -19779,6 +19833,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "votara": [
@@ -19901,6 +19961,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "votaron": [
@@ -20109,6 +20175,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-180",
       "Artículo 180. Desafectación de bienes comunales para su"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-21",
+      "Artículo 21. Ajustes posteriores a la declaración y var"
     ]
   ],
   "votantes": [
@@ -21983,6 +22055,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-32",
       "Artículo 32. Objetivos del Plan de ciencia, tecnología "
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
     ]
   ],
   "voladizas": [
@@ -23377,6 +23455,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-110",
       "Artículo 110. Competencias."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
     ]
   ],
   "voltio": [
@@ -24153,6 +24237,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-25",
       "Artículo 25. Programas de Medidas."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "volverse": [
@@ -24731,6 +24821,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-65",
       "Artículo 65. Medidas para la mejora de la eficiencia en"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
     ]
   ],
   "volcanicos": [
@@ -25783,6 +25879,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-169",
       "Artículo 169."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-119",
+      "Artículo 119. Documentación técnica para la solicitud d"
     ]
   ],
   "volumetrias": [

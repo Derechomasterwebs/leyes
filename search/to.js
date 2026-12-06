@@ -535,6 +535,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-89",
       "Artículo 89. Conceptos."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-21",
+      "Artículo 21. Ajustes posteriores a la declaración y var"
     ]
   ],
   "totalidad": [
@@ -6513,6 +6519,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-28",
       "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-35",
+      "Artículo 35. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas de fomento."
     ]
   ],
   "torax": [
@@ -8937,6 +8967,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-115",
       "Artículo 115. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "tomo": [
@@ -17457,6 +17499,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-28",
       "Artículo 28. Pólizas, reglamentos de prestaciones, base"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "tome": [
@@ -19583,6 +19631,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title7",
+      "art-51",
+      "Artículo 51. Control de instalaciones de vertido e inci"
     ]
   ],
   "toneladas": [
@@ -22267,6 +22321,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-37",
+      "Artículo 37. Cuota íntegra."
     ]
   ],
   "toponimia": [
@@ -22583,6 +22643,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-25",
       "Artículo 25. Montes vecinales en mancomún."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-36",
+      "Artículo 36. Base imponible."
     ]
   ],
   "topograficas": [
@@ -23743,6 +23809,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-57-2",
       "Artículo 57 nonies. Obligaciones de los titulares de la"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "totalizacion": [
@@ -26375,6 +26447,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-48",
       "Artículo 48. Funciones de extensión, capacitación y gua"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-119",
+      "Artículo 119. Documentación técnica para la solicitud d"
     ]
   ],
   "tocante": [
@@ -27909,6 +27987,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-63",
       "Artículo 63. Extensión de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-71",
+      "Artículo 71. Legalidad y responsabilidad."
     ]
   ],
   "tomate": [
@@ -31301,6 +31385,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1990-2732",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "torremendo": [

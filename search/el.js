@@ -6989,6 +6989,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de la actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-155",
+      "Artículo 155. Sujetos intervinientes."
     ]
   ],
   "elaboracion": [
@@ -27931,6 +27943,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-26",
+      "Artículo 26. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-31",
+      "Artículo 31. Contratación de las actividades subvencion"
     ]
   ],
   "elegiran": [
@@ -28551,6 +28581,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición del patronato."
     ]
   ],
   "electorales": [
@@ -30235,6 +30277,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-40",
       "Artículo 40. Contenido."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de los estudios informativos "
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-17",
+      "Artículo 17. Proyectos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-26",
+      "Artículo 26. Supervisión continua."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-33",
+      "Artículo 33. Concepto e instrumentos de planeamiento ur"
     ]
   ],
   "electoral": [
@@ -34733,6 +34805,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-83",
       "Artículo 83. Vacante de Alcalde pedáneo y Comisiones ge"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-31",
+      "Artículo 31. Fallecimiento, incapacidad o renuncia."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "elige": [
@@ -34903,6 +34987,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. El Consejo de participación."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "electos": [
@@ -37225,6 +37315,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-121",
       "Artículo 121. Tribunal Administrativo de Contratos Públ"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprobación del planeamiento general."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones de la Agencia Catalana de Seguri"
     ]
   ],
   "eluda": [
@@ -37331,6 +37433,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-37",
       "Artículo 37. El archivo de documentos en papel."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-22",
+      "Artículo 22. Eliminación."
     ]
   ],
   "elevadores": [
@@ -37459,6 +37567,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-53",
       "Artículo 53. Creación, naturaleza y finalidades."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "elabora": [
@@ -37917,6 +38031,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Reglas especiales relativas a las causas d"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title9",
+      "art-31",
+      "Artículo 31. Período impositivo."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
     ]
   ],
   "elevada": [
@@ -39637,6 +39769,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-54",
       "Artículo 54. Procedimiento de aprobación de los estatut"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Buenas Prácticas y Transparencia "
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-29",
+      "Artículo 29. Sistema electoral."
     ]
   ],
   "els": [
@@ -41977,6 +42121,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "elegible": [
@@ -43433,6 +43583,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-142",
       "Artículo 142. Informes de actuación y seguimiento de me"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-69",
+      "Artículo 69. Los Planes de iniciativa particular."
     ]
   ],
   "elevado": [
@@ -44855,6 +45011,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-157",
+      "Artículo 157. Sistemas de actuación."
     ]
   ],
   "electivos": [
@@ -45511,6 +45673,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26. Especialidades de incompatibilidades en la"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
     ]
   ],
   "elaborarlo": [
@@ -49081,6 +49249,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del patronato."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-4",
+      "Artículo 4. Nombramiento y toma de posesión de los patr"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "elevados": [
@@ -50733,6 +50919,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Toma de posesión."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del patronato."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-37",
+      "Artículo 37. Mandato y constitución."
     ]
   ],
   "eliminatorias": [
@@ -50759,6 +50957,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Características de las pruebas selectivas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-38",
+      "Artículo 38. Acceso al empleo de Agente Primero o Agent"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-40",
+      "Artículo 40. Acceso al empleo de Inspector o Inspectora"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-42",
+      "Artículo 42. Acceso al empleo de Comisario o Comisaria "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
     ]
   ],
   "electrificacion": [
@@ -53357,6 +53579,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificaciones."
     ]
   ],
   "eliminando": [
@@ -53743,6 +53977,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios rectores de la actividad de reh"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "elegibilidad": [
@@ -56353,6 +56593,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones de la Agencia Catalana de Seguri"
     ]
   ],
   "elevarla": [
@@ -57869,6 +58115,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Pruebas selectivas para el acceso al Cuerp"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-38",
+      "Artículo 38. Acceso al empleo de Agente Primero o Agent"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-40",
+      "Artículo 40. Acceso al empleo de Inspector o Inspectora"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-42",
+      "Artículo 42. Acceso al empleo de Comisario o Comisaria "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
     ]
   ],
   "elaborandose": [
@@ -59015,6 +59291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-11",
       "Artículo 11. Régimen jurídico de los consejos regulador"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-24",
+      "Artículo 24. Difusión específica."
     ]
   ],
   "electromovilidad": [
@@ -59543,6 +59825,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-56",
       "Artículo 56. Modificación de la participación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-247",
+      "Artículo 247. Colaboración de entidades privadas en el "
     ]
   ],
   "electrointensivos": [
@@ -61471,6 +61759,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del decreto foral 61/2013, de "
+    ],
+    [
+      "BOE-A-2020-9792",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "eligio": [
@@ -61705,6 +61999,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-165",
       "Artículo 165. Decomiso de las ganancias provenientes de"
+    ],
+    [
+      "BOE-A-2020-9792",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "elevadora": [
@@ -62677,6 +62977,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Normativa reguladora de la actividad de aud"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-54",
+      "Artículo 54. Estabilidad presupuestaria y sostenibilida"
     ]
   ],
   "elevandola": [
@@ -63335,6 +63641,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Control de calidad y remisión a los intere"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-146",
+      "Artículo 146. Consulta urbanística."
     ]
   ],
   "electrotecnicas": [
@@ -63901,6 +64213,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ]
+  ],
+  "elencos": [
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-12",
+      "Artículo 12. Fines y usos de los espacios escénicos."
     ]
   ]
 };

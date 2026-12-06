@@ -13579,6 +13579,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación e información."
     ]
   ],
   "salvaguardar": [
@@ -24789,6 +24795,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-52",
+      "Artículo 52. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title6",
+      "art-31",
+      "Artículo 31. Educación."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "sanitaria": [
@@ -30407,6 +30437,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-227",
       "Artículo 227. Especialidades de los contratos de servic"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-143",
+      "Artículo 143. Información pública y audiencia a propiet"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-47",
+      "Artículo 47. Prescripción de las obligaciones."
     ]
   ],
   "salario": [
@@ -31905,6 +31953,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-68",
       "Artículo 68. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title10",
+      "art-70",
+      "Artículo 70. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-46",
+      "Artículo 46. Graduación de las sanciones."
     ]
   ],
   "satisfaga": [
@@ -37421,6 +37481,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-206",
       "Artículo 206. Pliegos y anteproyecto de obra y explotac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-182",
+      "Artículo 182. Facultades de la Comisión gestora para la"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237-ter",
+      "Artículo 237 ter. De la concesión administrativa."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación de los proyectos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejecución de la urbanización."
     ]
   ],
   "sancionarse": [
@@ -37981,6 +38065,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-58",
       "Artículo 58. Concurrencia con otros órdenes."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title10",
+      "art-69",
+      "Artículo 69. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-73",
+      "Artículo 73. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones."
     ]
   ],
   "satisfactoria": [
@@ -40697,6 +40805,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-222-46",
       "Artículo 222-46. Actos hechos sin autorización judicial"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-37",
+      "Artículo 37. Transmisión de elementos patrimoniales."
     ]
   ],
   "sanitario": [
@@ -41955,6 +42069,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-75",
+      "Artículo 75. Proyectos de actuación."
     ]
   ],
   "satisfactorio": [
@@ -42853,6 +42973,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title3",
+      "art-9",
+      "Artículo 9. Publicidad de las secciones registrales y d"
     ]
   ],
   "satisfacerla": [
@@ -45345,6 +45471,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-74",
+      "Artículo 74. Tramitación de Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-77",
+      "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-147",
+      "Artículo 147. Parcelas indivisibles."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-24",
+      "Artículo 24. Auxiliares de Policía Local."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-104",
+      "Artículo 104. Limitaciones a las licencias de parcelaci"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-75",
+      "Artículo 75. Autorización de gastos plurianuales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-94",
+      "Artículo 94. Competencia en materia de gestión de gasto"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-161",
+      "Artículo 161. Formación de la Cuenta General de la Comu"
     ]
   ],
   "satisfacerlas": [
@@ -50641,6 +50815,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-147",
       "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
     ]
   ],
   "sano": [
@@ -54325,6 +54505,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-70",
       "Artículo 70. Transparencia, acceso a la información y p"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-24",
+      "Artículo 24. Inventario de bienes."
     ]
   ],
   "salvaguardia": [
@@ -56879,6 +57065,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-106",
       "Artículo 106. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-192",
+      "Artículo 192. Responsables."
     ]
   ],
   "saneen": [
@@ -59379,6 +59571,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sancionen": [
@@ -63213,6 +63411,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-71",
+      "Artículo 71. Sanciones."
     ]
   ],
   "sanos": [
@@ -63749,6 +63953,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-43",
+      "Artículo 43. Dirección de la obra."
     ]
   ],
   "salvando": [
@@ -63889,6 +64099,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-72",
       "Artículo 72. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen aplicable a las actuaciones de tra"
     ]
   ],
   "sanitariamente": [
@@ -64809,6 +65025,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
     ]
   ],
   "saturadas": [
@@ -66689,6 +66911,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-49",
       "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-111",
+      "Artículo 111. Actividades prohibidas e incompatibles."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "salamanca": [
@@ -67785,6 +68019,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-162",
       "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de la actuación."
     ]
   ],
   "salsas": [
@@ -68039,6 +68285,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión para el Fomento del Civismo en Zo"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-11",
+      "Artículo 11. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Delegación de competencias."
     ]
   ],
   "sahagun": [
@@ -68085,6 +68355,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-41",
       "Artículo 41. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-74-bis",
+      "Artículo 74 bis."
     ]
   ],
   "sarrollo": [
@@ -68213,6 +68489,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-35",
       "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio y eutanasia de los animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title8",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "salieran": [
@@ -68871,6 +69165,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "salmo": [
@@ -70757,6 +71069,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-70",
       "Artículo 70. Faltas leves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-27",
+      "Artículo 27. Uniformes, distintivos, armas y credencial"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-76",
+      "Artículo 76. Faltas leves."
     ]
   ],
   "saqueo": [
@@ -70967,6 +71291,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Suspensión de los plazos de caducidad de au"
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
     ]
   ],
   "salvarlos": [
@@ -73005,6 +73341,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
     ]
   ],
   "sarraceno": [
@@ -75499,6 +75841,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-116",
       "Artículo 116. Deber de asistencia."
+    ]
+  ],
+  "salinizados": [
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-76",
+      "Artículo 76."
     ]
   ]
 };

@@ -4575,6 +4575,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-27",
+      "Artículo 27. Catálogos de cláusulas climáticas para la "
     ]
   ],
   "frontera": [
@@ -7553,6 +7559,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-32",
+      "Artículo 32. Pago."
     ]
   ],
   "fraccionaria": [
@@ -9361,6 +9373,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
     ]
   ],
   "frecuencia": [
@@ -10675,6 +10693,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Aplazamiento o fraccionamiento de las can­"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-33",
+      "Artículo 33. Gestión de la recaudación ejecutiva."
     ]
   ],
   "fraccionarse": [
@@ -11031,6 +11055,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-39",
       "Artículo 39. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-26",
+      "Artículo 26. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-31",
+      "Artículo 31. Contratación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-35",
+      "Artículo 35. Efectividad de los derechos de naturaleza "
     ]
   ],
   "frecuentes": [
@@ -12771,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-20",
       "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "fronteriza": [
@@ -19437,6 +19485,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-36",
       "Artículo 36. Retención de pagos."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Retención de pagos."
     ]
   ],
   "fraccionado": [
@@ -20701,6 +20755,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-77",
       "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis."
     ]
   ],
   "frustrar": [
@@ -22257,6 +22317,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-30",
       "Artículo 30. Órganos competentes para la gestión, liqui"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-111",
+      "Artículo 111. Actividades prohibidas e incompatibles."
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-2",
+      "Artículo 2. Inexigibilidad de intereses moratorios en a"
     ]
   ],
   "fraudulento": [
@@ -24321,6 +24393,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "fracturacion": [
@@ -24505,6 +24583,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-94",
       "Artículo 94. Emisión de valores."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-169",
+      "Artículo 169. Competencia para la formalización de las "
     ]
   ],
   "frob": [
@@ -28219,6 +28303,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-41",
       "Artículo 41. Infracciones administrativas respecto de l"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-169",
+      "Artículo 169. Competencia para la formalización de las "
     ]
   ],
   "friccion": [
@@ -29411,6 +29501,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantía."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-74",
+      "Artículo 74. Gastos plurianuales."
     ]
   ],
   "franquear": [
@@ -29587,6 +29683,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-169",
+      "Artículo 169. Competencia para la formalización de las "
     ]
   ],
   "fraseologia": [
@@ -29981,6 +30083,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ],
   "fra": [
@@ -30697,6 +30811,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-61",
       "Artículo 61. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-27",
+      "Artículo 27. Sistema de información."
     ]
   ],
   "fruniz": [

@@ -3675,6 +3675,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-78",
       "Artículo 78. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención administrativa en protección "
     ]
   ],
   "ajustadas": [
@@ -4085,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-39",
       "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen general y especialidades."
     ]
   ],
   "ajena": [
@@ -11169,6 +11187,96 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-29",
       "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-9",
+      "Artículo 9. Resultado contable. Estándares contables."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-18",
+      "Artículo 18. Importe total del ajuste por impuestos dif"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-20",
+      "Artículo 20. Atribución específica de los impuestos cub"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-21",
+      "Artículo 21. Ajustes posteriores a la declaración y var"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title7",
+      "art-22",
+      "Artículo 22. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-30",
+      "Artículo 30. Impuesto complementario adicional."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-36",
+      "Artículo 36. Inclusión o exclusión de entidades constit"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-40",
+      "Artículo 40. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-41",
+      "Artículo 41. Entidad matriz última sujeta a un régimen "
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-42",
+      "Artículo 42. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-43",
+      "Artículo 43. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-45",
+      "Artículo 45. Régimen de distribución imponible."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-46",
+      "Artículo 46. Entidad constitutiva de propiedad minorita"
     ]
   ],
   "ajustandose": [
@@ -16207,6 +16315,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-14",
       "Artículo 14. Concepto y determinación de la base imponi"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
     ]
   ],
   "ajustarla": [
@@ -16289,6 +16403,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
     [
       "BOE-A-2024-26694",
       "title12",
+      "art-43",
+      "Artículo 43. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
       "art-43",
       "Artículo 43. Determinación del tipo impositivo efectivo"
     ]

@@ -16239,6 +16239,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-98",
       "Artículo 98. Régimen jurídico de los actos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "emanadas": [
@@ -17099,6 +17105,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-26",
       "Artículo 26. Departamento competente en materia de prot"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
     ]
   ],
   "embargo": [
@@ -18675,6 +18687,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-66",
       "Artículo 66. Procedimiento para la calificación de vivi"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title2",
+      "art-10",
+      "Artículo 10. Organismos consultivos de calidad arquitec"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-46",
+      "Artículo 46. Comité Científico Asesor de Seguridad Alim"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-99",
+      "Artículo 99. Proceso del pago."
     ]
   ],
   "empleados": [
@@ -22489,6 +22519,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-19",
       "Artículo 19. Acceso al crédito."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
     ]
   ],
   "empleabilidad": [
@@ -27799,6 +27835,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Extremeño de las Artes Escénicas."
     ]
   ],
   "empleen": [
@@ -37033,6 +37075,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-36",
       "Artículo 36. Modificación de datos y cese."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-33",
+      "Artículo 33. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-56",
+      "Artículo 56. Agentes de la autoridad."
     ]
   ],
   "emitio": [
@@ -40881,6 +40935,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-69",
       "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
     ]
   ],
   "empate": [
@@ -47947,6 +48007,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title5",
+      "art-22",
+      "Artículo 22. Incremento de un 15% de las cuantías de la"
     ]
   ],
   "emprendedor": [
@@ -52685,6 +52751,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "embargables": [
@@ -57409,6 +57487,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-130",
       "Artículo 130. Emplazamiento de las partes ante los órga"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
     ]
   ],
   "emanaron": [
@@ -58945,6 +59029,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-183",
       "Artículo 183. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la emisión de los inform"
     ]
   ],
   "emano": [
@@ -58973,6 +59063,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-9",
+      "Artículo 9. Uso de los datos protegidos."
     ]
   ],
   "empotrados": [
@@ -59489,6 +59585,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-32",
       "Artículo 32. Publicidad y control."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de los Planes Sectoriales de Inc"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-45",
+      "Artículo 45. Procedimiento de elaboración y aprobación."
     ]
   ],
   "eminentemente": [
@@ -61593,6 +61701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "emana": [
@@ -67563,6 +67677,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-80",
       "Artículo 80. Transmisión de las aportaciones sociales y"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-32",
+      "Artículo 32. Prerrogativas de la Hacienda Pública relat"
     ]
   ],
   "empaquetado": [
@@ -69163,6 +69283,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-29",
       "Artículo 29. Fincas de reemplazo."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen aplicable a las actuaciones de tra"
     ]
   ],
   "emplazada": [
@@ -69279,6 +69405,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-57",
       "Artículo 57. Documentación de la cual debe disponerse o"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
     ]
   ],
   "emplazados": [
@@ -69437,6 +69569,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31. Vertederos, vías de comunicación y conducc"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-64",
+      "Artículo 64. Declaración de fuera de ordenación."
     ]
   ],
   "emplazara": [
@@ -70447,6 +70585,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Modalidades."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title4",
+      "art-13",
+      "Artículo 13. Control y gestión de valores y Activos fin"
     ]
   ],
   "emplazando": [
@@ -71213,6 +71357,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-58",
       "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title2",
+      "art-8",
+      "Artículo 8. Recogida de información y encuestas."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivo y ámbito."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios rectores de la red de atención "
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-45",
+      "Artículo 45. Recursos de acogida."
     ]
   ],
   "empadronadas": [
@@ -71533,6 +71701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-26",
+      "Artículo 26. Personas beneficiarias."
     ]
   ],
   "emprendidas": [
@@ -73237,6 +73411,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-19",
       "Artículo 19. Red de alerta."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-5",
+      "Artículo 5. Superviviente."
     ]
   ],
   "empresariado": [
@@ -74109,6 +74289,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-51",
       "Artículo 51. Actividades y usos autorizables."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades permitidas, autorizables y pr"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-113",
+      "Artículo 113. Actividades y usos autorizables en suelo "
     ]
   ],
   "emolumentos": [
@@ -75509,6 +75701,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificaciones de la actividad y/o las ins"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-42",
+      "Artículo 42. Objeto."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen aplicable a las actuaciones de tra"
     ]
   ],
   "embalados": [
@@ -76681,6 +76885,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Plan Estratégico para la igualdad entre mu"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisión Directora de Seguridad Alimentari"
     ]
   ],
   "embalen": [
@@ -79123,6 +79333,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
     ]
   ],
   "emission": [

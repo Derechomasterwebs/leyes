@@ -2869,6 +2869,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-16",
       "Artículo 16. Venta de productos y prestación de servici"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-38",
+      "Artículo 38. Calidad urbana y cohesión social."
     ]
   ],
   "localizada": [
@@ -3135,6 +3141,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicios de información y primera atenció"
     ]
   ],
   "localizacion": [
@@ -9781,6 +9811,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-60",
       "Artículo 60. Disolución, liquidación y extinción."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-138",
+      "Artículo 138. Supervisión continua del sector público i"
     ]
   ],
   "logro": [
@@ -11147,6 +11183,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Prestaciones propias y complementarias del "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificaciones."
     ]
   ],
   "localizarse": [
@@ -12397,6 +12445,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-66",
       "Artículo 66. Retribuciones complementarias del personal"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación por los elementos variables co"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-57",
+      "Artículo 57. Conceptos retributivos."
     ]
   ],
   "logra": [
@@ -12997,6 +13075,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-19",
       "Artículo 19. Usos permitidos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
     ]
   ],
   "logren": [
@@ -13089,6 +13173,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-136",
       "Artículo 136. Proyecto lingüístico de centro."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
     ]
   ],
   "loterias": [
@@ -13673,6 +13763,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-33",
       "Artículo 33. Los productos turísticos y marcas turístic"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de elaboración y aprobación "
     ]
   ],
   "localidades": [
@@ -14865,6 +14961,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-11",
       "Artículo 11. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-46",
+      "Artículo 46. Vigencia."
     ]
   ],
   "lograre": [
@@ -15139,6 +15241,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-103",
       "Artículo 103. Coordinación del ejercicio de las compete"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-22",
+      "Artículo 22. Estrategia de detección y atención sanitar"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-28",
+      "Artículo 28. Estrategia de detección y atención social."
     ]
   ],
   "longitudinal": [
@@ -15683,6 +15797,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones de las comunidades castellanas y"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-7",
+      "Artículo 7. De la actividad y la práctica escénica del "
     ]
   ],
   "locomocion": [
@@ -15889,6 +16009,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-102",
+      "Artículo 102. Anticipos de caja fija."
     ]
   ],
   "localizado": [
@@ -16149,6 +16275,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-26",
+      "Artículo 26. Centros para alojamiento temporal."
     ]
   ],
   "longitud": [
@@ -17107,6 +17239,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-189",
       "Artículo 189. Solución extrajudicial de conflictos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "lograse": [
@@ -18831,6 +18969,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-31",
       "Artículo 31. Deber de auxilio y colaboración."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-149",
+      "Artículo 149. Reparcelación."
     ]
   ],
   "logo": [
@@ -20289,6 +20433,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-77",
       "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "locucion": [
@@ -20555,6 +20705,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1990-2732",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "loteria": [
@@ -21131,6 +21287,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-134",
       "Artículo 134. Intérpretes del patrimonio."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "localizables": [

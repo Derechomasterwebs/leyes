@@ -3493,6 +3493,60 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-25",
       "Artículo 25. Recursos edáficos y geológicos."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-85",
+      "Artículo 85. Deberes legales de uso, conservación y reh"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-86",
+      "Artículo 86. Deber de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-92",
+      "Artículo 92. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-111",
+      "Artículo 111. Actividades prohibidas e incompatibles."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-15",
+      "Artículo 15. Suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
     ]
   ],
   "erradicar": [
@@ -4083,6 +4137,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivo y ámbito."
     ]
   ],
   "eran": [
@@ -4639,6 +4699,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "erario": [
@@ -6167,6 +6233,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-43",
       "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-254",
+      "Artículo 254. Infracciones de las entidades privadas co"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-17",
+      "Artículo 17. Acceso y subsanación."
     ]
   ],
   "erupcion": [
@@ -6651,6 +6729,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-101",
       "Artículo 101. Edificios fuera de ordenación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-82",
+      "Artículo 82. Edificios fuera de ordenación."
     ]
   ],
   "erizos": [

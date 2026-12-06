@@ -3609,6 +3609,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
     ]
   ],
   "nauticas": [
@@ -7099,6 +7105,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
     ]
   ],
   "navales": [
@@ -10833,6 +10845,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-76",
       "Artículo 76. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Fiestas y excursiones en barcos."
     ]
   ],
   "naval": [
@@ -19663,6 +19681,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title15",
       "art-243",
       "Artículo 243. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "naciones": [
@@ -21541,6 +21565,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes navarros de salud y encuestas."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-30",
+      "Artículo 30. Planes navarros de servicios sociales y en"
     ]
   ],
   "navarro": [
@@ -22407,6 +22449,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-24",
       "Artículo 24. Competencia y Procedimiento para su declar"
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-5",
+      "Artículo 5. Retribución de la carrera profesional."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-7",
+      "Artículo 7. Periodos de permanencia en cada estamento y"
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-8",
+      "Artículo 8. Baremo para la valoración del desarrollo y "
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-10",
+      "Artículo 10. Acreditación."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación por los elementos variables co"
     ]
   ],
   "nacionalidades": [
@@ -26819,6 +26897,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-21",
       "Artículo 21. Fuentes y exigibilidad de las obligaciones"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-41",
+      "Artículo 41. Fuentes de las obligaciones."
     ]
   ],
   "naceran": [
@@ -29775,6 +29859,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-16",
       "Artículo 16. Inserción de comunicación comercial que no"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "narrar": [
@@ -30961,6 +31057,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-43",
       "Artículo 43. Políticas de empleo."
+    ]
+  ],
+  "narren": [
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

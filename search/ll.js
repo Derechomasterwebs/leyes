@@ -8965,6 +8965,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-44",
       "Artículo 44. Declaración de utilidad pública de los pro"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-20",
+      "Artículo 20. Del movimiento asociativo."
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las competencias de las entida"
     ]
   ],
   "llevan": [
@@ -10697,6 +10709,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-99",
       "Artículo 99. Prescripción."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-165",
+      "Artículo 165. Prescripción."
     ]
   ],
   "llegue": [
@@ -17245,6 +17263,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-31",
       "Artículo 31. Derecho a la información y participación."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-8",
+      "Artículo 8. Localización de las entidades constitutivas"
     ]
   ],
   "llegaren": [
@@ -19929,6 +19953,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-25",
+      "Artículo 25. Contabilidad."
     ]
   ],
   "llamados": [
@@ -20573,6 +20609,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-165",
+      "Artículo 165. Prescripción."
     ]
   ],
   "llamando": [
@@ -21413,6 +21455,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto social."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición del patronato."
     ]
   ],
   "llamaran": [
@@ -27253,6 +27301,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión para el Fomento del Civismo en Zo"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-11",
+      "Artículo 11. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Delegación de competencias."
     ]
   ],
   "lloret": [
@@ -27489,6 +27561,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-64",
       "Artículo 64. Tramitación."
+    ]
+  ],
+  "llevant": [
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ]
 };

@@ -6289,6 +6289,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-4",
+      "Artículo 4. Informe de inexistencia de duplicidades."
     ]
   ],
   "gestores": [
@@ -11089,6 +11101,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de alto cargo."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Régimen aplicable y percepciones de los"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-75",
+      "Artículo 75. Autorización de gastos plurianuales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-94",
+      "Artículo 94. Competencia en materia de gestión de gasto"
     ]
   ],
   "geograficos": [
@@ -18631,6 +18673,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-47",
       "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237",
+      "Artículo 237. Gestión."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros sistemas de gestión."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y dirección de la actividad urbanís"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-71",
+      "Artículo 71. Actuaciones de normalización."
     ]
   ],
   "gestionan": [
@@ -19607,6 +19673,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "genetico": [
@@ -23825,6 +23897,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Propiedad y titularidad de líneas directas"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento y apoyo a la creación e"
     ]
   ],
   "generalista": [
@@ -24423,6 +24501,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-103",
       "Artículo 103. Plan de Inspección en materia de vivienda"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
     ]
   ],
   "gestionado": [
@@ -26149,6 +26245,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-136",
       "Artículo 136. Propuestas de adjudicación."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-118",
+      "Artículo 118. Fiscalización e intervención previa de re"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-191",
+      "Artículo 191. Hechos que generan responsabilidad patrim"
     ]
   ],
   "geolocalizacion": [
@@ -29148,6 +29262,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2006-9008",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2017-12907",
       "title7",
       "art-199",
       "Artículo 199. Declaración de ruina."
@@ -36009,6 +36129,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para el desarrollo del Plan Gene"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento y apoyo a la creación e"
     ]
   ],
   "generadora": [
@@ -37165,6 +37297,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-242",
+      "Artículo 242. Delimitación de zonas."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los patronos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title7",
+      "art-32",
+      "Artículo 32. Asociaciones de protección y defensa de lo"
     ]
   ],
   "generica": [
@@ -44553,6 +44703,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines generales."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title8",
+      "art-53",
+      "Artículo 53. Suelos contaminados y suelos alterados."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title8",
+      "art-57",
+      "Artículo 57. Niveles genéricos de referencia."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
     ]
   ],
   "gestacion": [
@@ -45787,6 +45955,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "geograficamente": [
@@ -46241,6 +46415,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-29",
       "Artículo 29. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-40",
+      "Artículo 40. Detección y atención en materia de mutilac"
     ]
   ],
   "genocidio": [
@@ -47675,6 +47861,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-107",
       "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización urbanística de las Entidades "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-136",
+      "Artículo 136. Entidades para la gestión urbanística."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-67",
+      "Artículo 67. Entidades para la gestión urbanística."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title7",
+      "art-134",
+      "Artículo 134. Organización urbanística de la Administra"
     ]
   ],
   "gestionaran": [
@@ -48259,6 +48469,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-38",
       "Artículo 38. Áreas para la regeneración y renovación ur"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237",
+      "Artículo 237. Gestión."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title6",
+      "art-123",
+      "Artículo 123. Objeto."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
     ]
   ],
   "gestoria": [
@@ -48647,6 +48875,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-55",
       "Artículo 55. Segunda actividad."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-26",
+      "Artículo 26. Integración de criterios climáticos en la "
     ]
   ],
   "generaria": [
@@ -49817,6 +50051,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title2",
+      "art-8",
+      "Artículo 8. Recogida de información y encuestas."
     ]
   ],
   "geofisicos": [
@@ -51335,6 +51575,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-25",
       "Artículo 25. Recursos edáficos y geológicos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio informativo o anteproyecto: defini"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación de los proyectos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-24",
+      "Artículo 24. Supervisión."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-27",
+      "Artículo 27. Auditoría técnica."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-45",
+      "Artículo 45. Control y seguimiento de la ejecución de o"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title6",
+      "art-52",
+      "Artículo 52. El consejo asesor de túneles y otras obras"
     ]
   ],
   "geologico": [
@@ -51955,6 +52231,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-23",
       "Artículo 23. Reserva natural."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de los estudios informativos "
     ]
   ],
   "generaran": [
@@ -52413,6 +52695,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. Limitaciones de derechos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-96",
+      "Artículo 96. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-151",
+      "Artículo 151. Criterios de temporalidad de las cargas e"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "generarse": [
@@ -52697,6 +53003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-16",
+      "Artículo 16. Composición, administración y disposición "
     ]
   ],
   "generaron": [
@@ -52843,6 +53155,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos de las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-36",
+      "Artículo 36. Inclusión o exclusión de entidades constit"
     ]
   ],
   "gestionada": [
@@ -53697,6 +54015,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Plan de producción y gestión."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title1",
+      "art-19",
+      "Artículo 19. Principio de caja única."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-19",
+      "Artículo 19. Eliminación de cadáveres de animales muert"
     ]
   ],
   "germenes": [
@@ -54229,6 +54559,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio informativo o anteproyecto: defini"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-45",
+      "Artículo 45. Control y seguimiento de la ejecución de o"
     ]
   ],
   "gestionarlos": [
@@ -54731,6 +55073,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-33",
       "Artículo 33. Participación en los servicios de ajuste d"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-4",
+      "Artículo 4. Agilización de procedimientos administrativ"
     ]
   ],
   "gestionable": [
@@ -55939,6 +56287,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-110",
       "Artículo 110. Liberación de especies no autóctonas."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-51",
+      "Artículo 51. Creación de la red de laboratorios de salu"
     ]
   ],
   "gerontologica": [
@@ -57766,6 +58120,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -59741,6 +60101,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-248",
       "Artículo 248. Facultades del edificador."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title8",
+      "art-56",
+      "Artículo 56. Antiguos vertederos de residuos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio informativo o anteproyecto: defini"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación de los proyectos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-24",
+      "Artículo 24. Supervisión."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-27",
+      "Artículo 27. Auditoría técnica."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-45",
+      "Artículo 45. Control y seguimiento de la ejecución de o"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title6",
+      "art-52",
+      "Artículo 52. El consejo asesor de túneles y otras obras"
     ]
   ],
   "geomecanicas": [
@@ -60307,6 +60709,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-109",
       "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gel": [
@@ -63257,6 +63665,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-39",
       "Artículo 39. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-31",
+      "Artículo 31. Concepto y características."
     ]
   ],
   "genomicas": [
@@ -63321,6 +63735,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-234",
       "Artículo 234. Adjudicación conjunta de contratos de ser"
+    ]
+  ],
+  "gestib": [
+    [
+      "BOE-A-2020-8010",
+      "title2",
+      "art-3",
+      "Artículo 3. Características generales."
+    ]
+  ],
+  "gestualidad": [
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

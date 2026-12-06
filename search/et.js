@@ -6317,6 +6317,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-99",
       "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
     ]
   ],
   "eticos": [
@@ -12049,6 +12061,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de sensibilización social e inform"
     ]
   ],
   "etnicos": [
@@ -12917,6 +12941,48 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-62",
       "Artículo 62. Bienestar animal."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-6",
+      "Artículo 6. Transporte de animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y mantenimiento de animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title6",
+      "art-31",
+      "Artículo 31. Educación."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "etologia": [
@@ -14037,6 +14103,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-70",
       "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
     ]
   ],
   "etnologicos": [
@@ -14281,6 +14353,20 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ]
+  ],
+  "etilicas": [
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ]
 };

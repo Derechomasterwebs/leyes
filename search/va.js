@@ -15617,6 +15617,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen de prohibiciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105-bis",
+      "Artículo 105 bis. Actos sujetos a declaración responsab"
     ]
   ],
   "valores": [
@@ -20149,6 +20155,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación en la vida política de la Com"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-58",
+      "Artículo 58. Plan General Municipal."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-60",
+      "Artículo 60. Planes Parciales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-61",
+      "Artículo 61. Planes Especiales."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen general y especialidades."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title12",
+      "art-47",
+      "Artículo 47. Obligación de información."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title3",
+      "art-7",
+      "Artículo 7. Otras medidas en materia de servicios socia"
     ]
   ],
   "variables": [
@@ -24599,6 +24653,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-126",
       "Artículo 126. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-83",
+      "Artículo 83. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-15",
+      "Artículo 15. Registro general de subvenciones de la Com"
     ]
   ],
   "valoraciones": [
@@ -27293,6 +27359,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-24",
       "Artículo 24. Usos compatibles en los suelos calificados"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias delegadas."
     ]
   ],
   "valorando": [
@@ -29067,6 +29145,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-248",
       "Artículo 248. Procedimiento previo a las convocatorias "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-109",
+      "Artículo 109. Venta y sustitución forzosas."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-12",
+      "Artículo 12. Comunicación con fines científicos."
     ]
   ],
   "vasco": [
@@ -31415,6 +31505,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-143",
       "Artículo 143. Tramitación del expediente de modificació"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisiones de Evaluación."
     ]
   ],
   "variar": [
@@ -33735,6 +33837,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-26",
       "Artículo 26. Determinación y revisión de la cuantía."
+    ],
+    [
+      "BOE-A-2026-1682",
+      "title1",
+      "articulo-unico-incremento-del-importe-de-las-plazas-y-del-se",
+      "Artículo único. Incremento del importe de las plazas y "
     ]
   ],
   "validas": [
@@ -35239,6 +35347,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-186",
       "Artículo 186. Contenido de los pliegos reguladores de l"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificidades relativas a la admisibilid"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-24",
+      "Artículo 24. Supervisión."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title4",
+      "art-37",
+      "Artículo 37. Selección de los contratistas y los proced"
     ]
   ],
   "variaran": [
@@ -35325,6 +35451,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-110",
       "Artículo 110. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-149",
+      "Artículo 149. El control contable y los principios cont"
     ]
   ],
   "valorarse": [
@@ -36059,6 +36191,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-31",
       "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de uso en suelo rústico."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valorados": [
@@ -38365,6 +38509,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
     ]
   ],
   "valencia": [
@@ -44169,6 +44319,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "valuable": [
@@ -45223,6 +45379,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
     ]
   ],
   "variado": [
@@ -47679,6 +47847,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-24",
       "Artículo 24. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36",
+      "Artículo 36. Sostenibilidad y protección del medio ambi"
     ]
   ],
   "valle": [
@@ -48277,6 +48451,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title13",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-106",
+      "Artículo 106. Órdenes de ejecución."
     ]
   ],
   "valorizar": [
@@ -48827,6 +49007,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-55",
       "Artículo 55. Acceso y permanencia en la vivienda."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "varian": [
@@ -52477,6 +52663,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-18",
+      "Artículo 18. De la asistencia sanitaria pública."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-17",
+      "Artículo 17. Tratamiento sanitario y esterilización."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "varsovia": [
@@ -56885,6 +57095,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-18",
+      "Artículo 18. Especificidades de la contratación de proy"
     ]
   ],
   "validara": [
@@ -57185,6 +57401,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-17",
+      "Artículo 17. Tratamiento sanitario y esterilización."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "vaga": [
@@ -57205,6 +57439,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-35",
       "Artículo 35. Solicitudes imprecisas."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vasos": [
@@ -57309,6 +57549,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-25",
       "Artículo 25. Medidas de prevención de envases."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas de prevención de envases y de gest"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-27",
+      "Artículo 27. Eventos públicos."
     ]
   ],
   "vaso": [
@@ -58365,6 +58617,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-15",
+      "Artículo 15. Registro general de subvenciones de la Com"
     ]
   ],
   "varela": [
@@ -58613,6 +58871,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title13",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-115",
+      "Artículo 115. Vivienda unifamiliar en suelo no urbaniza"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-116",
+      "Artículo 116. Viviendas en barrios rurales tradicionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-192",
+      "Artículo 192. Actos sujetos a declaración responsable o"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105-bis",
+      "Artículo 105 bis. Actos sujetos a declaración responsab"
     ]
   ],
   "valiosa": [
@@ -61277,6 +61559,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "vaporice": [
@@ -61783,6 +62071,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-353",
       "Artículo 353. Valoración de las participaciones o de la"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-99",
+      "Artículo 99. Competencia y procedimiento."
     ]
   ],
   "vasculares": [
@@ -62861,6 +63155,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ]
+  ],
+  "vascofona": [
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-46",
+      "Artículo 46. Carácter de la formación."
     ]
   ]
 };

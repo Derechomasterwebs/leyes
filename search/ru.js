@@ -601,6 +601,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ],
   "rural": [
@@ -2231,6 +2243,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-27",
+      "Artículo 27. De la recepción de la propuesta escénica p"
     ]
   ],
   "ruct": [
@@ -3533,6 +3557,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-44",
       "Artículo 44. Contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias de administración de los recu"
     ]
   ],
   "rurales": [
@@ -5939,6 +5969,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-201",
       "Artículo 201. Registro de Solares."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-190",
+      "Artículo 190. Actos sujetos a licencia."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-97",
+      "Artículo 97. Actos sujetos a licencia."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-107",
+      "Artículo 107. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-108",
+      "Artículo 108. Ruina inminente."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-109",
+      "Artículo 109. Venta y sustitución forzosas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title6",
+      "art-131",
+      "Artículo 131. Derechos de tanteo y retracto."
     ]
   ],
   "ruptura": [
@@ -6523,6 +6595,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-211",
       "Artículo 211. Mantenimiento de su equilibrio económico."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-63",
+      "Artículo 63. Derecho a la asistencia jurídica especiali"
     ]
   ],
   "ruinosas": [
@@ -7397,6 +7475,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-49",
+      "Artículo 49. Determinaciones que constituyen la ordenac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-97",
+      "Artículo 97. Derechos de los propietarios de suelo urba"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-145",
+      "Artículo 145. Parcelación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de uso en suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-41",
+      "Artículo 41. Determinaciones de ordenación general."
     ]
   ],
   "rusticos": [
@@ -10899,6 +11025,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-148",
+      "Artículo 148. Régimen de las parcelaciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-190",
+      "Artículo 190. Actos sujetos a licencia."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-214",
+      "Artículo 214. Infracciones leves."
     ]
   ],
   "ruinas": [
@@ -12179,6 +12329,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "rubricara": [
@@ -12276,6 +12432,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2006-9008",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2017-12907",
       "title7",
       "art-199",
       "Artículo 199. Declaración de ruina."

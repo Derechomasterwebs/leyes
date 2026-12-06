@@ -4417,6 +4417,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-47",
       "Artículo 47. Negativa a recibir una técnica o procedimi"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "oiran": [

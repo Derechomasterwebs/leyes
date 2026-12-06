@@ -4149,6 +4149,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-49",
       "Artículo 49. Ordenación de infraestructuras de generaci"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-114",
+      "Artículo 114. Delimitación de áreas específicas."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de viviendas de titularidad pública."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito de intervención."
     ]
   ],
   "ubicaciones": [
@@ -4559,6 +4583,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-119",
+      "Artículo 119. Fiscalización e intervención previa de mu"
     ]
   ],
   "ubiquen": [
@@ -6147,6 +6177,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-73",
       "Artículo 73. Junta rectora."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compañías residentes."
     ]
   ],
   "ubicada": [
@@ -7329,6 +7365,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios rectores de la actividad de reh"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
     ]
   ],
   "ubicado": [
@@ -8425,6 +8467,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-49",
       "Artículo 49. Ordenación de infraestructuras de generaci"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-26",
+      "Artículo 26. Centros para alojamiento temporal."
     ]
   ],
   "ubicar": [
@@ -8793,6 +8841,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-41",
       "Artículo 41. Requisitos para la declaración de proyecto"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-61",
+      "Artículo 61. Planes Especiales."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-49",
+      "Artículo 49. Planes especiales de reforma interior."
     ]
   ],
   "ubicara": [
@@ -8963,6 +9029,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-102",
       "Artículo 102. Condiciones particulares de los usos perm"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-11",
+      "Artículo 11. Asociación de Entidades Locales para la ej"
     ]
   ],
   "ubicuidad": [
@@ -9131,6 +9203,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "ubicandolos": [
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para el desarrollo del Plan Gene"
     ]
   ]
 };

@@ -6447,6 +6447,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones administrativas respecto de l"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "garantizan": [
@@ -21265,6 +21271,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-18",
       "Artículo 18. Superficie."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
     ]
   ],
   "ganaderia": [
@@ -22295,6 +22307,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y mantenimiento de animales."
     ]
   ],
   "gases": [
@@ -26721,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-29",
+      "Artículo 29. Del público en la recepción escénica."
     ]
   ],
   "garantes": [
@@ -27083,6 +27107,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-79",
       "Artículo 79. Concurso de proyectos."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
     ]
   ],
   "gasolinas": [
@@ -28535,6 +28565,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
     ]
   ],
   "galvanicos": [
@@ -32537,6 +32573,120 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-115",
       "Artículo 115. Inventario gallego del patrimonio natural"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Consejo de la Xunta de Galici"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de la consejería competente en ma"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-10",
+      "Artículo 10. Naturaleza, composición y funcionamiento d"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión Interdepartamenta"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-16",
+      "Artículo 16. Portal de acción climática de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos de instrumentos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-18",
+      "Artículo 18. Estrategia gallega de cambio climático."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-19",
+      "Artículo 19. Plan regional integrado de acción climátic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de acción local por el clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-21",
+      "Artículo 21. Proyecciones climáticas."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-22",
+      "Artículo 22. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-23",
+      "Artículo 23. Perspectiva climática en la planificación "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-27",
+      "Artículo 27. Catálogos de cláusulas climáticas para la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-32",
+      "Artículo 32. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-33",
+      "Artículo 33. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-35",
+      "Artículo 35. Fondos para la transición climática y circ"
     ]
   ],
   "gallegos": [
@@ -32647,6 +32797,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-6",
       "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
     ]
   ],
   "gallegas": [
@@ -32817,6 +32973,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de conservación."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de acción local por el clima."
     ]
   ],
   "galleguidad": [
@@ -33037,6 +33211,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de alto cargo."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "garantista": [
@@ -33527,6 +33713,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-15",
+      "Artículo 15. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-16",
+      "Artículo 16. Impuestos cubiertos."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title7",
+      "art-22",
+      "Artículo 22. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-37",
+      "Artículo 37. Transmisión de elementos patrimoniales."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-44",
+      "Artículo 44. Entidad de inversión o entidad de inversió"
     ]
   ],
   "gama": [
@@ -33895,6 +34123,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-21",
       "Artículo 21. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title2",
+      "art-8",
+      "Artículo 8. Recogida de información y encuestas."
     ]
   ],
   "gananciales": [
@@ -36193,6 +36427,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para la tramitación de la com"
     ]
   ],
   "gaseoso": [
@@ -38145,6 +38385,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-211-13",
       "Artículo 211-13. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
     ]
   ],
   "gastados": [
@@ -39741,6 +39987,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría con fines comerciales y venta de anim"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-15",
+      "Artículo 15. Plazos de identificación, cambio de titula"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio y eutanasia de los animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title5",
+      "art-28",
+      "Artículo 28. Control de poblaciones de animales en zona"
     ]
   ],
   "gala": [
@@ -39779,6 +40061,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-21",
       "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "garros": [
@@ -41013,6 +41301,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-15",
       "Artículo 15. Fabricación de equipos de protección indiv"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-6",
+      "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
     ]
   ],
   "galisancho": [
@@ -41233,6 +41527,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "gasteiz": [
@@ -42807,6 +43107,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "garse": [
@@ -43469,6 +43775,22 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "galga": [
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
+    ]
+  ],
+  "gasas": [
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ]
 };

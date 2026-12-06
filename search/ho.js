@@ -655,6 +655,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. Órgano de asesoramiento, participación y c"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-49",
+      "Artículo 49. Determinaciones que constituyen la ordenac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinaciones sobre vivienda."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-101",
+      "Artículo 101. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
     ]
   ],
   "horizonte": [
@@ -1437,6 +1467,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-42",
       "Artículo 42. Modalidad de reducción de emisiones del Si"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "homologaciones": [
@@ -4367,6 +4427,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-91",
       "Artículo 91. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
     ]
   ],
   "hora": [
@@ -9419,6 +9485,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-106",
       "Artículo 106. Condiciones especiales de ejecución del c"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-7",
+      "Artículo 7. De la actividad y la práctica escénica del "
     ]
   ],
   "homologado": [
@@ -17263,6 +17347,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-36",
       "Artículo 36. Fomento de las nuevas tecnologías para la "
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-24",
+      "Artículo 24. Protocolos de actuación y coordinación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención administrativa en protección "
     ]
   ],
   "hospitalizados": [
@@ -19353,6 +19455,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-45",
       "Artículo 45. Valores de referencia."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de ordenación detallada."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-73",
+      "Artículo 73. Limitación de los créditos."
     ]
   ],
   "homogenea": [
@@ -20545,6 +20677,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-112",
       "Artículo 112. Planificación de recursos humanos."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title3",
+      "art-38",
+      "Artículo 38. Fines generales."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title3",
+      "art-39",
+      "Artículo 39. Funciones."
     ]
   ],
   "hoteles": [
@@ -20985,6 +21129,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-16",
       "Artículo 16. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros sistemas de gestión."
     ]
   ],
   "hostales": [
@@ -21841,6 +21991,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-179",
       "Artículo 179. Zonas complementarias de explotación come"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas de prevención de envases y de gest"
     ]
   ],
   "homofobia": [
@@ -24267,6 +24423,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
     ]
   ],
   "honorables": [
@@ -31493,6 +31655,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-27",
       "Artículo 27. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-70",
+      "Artículo 70. Reconocimientos, honores y recompensas."
     ]
   ],
   "horarias": [
@@ -32203,6 +32377,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-48",
       "Artículo 48. Clases de servicios de transporte a la dem"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
     ]
   ],
   "honorifica": [
@@ -34831,6 +35011,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-113",
+      "Artículo 113. Actividades y usos autorizables en suelo "
     ]
   ],
   "horcajadas": [
@@ -37481,6 +37667,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "honesta": [
@@ -37947,6 +38139,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "hospedajes": [
@@ -38197,6 +38395,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-16",
       "Artículo 16. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso a transportes y establecimientos."
     ]
   ],
   "homogeneizados": [
@@ -38291,6 +38495,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-37",
       "Artículo 37. Aprovechamiento urbanístico."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-101",
+      "Artículo 101. Aprovechamiento medio."
     ]
   ],
   "hospitalarias": [
@@ -38791,6 +39007,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-68",
       "Artículo 68. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-74",
+      "Artículo 74. Faltas muy graves."
     ]
   ],
   "hormona": [
@@ -39083,6 +39305,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title9",
+      "art-72",
+      "Artículo 72. Dimensión colectiva del derecho a la repar"
     ]
   ],
   "hongos": [
@@ -40461,6 +40689,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-29",
       "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros sistemas de gestión."
     ]
   ],
   "hosp": [
@@ -42013,6 +42247,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-24",
       "Artículo 24. Atención específica a hijas e hijos menore"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "house": [
@@ -42131,6 +42371,28 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ]
+  ],
+  "homonima": [
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-64",
+      "Artículo 64. Declaración de fuera de ordenación."
+    ]
+  ],
+  "hour": [
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ]
 };

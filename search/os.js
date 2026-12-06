@@ -3697,6 +3697,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title9",
       "art-262-4",
       "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación de la Generalidad."
     ]
   ],
   "ostentaran": [
@@ -7237,6 +7243,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-26",
+      "Artículo 26. Atribución del impuesto complementario pri"
     ]
   ],
   "ostentado": [
@@ -8021,6 +8033,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
     ]
   ],
   "oscilar": [
@@ -9389,6 +9407,240 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Técnica de Tejidos."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-5",
+      "Artículo 5. Retribución de la carrera profesional."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-7",
+      "Artículo 7. Periodos de permanencia en cada estamento y"
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-8",
+      "Artículo 8. Baremo para la valoración del desarrollo y "
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-10",
+      "Artículo 10. Acreditación."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación por los elementos variables co"
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición y niveles de carrera profesional"
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribución de la carrera profesional."
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-6",
+      "Artículo 6. Períodos de permanencia en cada nivel y pun"
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-7",
+      "Artículo 7. Baremo y determinación de objetivos."
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de evaluación."
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-11",
+      "Artículo 11. Acreditación."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-26-bis",
+      "Artículo 26 bis."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "oseas": [

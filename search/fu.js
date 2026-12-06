@@ -7113,6 +7113,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-63",
       "Artículo 63. Principios del sistema retributivo."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-35",
+      "Artículo 35. Causas de reintegro."
     ]
   ],
   "futuro": [
@@ -8299,6 +8317,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-60",
       "Artículo 60. Mancomunidades de interés comunitario."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de Concejo."
     ]
   ],
   "funcionarios": [
@@ -23971,6 +23995,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios de la Ley."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento para la adopción de medi"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
     ]
   ],
   "fundamento": [
@@ -26279,6 +26315,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-160",
       "Artículo 160. Impugnación de actos con extralimitación "
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-48",
+      "Artículo 48. Ejecución de modificaciones o mejoras."
     ]
   ],
   "funcionalmente": [
@@ -30463,6 +30505,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-101",
       "Artículo 101. Gobierno de los municipios creados por fu"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-35",
+      "Artículo 35. Determinación del umbral de aplicación de "
     ]
   ],
   "fusionarse": [
@@ -30603,6 +30651,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-98",
       "Artículo 98. Fusión especial."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-31",
+      "Artículo 31. Fusión."
     ]
   ],
   "futuros": [
@@ -32511,6 +32565,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-122",
       "Artículo 122. Contenido del convenio de adscripción."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición del patronato."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-30",
+      "Artículo 30. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-33",
+      "Artículo 33. Escisión."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-36",
+      "Artículo 36. El Protectorado."
     ]
   ],
   "funcionalidades": [
@@ -33841,6 +33937,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-73",
       "Artículo 73. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de Concejo."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-15",
+      "Artículo 15. Disolución."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "fumando": [
@@ -37121,6 +37235,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-27",
       "Artículo 27. Principios de organización y actuación. Re"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-8",
+      "Artículo 8. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-35",
+      "Artículo 35. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-11",
+      "Artículo 11. Personas beneficiarias."
     ]
   ],
   "funciona": [
@@ -40355,6 +40493,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-103",
       "Artículo 103. Renuncia a la adjudicación del contrato y"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105",
+      "Artículo 105. Supuestos de interés general."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title8",
+      "art-46",
+      "Artículo 46. Efectos."
     ]
   ],
   "funde": [
@@ -41969,6 +42119,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-95",
       "Artículo 95. Procedimiento de desahucio administrativo "
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas beneficiarias"
     ]
   ],
   "fundacionales": [
@@ -42511,6 +42667,96 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-33",
       "Artículo 33. Reconocimiento e inscripción."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del patronato."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Protectorado: carácter y funciones."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title2",
+      "art-8",
+      "Artículo 8. Estatutos."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronato."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los patronos o "
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-16",
+      "Artículo 16. Composición, administración y disposición "
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-18",
+      "Artículo 18. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-20",
+      "Artículo 20. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-21",
+      "Artículo 21. Actividades de la fundación."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-23",
+      "Artículo 23. Destino de rentas e ingresos."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-25",
+      "Artículo 25. Contabilidad."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-33",
+      "Artículo 33. Escisión."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-40",
+      "Artículo 40. Funciones en relación con el patrimonio de"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-41",
+      "Artículo 41. Funciones relativas al cumplimiento de fin"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-42",
+      "Artículo 42. Funciones en relación con la modificación,"
     ]
   ],
   "fusionadas": [
@@ -42675,6 +42921,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-59",
       "Artículo 59. Condiciones particulares."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title8",
+      "art-48",
+      "Artículo 48. Actos inscribibles."
     ]
   ],
   "fundados": [
@@ -44745,6 +44997,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-163",
       "Artículo 163. Contenido de los proyectos de obras."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
     ]
   ],
   "funerales": [
@@ -45313,6 +45571,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-15",
       "Artículo 15. Asamblea constituyente."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-67",
+      "Artículo 67. Entidades para la gestión urbanística."
     ]
   ],
   "fundicion": [
@@ -47471,6 +47735,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title4",
+      "art-6",
+      "Artículo 6. Reglas relativas a las aportaciones dinerar"
     ]
   ],
   "fundamentarlo": [
@@ -50043,6 +50313,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-124",
       "Artículo 124. Régimen de la reclamación especial en mat"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio informativo o anteproyecto: defini"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de los estudios informativos "
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación de los proyectos."
     ]
   ],
   "funcionado": [
@@ -51209,6 +51497,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-19",
       "Artículo 19. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-63",
+      "Artículo 63. Escalas retributivas."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
     ]
   ],
   "fundamentaron": [
@@ -52753,6 +53053,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-78",
       "Artículo 78. Contabilidad y determinación de los result"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title2",
+      "art-10",
+      "Artículo 10. Tratamiento y cesión de datos personales."
     ]
   ],
   "funebres": [
@@ -54129,6 +54435,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-54-bis",
       "Artículo 54 bis. Fomento de la actividad comercial en l"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "funerarios": [
@@ -56245,6 +56569,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-29",
       "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-18",
+      "Artículo 18. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-35",
+      "Artículo 35. Destino del patrimonio sobrante de la liqu"
     ]
   ],
   "fusione": [
@@ -56319,6 +56655,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-125",
       "Artículo 125. Limitación en la deducibilidad de gastos "
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-35",
+      "Artículo 35. Determinación del umbral de aplicación de "
     ]
   ],
   "fuga": [
@@ -56717,6 +57059,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-74",
       "Artículo 74. Graves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-26",
+      "Artículo 26. Centros para alojamiento temporal."
     ]
   ],
   "fuerte": [
@@ -57025,6 +57373,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-62",
       "Artículo 62. Proyectos de interés autonómico para la cr"
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "fundadora": [
@@ -57057,6 +57411,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-12",
+      "Artículo 12. Sustitución y suspensión de los patronos o"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-29",
+      "Artículo 29. Autocontratación."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-41",
+      "Artículo 41. Funciones relativas al cumplimiento de fin"
     ]
   ],
   "futbolisticas": [
@@ -57247,6 +57619,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-97",
       "Artículo 97. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-31",
+      "Artículo 31. Fusión."
     ]
   ],
   "funcione": [
@@ -60485,6 +60863,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-71",
       "Artículo 71. Requisitos para el acceso al empleo públic"
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-12",
+      "Artículo 12. Funcionarización de personal laboral."
     ]
   ],
   "fustes": [

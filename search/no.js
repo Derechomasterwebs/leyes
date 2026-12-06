@@ -13779,6 +13779,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-74",
+      "Artículo 74. Faltas muy graves."
     ]
   ],
   "normalidad": [
@@ -14369,6 +14375,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes territoriales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "notificado": [
@@ -25189,6 +25201,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-159",
       "Artículo 159. Diligencias previas."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-195",
+      "Artículo 195. Diligencias previas."
     ]
   ],
   "notaria": [
@@ -25593,6 +25611,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-84",
       "Artículo 84. Ejercicio del derecho de tanteo y retracto"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
     ]
   ],
   "notificar": [
@@ -27633,6 +27657,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-132",
       "Artículo 132. Régimen de trabajo."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "noventa": [
@@ -29113,6 +29149,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación por los elementos variables co"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-7",
+      "Artículo 7. Crédito horario sindical."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-57",
+      "Artículo 57. Conceptos retributivos."
     ]
   ],
   "noche": [
@@ -29547,6 +29631,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis."
     ]
   ],
   "normalmente": [
@@ -35159,6 +35255,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-29",
       "Artículo 29. Concesión directa."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-78",
+      "Artículo 78. Transferencias internas y aportaciones al "
     ]
   ],
   "notificaciones": [
@@ -38227,6 +38341,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-28",
+      "Artículo 28. Concesión nominativa."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-78",
+      "Artículo 78. Transferencias internas y aportaciones al "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-86",
+      "Artículo 86. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-93",
+      "Artículo 93. Competencia en materia de gestión de gasto"
     ]
   ],
   "nomenclatura": [
@@ -44345,6 +44483,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-99",
       "Artículo 99. Régimen de los valores representativos de "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-78",
+      "Artículo 78. Transferencias internas y aportaciones al "
     ]
   ],
   "notablemente": [
@@ -46947,6 +47091,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-85",
       "Artículo 85. Aplicación del sistema dinámico de compra."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-99",
+      "Artículo 99. Competencia y procedimiento."
     ]
   ],
   "notoriamente": [
@@ -47667,6 +47817,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Sindicato de tenedores de bonos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-93",
+      "Artículo 93. Competencia en materia de gestión de gasto"
     ]
   ],
   "nominales": [
@@ -49939,6 +50095,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-54",
+      "Artículo 54. Jornadas y horarios."
     ]
   ],
   "notas": [
@@ -51155,6 +51323,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-54",
+      "Artículo 54. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-109",
+      "Artículo 109. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title6",
+      "art-185",
+      "Artículo 185. Medios de recaudación y pago."
     ]
   ],
   "noniesdecies": [
@@ -52041,6 +52227,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-33",
+      "Artículo 33. Representantes."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title6",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2021-9064",
+      "title1",
+      "art-1",
+      "Artículo 1. Procedimiento extraordinario para la reducc"
     ]
   ],
   "nonies": [
@@ -52527,6 +52737,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28-ter",
       "Artículo 28 ter. Memoria de Análisis de Impacto Normati"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguimiento y control del Plan de Residuos"
+    ],
+    [
+      "BOE-A-2020-8010",
+      "title2",
+      "art-3",
+      "Artículo 3. Características generales."
     ]
   ],
   "notorias": [
@@ -52729,6 +52951,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-43",
       "Artículo 43. Complemento a las pensiones no contributiv"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-28",
+      "Artículo 28. Concesión nominativa."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-120",
+      "Artículo 120. Exención de fiscalización."
     ]
   ],
   "notoria": [
@@ -53457,6 +53691,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-25",
       "Artículo 25. Monumento natural."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-69",
+      "Artículo 69. Situación administrativa de segunda activi"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "nombrarse": [
@@ -53723,6 +53981,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-64",
       "Artículo 64. Instrucción."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-8",
+      "Artículo 8. Beneficiarios."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-11",
+      "Artículo 11. Personas beneficiarias."
     ]
   ],
   "nombradas": [
@@ -55343,6 +55613,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-49",
+      "Artículo 49. Libre designación."
     ]
   ],
   "nombrada": [
@@ -56387,6 +56663,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-43",
       "Artículo 43. Composición del consejo rector."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-224",
+      "Artículo 224. Procedimiento sancionador."
     ]
   ],
   "notorios": [
@@ -56791,6 +57073,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-38",
       "Artículo 38. Nombramiento y ejercicio del alto cargo."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisión Directora de Seguridad Alimentari"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de elaboración y aprobación "
     ]
   ],
   "nominas": [
@@ -57183,6 +57477,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-14",
+      "Artículo 14. Exclusión de rentas vinculadas a la sustan"
     ]
   ],
   "notificandolo": [
@@ -57533,6 +57833,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-31",
       "Artículo 31. Convocatorias de pruebas selectivas."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
     ]
   ],
   "nomenclator": [
@@ -58365,6 +58671,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-50",
       "Artículo 50. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-117",
+      "Artículo 117. Procedimiento de autorización de activida"
     ]
   ],
   "notificarla": [
@@ -58577,6 +58889,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-217",
       "Artículo 217. Aprobación del Programa de Actuación y co"
+    ],
+    [
+      "BOE-A-2021-9064",
+      "title1",
+      "art-1",
+      "Artículo 1. Procedimiento extraordinario para la reducc"
     ]
   ],
   "nocivos": [
@@ -60903,6 +61221,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipos de gravamen en la modalidad de Actos "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-169",
+      "Artículo 169. Competencia para la formalización de las "
     ]
   ],
   "notoriedad": [
@@ -62003,6 +62327,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas relativas a los miembros del Gobier"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-26-bis",
+      "Artículo 26 bis."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-14",
+      "Artículo 14. Exclusión de rentas vinculadas a la sustan"
     ]
   ],
   "notifico": [
@@ -62541,6 +62883,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-84",
       "Artículo 84. Ejercicio del derecho de tanteo y retracto"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-34",
+      "Artículo 34. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-11",
+      "Artículo 11. Aceptación."
     ]
   ],
   "notificase": [
@@ -63269,6 +63623,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nociva": [
@@ -65069,6 +65429,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-19",
+      "Artículo 19. Normalización técnica."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title3",
+      "art-39",
+      "Artículo 39. Funciones."
     ]
   ],
   "nodo": [
@@ -65345,6 +65717,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-59-quinquies",
       "Artículo 59 quinquies. Medidas para evitar la pobreza e"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-74",
+      "Artículo 74. Faltas muy graves."
     ]
   ],
   "notificarselos": [
@@ -68795,6 +69173,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-27",
       "Artículo 27. Jefatura del Cuerpo."
+    ]
+  ],
+  "nosocomiales": [
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ]
+  ],
+  "nosocomial": [
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-50",
+      "Artículo 50. Creación de la Red de Vigilancia de la Sal"
     ]
   ]
 };

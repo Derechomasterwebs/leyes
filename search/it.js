@@ -2015,6 +2015,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-22",
+      "Artículo 22. Registro de Núcleos Zoológicos."
     ]
   ],
   "italia": [
@@ -3453,6 +3459,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-18",
       "Artículo 18. Tributos propios para la financiación del "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de fomento de la exhibición en iti"
     ]
   ],
   "its": [
@@ -3607,6 +3619,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-15",
       "Artículo 15. Venta de mercancías y prestación de servic"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ites": [

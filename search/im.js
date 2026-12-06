@@ -17935,6 +17935,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-160",
       "Artículo 160. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-70",
+      "Artículo 70. Actuaciones de urbanización."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-193",
+      "Artículo 193. Procedimiento."
     ]
   ],
   "impuesta": [
@@ -29361,6 +29373,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-135-bis",
       "Artículo 135 bis. Votación telemática."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-32",
+      "Artículo 32. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "impugnacion": [
@@ -30583,6 +30607,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2020-8010",
+      "title2",
+      "art-5",
+      "Artículo 5. No adquisición de los derechos de prioridad"
     ]
   ],
   "implementar": [
@@ -34283,6 +34313,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-46",
       "Artículo 46. Medidas complementarias a la educación esc"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-25",
+      "Artículo 25. Registro de casos."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-29",
+      "Artículo 29. Registro de casos."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-27",
+      "Artículo 27. Eventos públicos."
     ]
   ],
   "impidan": [
@@ -35985,6 +36033,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios de formación."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-112",
+      "Artículo 112. Principios de actuación."
     ]
   ],
   "impartidos": [
@@ -36617,6 +36677,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-42",
       "Artículo 42. Comisiones de evaluación."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios de formación."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title6",
+      "art-24",
+      "Artículo 24. Ayudas a las enseñanzas artísticas superio"
     ]
   ],
   "impartirse": [
@@ -40113,6 +40185,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-136",
       "Artículo 136. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas excepcionales para la convocatoria "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-10",
+      "Artículo 10. De la coordinación y colaboración de los ó"
     ]
   ],
   "impartido": [
@@ -40763,6 +40847,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-54",
       "Artículo 54. Ingreso y promoción."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-34",
+      "Artículo 34. Pruebas selectivas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title6",
+      "art-24",
+      "Artículo 24. Ayudas a las enseñanzas artísticas superio"
     ]
   ],
   "implican": [
@@ -41623,6 +41725,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-28",
       "Artículo 28. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificaciones."
     ]
   ],
   "impulse": [
@@ -48697,6 +48817,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-222",
       "Artículo 222. Pago del precio y pago en especie."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-209",
+      "Artículo 209. Expropiación por obras y usos ilegales."
     ]
   ],
   "imposibilite": [
@@ -52285,6 +52411,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-126",
       "Artículo 126. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-84",
+      "Artículo 84. Delimitación de las facultades urbanística"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-47",
+      "Artículo 47. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-149",
+      "Artículo 149. El control contable y los principios cont"
     ]
   ],
   "impugnarse": [
@@ -57259,6 +57403,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title19",
       "art-264",
       "Artículo 264. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
     ]
   ],
   "impugnable": [
@@ -63065,6 +63221,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-49",
       "Artículo 49. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-74",
+      "Artículo 74. Gastos plurianuales."
     ]
   ],
   "imparta": [
@@ -63745,6 +63907,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-32",
+      "Artículo 32. Personal funcionario en prácticas."
     ]
   ],
   "impulsara": [
@@ -68853,6 +69021,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos que debe reunir una vivienda pa"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-84",
+      "Artículo 84. Créditos provisionales."
     ]
   ],
   "implicito": [
@@ -69161,6 +69335,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-19",
       "Artículo 19. Conservación, ampliación y amortización de"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-104",
+      "Artículo 104. Limitaciones a las licencias de parcelaci"
     ]
   ],
   "imparcial": [
@@ -78575,6 +78761,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-179",
       "Artículo 179. Personas responsables."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "imprescindibles": [
@@ -80305,6 +80497,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-32",
       "Artículo 32. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-28",
+      "Artículo 28. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Gastos subvencionables."
     ]
   ],
   "imputados": [
@@ -82051,6 +82255,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-28",
       "Artículo 28. Avales."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-35",
+      "Artículo 35. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-36",
+      "Artículo 36. Causas de reintegro."
     ]
   ],
   "impugnadas": [
@@ -82443,6 +82665,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-90",
       "Artículo 90. Transparencia."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-49",
+      "Artículo 49. Aplicación de derechos y obligaciones al p"
     ]
   ],
   "impugnaran": [
@@ -82825,6 +83053,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-65",
       "Artículo 65. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-49",
+      "Artículo 49. Aplicación de derechos y obligaciones al p"
     ]
   ],
   "impediran": [
@@ -83205,6 +83445,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-72",
       "Artículo 72. Catálogos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogos."
     ]
   ],
   "imposibilitado": [
@@ -83725,6 +83971,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-69",
       "Artículo 69. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title5",
+      "art-43",
+      "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title5",
+      "art-47",
+      "Artículo 47. Órganos competentes para el ejercicio de l"
     ]
   ],
   "imposibilitada": [
@@ -84999,6 +85257,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-115",
       "Artículo 115. Selección y provisión de plazas."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas excepcionales para la convocatoria "
     ]
   ],
   "impago": [
@@ -86319,6 +86583,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-107",
+      "Artículo 107. Declaración de ruina."
     ]
   ],
   "implantaran": [
@@ -87993,6 +88263,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-72",
       "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-31",
+      "Artículo 31. De la divulgación y conservación de los bi"
     ]
   ],
   "importaciones": [
@@ -91291,6 +91567,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-9",
       "Artículo 9. Sujetos pasivos y responsables del impuesto"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-50",
+      "Artículo 50. Creación de la Red de Vigilancia de la Sal"
     ]
   ],
   "imponibles": [
@@ -96559,6 +96841,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "impactos": [
@@ -97715,6 +98003,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-23",
       "Artículo 23. Información estadística."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
     ]
   ],
   "impulsen": [
@@ -98977,6 +99271,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen de garantías."
     ]
   ],
   "imprevistas": [
@@ -100071,6 +100371,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-77",
       "Artículo 77. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-68",
+      "Artículo 68. Medidas para la seguridad en los procedimi"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title10",
+      "art-78",
+      "Artículo 78. Informe anual de seguimiento."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-16",
+      "Artículo 16. Impuestos cubiertos."
     ]
   ],
   "imposibilitare": [
@@ -100455,6 +100779,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-110",
       "Artículo 110. Órganos de selección."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "imputa": [
@@ -100757,6 +101087,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-20",
+      "Artículo 20. Iniciación."
     ]
   ],
   "imprevista": [
@@ -102043,6 +102379,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del servicio."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-10",
+      "Artículo 10. Naturaleza, composición y funcionamiento d"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title5",
+      "art-40",
+      "Artículo 40. Integración de la perspectiva climática en"
     ]
   ],
   "imponerla": [
@@ -102815,6 +103163,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-79",
       "Artículo 79. Infraestructuras básicas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title7",
+      "art-140",
+      "Artículo 140. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
     ]
   ],
   "impugnarlo": [
@@ -104175,6 +104535,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-161",
       "Artículo 161. Efectos de la resolución del contrato."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-15",
+      "Artículo 15. Publicidad de las subvenciones concedidas."
     ]
   ],
   "imperiosas": [
@@ -105569,6 +105935,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-47",
       "Artículo 47. Instalaciones solares en Planes o Proyecto"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de actuaciones compatibles con e"
     ]
   ],
   "implicitos": [
@@ -107033,6 +107411,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-18",
+      "Artículo 18. Oficina de prevención de residuos e impuls"
     ]
   ],
   "imperativas": [
@@ -107317,6 +107701,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto, principios, objeto y límites de "
     ]
   ],
   "imputara": [
@@ -108063,6 +108453,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-57",
       "Artículo 57. Responsabilidad."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
     ]
   ],
   "impedida": [
@@ -108423,6 +108825,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-141",
       "Artículo 141. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title9",
+      "art-62",
+      "Artículo 62. Procedimiento para la determinación de los"
     ]
   ],
   "implantarse": [
@@ -109831,6 +110239,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-124",
       "Artículo 124. Compensación por las presiones ejercidas "
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-20",
+      "Artículo 20. Recogida selectiva de la materia orgánica "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-106",
+      "Artículo 106. Órdenes de ejecución."
     ]
   ],
   "improcedentemente": [
@@ -111379,6 +111799,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-110",
       "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-96",
+      "Artículo 96. Reconocimiento de la obligación."
     ]
   ],
   "impidieren": [
@@ -112659,6 +113085,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-123",
       "Artículo 123. Régimen general."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
     ]
   ],
   "implementaran": [
@@ -112889,6 +113321,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-41",
       "Artículo 41. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
     ]
   ],
   "imparte": [
@@ -113179,6 +113617,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-62",
       "Artículo 62. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title6",
+      "art-24",
+      "Artículo 24. Ayudas a las enseñanzas artísticas superio"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-33",
+      "Artículo 33. De los centros o espacios de investigación"
     ]
   ],
   "imprimiran": [
@@ -116817,6 +117267,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "impidiendose": [
@@ -117041,6 +117497,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actuación pública con relación "
     ]
   ],
   "importcion": [
@@ -117655,6 +118117,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-39",
       "Artículo 39. Portal de Transparencia de Cantabria."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-ter",
+      "Artículo 36 ter. Eficiencia energética y energías renov"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "impermeabilizaciones": [
@@ -117931,6 +118411,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-20",
       "Artículo 20. Formato del rol de despacho y dotación."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-35",
+      "Artículo 35. Papeletas y sobres electorales."
     ]
   ],
   "impurezas": [
@@ -119495,6 +119981,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-20",
       "Artículo 20. El suelo urbanizable."
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
     ]
   ],
   "importadora": [
@@ -121365,6 +121857,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-35",
       "Artículo 35. Solicitudes imprecisas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-195",
+      "Artículo 195. Procedimiento general para los actos suje"
     ]
   ],
   "impedirlos": [
@@ -122315,6 +122813,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-40",
       "Artículo 40. Transparencia en la Administración de la C"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-4",
+      "Artículo 4. Interés público de la arquitectura."
     ]
   ],
   "impondria": [

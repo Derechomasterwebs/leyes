@@ -3199,6 +3199,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-41",
       "Artículo 41. El diseño de lotes."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del patronato."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-57",
+      "Artículo 57. Revisión."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-16",
+      "Artículo 16. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-142",
+      "Artículo 142. Objeto del control financiero de subvenci"
     ]
   ],
   "aislada": [
@@ -7195,6 +7219,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-103",
       "Artículo 103. Las zonas de alto valor agrario."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ]
 };

@@ -17063,6 +17063,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-39",
       "Artículo 39. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-43",
+      "Artículo 43. Determinación del tipo impositivo efectivo"
     ]
   ],
   "numeradas": [
@@ -17485,6 +17497,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-59",
       "Artículo 59. Actas e informes."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-20",
+      "Artículo 20. Tesorería."
     ]
   ],
   "numericas": [
@@ -19727,6 +19745,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-12",
       "Artículo 12. Plantillas orgánicas."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-64",
+      "Artículo 64. Presupuestos de organismos autónomos merca"
     ]
   ],
   "num": [
@@ -20119,6 +20143,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-50",
       "Artículo 50. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación del plazo para presentar las dec"
+    ],
+    [
+      "BOE-A-2026-1682",
+      "title1",
+      "articulo-unico-incremento-del-importe-de-las-plazas-y-del-se",
+      "Artículo único. Incremento del importe de las plazas y "
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title1",
+      "art-1",
+      "Artículo 1. Tramitación de emergencia."
     ]
   ],
   "nutren": [
@@ -22609,6 +22651,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-21",
       "Artículo 21. Política integral de retorno."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-36",
+      "Artículo 36. Registro gallego de personas y entidades p"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-14",
+      "Artículo 14. Red de espacios escénicos públicos y priva"
     ]
   ],
   "nube": [
@@ -22743,6 +22809,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-79",
       "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title5",
+      "art-13",
+      "Artículo 13. Deducción para la transformación digital d"
     ]
   ],
   "nutritiva": [
@@ -24285,6 +24357,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "numerado": [
@@ -25071,6 +25149,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-62",
       "Artículo 62. Bienestar animal."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "nutritivas": [

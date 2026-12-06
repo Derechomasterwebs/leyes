@@ -16479,6 +16479,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-175",
       "Artículo 175. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "ofrezca": [
@@ -18163,6 +18169,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de gravamen en la modalidad de Transm"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofrecen": [
@@ -20571,6 +20583,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-46",
       "Artículo 46. Registro de entidades productoras de energ"
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la compensación económica para c"
     ]
   ],
   "ofreceran": [
@@ -22199,6 +22217,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-79",
       "Artículo 79. Infraestructuras básicas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-71",
+      "Artículo 71. Tramitación del Plan General Municipal."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificidades relativas a la admisibilid"
     ]
   ],
   "oficinales": [
@@ -23119,6 +23149,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-242",
       "Artículo 242. Selección."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "ofendido": [
@@ -25111,6 +25147,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-159",
       "Artículo 159. Selección del Programa de Actuación Urban"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de la actuación."
     ]
   ],
   "ofreciendo": [

@@ -23085,6 +23085,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-24",
       "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-32",
+      "Artículo 32. De la necesidad de la investigación escéni"
     ]
   ],
   "ordenadora": [
@@ -31431,6 +31461,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-36",
       "Artículo 36. Contratos reservados por motivos sociales."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-26",
+      "Artículo 26. Reglamentos de organización."
     ]
   ],
   "organizarse": [
@@ -32431,6 +32467,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-172",
+      "Artículo 172. Los Programas de Actuación Urbanizadora."
     ]
   ],
   "ordenando": [
@@ -33183,6 +33225,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-82",
+      "Artículo 82. Edificios fuera de ordenación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-45",
+      "Artículo 45. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Junta Vecinal."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de Concejo."
     ]
   ],
   "ordenado": [
@@ -37447,6 +37513,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-34",
       "Artículo 34. Objeto y finalidad de la rehabilitación."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-65",
+      "Artículo 65. Escenarios presupuestarios."
     ]
   ],
   "originado": [
@@ -38301,6 +38373,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-46",
       "Artículo 46. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title5",
+      "art-27",
+      "Artículo 27. Captura y acogida de animales abandonados "
     ]
   ],
   "organizados": [
@@ -40503,6 +40581,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias y funciones atribuidas a la Co"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-231",
+      "Artículo 231. Gestión."
     ]
   ],
   "ordenarle": [
@@ -44945,6 +45029,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-26",
       "Artículo 26. Ordenación de documentos."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "organizaran": [
@@ -48451,6 +48541,48 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-53",
+      "Artículo 53. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-25",
+      "Artículo 25. De la ordenación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2020-8851",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-35",
+      "Artículo 35. Del fomento de la animación escénica."
     ]
   ],
   "orientar": [
@@ -49775,6 +49907,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-9",
+      "Artículo 9. Convenios para la asunción de las funciones"
     ]
   ],
   "oro": [
@@ -50482,6 +50620,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-3217",
       "title1",
       "art-3",
       "Artículo 3."
@@ -55119,6 +55263,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-159",
       "Artículo 159. Diligencias previas."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-38",
+      "Artículo 38. Naturaleza de los créditos a reintegrar y "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-192",
+      "Artículo 192. Responsables."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-195",
+      "Artículo 195. Diligencias previas."
     ]
   ],
   "originar": [
@@ -55907,6 +56075,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Centralización y coordinación del endeudam"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
     ]
   ],
   "organizado": [
@@ -60159,6 +60333,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas comunes para la aplicación de los ti"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificaciones."
     ]
   ],
   "ordenaran": [
@@ -60797,6 +60977,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-12",
       "Artículo 12. Servicios sociales especializados."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-85",
+      "Artículo 85. Deberes legales de uso, conservación y reh"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title4",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "ornamentacion": [
@@ -62267,6 +62465,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-24",
+      "Artículo 24. Inventario de bienes."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ortopedias": [
@@ -62631,6 +62841,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-197",
       "Artículo 197. Deber de conservación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-85",
+      "Artículo 85. Deberes legales de uso, conservación y reh"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes de uso y conservación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-107",
+      "Artículo 107. Declaración de ruina."
     ]
   ],
   "ornamental": [
@@ -67719,6 +67947,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-37",
+      "Artículo 37. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36",
+      "Artículo 36. Sostenibilidad y protección del medio ambi"
     ]
   ],
   "ordinal": [
@@ -68473,6 +68713,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-103",
       "Artículo 103. La Junta de Compensación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
     ]
   ],
   "ordenaciones": [
@@ -68655,6 +68901,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-73",
       "Artículo 73. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title1",
+      "art-16",
+      "Artículo 16. Competencias de la Consejería competente e"
     ]
   ],
   "organizadoras": [
@@ -71435,6 +71687,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-55",
       "Artículo 55. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Retención de pagos."
     ]
   ],
   "ordeno": [
@@ -72659,6 +72917,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-38",
       "Artículo 38. Plan de acción de la memoria democrática."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-85",
+      "Artículo 85. Deberes legales de uso, conservación y reh"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Trámite ambiental."
     ]
   ],
   "ordenare": [
@@ -73805,6 +74081,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-18",
       "Artículo 18. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto."
     ]
   ],
   "originando": [
@@ -74657,6 +74939,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-68",
       "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-56",
+      "Artículo 56. Principios informadores de la intervención"
     ]
   ],
   "orientativo": [
@@ -75283,6 +75571,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Estrategia gallega de educación ambiental."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-29",
+      "Artículo 29. Naturaleza y primacía de las determinacion"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-31",
+      "Artículo 31. Concepto y características."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-34",
+      "Artículo 34. Concepto y ámbito."
     ]
   ],
   "ornamentales": [
@@ -75681,6 +75987,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de monte."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-65",
+      "Artículo 65. Ordenanzas municipales de edificación y de"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
     ]
   ],
   "orientarse": [
@@ -76021,6 +76339,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "orga": [
@@ -77089,6 +77413,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-47",
       "Artículo 47. Plan de atención personalizado."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-60",
+      "Artículo 60. Concepto y ámbito de aplicación."
     ]
   ],
   "orientadora": [
@@ -77139,6 +77469,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39. Actuaciones de activación de las personas "
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-13",
+      "Artículo 13. Directrices en planes y proyectos educativ"
     ]
   ],
   "organigrama": [
@@ -77817,6 +78153,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-21",
       "Artículo 21. Transferencia e intercambio del conocimien"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-83",
+      "Artículo 83. Instrucciones Técnicas de Planeamiento."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de bolsas de plástico, de prod"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de valoración."
     ]
   ],
   "origenes": [
@@ -78509,6 +78863,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-197",
       "Artículo 197. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-32",
+      "Artículo 32. De la necesidad de la investigación escéni"
     ]
   ],
   "ortofotografias": [
@@ -79067,6 +79427,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Efectos y ejecutividad."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-29",
+      "Artículo 29. Naturaleza y primacía de las determinacion"
     ]
   ],
   "orografia": [
@@ -81123,6 +81489,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
     ]
   ],
   "ordenarte": [
@@ -81853,6 +82225,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-55",
       "Artículo 55. Prestaciones ortoprotésicas."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-6",
+      "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
     ]
   ],
   "ortoprotesicas": [
@@ -82113,6 +82491,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "organelepticos": [
@@ -82673,6 +83057,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
     ]
   ],
   "orla": [
@@ -82899,6 +83289,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Carga desproporcionada."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-48",
+      "Artículo 48. Actuaciones en salud laboral."
     ]
   ],
   "orientarles": [
@@ -84213,6 +84609,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas sociales y sanitarias."
+    ]
+  ],
+  "ortogonales": [
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

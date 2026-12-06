@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["d0"] = {
       "title8",
       "art-87",
       "Artículo 87. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-31",
+      "Artículo 31. Conceptos y definiciones."
     ]
   ],
   "d01": [
@@ -15,6 +21,12 @@ window.BOE_SEARCH_SHARDS["d0"] = {
       "title8",
       "art-87",
       "Artículo 87. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-31",
+      "Artículo 31. Conceptos y definiciones."
     ]
   ],
   "d08": [

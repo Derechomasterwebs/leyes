@@ -384,5 +384,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "cpctic": [
+    [
+      "BOE-A-2023-3294",
+      "title4",
+      "art-13",
+      "Artículo 13. Órganos del Sistema de Ciencia, Tecnología"
+    ]
   ]
 };

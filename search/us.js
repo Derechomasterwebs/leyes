@@ -2219,6 +2219,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-104",
       "Artículo 104. Contenido."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-169",
+      "Artículo 169. Competencia para la formalización de las "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-173",
+      "Artículo 173. Autorizaciones en operaciones financieras"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-177",
+      "Artículo 177. Formalización de los avales."
     ]
   ],
   "uso": [
@@ -7657,6 +7675,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-52",
+      "Artículo 52. Aprobación inicial e información pública."
     ]
   ],
   "usando": [
@@ -9155,6 +9179,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-6",
       "Artículo 6. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title4",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "usuaria": [

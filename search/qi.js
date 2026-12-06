@@ -56,5 +56,13 @@ window.BOE_SEARCH_SHARDS["qi"] = {
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
     ]
+  ],
+  "qir": [
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ]
   ]
 };

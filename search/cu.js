@@ -20891,6 +20891,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de gestión."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-43",
+      "Artículo 43. Prescripción."
     ]
   ],
   "cuadro": [
@@ -25275,6 +25281,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-37",
       "Artículo 37. Criterios de proporcionalidad de las sanci"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-255",
+      "Artículo 255. Sanciones de las entidades privadas colab"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-46",
+      "Artículo 46. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "cuantitativa": [
@@ -26983,6 +27007,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios Generales."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cultura": [
@@ -37109,6 +37139,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-19",
+      "Artículo 19. Policía judicial."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
     ]
   ],
   "cuarta": [
@@ -48765,6 +48819,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
     ]
   ],
   "cultural": [
@@ -50491,6 +50551,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-80",
       "Artículo 80. Graves."
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cursar": [
@@ -55677,6 +55743,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-97",
       "Artículo 97. Apertura y valoración de las ofertas."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title6",
+      "art-22",
+      "Artículo 22. Contenidos de la Estrategia Plurianual de "
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title6",
+      "art-24",
+      "Artículo 24. Elaboración, aprobación, ejecución, seguim"
     ]
   ],
   "curriculo": [
@@ -58541,6 +58619,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Formación e Investigación en Sal"
     ]
   ],
   "cuidado": [
@@ -65283,6 +65367,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-21",
       "Artículo 21. Fuentes y exigibilidad de las obligaciones"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "culpa": [
@@ -71755,6 +71845,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-160",
       "Artículo 160. La perspectiva de igualdad de género."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-134",
+      "Artículo 134. Proyectos de Urbanización."
     ]
   ],
   "cuantitativos": [
@@ -75763,6 +75859,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de los convenios."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-113",
+      "Artículo 113. Deberes y facultades del personal que eje"
     ]
   ],
   "cualitativos": [
@@ -78671,6 +78785,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-15",
       "Artículo 15. Documentos de la memoria histórica de Cana"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-22",
+      "Artículo 22. Eliminación."
     ]
   ],
   "custodiados": [
@@ -79931,6 +80051,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-26",
       "Artículo 26. Escenarios presupuestarios plurianuales."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Planificación."
     ]
   ],
   "cumplimentarse": [
@@ -80209,6 +80335,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-50",
       "Artículo 50. Ordenación de la jornada de trabajo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-194",
+      "Artículo 194. Competencia y procedimiento para el otorg"
     ]
   ],
   "custodien": [
@@ -80511,6 +80643,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-16",
       "Artículo 16. Centro Virtual Documental de la Memoria Hi"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias de administración de los recu"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-154",
+      "Artículo 154. Cuentadantes."
     ]
   ],
   "cuartas": [
@@ -84155,6 +84299,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas de fomento para los espacios escén"
     ]
   ],
   "cumplirlos": [
@@ -86109,6 +86259,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento del patronato."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title6",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "cuantitativas": [
@@ -88573,6 +88735,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-32",
       "Artículo 32. De los vehículos adscritos a las concesion"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "cubriera": [
@@ -90157,6 +90325,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "cumpliera": [
@@ -92303,6 +92489,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-286",
       "Artículo 286. Sanciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "culposa": [
@@ -98469,6 +98667,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-25",
       "Artículo 25. Fases."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title1",
+      "art-19",
+      "Artículo 19. Principio de caja única."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-21",
+      "Artículo 21. Conservación y custodia de la información."
     ]
   ],
   "curacion": [
@@ -98945,6 +99155,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cultiven": [
@@ -100971,6 +101187,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
     ]
   ],
   "curvas": [
@@ -102697,6 +102919,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de gravamen en la modalidad de Transm"
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "cubico": [
@@ -103537,6 +103765,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-92",
       "Artículo 92. Fórmulas de acceso al parque público de vi"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-128",
+      "Artículo 128. Procedimiento previo a la expropiación po"
     ]
   ],
   "cumplirla": [
@@ -104383,6 +104617,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Asimetrías híbridas."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cuatrienal": [
@@ -105881,6 +106121,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-199",
       "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-199",
+      "Artículo 199. Declaración de ruina."
     ]
   ],
   "cuantificarlos": [
@@ -106077,6 +106323,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-122-bis",
       "Artículo 122 bis. Rendición de cuentas por los fondos c"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-154",
+      "Artículo 154. Cuentadantes."
     ]
   ],
   "cups": [
@@ -106881,6 +107133,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación e información."
     ]
   ],
   "cuali": [
@@ -107983,6 +108247,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Articulo 1."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "cualitativamente": [
@@ -108761,6 +109031,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title4",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-14",
+      "Artículo 14. Forma de solicitar la información."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones de las personas que realizan "
     ]
   ],
   "cunicultura": [
@@ -109285,6 +109573,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-31",
       "Artículo 31. Comisión Andaluza de Valoración de Documen"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de los convenios."
     ]
   ],
   "cursarla": [
@@ -110209,6 +110503,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Estructura de la educación primaria."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title6",
+      "art-23",
+      "Artículo 23. Extensión de las ayudas por la equidad edu"
     ]
   ],
   "cumulativamente": [
@@ -110585,6 +110885,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Equipos de medida básicos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-54",
+      "Artículo 54. Jornadas y horarios."
     ]
   ],
   "cuantica": [
@@ -110937,6 +111243,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-122-bis",
       "Artículo 122 bis. Rendición de cuentas por los fondos c"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-154",
+      "Artículo 154. Cuentadantes."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-158",
+      "Artículo 158. Procedimiento de rendición de cuentas anu"
     ]
   ],
   "cualifica": [
@@ -112523,6 +112841,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-75",
       "Artículo 75. Declaraciones."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title4",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "cumpliesen": [
@@ -113601,6 +113925,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
     ]
   ],
   "cultivando": [
@@ -114263,6 +114599,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-283",
       "Artículo 283. Principios rectores de la actuación admin"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de los convenios."
     ]
   ],
   "cubicados": [
@@ -114449,6 +114791,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-103",
       "Artículo 103. Régimen financiero."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones."
     ]
   ],
   "cuartil": [
@@ -114741,6 +115089,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-7",
+      "Artículo 7. De la actividad y la práctica escénica del "
     ]
   ],
   "cuatrocientos": [
@@ -115221,6 +115575,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "cuarentenas": [
@@ -115393,6 +115753,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-39",
+      "Artículo 39. Inspección y vigilancia de los animales."
     ]
   ],
   "cuidarlas": [
@@ -115893,6 +116259,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de la ordenación y de "
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-27",
+      "Artículo 27. Derecho a la atención social."
     ]
   ],
   "cuadruplicado": [
@@ -120107,6 +120479,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-77",
       "Artículo 77. Educación para el cambio climático."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
     ]
   ],
   "culminado": [
@@ -120305,6 +120683,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-34",
       "Artículo 34. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-72",
+      "Artículo 72. Tramitación de Planes Parciales, Planes Es"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title9",
+      "art-70",
+      "Artículo 70. Dimensión individual del derecho a la repa"
     ]
   ],
   "customs": [
@@ -120645,6 +121035,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23",
       "Artículo 23. De los centros y casas de acogida."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "custodiarlos": [
@@ -120891,6 +121287,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-166",
       "Artículo 166. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-133",
+      "Artículo 133. Abono proporcional de las obras de urbani"
     ]
   ],
   "cuadrienal": [
@@ -121107,6 +121509,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-127",
       "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cuspides": [
@@ -121293,6 +121701,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Suspensión de los instrumentos de ordenació"
+    ]
+  ],
+  "cubiert": [
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ]
 };

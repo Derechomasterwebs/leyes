@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-31",
+      "Artículo 31. Conceptos y definiciones."
     ]
   ],
   "d10": [
@@ -177,6 +183,18 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-31",
+      "Artículo 31. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-37",
+      "Artículo 37. Cuota íntegra."
     ]
   ]
 };

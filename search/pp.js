@@ -453,6 +453,12 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
     ]
   ],
   "ppis": [

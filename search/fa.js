@@ -14807,6 +14807,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-22",
       "Artículo 22. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title9",
+      "art-59",
+      "Artículo 59. Medidas cautelares y suspensión."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "facultado": [
@@ -27461,6 +27473,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-55",
       "Artículo 55. Acceso y permanencia en la vivienda."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title6",
+      "art-125",
+      "Artículo 125. Destino."
     ]
   ],
   "factores": [
@@ -33229,6 +33253,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-64",
+      "Artículo 64. Declaración de fuera de ordenación."
     ]
   ],
   "facultativa": [
@@ -36261,6 +36291,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
     ]
   ],
   "falsa": [
@@ -42101,6 +42137,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-16",
       "Artículo 16. Grandes tenedores de viviendas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-92",
+      "Artículo 92. Suelo no urbanizable."
     ]
   ],
   "facil": [
@@ -44569,6 +44611,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-201",
+      "Artículo 201. Competencias y facultades del Servicio de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-233",
+      "Artículo 233. Concepto."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title7",
+      "art-62",
+      "Artículo 62. Coordinación de las órdenes de protección "
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-39",
+      "Artículo 39. Inspección y vigilancia de los animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "favoreceran": [
@@ -45201,6 +45273,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-60",
       "Artículo 60. Criterios determinantes para la autorizaci"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas de prevención de envases y de gest"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de organización."
     ]
   ],
   "fabricas": [
@@ -51999,6 +52083,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-74",
       "Artículo 74. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento y apoyo a la creación e"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de fomento de Redes y circuitos. F"
     ]
   ],
   "fabriquen": [
@@ -55753,6 +55855,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-76",
       "Artículo 76. Cambio de uso de locales a vivienda."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-85",
+      "Artículo 85. Deberes legales de uso, conservación y reh"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-102",
+      "Artículo 102. Aprovechamiento de proyecto de edificació"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-106",
+      "Artículo 106. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-157",
+      "Artículo 157. Reglas especiales para la gestión de las "
     ]
   ],
   "fachada": [
@@ -56079,6 +56217,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Control municipal de las instalaciones"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-38",
+      "Artículo 38. Calidad urbana y cohesión social."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-157",
+      "Artículo 157. Reglas especiales para la gestión de las "
     ]
   ],
   "facial": [
@@ -59789,6 +59939,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios de la Ley."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-45",
+      "Artículo 45. Recursos de acogida."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-37",
+      "Artículo 37. Protección del Patrimonio Cultural."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-27",
+      "Artículo 27. De la recepción de la propuesta escénica p"
     ]
   ],
   "falsificacion": [
@@ -60355,6 +60535,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
     ]
   ],
   "factico": [
@@ -63931,6 +64117,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-26",
       "Artículo 26. Información sobre la actividad subvenciona"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "facilitados": [
@@ -67475,6 +67667,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-109",
       "Artículo 109. Ejecución subsidiaria por la Administraci"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-12",
+      "Artículo 12. Subrogación por la Comunidad Foral de Nava"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-133",
+      "Artículo 133. Abono proporcional de las obras de urbani"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-195",
+      "Artículo 195. Procedimiento general para los actos suje"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-207",
+      "Artículo 207. Reposición de la realidad física alterada"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-208",
+      "Artículo 208. Medidas cautelares"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-209",
+      "Artículo 209. Expropiación por obras y usos ilegales."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias delegadas."
     ]
   ],
   "facilitan": [
@@ -67831,6 +68065,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title6",
+      "art-50",
+      "Artículo 50. Información."
     ]
   ],
   "favorecen": [
@@ -68225,6 +68465,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-37",
       "Artículo 37. Obligación de reintegro."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-35",
+      "Artículo 35. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-36",
+      "Artículo 36. Causas de reintegro."
     ]
   ],
   "facilitador": [
@@ -69225,6 +69483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones de los informantes."
     ]
   ],
   "falsea": [
@@ -69471,6 +69735,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-69",
       "Artículo 69. Facultades de la Inspección."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-146",
+      "Artículo 146. Consulta urbanística."
     ]
   ],
   "fallecidas": [
@@ -74663,6 +74933,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-217",
       "Artículo 217. Gestión indirecta mediante cooperativas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
     ]
   ],
   "facultarse": [
@@ -77113,6 +77389,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-56",
       "Artículo 56. La sanidad vegetal."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-17",
+      "Artículo 17. Proyectos."
     ]
   ],
   "fabrique": [
@@ -80047,6 +80329,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-31",
       "Artículo 31. Principios del procedimiento y derechos de"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-8",
+      "Artículo 8. Del patrimonio escénico."
     ]
   ],
   "faltasen": [
@@ -80085,6 +80373,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-30",
       "Artículo 30. Constitución."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Protectorado: carácter y funciones."
     ]
   ],
   "facultan": [
@@ -80697,6 +80991,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares de los derechos y deberes."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title3",
+      "art-12",
+      "Artículo 12. Eliminación temporal de la participación e"
     ]
   ],
   "favorecedores": [
@@ -80753,6 +81053,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-118",
       "Artículo 118. Fomento de la profesionalización del teji"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comunitarios."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sobre factores sociales condicionan"
     ]
   ],
   "factoria": [
@@ -81397,6 +81709,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-56",
       "Artículo 56. Obligaciones de los inspectores."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title7",
+      "art-15",
+      "Artículo 15. Obligaciones de la fundación."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes que participan en la obra pública."
     ]
   ],
   "facilitarlos": [
@@ -81507,6 +81831,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Efectos del proceso de reestructuración pa"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-141",
+      "Artículo 141. Derecho a la información urbanística."
     ]
   ],
   "faltara": [
@@ -81933,6 +82263,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-30",
+      "Artículo 30. Elecciones parciales."
     ]
   ],
   "faenen": [
@@ -84087,6 +84423,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
     ]
   ],
   "farmacologicas": [
@@ -84389,6 +84731,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-191",
       "Artículo 191. Calificación de las infracciones en mater"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-70",
+      "Artículo 70. Infracciones muy graves."
     ]
   ],
   "falsificada": [
@@ -88459,6 +88813,22 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ]
+  ],
+  "facultarle": [
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-118",
+      "Artículo 118. Procedimiento Especial."
+    ]
+  ],
+  "facturan": [
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ]
 };

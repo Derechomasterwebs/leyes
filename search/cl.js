@@ -655,6 +655,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Clasificación de las explotaciones que deb"
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-8",
+      "Artículo 8. Facultades del patronato."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-12",
+      "Artículo 12. Categorías de suelo urbano."
     ]
   ],
   "clasificacion": [
@@ -2797,6 +2809,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-26",
+      "Artículo 26. Ejercicio de las funciones reservadas."
     ]
   ],
   "clausulas": [
@@ -3833,6 +3857,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "clase": [
@@ -17963,6 +17993,120 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género en la acción climátic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Consejo de la Xunta de Galici"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de la consejería competente en ma"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-9",
+      "Artículo 9. Foro de Acción Climática de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión Interdepartamenta"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de la Administración general "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-14",
+      "Artículo 14. Red Local por el Clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-16",
+      "Artículo 16. Portal de acción climática de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-17",
+      "Artículo 17. Tipos de instrumentos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-18",
+      "Artículo 18. Estrategia gallega de cambio climático."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-19",
+      "Artículo 19. Plan regional integrado de acción climátic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de acción local por el clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-21",
+      "Artículo 21. Proyecciones climáticas."
     ]
   ],
   "claramente": [
@@ -19347,6 +19491,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-23",
       "Artículo 23. Cauces fluviales."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación electrónica del procedimiento d"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-6",
+      "Artículo 6. Secreto estadístico."
     ]
   ],
   "clave": [
@@ -20751,6 +20907,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-80",
       "Artículo 80. Derecho a la información."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para la promoción de la igualdad."
     ]
   ],
   "clasificaciones": [
@@ -23985,6 +24147,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-45",
       "Artículo 45. Suelo no urbanizable especial."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-88",
+      "Artículo 88. Clases de suelo."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación del suelo."
     ]
   ],
   "claros": [
@@ -24695,6 +24875,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-79",
       "Artículo 79. Concurso de proyectos."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-18",
+      "Artículo 18. Especificidades de la contratación de proy"
     ]
   ],
   "claro": [
@@ -26957,6 +27143,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
     ]
   ],
   "clinicas": [
@@ -31361,6 +31553,84 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-32",
       "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-10",
+      "Artículo 10. Naturaleza, composición y funcionamiento d"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión Interdepartamenta"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-16",
+      "Artículo 16. Portal de acción climática de Galicia."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-21",
+      "Artículo 21. Proyecciones climáticas."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-23",
+      "Artículo 23. Perspectiva climática en la planificación "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-26",
+      "Artículo 26. Integración de criterios climáticos en la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-27",
+      "Artículo 27. Catálogos de cláusulas climáticas para la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-30",
+      "Artículo 30. Compra pública baja en carbono a razón de "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-38",
+      "Artículo 38. Sistema de reconocimiento de iniciativas d"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-85",
+      "Artículo 85. Ampliaciones de crédito."
     ]
   ],
   "climaticamente": [
@@ -32823,6 +33093,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-28",
       "Artículo 28. Fuentes de información forestal."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-15",
+      "Artículo 15. Suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Trámite ambiental."
     ]
   ],
   "clasifique": [
@@ -33065,6 +33347,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-83",
       "Artículo 83. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-89",
+      "Artículo 89. Clasificación del suelo en municipios sin "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-90",
+      "Artículo 90. Suelo urbano."
     ]
   ],
   "climaticos": [
@@ -33679,6 +33973,78 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión Interdepartamenta"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de la Administración general "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de acción local por el clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-26",
+      "Artículo 26. Integración de criterios climáticos en la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-27",
+      "Artículo 27. Catálogos de cláusulas climáticas para la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-34",
+      "Artículo 34. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title5",
+      "art-41",
+      "Artículo 41. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "cloro": [
@@ -34365,6 +34731,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-72",
       "Artículo 72. Clarificación de la propiedad, acceso y mo"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-26",
+      "Artículo 26. Aprobación y presentación de las cuentas."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-28",
+      "Artículo 28. Plan de Actuación."
     ]
   ],
   "cluster": [
@@ -35525,6 +35909,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-20",
       "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "climatizado": [
@@ -35741,6 +36143,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-46",
       "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "clorocianogeno": [
@@ -36463,6 +36871,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-107",
       "Artículo 107. Modificación del Decreto ley 10/2024, de "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "clasificarlo": [
@@ -37475,6 +37901,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ]
+  ],
+  "clown": [
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

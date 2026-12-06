@@ -447,6 +447,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios de acogida a víctimas de violenci"
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento de los conciertos sociales y "
     ]
   ],
   "snoll": [

@@ -6639,6 +6639,42 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-96",
+      "Artículo 96. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-58",
+      "Artículo 58. Complemento específico."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-60",
+      "Artículo 60. Complemento de especial disponibilidad."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-29",
+      "Artículo 29. Conciertos, convenios y subvenciones."
+    ],
+    [
+      "BOE-A-2017-11003",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del artículo 49 de la Ley 8/20"
     ]
   ],
   "lubricantes": [
@@ -8347,6 +8383,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-35",
+      "Artículo 35. Destino del patrimonio sobrante de la liqu"
     ]
   ],
   "luminica": [
@@ -8517,6 +8559,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-74-bis",
+      "Artículo 74 bis."
     ]
   ],
   "lucrativamente": [
@@ -11545,6 +11593,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-147",
       "Artículo 147. Discrepancias."
+    ]
+  ],
+  "lugartenientes": [
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

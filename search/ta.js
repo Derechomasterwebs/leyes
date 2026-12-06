@@ -4481,6 +4481,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-184",
       "Artículo 184. Anteproyecto de construcción y explotació"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio informativo o anteproyecto: defini"
     ]
   ],
   "tasa": [
@@ -6863,6 +6869,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-113",
       "Artículo 113. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2021-4805",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen excepcional de renuncia al régimen "
     ]
   ],
   "tareas": [
@@ -10335,6 +10353,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-178",
       "Artículo 178. Alteración tácita."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
     ]
   ],
   "tablon": [
@@ -11569,6 +11593,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-56",
       "Artículo 56. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-142",
+      "Artículo 142. Reglas para la información pública."
     ]
   ],
   "tasacion": [
@@ -18451,6 +18481,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-175",
       "Artículo 175. Causas específicas de resolución del cont"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "tasador": [
@@ -18633,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-31",
       "Artículo 31. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-32",
+      "Artículo 32. Justificación de las subvenciones públicas"
     ]
   ],
   "talonarios": [
@@ -22799,6 +22841,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "tarjeta": [
@@ -26425,6 +26473,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-53",
       "Artículo 53. Fomento de la competitividad del comercio."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title6",
+      "art-21",
+      "Artículo 21. Objetivos de la Estrategia Plurianual de C"
     ]
   ],
   "tamanos": [
@@ -27903,6 +27963,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-56",
       "Artículo 56. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-85",
+      "Artículo 85. Ampliaciones de crédito."
     ]
   ],
   "tapones": [
@@ -29291,6 +29357,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-49",
       "Artículo 49. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2020-9792",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "tardia": [
@@ -29515,6 +29587,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-137",
       "Artículo 137. Programas de acogida lingüística."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
     ]
   ],
   "tacha": [
@@ -31015,6 +31093,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Coordinación institucional para la financi"
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la tramitación de la com"
     ]
   ],
   "taurina": [
@@ -32499,6 +32583,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-30",
       "Artículo 30. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tacitos": [
@@ -32799,6 +32889,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "tado": [
@@ -33405,6 +33501,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-24",
+      "Artículo 24. Difusión específica."
     ]
   ],
   "tarifado": [
@@ -34613,6 +34715,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "tandas": [
@@ -36357,6 +36465,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title13",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-115",
+      "Artículo 115. Vivienda unifamiliar en suelo no urbaniza"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-116",
+      "Artículo 116. Viviendas en barrios rurales tradicionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-119",
+      "Artículo 119. Documentación técnica para la solicitud d"
     ]
   ],
   "tangil": [
@@ -37287,6 +37413,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-214",
+      "Artículo 214. Infracciones leves."
     ]
   ],
   "tablero": [
@@ -37689,6 +37821,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-52",
+      "Artículo 52. Los servicios mínimos de los entes locales"
     ]
   ],
   "tazacorte": [
@@ -38403,6 +38547,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-102",
+      "Artículo 102. Aprovechamiento de proyecto de edificació"
     ]
   ],
   "talaciones": [
@@ -39337,6 +39487,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-91",
       "Artículo 91. Medio propio y servicio técnico."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-252",
+      "Artículo 252. Obligaciones de las entidades privadas co"
     ]
   ],
   "tanteadas": [
@@ -40085,6 +40241,28 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-76",
       "Artículo 76. Leves."
+    ]
+  ],
+  "tardes": [
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-54",
+      "Artículo 54. Jornadas y horarios."
+    ]
+  ],
+  "tafetan": [
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

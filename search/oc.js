@@ -10147,6 +10147,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-42",
       "Artículo 42. Apoyo a la dependencia y la discapacidad."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sobre factores sociales condicionan"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
     ]
   ],
   "ocupaciones": [
@@ -14857,6 +14869,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-122",
       "Artículo 122. Creación y composición."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-200",
+      "Artículo 200. Inspección urbanística."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-8",
+      "Artículo 8. Del patrimonio escénico."
     ]
   ],
   "ocupe": [
@@ -17871,6 +17901,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de Residuos de Navarra."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocurra": [
@@ -26967,6 +27009,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-12",
+      "Artículo 12. Reparto de las ganancias o pérdidas admisi"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title10",
+      "art-34",
+      "Artículo 34. No exigibilidad del Impuesto Complementari"
     ]
   ],
   "ocurrencia": [
@@ -27513,6 +27579,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-160",
+      "Artículo 160. Reglas generales."
     ]
   ],
   "ocasionalmente": [
@@ -28667,6 +28739,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-46",
       "Artículo 46. Infracciones de los sujetos con obligación"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-74",
+      "Artículo 74. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
     ]
   ],
   "ocasionan": [
@@ -28741,6 +28825,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ocupare": [
@@ -28809,6 +28899,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-13",
       "Artículo 13. Patronos."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición del patronato."
     ]
   ],
   "ocupasen": [
@@ -31023,6 +31119,126 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-28",
       "Artículo 28. Avales."
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la compensación económica para c"
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-2",
+      "Artículo 2. Inexigibilidad de intereses moratorios en a"
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención temporal en el pago de las tasas p"
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas en materia de coordinación de polic"
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-1",
+      "Artículo 1. Tramitación de procedimientos administrativ"
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas excepcionales para la convocatoria "
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title1",
+      "art-1",
+      "Artículo 1. Tramitación de emergencia."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title2",
+      "art-4",
+      "Artículo 4. Mantenimiento de los conciertos educativos "
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title3",
+      "art-7",
+      "Artículo 7. Otras medidas en materia de servicios socia"
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title5",
+      "art-9",
+      "Artículo 9. Medidas en materia de suspensión de plazos "
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title1",
+      "art-2",
+      "Artículo 2. Mantenimiento de los conciertos sociales y "
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title3",
+      "art-13",
+      "Artículo 13. Órganos competentes."
+    ],
+    [
+      "BOE-A-2021-9064",
+      "title1",
+      "art-1",
+      "Artículo 1. Procedimiento extraordinario para la reducc"
+    ],
+    [
+      "BOE-A-2021-9064",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos excepcionales de presentación e ingr"
     ]
   ],
   "ocultando": [
@@ -31217,6 +31433,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-37",
       "Artículo 37. Obligación de reintegro."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-35",
+      "Artículo 35. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-36",
+      "Artículo 36. Causas de reintegro."
     ]
   ],
   "ocultado": [
@@ -32483,6 +32717,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-159",
       "Artículo 159. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-12",
+      "Artículo 12. Funcionarización de personal laboral."
     ]
   ],
   "ocurrido": [
@@ -33593,6 +33833,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-57",
       "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "ocasionara": [
@@ -34297,6 +34543,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Revisiones del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "ocurriera": [
@@ -34983,6 +35235,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-61",
       "Artículo 61. Organización."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "oceanos": [
@@ -35783,6 +36041,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title5",
+      "art-41",
+      "Artículo 41. Integración de la perspectiva climática en"
     ]
   ],
   "ocultaciones": [

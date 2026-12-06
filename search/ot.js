@@ -7057,6 +7057,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-40",
       "Artículo 40. Competencias del Alcalde y la Asamblea Vec"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "otorgue": [
@@ -10499,6 +10511,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-114",
       "Artículo 114. Publicidad."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "otorgaron": [
@@ -11211,6 +11229,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-25",
       "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-103",
+      "Artículo 103. Ayudas públicas."
     ]
   ],
   "otorgandole": [
@@ -11417,6 +11453,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-228",
       "Artículo 228. Subsanación de errores y corrección de de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-128",
+      "Artículo 128. Procedimiento previo a la expropiación po"
     ]
   ],
   "otorgantes": [
@@ -13977,6 +14019,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-27",
       "Artículo 27. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-24",
+      "Artículo 24. Reformulación de las solicitudes."
     ]
   ],
   "otan": [
@@ -15229,6 +15283,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-136",
       "Artículo 136. Tramitación de los estatutos y bases de l"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-162",
+      "Artículo 162. Tramitación de los Estatutos y constituci"
     ]
   ],
   "otc": [
@@ -15761,6 +15821,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-99",
       "Artículo 99. Criterios de resolución de empates en la v"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-93",
+      "Artículo 93. Ocupación directa."
     ]
   ],
   "otorgaba": [

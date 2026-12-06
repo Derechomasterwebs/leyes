@@ -881,6 +881,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-190",
       "Artículo 190. Derechos del concesionario."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title13",
+      "art-52",
+      "Artículo 52. Liquidación provisional."
     ]
   ],
   "giros": [
@@ -1131,6 +1137,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de sensibilización social e inform"
     ]
   ],
   "gire": [
@@ -1699,6 +1711,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-74",
       "Artículo 74. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-159",
+      "Artículo 159. Transmisión de terrenos."
     ]
   ],
   "gimnasio": [
@@ -2435,6 +2453,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-47",
       "Artículo 47. Caducidad."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-151",
+      "Artículo 151. Criterios de temporalidad de las cargas e"
     ]
   ],
   "girona": [
@@ -3441,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
     ]
   ],
   "gin": [
@@ -3847,6 +3877,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title9",
       "art-93",
       "Artículo 93. Tramitación de la tasación pericial contra"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-151",
+      "Artículo 151. Criterios de temporalidad de las cargas e"
     ]
   ],
   "gislacion": [

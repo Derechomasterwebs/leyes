@@ -393,6 +393,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-43",
       "Artículo 43. Colaboración con otras entidades e institu"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "zanjas": [

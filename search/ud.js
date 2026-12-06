@@ -88,5 +88,13 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "art-7",
       "Artículo 7. Tipo y cuantía de las ayudas."
     ]
+  ],
+  "udh": [
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
+    ]
   ]
 };

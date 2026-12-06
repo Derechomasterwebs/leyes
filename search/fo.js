@@ -14777,6 +14777,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-172",
+      "Artículo 172. Los Programas de Actuación Urbanizadora."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-44",
+      "Artículo 44. Control y seguimiento de la ejecución de l"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias delegadas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-11",
+      "Artículo 11. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de actuaciones compatibles con e"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-14",
+      "Artículo 14. Proyectos de desarrollo de viviendas de ti"
     ]
   ],
   "formativas": [
@@ -18181,6 +18229,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-24",
       "Artículo 24. Tratados y acuerdos internacionales."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-14",
+      "Artículo 14. Red Local por el Clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-23",
+      "Artículo 23. Perspectiva climática en la planificación "
     ]
   ],
   "fondo": [
@@ -28375,6 +28435,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-45",
       "Artículo 45. Tipos y funciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-46",
+      "Artículo 46. Comité Científico Asesor de Seguridad Alim"
     ]
   ],
   "foro": [
@@ -46111,6 +46177,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-192",
       "Artículo 192. Uso y conservación de la obra pública."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-32",
+      "Artículo 32. Contenido de la Estrategia Territorial de "
     ]
   ],
   "formadas": [
@@ -46881,6 +46953,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Categoría de las familias monoparentales y "
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title4",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2020-8009",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de selec"
     ]
   ],
   "formal": [
@@ -48463,6 +48547,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-132",
       "Artículo 132. Acta de inspección."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de modificación."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-92",
+      "Artículo 92. Proceso del gasto."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title6",
+      "art-30",
+      "Artículo 30. Modificación de los Estatutos."
     ]
   ],
   "formularan": [
@@ -50035,6 +50143,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-66",
       "Artículo 66. Requerimientos de carácter social, medioam"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title5",
+      "art-40",
+      "Artículo 40. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-30",
+      "Artículo 30. De la información y la promoción de la rec"
     ]
   ],
   "formalizados": [
@@ -54715,6 +54835,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-37",
       "Artículo 37. Comisión técnica de memoria democrática."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-66",
+      "Artículo 66. Especialización del personal funcionario y"
     ]
   ],
   "foros": [
@@ -60081,6 +60207,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-26",
       "Artículo 26. Solicitudes de renovación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-61",
+      "Artículo 61. Planes Especiales."
     ]
   ],
   "formulasen": [
@@ -60991,6 +61123,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Solvencia técnica o profesional."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-24",
+      "Artículo 24. Inventario de bienes."
     ]
   ],
   "formularse": [
@@ -62601,6 +62739,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105-bis",
+      "Artículo 105 bis. Actos sujetos a declaración responsab"
     ]
   ],
   "formularios": [
@@ -63589,6 +63733,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-26",
       "Artículo 26. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-201",
+      "Artículo 201. Competencias y facultades del Servicio de"
     ]
   ],
   "formaba": [
@@ -66441,6 +66591,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-54",
       "Artículo 54. Atención a las personas refugiadas, solici"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-40",
+      "Artículo 40. Detección y atención en materia de mutilac"
     ]
   ],
   "fotografia": [
@@ -69591,6 +69753,90 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Control municipal de las instalaciones"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
     ]
   ],
   "fomentando": [
@@ -71993,6 +72239,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios de la Ley."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Extremeño de las Artes Escénicas."
     ]
   ],
   "fortalezas": [
@@ -72055,6 +72313,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-137",
       "Artículo 137. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de Residuos de Navarra."
     ]
   ],
   "formadores": [
@@ -73197,6 +73461,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-49",
       "Artículo 49. Ordenación de infraestructuras de generaci"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-109",
+      "Artículo 109. Venta y sustitución forzosas."
     ]
   ],
   "fotovoltaicas": [
@@ -74781,6 +75051,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-66",
+      "Artículo 66. Competencia para la elaboración de los esc"
     ]
   ],
   "formulare": [
@@ -76405,6 +76681,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-32",
       "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-ter",
+      "Artículo 36 ter. Eficiencia energética y energías renov"
     ]
   ],
   "formador": [
@@ -78885,6 +79167,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-101",
       "Artículo 101. Perfección de los contratos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title6",
+      "art-131",
+      "Artículo 131. Derechos de tanteo y retracto."
     ]
   ],
   "fonprode": [
@@ -79205,6 +79493,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-35",
       "Artículo 35. Fases de oposición y de pruebas de aptitud"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-36",
+      "Artículo 36. Inclusión o exclusión de entidades constit"
     ]
   ],
   "formularlos": [
@@ -79231,6 +79525,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-53",
       "Artículo 53. Formulación del planeamiento."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-38",
+      "Artículo 38. Negocios conjuntos."
     ]
   ],
   "fondeen": [
@@ -81997,6 +82297,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-114",
       "Artículo 114. Formulación de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-69",
+      "Artículo 69. Procedimiento de elaboración."
     ]
   ],
   "foliacion": [
@@ -82269,6 +82575,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-34",
       "Artículo 34. La expresión de la voluntad con carácter p"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-25",
+      "Artículo 25. Convenios de gestión."
     ]
   ],
   "fonacion": [
@@ -84607,6 +84919,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-5",
+      "Artículo 5. De los procesos del sistema escénico y de l"
     ]
   ],
   "folcloricas": [
@@ -84907,6 +85225,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "forzamientos": [
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

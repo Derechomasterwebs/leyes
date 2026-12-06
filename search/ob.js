@@ -17697,6 +17697,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-74",
+      "Artículo 74. Faltas muy graves."
     ]
   ],
   "obstaculizar": [
@@ -28601,6 +28607,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-49",
       "Artículo 49. Acceso a la información de la licitación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-187",
+      "Artículo 187. En suelo urbano no consolidado y en suelo"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-188",
+      "Artículo 188. En suelo urbano consolidado."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-14",
+      "Artículo 14. Forma de solicitar la información."
     ]
   ],
   "obran": [
@@ -28777,6 +28801,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Documentación administrativa."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title3",
+      "art-9",
+      "Artículo 9. Publicidad de las secciones registrales y d"
     ]
   ],
   "obstaculos": [
@@ -32411,6 +32441,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-231",
       "Artículo 231. Cumplimiento de los contratos y recepción"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-160",
+      "Artículo 160. Reglas generales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-123",
+      "Artículo 123. Reparos."
     ]
   ],
   "obrantes": [
@@ -36393,6 +36435,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de gestión."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-21",
+      "Artículo 21. Resolución."
     ]
   ],
   "objetividad": [
@@ -45157,6 +45205,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Objeto y naturaleza jurídica del Plan Andal"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-29",
+      "Artículo 29. Naturaleza y primacía de las determinacion"
     ]
   ],
   "observado": [
@@ -48479,6 +48533,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-159",
       "Artículo 159. Plazo de garantía de los contratos admini"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos generales para el otorgamiento d"
     ]
   ],
   "observaciones": [
@@ -49803,6 +49863,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-80",
       "Artículo 80. Procedimiento simplificado."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-31",
+      "Artículo 31. Fallecimiento, incapacidad o renuncia."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "obtenerla": [
@@ -53273,6 +53345,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-37",
+      "Artículo 37. Transmisión de elementos patrimoniales."
     ]
   ],
   "observen": [
@@ -53905,6 +53989,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprobación del planeamiento general."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-120",
+      "Artículo 120. Otras medidas de protección de la legalid"
     ]
   ],
   "obre": [
@@ -57259,6 +57355,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-120",
       "Artículo 120. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-15",
+      "Artículo 15. Registro general de subvenciones de la Com"
     ]
   ],
   "obrase": [
@@ -57553,6 +57661,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "obligara": [
@@ -58819,6 +58939,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-166",
       "Artículo 166. Contratación conjunta de proyecto y obra."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "observaren": [
@@ -59599,6 +59725,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-151",
       "Artículo 151. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-22",
+      "Artículo 22. Condición de solar."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-152",
+      "Artículo 152. Actuaciones de regeneración urbana."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-153",
+      "Artículo 153. Actuaciones de renovación urbana."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-137",
+      "Artículo 137. Auditoría operativa."
     ]
   ],
   "obliterados": [
@@ -61607,6 +61769,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "obtuviere": [
@@ -61783,6 +61951,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-14",
       "Artículo 14. Acceso a los espacios y terrenos afectados"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-123",
+      "Artículo 123. Constitución, modificación y supresión de"
     ]
   ],
   "obtuvieren": [
@@ -62519,6 +62693,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-40",
       "Artículo 40. Sustitución de instalaciones y aparatos."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "obesidad": [
@@ -62975,6 +63155,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-146",
       "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-63",
+      "Artículo 63. Medidas cautelares."
     ]
   ],
   "obligacionistas": [
@@ -63981,6 +64167,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-36",
       "Artículo 36. Naturaleza y régimen jurídico de Comunidad"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-198",
+      "Artículo 198. Ordenes de ejecución."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-106",
+      "Artículo 106. Órdenes de ejecución."
     ]
   ],
   "obtienen": [
@@ -64811,6 +65015,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las competencias de las entida"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-6",
+      "Artículo 6. Secreto estadístico."
     ]
   ],
   "obrante": [
@@ -65227,6 +65443,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-24",
       "Artículo 24. Comprobación de los requisitos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-112",
+      "Artículo 112. Inspección urbanística."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-143",
+      "Artículo 143. Información pública y audiencia a propiet"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title3",
+      "art-35",
+      "Artículo 35. Archivos y registros de utilidad estadísti"
     ]
   ],
   "objetivadas": [
@@ -66165,6 +66399,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25. Situaciones excepcionales de necesidad."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-54",
+      "Artículo 54. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-177",
+      "Artículo 177. Formalización de los avales."
     ]
   ],
   "obtendria": [
@@ -68955,6 +69201,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-97",
       "Artículo 97. Otras operaciones relativas a la deuda."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-169",
+      "Artículo 169. Competencia para la formalización de las "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-173",
+      "Artículo 173. Autorizaciones en operaciones financieras"
     ]
   ],
   "observandose": [
@@ -70491,6 +70749,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "obligatario": [
@@ -70931,6 +71195,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de las subvenciones concedida"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de elaboración y aprobación "
     ]
   ],
   "obstruyan": [
@@ -71029,6 +71305,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "obligadamente": [
@@ -71373,6 +71655,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
     ]
   ],
   "obstaculizasen": [
@@ -72687,6 +72975,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Tramitación."
+    ]
+  ],
+  "obligandole": [
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-12",
+      "Artículo 12. Adiestramiento de animales de compañía."
     ]
   ]
 };

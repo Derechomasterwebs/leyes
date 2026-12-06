@@ -6917,6 +6917,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-36",
       "Artículo 36. Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title2",
+      "art-6",
+      "Artículo 6. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-29",
+      "Artículo 29. Conciertos, convenios y subvenciones."
     ]
   ],
   "benefico": [
@@ -7225,6 +7237,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-24",
       "Artículo 24. Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title1",
+      "art-1",
+      "Artículo 1. Enumeración."
     ]
   ],
   "becas": [
@@ -10173,6 +10191,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-126",
       "Artículo 126. Participación del sector productivo en la"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-30",
+      "Artículo 30. Gastos subvencionables."
     ]
   ],
   "beneficiarse": [
@@ -12263,6 +12287,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ],
   "belico": [
@@ -12961,6 +12997,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-31",
       "Artículo 31. Definición."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title6",
+      "art-24",
+      "Artículo 24. Ayudas a las enseñanzas artísticas superio"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-26",
+      "Artículo 26. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación del plazo para presentar las dec"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
     ]
   ],
   "benefician": [
@@ -13683,6 +13749,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-123",
       "Artículo 123. Parques agrarios."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-70",
+      "Artículo 70. Actuaciones de urbanización."
     ]
   ],
   "beneficiadas": [
@@ -14079,6 +14151,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title16",
       "art-251-bis",
       "Artículo 251 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "beca": [
@@ -15279,6 +15357,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-133",
       "Artículo 133. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "belicismo": [
@@ -15899,6 +15983,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-99",
       "Artículo 99. Excepciones a las prohibiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "belleza": [
@@ -16123,6 +16213,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-72",
       "Artículo 72. Servicios ambientales de los montes."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-2",
+      "Artículo 2. La arquitectura y sus valores."
     ]
   ],
   "becario": [
@@ -16387,6 +16483,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-86",
+      "Artículo 86. Deber de adaptación al ambiente."
     ]
   ],
   "beneficiaren": [

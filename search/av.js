@@ -4507,6 +4507,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-30",
       "Art. 30."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-111",
+      "Artículo 111. Definición, estructura y organización de "
     ]
   ],
   "avalada": [
@@ -5231,6 +5237,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-102",
       "Artículo 102. Importe y beneficiarios."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-175",
+      "Artículo 175. Competencias en el otorgamiento de avales"
     ]
   ],
   "avanza": [
@@ -5649,6 +5661,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-58",
       "Artículo 58. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-180",
+      "Artículo 180. Inspección."
     ]
   ],
   "avalar": [
@@ -6271,6 +6289,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title7",
+      "art-60",
+      "Artículo 60. Investigación policial."
     ]
   ],
   "avalista": [
@@ -11051,6 +11075,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-39",
       "Artículo 39. Colaboración en investigación y divulgació"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title5",
+      "art-40",
+      "Artículo 40. Integración de la perspectiva climática en"
     ]
   ],
   "averiguacion": [
@@ -12153,6 +12189,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-41",
       "Artículo 41. Zona de policía."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-quater",
+      "Artículo 36 quáter. Consideración de los riesgos."
     ]
   ],
   "avance": [
@@ -13495,6 +13537,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-16",
       "Artículo 16. Depósito de ADN y pruebas de identificació"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "avisar": [
@@ -15847,6 +15895,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "avisado": [
@@ -18647,6 +18701,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-26",
+      "Artículo 26. Centros para alojamiento temporal."
     ]
   ],
   "avisando": [

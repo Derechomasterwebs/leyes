@@ -65,6 +65,12 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "title2",
       "art-10",
       "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinaciones sobre vivienda."
     ]
   ],
   "vpij": [

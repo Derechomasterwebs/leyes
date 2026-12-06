@@ -15055,6 +15055,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-97",
       "Artículo 97. Otras operaciones relacionadas con la ins­"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
     ]
   ],
   "criterio": [
@@ -16745,6 +16751,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-45",
       "Artículo 45. Tipos y funciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cooperación."
     ]
   ],
   "crearse": [
@@ -21245,6 +21263,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantía del derecho a la vida y a la inte"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "criminalmente": [
@@ -21621,6 +21645,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación en la vida cultural de Castil"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-10",
+      "Artículo 10. De la coordinación y colaboración de los ó"
     ]
   ],
   "crueldad": [
@@ -21719,6 +21749,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-10",
+      "Artículo 10. Filmación de escenas ficticias."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "creencias": [
@@ -22477,6 +22525,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "creatividad": [
@@ -23139,6 +23193,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-53",
       "Artículo 53. Fomento de la competitividad del comercio."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "crimen": [
@@ -25591,6 +25657,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "crudos": [
@@ -25907,6 +25979,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crisis": [
@@ -27219,6 +27297,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title14",
       "art-238",
       "Artículo 238. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-37",
+      "Artículo 37. Mandato y constitución."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "crmf": [
@@ -28765,6 +28867,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-55",
       "Artículo 55. Constitución de las mancomunidades y de su"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniforme, distintivos, credenciales, salud"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-27",
+      "Artículo 27. Uniformes, distintivos, armas y credencial"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-76",
+      "Artículo 76. Faltas leves."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-37",
+      "Artículo 37. Mandato y constitución."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "creaciones": [
@@ -28971,6 +29109,54 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-68",
       "Artículo 68. Fomento de la producción agroalimentaria r"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines básicos de la Ley."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-11",
+      "Artículo 11. De la gestión de espacios escénicos."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-12",
+      "Artículo 12. Fines y usos de los espacios escénicos."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento y apoyo a la creación e"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de fomento y apoyo a la difusión y"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title4",
+      "art-38",
+      "Artículo 38. Compañías residentes."
     ]
   ],
   "creibles": [
@@ -29457,6 +29643,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-110",
       "Artículo 110. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-38",
+      "Artículo 38. Gestión del impuesto."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title7",
+      "art-50",
+      "Artículo 50. Requisitos generales de trazabilidad."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title7",
+      "art-51",
+      "Artículo 51. Control de instalaciones de vertido e inci"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title5",
+      "art-25",
+      "Artículo 25. Contabilidad."
     ]
   ],
   "creciente": [
@@ -29741,6 +29951,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-146",
       "Artículo 146. Fines de la venta directa."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "cruzadas": [
@@ -30081,6 +30303,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-25",
       "Artículo 25. Promoción de la marca «Cine andaluz»."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-10",
+      "Artículo 10. De la coordinación y colaboración de los ó"
     ]
   ],
   "critica": [
@@ -30821,6 +31049,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "crecidas": [
@@ -32939,6 +33173,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes supramunicipales de vivienda y suel"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "crecimientoyalamejora": [
@@ -33309,6 +33549,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-36",
       "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-160",
+      "Artículo 160. Contenido de la Cuenta General de la Comu"
     ]
   ],
   "creativa": [
@@ -33779,6 +34025,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-34",
       "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-51",
+      "Artículo 51. Creación de la red de laboratorios de salu"
     ]
   ],
   "crece": [
@@ -34029,6 +34281,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-134",
       "Artículo 134. Intérpretes del patrimonio."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-2",
+      "Artículo 2. La arquitectura y sus valores."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-11",
+      "Artículo 11. De la gestión de espacios escénicos."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title4",
+      "art-39",
+      "Artículo 39. Residencias artísticas."
     ]
   ],
   "cruzamientos": [
@@ -36497,6 +36773,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-42",
+      "Artículo 42. Sistemas tributarios de distribución admis"
     ]
   ],
   "cronico": [
@@ -37373,6 +37655,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-119",
       "Artículo 119. Visita, comprobación y medidas provisiona"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "crowdfunding": [
@@ -37453,6 +37741,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-355",
       "Artículo 355. Denominación y sedes de los servicios."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-10",
+      "Artículo 10. De la coordinación y colaboración de los ó"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-11",
+      "Artículo 11. De la gestión de espacios escénicos."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-21",
+      "Artículo 21. Criterios a tener en cuenta en las medidas"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de fomento y apoyo a la difusión y"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de fomento de Redes y circuitos. F"
     ]
   ],
   "cristalizacion": [
@@ -38445,6 +38769,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría con fines comerciales y venta de anim"
     ]
   ],
   "criadero": [
@@ -39055,6 +39385,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "crearla": [
@@ -41383,6 +41719,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-76",
       "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title7",
+      "art-50",
+      "Artículo 50. Requisitos generales de trazabilidad."
     ]
   ],
   "criosfericas": [
@@ -42313,6 +42655,20 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligados tributarios."
+    ]
+  ],
+  "crawling": [
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ]
 };

@@ -1637,6 +1637,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-93",
       "Artículo 93. Funciones."
+    ],
+    [
+      "BOE-A-2020-8010",
+      "title2",
+      "art-3",
+      "Artículo 3. Características generales."
     ]
   ],
   "duelo": [
@@ -2873,6 +2879,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-8",
       "Artículo 8. Creación de órganos y unidades."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title7",
+      "art-57",
+      "Artículo 57. Contenido y finalidad del derecho."
     ]
   ],
   "duplicidad": [
@@ -3963,6 +3975,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones de los servicios sociales especi"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-29",
+      "Artículo 29. Conciertos, convenios y subvenciones."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias delegadas."
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las competencias de las entida"
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-4",
+      "Artículo 4. Informe de inexistencia de duplicidades."
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la emisión de los inform"
+    ],
+    [
+      "BOE-A-2015-1061",
+      "title1",
+      "art-8",
+      "Artículo 8. Adaptación de convenios, acuerdos y demás i"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title4",
+      "art-50",
+      "Artículo 50. Operaciones estadísticas independientes."
     ]
   ],
   "duplo": [
@@ -4259,6 +4313,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-61",
       "Artículo 61. Sanciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-46",
+      "Artículo 46. Graduación de las sanciones."
     ]
   ],
   "dudas": [
@@ -5397,6 +5457,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-126",
       "Artículo 126. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-37",
+      "Artículo 37. Mandato y constitución."
     ]
   ],
   "duradero": [
@@ -11039,6 +11105,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-12",
+      "Artículo 12. Funcionarización de personal laboral."
     ]
   ],
   "duplicadas": [
@@ -11675,6 +11747,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-160",
+      "Artículo 160. Contenido de la Cuenta General de la Comu"
     ]
   ],
   "dudar": [
@@ -12825,6 +12903,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-193",
+      "Artículo 193. Plazos para la solicitud de licencias."
     ]
   ],
   "dudosos": [

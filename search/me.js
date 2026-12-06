@@ -4775,6 +4775,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-94",
       "Artículo 94. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Fiestas y excursiones en barcos."
     ]
   ],
   "medio": [
@@ -46649,6 +46655,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-31",
       "Artículo 31. Principios del procedimiento y derechos de"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title8",
+      "art-46",
+      "Artículo 46. Efectos."
     ]
   ],
   "mensuales": [
@@ -51421,6 +51439,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-20",
       "Artículo 20. Situaciones excepcionales de daño o riesgo"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "mecanismo": [
@@ -54827,6 +54851,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Planes municipales contra el cambio climát"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "mesas": [
@@ -56637,6 +56685,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-59",
       "Artículo 59. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
     ]
   ],
   "medicion": [
@@ -63643,6 +63697,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "meteorologicas": [
@@ -64341,6 +64413,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Épocas de peligro."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "meteorologia": [
@@ -64703,6 +64787,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-182",
       "Artículo 182. Modificación de la Ley 15/2001 (Meteorolo"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "medido": [
@@ -65269,6 +65359,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-78",
       "Artículo 78. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
     ]
   ],
   "metodologias": [
@@ -68151,6 +68247,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-110",
       "Artículo 110. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-149",
+      "Artículo 149. El control contable y los principios cont"
     ]
   ],
   "medir": [
@@ -68933,6 +69035,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-192",
       "Artículo 192. Uso y conservación de la obra pública."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-38",
+      "Artículo 38. Acceso al empleo de Agente Primero o Agent"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-40",
+      "Artículo 40. Acceso al empleo de Inspector o Inspectora"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-42",
+      "Artículo 42. Acceso al empleo de Comisario o Comisaria "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-28",
+      "Artículo 28. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-29",
+      "Artículo 29. Utilización de la huella de carbono en la "
     ]
   ],
   "menoscabar": [
@@ -72467,6 +72605,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-63",
       "Artículo 63. La estrategia de gobernanza de los activos"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-36",
+      "Artículo 36. Base imponible."
     ]
   ],
   "mediciones": [
@@ -74591,6 +74735,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. La Cuenta General."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-76",
+      "Artículo 76. Faltas leves."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-24",
+      "Artículo 24. Reformulación de las solicitudes."
     ]
   ],
   "mediando": [
@@ -78617,6 +78785,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-145",
       "Artículo 145. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "medicamentos": [
@@ -82495,6 +82669,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-36",
+      "Artículo 36. Atención y recuperación psicosocial integr"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-43",
+      "Artículo 43. Finalidad y estructura."
     ]
   ],
   "mezclados": [
@@ -83653,6 +83839,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-10",
       "Artículo 10. Memoria del Análisis de Impacto Normativo."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-28",
+      "Artículo 28. Utilización de la huella de carbono en la "
     ]
   ],
   "medias": [
@@ -84201,6 +84393,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-45",
       "Artículo 45. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-25",
+      "Artículo 25. Subvenciones en materia de conciliación de"
     ]
   ],
   "menguadas": [
@@ -84809,6 +85013,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-22",
       "Artículo 22. Promoción."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-28",
+      "Artículo 28. Acceso a la actividad escénica por parte d"
     ]
   ],
   "mencione": [
@@ -88299,6 +88509,72 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-112",
       "Artículo 112. Informe de la administración pública comp"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
     ]
   ],
   "menoscabe": [
@@ -88691,6 +88967,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-64",
       "Artículo 64. Determinaciones en suelo urbano consolidad"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-58",
+      "Artículo 58. Complemento específico."
     ]
   ],
   "merman": [
@@ -92041,6 +92323,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-71",
       "Artículo 71. Relevo generacional en el campo."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "mejoraran": [
@@ -92971,6 +93271,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-26",
       "Artículo 26. Plan de actuación inicial."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-16",
+      "Artículo 16. Portal de acción climática de Galicia."
     ]
   ],
   "mediatica": [
@@ -93917,6 +94223,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-89",
       "Artículo 89. Competencias susceptibles de delegación."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title6",
+      "art-21",
+      "Artículo 21. Objetivos de la Estrategia Plurianual de C"
     ]
   ],
   "medien": [
@@ -94735,6 +95053,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-72",
       "Artículo 72. Requisitos de las plataformas de archivo d"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-66",
+      "Artículo 66. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title6",
+      "art-52",
+      "Artículo 52. El consejo asesor de túneles y otras obras"
     ]
   ],
   "medicas": [
@@ -100639,6 +100969,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-56",
       "Artículo 56. Destinatarios."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-111",
+      "Artículo 111. Actividades prohibidas e incompatibles."
     ]
   ],
   "metodologico": [
@@ -100911,6 +101247,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-57",
       "Artículo 57. Organización y gestión de los procesos de "
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mentol": [
@@ -101487,6 +101829,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación de la tasa de gestión final d"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-37",
+      "Artículo 37. Cuota íntegra."
     ]
   ],
   "medical": [
@@ -102773,6 +103121,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-120",
       "Artículo 120. Base imponible."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "merecido": [
@@ -102861,6 +103215,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-58",
       "Artículo 58. Régimen estatutario de la segunda activida"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-40",
+      "Artículo 40. Funciones en relación con el patrimonio de"
     ]
   ],
   "medicamentosa": [
@@ -105387,6 +105747,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-121",
+      "Artículo 121. Supuestos expropiatorios."
     ]
   ],
   "mede": [
@@ -105663,6 +106029,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "menoscabados": [
@@ -105893,6 +106265,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
     ]
   ],
   "menester": [
@@ -105937,6 +106315,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-86",
       "Artículo 86. Funciones de la presidencia."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-123",
+      "Artículo 123. Constitución, modificación y supresión de"
     ]
   ],
   "mereciere": [
@@ -106213,6 +106597,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Universidades, institutos de investigación "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-48",
+      "Artículo 48. Planes especiales de protección."
     ]
   ],
   "merluza": [
@@ -108513,6 +108903,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-7",
+      "Artículo 7. Prácticas denigrantes."
     ]
   ],
   "mercadotecnia": [
@@ -108837,6 +109233,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-88",
       "Artículo 88. Memoria anual de actividad de la Autoridad"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mecanicamente": [
@@ -108947,6 +109349,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de bolsas de plástico, de prod"
     ]
   ],
   "metanfetaminas": [
@@ -109273,6 +109681,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ],
   "menu": [
@@ -111621,6 +112035,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-54",
       "Artículo 54. Medidas y garantías adicionales en el ámbi"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
     ]
   ],
   "megafonia": [
@@ -112363,6 +112783,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-102",
+      "Artículo 102. Aprovechamiento de proyecto de edificació"
     ]
   ],
   "medianera": [
@@ -116363,6 +116789,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "merite": [
+    [
+      "BOE-A-2021-4805",
+      "title1",
+      "art-1",
+      "Artículo 1. Supresión del ingreso a cuenta en el régime"
     ]
   ]
 };

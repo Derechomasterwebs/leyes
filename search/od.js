@@ -1255,6 +1255,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-6",
+      "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
     ]
   ],
   "ods": [

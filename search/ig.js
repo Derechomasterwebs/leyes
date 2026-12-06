@@ -4381,6 +4381,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-36",
       "Artículo 36. Compromiso con el trabajo digno e igualita"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "iglesia": [
@@ -6609,6 +6615,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-40",
       "Artículo 40. Marca asturiana de excelencia en igualdad."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-12",
+      "Artículo 12. Currículos educativos y materiales."
     ]
   ],
   "igps": [

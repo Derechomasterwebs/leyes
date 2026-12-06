@@ -1191,6 +1191,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2021-4805",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción excepcional y temporal del tipo d"
     ]
   ],
   "sgipyme": [

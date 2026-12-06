@@ -457,6 +457,36 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-35",
+      "Artículo 35. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de subvención."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title4",
+      "art-32",
+      "Artículo 32. Mesa de contratación."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-78",
+      "Artículo 78. Transferencias internas y aportaciones al "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-103",
+      "Artículo 103. Ayudas públicas."
     ]
   ],
   "globales": [
@@ -2497,6 +2527,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-103",
       "Artículo 103. Coordinación del ejercicio de las compete"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de elaboración y aprobación "
     ]
   ],
   "glp": [

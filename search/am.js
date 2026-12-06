@@ -8723,6 +8723,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones y requisitos para la acreditaci"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-156",
+      "Artículo 156. Contenido de las cuentas anuales de las e"
     ]
   ],
   "ambientales": [
@@ -13085,6 +13091,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-40",
       "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title4",
+      "art-13",
+      "Artículo 13. Ayuda autonómica a las personas beneficiar"
     ]
   ],
   "amistad": [
@@ -14109,6 +14121,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-56",
       "Artículo 56. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-73",
+      "Artículo 73. Limitación de los créditos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-85",
+      "Artículo 85. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-86",
+      "Artículo 86. Transferencias de crédito."
     ]
   ],
   "ampare": [
@@ -14489,6 +14519,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-75",
       "Artículo 75. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-197",
+      "Artículo 197. Eficacia de las licencias."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-101",
+      "Artículo 101. Efectos."
     ]
   ],
   "ampliaciones": [
@@ -15525,6 +15567,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-34",
       "Artículo 34. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
     ]
   ],
   "ambulancias": [
@@ -15991,6 +16039,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. El Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros sistemas de gestión."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen general y especialidades."
     ]
   ],
   "amplien": [
@@ -16463,6 +16535,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-29",
       "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "ampara": [
@@ -19833,6 +19917,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación del plazo para presentar las dec"
+    ],
+    [
+      "BOE-A-2020-5022",
+      "title2",
+      "art-4",
+      "Artículo 4. Ampliación del plazo para presentar la cuen"
     ]
   ],
   "amortizar": [
@@ -20553,6 +20649,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-cuarto-habilitacion-de-alojamiento-temporal-en-parc",
       "Artículo cuarto. Habilitación de alojamiento temporal e"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-90",
+      "Artículo 90. Incorporaciones de crédito."
     ]
   ],
   "amortizaciones": [
@@ -23151,6 +23253,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas adicionales de control."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-97",
+      "Artículo 97. Actos sujetos a licencia."
     ]
   ],
   "amparandose": [
@@ -27321,6 +27429,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-57",
       "Artículo 57. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-224",
+      "Artículo 224. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-83",
+      "Artículo 83. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-85",
+      "Artículo 85. Ampliaciones de crédito."
     ]
   ],
   "amenazados": [
@@ -27623,6 +27755,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-72",
       "Artículo 72. Servicios ambientales de los montes."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-92",
+      "Artículo 92. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-15",
+      "Artículo 15. Suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
     ]
   ],
   "amojonamiento": [
@@ -28829,6 +28979,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias propias."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "amenazada": [
@@ -29525,6 +29699,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-55",
       "Artículo 55. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-90",
+      "Artículo 90. Incorporaciones de crédito."
     ]
   ],
   "amateur": [
@@ -29539,6 +29719,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Extremeño de las Artes Escénicas."
     ]
   ],
   "amonestacion": [
@@ -31205,6 +31391,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-46",
       "Artículo 46. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-6",
+      "Artículo 6. Secreto estadístico."
     ]
   ],
   "amortizadas": [
@@ -32355,6 +32547,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-32",
       "Artículo 32. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-213",
+      "Artículo 213. Personas responsables."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-116",
+      "Artículo 116. Responsables."
     ]
   ],
   "amplios": [
@@ -32573,6 +32777,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Buenas Prácticas y Transparencia "
     ]
   ],
   "ambulatorio": [
@@ -32839,6 +33049,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Tercer nivel."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
     ]
   ],
   "amistosos": [
@@ -33765,6 +33987,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-66",
       "Artículo 66. Medidas para hacer efectivo el carácter es"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "amenace": [
@@ -34167,6 +34395,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-26",
       "Artículo 26. Efectos de la valoración contable diferent"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
     ]
   ],
   "aminoradas": [
@@ -34701,6 +34935,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. Comisión de Coordinación en materia de res"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title2",
+      "art-11",
+      "Artículo 11. Revisión del Plan de Residuos de Navarra."
     ]
   ],
   "ampliandolo": [
@@ -35323,6 +35563,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-34",
       "Artículo 34. Objeto y finalidad de la rehabilitación."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-43",
+      "Artículo 43. Destino del Fondo de residuos."
     ]
   ],
   "amenazadas": [
@@ -36431,6 +36677,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "amperios": [
@@ -36877,6 +37129,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Adecuación de estadísticas e investigacione"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-2",
+      "Artículo 2. La arquitectura y sus valores."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas generales."
     ]
   ],
   "amistosas": [
@@ -39333,6 +39597,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-65",
       "Artículo 65. Fomento de la diversificación económica en"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-35",
+      "Artículo 35. Fondos para la transición climática y circ"
     ]
   ],
   "amplificacion": [
@@ -41735,6 +42011,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Ingreso del porcentaje del rendimiento de l"
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
     ]
   ],
   "amasados": [
@@ -41825,6 +42107,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-51",
       "Artículo 51. Programas de prevención, detección y errad"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios de Policía Local."
     ]
   ],
   "amputaciones": [
@@ -43319,6 +43613,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-13",
       "Artículo 13. Protocolo de exhumación y convenios."
+    ]
+  ],
+  "amunts": [
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ]
 };

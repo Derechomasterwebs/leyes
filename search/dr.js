@@ -1139,6 +1139,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "drenaje": [
@@ -1819,6 +1825,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-105",
       "Artículo 105. Régimen jurídico urbanístico y de usos en"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades permitidas, autorizables y pr"
     ]
   ],
   "dragados": [
@@ -2341,6 +2353,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title6",
+      "art-24",
+      "Artículo 24. Ayudas a las enseñanzas artísticas superio"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-10",
+      "Artículo 10. De la coordinación y colaboración de los ó"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-33",
+      "Artículo 33. De los centros o espacios de investigación"
     ]
   ],
   "drenajes": [
@@ -3071,6 +3101,102 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-47",
       "Artículo 47. Competencias de la Consejería de Sanidad, "
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas generales."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones y programas."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación para la salud."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-20",
+      "Artículo 20. Del movimiento asociativo."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-23",
+      "Artículo 23. Planificación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-25",
+      "Artículo 25. De la ordenación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-28",
+      "Artículo 28. Voluntariado social."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-29",
+      "Artículo 29. Conciertos, convenios y subvenciones."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-31",
+      "Artículo 31. Comisiones de coordinación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-32",
+      "Artículo 32. Formación, investigación y documentación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-33",
+      "Artículo 33. Compromisos presupuestarios."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-35",
+      "Artículo 35. Funciones de inspección y control."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "drogodependientes": [
@@ -3325,6 +3451,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-5",
+      "Artículo 5. Salud laboral."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-21",
+      "Artículo 21. De la asistencia a la población drogodepen"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-29",
+      "Artículo 29. Conciertos, convenios y subvenciones."
     ]
   ],
   "droga": [
@@ -3429,6 +3579,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto de trastorno adictivo, adicción y"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
     ]
   ],
   "drv": [
@@ -3611,6 +3767,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-10",
       "Artículo 10. Materias específicas de la modalidad de Ar"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "drogodependencia": [
@@ -3727,6 +3889,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-41",
       "Artículo 41. Voluntariado."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-25",
+      "Artículo 25. De la ordenación."
     ]
   ],
   "drogadiccion": [
@@ -3929,6 +4097,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-44",
       "Artículo 44. Formación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-5",
+      "Artículo 5. Salud laboral."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-19",
+      "Artículo 19. De los servicios sociales."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-21",
+      "Artículo 21. De la asistencia a la población drogodepen"
     ]
   ],
   "dramaturgia": [
@@ -3949,6 +4147,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada en Arte dramá"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-8",
+      "Artículo 8. Del patrimonio escénico."
     ]
   ],
   "dryi": [
@@ -4169,6 +4379,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-16",
       "Artículo 16. Venta de productos y prestación de servici"
+    ]
+  ],
+  "dramatizada": [
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la Ley."
     ]
   ]
 };

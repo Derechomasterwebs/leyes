@@ -661,6 +661,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación electrónica del procedimiento d"
+    ],
+    [
+      "BOE-A-2020-8010",
+      "title2",
+      "art-3",
+      "Artículo 3. Características generales."
     ]
   ],
   "dnsh": [

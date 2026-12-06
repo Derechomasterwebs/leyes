@@ -6187,6 +6187,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-41-ter",
       "Artículo 41 ter. Recogida y tratamiento de datos en el "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "gravemente": [
@@ -16495,6 +16501,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-25",
       "Artículo 25. Sistema de Alerta Precoz y Respuesta Rápid"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title6",
+      "art-31",
+      "Artículo 31. Educación."
     ]
   ],
   "gratificaciones": [
@@ -19193,6 +19205,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-197",
       "Artículo 197. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-26",
+      "Artículo 26. Reglamentos de organización."
     ]
   ],
   "gravedad": [
@@ -20433,6 +20451,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-66",
       "Artículo 66. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-79",
+      "Artículo 79. Graduación de las sanciones."
     ]
   ],
   "graduaran": [
@@ -20945,6 +20969,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title5",
+      "art-45",
+      "Artículo 45. Sanciones."
     ]
   ],
   "grandes": [
@@ -25179,6 +25209,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Creación, naturaleza, objeto y finalidad."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gratuitas": [
@@ -26419,6 +26461,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-39",
       "Artículo 39. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-35",
+      "Artículo 35. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-39",
+      "Artículo 39. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
     ]
   ],
   "gratuitos": [
@@ -27189,6 +27249,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios básicos."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-11",
+      "Artículo 11. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "gramos": [
@@ -31331,6 +31415,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-133",
+      "Artículo 133. Abono proporcional de las obras de urbani"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
     ]
   ],
   "gravado": [
@@ -32451,6 +32553,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-181",
       "Artículo 181. Adscripción y aportación de bienes a orga"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-16",
+      "Artículo 16. Impuestos cubiertos."
     ]
   ],
   "granalla": [
@@ -34433,6 +34541,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-214",
+      "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "grabado": [
@@ -35327,6 +35447,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-31",
+      "Artículo 31. Límites de la disposición de los derechos."
     ]
   ],
   "gravimetrica": [
@@ -37209,6 +37341,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-182",
       "Artículo 182. Convenios urbanísticos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-94",
+      "Artículo 94. Convenios urbanísticos."
     ]
   ],
   "graficas": [
@@ -37691,6 +37829,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-117",
       "Artículo 117. Facultades del personal con funciones ins"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-15",
+      "Artículo 15. Transparencia y publicidad de la contratac"
     ]
   ],
   "grande": [
@@ -38351,6 +38495,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-39",
       "Artículo 39. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "granada": [
@@ -39315,6 +39465,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "grua": [
@@ -39455,6 +39611,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-67",
       "Artículo 67. Cuotas fijas aplicables a las máquinas."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "grada": [
@@ -39501,6 +39663,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-214",
       "Artículo 214. Extinción del derecho de superficie."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-240",
+      "Artículo 240. Extinción."
     ]
   ],
   "gravosidad": [
@@ -40011,6 +40179,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-186",
       "Artículo 186. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-219",
+      "Artículo 219. Graduación de las sanciones."
     ]
   ],
   "grosores": [
@@ -41297,6 +41471,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-18",
+      "Artículo 18. Gradación de las sanciones."
     ]
   ],
   "grifos": [
@@ -42319,6 +42499,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-124",
       "Artículo 124. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-6",
+      "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-18",
+      "Artículo 18. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-8",
+      "Artículo 8. Graduación de las sanciones."
     ]
   ],
   "gravasen": [
@@ -42673,6 +42871,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-51",
       "Artículo 51. Colores y emblemas institucionales."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "grises": [
@@ -43227,6 +43431,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas de prevención de envases y de gest"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-27",
+      "Artículo 27. Eventos públicos."
     ]
   ],
   "griferias": [
@@ -44023,6 +44239,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-44",
       "Artículo 44. Contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gravarlo": [
@@ -44101,6 +44323,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-97",
+      "Artículo 97. Actos sujetos a licencia."
     ]
   ],
   "gramas": [

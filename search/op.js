@@ -3103,6 +3103,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "optimas": [
@@ -3363,6 +3369,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-56",
       "Artículo 56. Reducción de la generación eléctrica de or"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
     ]
   ],
   "optimizacion": [
@@ -18807,6 +18819,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-214",
       "Artículo 214. Incumplimiento del concesionario."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprobación del planeamiento general."
     ]
   ],
   "optar": [
@@ -32139,6 +32163,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-78",
       "Artículo 78. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "operarse": [
@@ -32631,6 +32661,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-116",
       "Artículo 116. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-29",
+      "Artículo 29. Sistema electoral."
     ]
   ],
   "oponer": [
@@ -36831,6 +36867,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "optativo": [
@@ -38929,6 +38971,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación y naturaleza del Centro de Atenció"
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-118",
+      "Artículo 118. Fiscalización e intervención previa de re"
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "optimicen": [
@@ -40413,6 +40473,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-83",
+      "Artículo 83. Instrucciones Técnicas de Planeamiento."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-2",
+      "Artículo 2. La arquitectura y sus valores."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-17",
+      "Artículo 17. Proyectos."
     ]
   ],
   "oponible": [
@@ -40579,6 +40657,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Información sobre normas y programas de nor"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "operante": [
@@ -40745,6 +40829,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-21",
       "Artículo 21. Provisiones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros sistemas de gestión."
     ]
   ],
   "opis": [
@@ -41415,6 +41505,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-25",
       "Artículo 25. Criterios para la tipificación de las zona"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "opusieron": [
@@ -41471,6 +41567,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-16",
       "Artículo 16. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los patronos."
     ]
   ],
   "optasen": [
@@ -42331,6 +42433,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-55",
       "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-18",
+      "Artículo 18. Enajenación y gravamen."
     ]
   ],
   "opuestas": [
@@ -43217,6 +43325,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-91",
       "Artículo 91. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-6",
+      "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
     ]
   ],
   "opcionales": [
@@ -45165,6 +45279,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los patronos."
     ]
   ],
   "opacas": [
@@ -46481,6 +46601,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
     ]
   ],
   "opa": [

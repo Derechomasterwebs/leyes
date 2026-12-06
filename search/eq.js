@@ -5923,6 +5923,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-249",
+      "Artículo 249. Régimen jurídico de las entidades privada"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title8",
+      "art-56",
+      "Artículo 56. Antiguos vertederos de residuos."
     ]
   ],
   "equidad": [
@@ -12361,6 +12373,54 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-55",
       "Artículo 55. Objeto y destino de las viviendas protegid"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actuación pública con relación "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación de la Generalidad."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "equilibrio": [
@@ -14703,6 +14763,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-66",
       "Artículo 66. Requerimientos de carácter social, medioam"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-33",
+      "Artículo 33. Definición y estructura."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-18",
+      "Artículo 18. Deberes y limitaciones en suelo urbano urb"
     ]
   ],
   "equiparada": [
@@ -15141,6 +15219,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
     ]
   ],
   "equivalent": [
@@ -16451,6 +16535,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-97",
+      "Artículo 97. Actos sujetos a licencia."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105-bis",
+      "Artículo 105 bis. Actos sujetos a declaración responsab"
     ]
   ],
   "equiparado": [
@@ -18123,6 +18219,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "equiparadas": [
@@ -19293,6 +19395,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3-bis",
       "Artículo 3 bis. Tratamiento fiscal de las uniones estab"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-144",
+      "Artículo 144. Compensación en determinadas actuaciones."
     ]
   ],
   "eqf": [
@@ -20275,6 +20383,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-46",
       "Artículo 46. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equivalga": [
@@ -20473,6 +20587,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-171",
       "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-83",
+      "Artículo 83. Créditos extraordinarios y suplementos de "
     ]
   ],
   "equivalen": [
@@ -21053,6 +21173,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-43",
+      "Artículo 43. La Red de calidad del aire de Galicia."
     ]
   ],
   "equiparse": [
@@ -21635,6 +21761,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equidistribucion": [
@@ -22141,6 +22273,120 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-167",
       "Artículo 167. Cesión obligatoria y gratuita."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-25",
+      "Artículo 25. Convenios de gestión."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-84",
+      "Artículo 84. Delimitación de las facultades urbanística"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-90",
+      "Artículo 90. Suelo urbano."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-99",
+      "Artículo 99. Áreas de reparto."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-102",
+      "Artículo 102. Aprovechamiento de proyecto de edificació"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-104",
+      "Artículo 104. Plazos para el cumplimiento de deberes ur"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación directa en supuestos de inte"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-142",
+      "Artículo 142. Unidades de ejecución."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-158",
+      "Artículo 158. Elección del sistema de actuación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-171",
+      "Artículo 171. Sistema del Agente Urbanizador."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-178",
+      "Artículo 178. Sistema de ejecución forzosa."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-209",
+      "Artículo 209. Expropiación por obras y usos ilegales."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-7",
+      "Artículo 7. Facultades del derecho de propiedad."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-12",
+      "Artículo 12. Categorías de suelo urbano."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-73",
+      "Artículo 73. Unidades de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
     ]
   ],
   "equitativamente": [
@@ -23419,6 +23665,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-79",
       "Artículo 79. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
     ]
   ],
   "equilibran": [

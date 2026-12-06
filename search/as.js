@@ -6981,6 +6981,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Asignación de iniciativas residenciales a "
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de evaluación."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-60",
+      "Artículo 60. Procedimiento."
     ]
   ],
   "asistencia": [
@@ -15299,6 +15311,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría con fines comerciales y venta de anim"
     ]
   ],
   "asegurar": [
@@ -26947,6 +26965,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-148",
       "Artículo 148. Auditoría de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y mantenimiento de animales."
     ]
   ],
   "asistencial": [
@@ -29541,6 +29565,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Reglamento de Juego del Bi"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-14",
+      "Artículo 14. Exclusión de rentas vinculadas a la sustan"
     ]
   ],
   "aspecto": [
@@ -37117,6 +37147,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas de prevención en el ámbito educati"
     ]
   ],
   "asignaturas": [
@@ -55481,6 +55517,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de sensibilización social e inform"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-66",
+      "Artículo 66. Especialización del personal funcionario y"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-28",
+      "Artículo 28. Acceso a la actividad escénica por parte d"
     ]
   ],
   "asistentes": [
@@ -63735,6 +63789,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-34",
       "Artículo 34. Objeto y finalidad de la rehabilitación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-39",
+      "Artículo 39. Accesibilidad."
     ]
   ],
   "asesorara": [
@@ -64097,6 +64169,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-31",
       "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes locales de residuos."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "asesoria": [
@@ -65289,6 +65373,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-127",
       "Artículo 127. Retribuciones del personal funcionario en"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-38",
+      "Artículo 38. Acceso al empleo de Agente Primero o Agent"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-40",
+      "Artículo 40. Acceso al empleo de Inspector o Inspectora"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-42",
+      "Artículo 42. Acceso al empleo de Comisario o Comisaria "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento de acceso a empleos."
     ]
   ],
   "asignen": [
@@ -74535,6 +74643,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2020-8010",
+      "title2",
+      "art-4",
+      "Artículo 4. Tramitación telemática del procedimiento."
     ]
   ],
   "asamblearios": [
@@ -79355,6 +79469,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del servicio."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-187",
+      "Artículo 187. En suelo urbano no consolidado y en suelo"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios de formación."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title4",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "aseguradores": [
@@ -85395,6 +85527,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-58",
       "Artículo 58. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-126",
+      "Artículo 126. El Jurado de Expropiación de Navarra."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis."
     ]
   ],
   "asentadas": [
@@ -85565,6 +85709,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-29",
       "Artículo 29. Federaciones de las comunidades castellana"
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación y requisitos de los agentes de"
     ]
   ],
   "asta": [
@@ -86219,6 +86369,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Creación de nuevos municipios."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-20",
+      "Artículo 20. Cooperación y asistencia económica, técnic"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-90",
+      "Artículo 90. Suelo urbano."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
     ]
   ],
   "asilo": [
@@ -87741,6 +87915,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión de los recursos."
     ]
   ],
   "asturias": [
@@ -89413,6 +89593,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-40",
       "Artículo 40. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del patronato."
     ]
   ],
   "asistieren": [
@@ -90581,6 +90767,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2024-21593",
+      "title1",
+      "art-8",
+      "Artículo 8. Baremo para la valoración del desarrollo y "
     ]
   ],
   "asciendan": [
@@ -92095,6 +92287,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-118",
       "Artículo 118. Movilidad entre administraciones públicas"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimientos de concesión."
     ]
   ],
   "asocios": [
@@ -92471,6 +92669,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación ciudadana."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-6",
+      "Artículo 6. Participación social."
     ]
   ],
   "asumiendolas": [
@@ -93923,6 +94133,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido de los Proyectos Sectoriales de "
     ]
   ],
   "asociativo": [
@@ -94783,6 +94999,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Movimiento asociativo."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-19",
+      "Artículo 19. De los servicios sociales."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-20",
+      "Artículo 20. Del movimiento asociativo."
     ]
   ],
   "aseguramientos": [
@@ -95453,6 +95681,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento."
     ]
   ],
   "asemejaran": [
@@ -96617,6 +96851,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-39",
       "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-32",
+      "Artículo 32. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-2",
+      "Artículo 2. La arquitectura y sus valores."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en suelo rústico."
     ]
   ],
   "asalariado": [
@@ -97635,6 +97899,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-134",
       "Artículo 134. Debate y votación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-182",
+      "Artículo 182. Facultades de la Comisión gestora para la"
     ]
   ],
   "aseos": [
@@ -98179,6 +98449,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisión Técnica de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-31",
+      "Artículo 31. Contratación de las actividades subvencion"
     ]
   ],
   "asumirse": [
@@ -98229,6 +98511,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-52",
       "Artículo 52. Extinción y liquidación de las Cámaras."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-85",
+      "Artículo 85. Ampliaciones de crédito."
     ]
   ],
   "asumieran": [
@@ -98799,6 +99087,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-46",
       "Artículo 46. Registro de entidades productoras de energ"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
     ]
   ],
   "asociase": [
@@ -99731,6 +100025,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title2",
+      "art-7",
+      "Artículo 7. Escritura pública de constitución."
     ]
   ],
   "asistiere": [
@@ -102177,11 +102477,23 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "asimetrica": [
     [
       "BOE-A-2024-26694",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
       "title5",
       "art-10",
       "Artículo 10. Ajustes para determinar las ganancias o pé"
@@ -102553,6 +102865,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-136",
       "Artículo 136. Concepto y desarrollo de la industria de "
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asas": [
@@ -103431,6 +103755,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-115",
       "Artículo 115. De los expedientes en materia de abandono"
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la compensación económica para c"
     ]
   ],
   "asimilar": [
@@ -103989,6 +104319,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-35",
+      "Artículo 35. Del fomento de la animación escénica."
     ]
   ],
   "aspiracion": [
@@ -106093,6 +106429,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23. Ejercicios y simulacros en materia de prot"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title6",
+      "art-30",
+      "Artículo 30. Información."
     ]
   ],
   "ason": [
@@ -107341,6 +107683,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejercicio de la acción popular."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "ascension": [
@@ -107865,6 +108213,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Cambio de capitalidad."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido de los Proyectos Sectoriales de "
     ]
   ],
   "aseverara": [
@@ -108661,6 +109015,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-34",
       "Artículo 34. Objetivos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-42",
+      "Artículo 42. Objeto."
     ]
   ],
   "asnos": [
@@ -109563,6 +109923,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Abordaje integral de la violencia contra l"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-48",
+      "Artículo 48. Actuaciones en salud laboral."
     ]
   ],
   "asesinatos": [
@@ -109589,6 +109955,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "asociadamente": [
@@ -110015,6 +110387,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-109",
       "Artículo 109. Ámbito de las actuaciones asistemáticas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-137",
+      "Artículo 137. Modalidades de gestión urbanística."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-138",
+      "Artículo 138. Ejecución mediante actuaciones asistemáti"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-140",
+      "Artículo 140. Derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-142",
+      "Artículo 142. Unidades de ejecución."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-193",
+      "Artículo 193. Plazos para la solicitud de licencias."
     ]
   ],
   "asistematica": [

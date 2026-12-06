@@ -96,5 +96,13 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-30",
       "Artículo 30. Transparencia en la gestión económica, pre"
     ]
+  ],
+  "pdsmib": [
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-60",
+      "Artículo 60. Concepto y ámbito de aplicación."
+    ]
   ]
 };

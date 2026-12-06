@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2020-5249 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2020-5249"] = {
+  "idBoe": "BOE-A-2020-5249",
+  "titulo": "Decreto-ley 7/2020, de 24 de abril, por el que se aprueban medidas urgentes en materia de educación, para paliar los efectos de la emergencia sanitaria provocada por el COVID-19.",
+  "rango": "Decreto-ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20200424",
+  "fechaPublicacion": "20200523",
+  "fechaVigencia": "20200427",
+  "fechaActualizacionBoe": "20260224T104108Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ex/dl/2020/04/24/7",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Tramitación de procedimientos administrativos indispensables para el funcionamiento del servicio público educativo y la protección del interés general.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5249/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Procedimiento de admisión del alumnado a las enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato para el curso 2020-2021.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5249/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Tramitación electrónica del procedimiento de admisión del alumnado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5249/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Suscripción y modificación de los conciertos educativos para el curso académico 2020/2021 en la Comunidad Autónoma de Extremadura para las enseñanzas del segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Educación Especial, Formación Profesional Básica, Bachillerato y Ciclos Formativos de Formación Profesional.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5249/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Medidas excepcionales para la convocatoria de subvenciones a Ayuntamientos destinadas a financiar el funcionamiento de Escuelas Infantiles del Primer Ciclo de Educación Infantil (0-3 años) durante el ejercicio de 2020, y las convocatorias de ayudas a centros privados concertados para libros de texto y material escolar y para actividades formativas complementarias correspondientes al curso 2020/2021.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5249/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Libramiento de fondos para la dotación de libros de texto y de material escolar y didáctico a los centros públicos que impartan enseñanzas de Segundo Ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Educación Especial, para el curso escolar 2020/2021.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5249/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

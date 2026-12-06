@@ -451,6 +451,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-207",
+      "Artículo 207. Reposición de la realidad física alterada"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-254",
+      "Artículo 254. Infracciones de las entidades privadas co"
     ]
   ],
   "iran": [
@@ -4005,6 +4017,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14. Aprobación de los informes definitivos."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "irregularidades": [
@@ -6547,6 +6565,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title12",
+      "art-49",
+      "Artículo 49. Ejercicio de las opciones."
     ]
   ],
   "irse": [
@@ -6901,6 +6925,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-40",
       "Artículo 40. Medidas provisionales y cautelares."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "irrelevante": [
@@ -7113,6 +7143,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-46",
       "Artículo 46. Fijación de plazos de la licitación."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases reguladoras de la concesión de las su"
     ]
   ],
   "irroguen": [
@@ -7241,6 +7277,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-217",
       "Artículo 217. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title7",
+      "art-194",
+      "Artículo 194. Régimen de la indemnización."
     ]
   ],
   "irregularmente": [
@@ -9325,6 +9367,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title9",
+      "art-59",
+      "Artículo 59. Medidas cautelares y suspensión."
     ]
   ],
   "irrecuperable": [

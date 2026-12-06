@@ -426,5 +426,19 @@ window.BOE_SEARCH_SHARDS["ua"] = {
       "art-22",
       "Artículo 22. Efectos de la declaración."
     ]
+  ],
+  "uad": [
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-16",
+      "Artículo 16. Del dispositivo asistencial."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de actuación."
+    ]
   ]
 };

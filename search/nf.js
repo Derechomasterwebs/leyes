@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["nf"] = {
       "art-4",
       "Artículo 4. Compromisos nacionales de reducción de emis"
     ]
+  ],
+  "nf3": [
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
   ]
 };

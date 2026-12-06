@@ -14243,6 +14243,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aeepp": [
@@ -16729,6 +16735,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-33",
       "Artículo 33. Normas de aplicación a la gestión y contro"
+    ],
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para la tramitación de la com"
     ]
   ],
   "aeronauticos": [
@@ -17277,6 +17289,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-50",
       "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "aeronautico": [

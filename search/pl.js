@@ -12555,6 +12555,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "pleno": [
@@ -20767,6 +20773,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-135",
       "Artículo 135. Discrepancias."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para el desarrollo del Plan Gene"
     ]
   ],
   "planteados": [
@@ -21171,6 +21183,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-54",
       "Artículo 54. Destino."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Planificación."
     ]
   ],
   "plantearse": [
@@ -21887,6 +21905,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-106",
       "Artículo 106. Convenios entre entidades locales."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes que participan en la obra pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-154",
+      "Artículo 154. Ámbito."
     ]
   ],
   "planteamiento": [
@@ -23445,6 +23475,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-77",
       "Artículo 77. Formación profesional estratégica."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title6",
+      "art-53",
+      "Artículo 53. Arbitraje y otras formas de resolución con"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-124",
+      "Artículo 124. Discrepancias."
     ]
   ],
   "pluralidad": [
@@ -26215,6 +26257,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-24",
+      "Artículo 24. Convenios sobre planeamiento."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-10",
+      "Artículo 10. Integración del personal de las Policías L"
     ]
   ],
   "plenaria": [
@@ -27293,6 +27347,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas de apoyo y protección en el ámbito"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title6",
+      "art-53",
+      "Artículo 53. Arbitraje y otras formas de resolución con"
     ]
   ],
   "pluralismo": [
@@ -35379,6 +35439,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-21",
+      "Artículo 21. Recogida selectiva para la preparación par"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización de bolsas de plástico, de prod"
     ]
   ],
   "plaguicidas": [
@@ -35819,6 +35891,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "plantacion": [
@@ -39283,6 +39361,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-127",
       "Artículo 127. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines de la actuación pública de carácter u"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
     ]
   ],
   "planchas": [
@@ -40581,6 +40683,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas generales."
     ]
   ],
   "pluripatologias": [
@@ -43919,6 +44027,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-220",
       "Artículo 220. Estatutos de los consorcios y formas de g"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-227",
+      "Artículo 227. Bienes integrantes."
     ]
   ],
   "plural": [
@@ -44935,6 +45049,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-26",
       "Artículo 26. Principios y reglas de programación presu­"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-50",
+      "Artículo 50. Principios rectores de la política presupu"
     ]
   ],
   "plagas": [
@@ -46393,6 +46513,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-116",
       "Artículo 116. Planes de salvaguardia de bienes de inter"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-54",
+      "Artículo 54. Jornadas y horarios."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-157",
+      "Artículo 157. Reglas especiales para la gestión de las "
     ]
   ],
   "pluviales": [
@@ -47613,6 +47745,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-39",
       "Artículo 39. Evaluación de repercusiones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
     ]
   ],
   "plato": [
@@ -47927,6 +48065,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-85",
       "Artículo 85. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-16",
+      "Artículo 16. Composición, administración y disposición "
     ]
   ],
   "playa": [
@@ -49083,6 +49227,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de la planificación en materia d"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "plurinacionales": [
@@ -49287,6 +49449,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-38",
       "Artículo 38. Áreas para la regeneración y renovación ur"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title2",
+      "art-6",
+      "Artículo 6. Divulgación de la arquitectura."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-11",
+      "Artículo 11. La contratación del proceso arquitectónico"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición y reglas de funcionamiento de "
     ]
   ],
   "placer": [
@@ -49319,6 +49499,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-30",
+      "Artículo 30. De la información y la promoción de la rec"
     ]
   ],
   "plc": [
@@ -49383,6 +49569,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-104",
       "Artículo 104. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes que participan en la obra pública."
     ]
   ],
   "plenipotenciarios": [
@@ -49811,6 +50003,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "platanos": [
@@ -50213,6 +50417,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-153",
       "Artículo 153. Objetivos."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "planificados": [
@@ -52457,6 +52667,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-73",
       "Artículo 73. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión Interdepartamenta"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-27",
+      "Artículo 27. Catálogos de cláusulas climáticas para la "
     ]
   ],
   "plaguicida": [
@@ -52673,6 +52901,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title6",
+      "art-23",
+      "Artículo 23. Extensión de las ayudas por la equidad edu"
     ]
   ],
   "pluridisciplinares": [
@@ -52813,6 +53047,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-79",
       "Artículo 79. Infraestructuras básicas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
     ]
   ],
   "placards": [
@@ -53071,6 +53317,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-212",
       "Artículo 212. Obras y usos terminados, sin licencia o s"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "pluviometrica": [
@@ -53135,6 +53387,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-102",
       "Artículo 102. Vinculación del planeamiento económico, t"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-15",
+      "Artículo 15. Alianza Gallega por el Clima."
     ]
   ],
   "plasticidad": [
@@ -53817,6 +54075,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-50",
       "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2017-11003",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de emergencia en materia de viv"
     ]
   ],
   "plurilinguismo": [
@@ -54109,6 +54373,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-53",
       "Artículo 53. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines de la actuación pública de carácter u"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-60",
+      "Artículo 60. Planes Parciales."
     ]
   ],
   "plantearen": [
@@ -55193,6 +55469,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-116",
       "Artículo 116. La Programación universitaria de Cataluña"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title2",
+      "art-7",
+      "Artículo 7. Programación anual de la Generalidad."
     ]
   ],
   "plurinuclearidad": [
@@ -55307,6 +55589,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-216",
       "Artículo 216. Peculiaridades del programa de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-87",
+      "Artículo 87. Especialidades del proyecto de actuación."
     ]
   ],
   "plicas": [
@@ -55315,6 +55603,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-118",
       "Artículo 118. Tramitación y adjudicación de programas d"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-87",
+      "Artículo 87. Especialidades del proyecto de actuación."
     ]
   ],
   "pleural": [

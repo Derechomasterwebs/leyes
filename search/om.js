@@ -2473,6 +2473,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-22",
+      "Artículo 22. Resolución y notificación."
     ]
   ],
   "omitir": [
@@ -3635,6 +3641,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-213",
+      "Artículo 213. Personas responsables."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-123",
+      "Artículo 123. Reparos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-125",
+      "Artículo 125. Omisión de fiscalización previa."
     ]
   ],
   "omitida": [
@@ -4149,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title11",
       "art-372",
       "Artículo 372. Tipos generales de infracciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "omitirse": [
@@ -4349,6 +4379,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-29-bis",
       "Artículo 29 bis. Supervisión de incumplimientos de las "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-87",
+      "Artículo 87. Especialidades del proyecto de actuación."
     ]
   ],
   "omfn": [
@@ -4493,6 +4529,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-79",
       "Artículo 79. Derecho humano de acceso al agua potable y"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes navarros de salud y encuestas."
     ]
   ],
   "omitira": [
@@ -4947,6 +4989,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-131",
       "Artículo 131. Declaraciones de actividades y de bienes."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title3",
+      "art-9",
+      "Artículo 9. Publicidad de las secciones registrales y d"
     ]
   ],
   "omitiese": [
@@ -5207,6 +5255,20 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ]
+  ],
+  "omega": [
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

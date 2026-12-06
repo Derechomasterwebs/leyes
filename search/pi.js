@@ -4027,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-29",
       "Artículo 29. Concepto."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
     ]
   ],
   "piscicolas": [
@@ -4721,6 +4727,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Vivienda, alojamiento o espacio habitaciona"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-33",
+      "Artículo 33. Definición y estructura."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-46",
+      "Artículo 46. Pisos residencia."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title6",
+      "art-56",
+      "Artículo 56. Medidas para el acceso a la vivienda."
     ]
   ],
   "pignoraticios": [
@@ -5651,6 +5675,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-182",
       "Artículo 182. La concesión de obras públicas y la const"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-74",
+      "Artículo 74. Sistemas de actuación."
     ]
   ],
   "pignoracion": [
@@ -6361,6 +6391,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-130",
       "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105-bis",
+      "Artículo 105 bis. Actos sujetos a declaración responsab"
     ]
   ],
   "pintados": [
@@ -7165,6 +7201,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pinos": [
@@ -9411,6 +9453,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-30",
       "Artículo 30. Espacios públicos naturales."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-52",
+      "Artículo 52. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
     ]
   ],
   "pivat": [
@@ -13775,6 +13829,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-98",
       "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title2",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
     ]
   ],
   "pipa": [
@@ -14883,6 +14955,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-131",
       "Artículo 131. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades permitidas, autorizables y pr"
     ]
   ],
   "pignorado": [
@@ -15607,6 +15685,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-86",
+      "Artículo 86. Deber de adaptación al ambiente."
     ]
   ],
   "pidiendo": [
@@ -20227,6 +20317,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-16",
       "Artículo 16. Sistema de protección sanitaria."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-quater",
+      "Artículo 36 quáter. Consideración de los riesgos."
     ]
   ],
   "pizarra": [
@@ -21231,6 +21327,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "pigmentacion": [
@@ -22623,6 +22731,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-35",
       "Artículo 35. Proyecto de Interés Regional. Naturaleza y"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "pisef": [
@@ -22981,6 +23095,20 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ]
+  ],
+  "piercing": [
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-52",
+      "Artículo 52. Los servicios mínimos de los entes locales"
     ]
   ]
 };

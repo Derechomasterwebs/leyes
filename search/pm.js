@@ -333,6 +333,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title3",
       "art-13",
       "Artículo 13. Registro de transacciones de biocidas."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "pme": [

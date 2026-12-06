@@ -5991,6 +5991,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de gestión."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-10",
+      "Artículo 10. Integración del personal de las Policías L"
     ]
   ],
   "ultimacion": [
@@ -7657,6 +7663,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "ultrarrapidas": [

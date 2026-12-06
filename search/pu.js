@@ -24335,6 +24335,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-39",
       "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-32",
+      "Artículo 32. Convocatoria."
     ]
   ],
   "publicacion": [
@@ -31759,6 +31765,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-169",
       "Artículo 169. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-75",
+      "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-76",
+      "Artículo 76. Faltas leves."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-78",
+      "Artículo 78. Cumplimiento de las sanciones."
     ]
   ],
   "publicandose": [
@@ -32187,6 +32211,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-41",
       "Artículo 41. Cierre."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-32",
+      "Artículo 32. Convocatoria."
     ]
   ],
   "publicaciones": [
@@ -33247,6 +33277,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-40",
       "Artículo 40. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-25",
+      "Artículo 25. Evaluación de impacto de proyectos."
     ]
   ],
   "publicarlos": [
@@ -35771,6 +35807,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-225",
       "Artículo 225. Ayudas por razones de solidaridad."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-78-ter",
+      "Artículo 78 ter. Criterios para la redacción del Plan."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-13",
+      "Artículo 13. De los teatros, salas, auditorios y otros "
     ]
   ],
   "pueblo": [
@@ -37705,6 +37759,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-12",
       "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title9",
+      "art-58",
+      "Artículo 58. Legalización de actividades."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title10",
+      "art-69",
+      "Artículo 69. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "publicarlas": [
@@ -38021,6 +38093,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-200",
       "Artículo 200. Intervención y secuestro en la concesión."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title4",
+      "art-41",
+      "Artículo 41. Indicios de delito contra la Hacienda Públ"
     ]
   ],
   "publicarlo": [
@@ -38077,6 +38155,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-16",
       "Artículo 16. Informe anual."
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-31",
+      "Artículo 31. Concesión de subvenciones."
     ]
   ],
   "publicitado": [
@@ -39809,6 +39893,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-125",
       "Artículo 125. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-48",
+      "Artículo 48. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -40119,6 +40209,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios rectores de la actividad de reh"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-6",
+      "Artículo 6. Secreto estadístico."
     ]
   ],
   "puentes": [
@@ -42057,6 +42153,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "puros": [
@@ -45099,6 +45207,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-25",
       "Artículo 25. Denominación y fines generales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title7",
+      "art-32",
+      "Artículo 32. Asociaciones de protección y defensa de lo"
     ]
   ],
   "pudiere": [
@@ -45917,6 +46031,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-48",
       "Artículo 48. Tramitación."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-83",
+      "Artículo 83. Procedimiento para la imposición de sancio"
     ]
   ],
   "publiquen": [
@@ -46893,6 +47013,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-25",
       "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-39",
+      "Artículo 39. Prescripción de derechos de naturaleza púb"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title2",
+      "art-47",
+      "Artículo 47. Prescripción de las obligaciones."
     ]
   ],
   "puso": [
@@ -50169,6 +50301,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-136",
       "Artículo 136. Propuestas de adjudicación."
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos del cumplimiento de permanencia en "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios de formación."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title4",
+      "art-39",
+      "Artículo 39. Publicidad y transparencia."
     ]
   ],
   "pulverulentos": [
@@ -52127,6 +52277,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en el "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
     ]
   ],
   "publicitara": [
@@ -52349,6 +52505,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-125",
       "Artículo 125. Entidades urbanísticas colaboradoras."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-5-ter",
+      "Artículo 5 ter."
     ]
   ],
   "pulpitos": [
@@ -53423,6 +53585,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "putos": [
@@ -54273,6 +54441,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "pulida": [
@@ -54479,6 +54659,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Venta de bebidas alcohólicas."
     ]
   ],
   "puntue": [

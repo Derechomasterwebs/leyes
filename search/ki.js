@@ -2695,6 +2695,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-106",
       "Artículo 106. Base imponible."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "kilometro": [
@@ -3327,6 +3333,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title13",
       "art-226",
       "Artículo 226. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la compensación económica para c"
     ]
   ],
   "kilotoneladas": [

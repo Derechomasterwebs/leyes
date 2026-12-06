@@ -2351,6 +2351,72 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title13",
       "art-215",
       "Artículo 215. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-12",
+      "Artículo 12. Adiestramiento de animales de compañía."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría con fines comerciales y venta de anim"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-20",
+      "Artículo 20. Núcleos zoológicos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-22",
+      "Artículo 22. Registro de Núcleos Zoológicos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación e información."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-39",
+      "Artículo 39. Inspección y vigilancia de los animales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "zoologia": [
@@ -2577,6 +2643,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-33",
       "Artículo 33. Concesiones zonales. Definición y ámbito."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
     ]
   ],
   "zonificacion": [
@@ -3401,6 +3473,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-31",
       "Artículo 31. Objetivos y contenidos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2017-11003",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del artículo 75 de la Ley 8/20"
     ]
   ],
   "zonificaran": [
@@ -4043,6 +4127,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-75",
       "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría con fines comerciales y venta de anim"
     ]
   ],
   "zootecnica": [
@@ -5441,6 +5537,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones de la Agencia Catalana de Seguri"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-43",
+      "Artículo 43. El Plan de seguridad alimentaria."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos."
     ]
   ],
   "zoosanitario": [
@@ -5823,6 +5943,42 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-11",
       "Artículo 11. Tenencia y cría en cautividad de fauna sil"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría con fines comerciales y venta de anim"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-20",
+      "Artículo 20. Núcleos zoológicos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación e información."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de actividad o datos registra"
     ]
   ],
   "zoo": [
@@ -6511,6 +6667,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title4",
+      "art-20",
+      "Artículo 20. Núcleos zoológicos."
     ]
   ],
   "zonificaciones": [
@@ -6531,6 +6693,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-7",
+      "Artículo 7. Alojamientos dotacionales."
     ]
   ],
   "zooplancton": [
@@ -6649,6 +6817,22 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ]
+  ],
+  "zoonosico": [
+    [
+      "BOE-A-2020-13916",
+      "title3",
+      "art-18",
+      "Artículo 18. Sacrificio y eutanasia de los animales."
+    ]
+  ],
+  "zoonosica": [
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-39",
+      "Artículo 39. Inspección y vigilancia de los animales."
     ]
   ]
 };

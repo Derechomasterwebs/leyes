@@ -409,6 +409,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
     ]
   ],
   "epoca": [
@@ -1715,6 +1721,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-16",
       "Artículo 16. Sistema de protección sanitaria."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Información de Salud Pública."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-50",
+      "Artículo 50. Creación de la Red de Vigilancia de la Sal"
     ]
   ],
   "epigrafes": [
@@ -4079,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-37",
       "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-12",
+      "Artículo 12. Convenios para la prestación de servicios."
     ]
   ],
   "epidemiologicas": [
@@ -4575,6 +4599,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-107",
       "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-32",
+      "Artículo 32. Formación, investigación y documentación."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Información de Salud Pública."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55-bis",
+      "Artículo 55 bis. Procedimiento para la adopción de medi"
     ]
   ],
   "epizootias": [
@@ -5033,6 +5075,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-75",
       "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-85",
+      "Artículo 85. Ampliaciones de crédito."
     ]
   ],
   "episiotomia": [
@@ -5499,6 +5547,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-67",
       "Artículo 67. La salud laboral."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title4",
+      "art-24",
+      "Artículo 24. Contenido del Plan de Galicia sobre drogas"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Información de Salud Pública."
     ]
   ],
   "epresa": [
@@ -6067,6 +6127,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "epidemias": [
@@ -6189,6 +6255,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-165",
       "Artículo 165. Zonas catastróficas."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-85",
+      "Artículo 85. Ampliaciones de crédito."
     ]
   ],
   "epitome": [
@@ -6253,6 +6331,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-9",
       "Artículo 9. Cooperación y apoyo sanitarios por necesida"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención administrativa en protección "
     ]
   ],
   "epep102": [
@@ -6713,6 +6797,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-64",
       "Artículo 64. Actuaciones relacionadas con la salud públ"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Información de Salud Pública."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-48",
+      "Artículo 48. Actuaciones en salud laboral."
     ]
   ],
   "epidemica": [
@@ -7083,6 +7185,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-69",
       "Artículo 69. La prevención de las enfermedades epidémic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-50",
+      "Artículo 50. Creación de la Red de Vigilancia de la Sal"
     ]
   ],
   "epgasa": [
@@ -7115,6 +7223,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "epctic": [
+    [
+      "BOE-A-2023-3294",
+      "title3",
+      "art-10",
+      "Artículo 10. Financiación."
     ]
   ]
 };

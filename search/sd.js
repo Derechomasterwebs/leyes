@@ -47,6 +47,12 @@ window.BOE_SEARCH_SHARDS["sd"] = {
       "title6",
       "art-19",
       "Artículo 19. Modificación de la Ley 1/1999, de 29 de en"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-27",
+      "Artículo 27. Eventos públicos."
     ]
   ],
   "sdh": [

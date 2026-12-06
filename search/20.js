@@ -132,5 +132,37 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-85",
       "Artículo 85. Determinación de la participación total en"
     ]
+  ],
+  "2014c": [
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-33",
+      "Artículo 33. Anticipo de subvenciones."
+    ]
+  ],
+  "2020ij": [
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
+    ]
+  ],
+  "2018j": [
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
+    ]
+  ],
+  "2018ij": [
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
+    ]
   ]
 };

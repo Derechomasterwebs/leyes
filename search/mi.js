@@ -2839,6 +2839,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title4",
+      "art-19",
+      "Artículo 19. Compra pública ecológica."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-2",
+      "Artículo 2. La arquitectura y sus valores."
     ]
   ],
   "millas": [
@@ -12955,6 +12967,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencia."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-9",
+      "Artículo 9. Resultado contable. Estándares contables."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-21",
+      "Artículo 21. Ajustes posteriores a la declaración y var"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title10",
+      "art-33",
+      "Artículo 33. Exclusión de minimis."
     ]
   ],
   "mientras": [
@@ -27521,6 +27563,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-59",
       "Artículo 59. Condiciones particulares."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title6",
+      "art-48",
+      "Artículo 48. Fomento de la inserción en el empleo."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-74",
+      "Artículo 74. Gastos plurianuales."
     ]
   ],
   "mixta": [
@@ -29205,6 +29259,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-13",
+      "Artículo 13. Organización de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización urbanística de las Entidades "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-237",
+      "Artículo 237. Gestión."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbana."
     ]
   ],
   "minoraran": [
@@ -29681,6 +29771,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title18",
       "art-259",
       "Artículo 259. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-36",
+      "Artículo 36. Inclusión o exclusión de entidades constit"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-86",
+      "Artículo 86. Transferencias de crédito."
     ]
   ],
   "minusvalias": [
@@ -29863,6 +29971,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-75",
       "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para el desarrollo del Plan Gene"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-58",
+      "Artículo 58. Plan General Municipal."
     ]
   ],
   "mitigacion": [
@@ -33381,6 +33501,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-49",
+      "Artículo 49. Determinaciones que constituyen la ordenac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
     ]
   ],
   "minorias": [
@@ -35057,6 +35189,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-231",
+      "Artículo 231. Gestión."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-30",
+      "Artículo 30. Impuesto complementario adicional."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-37",
+      "Artículo 37. Transmisión de elementos patrimoniales."
     ]
   ],
   "mineralogia": [
@@ -39475,6 +39625,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-55",
       "Artículo 55. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
     ]
   ],
   "miras": [
@@ -42335,6 +42491,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-26",
       "Artículo 26. Información sobre la actividad subvenciona"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "microempresa": [
@@ -43191,6 +43353,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-105",
       "Artículo 105. Obligación de información en las actuacio"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de los Planes Sectoriales de Inc"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-44",
+      "Artículo 44. Contenido de los Proyectos Sectoriales de "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-58",
+      "Artículo 58. Plan General Municipal."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-59",
+      "Artículo 59. Plan General Municipal de Municipios de po"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación de los proyectos."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-6",
+      "Artículo 6. Secreto estadístico."
     ]
   ],
   "microrredes": [
@@ -44339,6 +44561,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-5-6",
       "Artículo 5.1-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
     ]
   ],
   "milla": [
@@ -44455,6 +44683,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Fiestas y excursiones en barcos."
     ]
   ],
   "minore": [
@@ -45077,6 +45311,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-56",
       "Artículo 56. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-86",
+      "Artículo 86. Transferencias de crédito."
     ]
   ],
   "microbuses": [
@@ -45345,6 +45585,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title2",
+      "art-30",
+      "Artículo 30. Convocatorias."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-12",
+      "Artículo 12. Entidades colaboradoras."
     ]
   ],
   "mililitros": [
@@ -47963,6 +48215,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-89",
       "Artículo 89. Principios para la gestión del parque públ"
+    ],
+    [
+      "BOE-A-2020-9675",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la compensación económica para c"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-15",
+      "Artículo 15. Determinación de la base imponible."
     ]
   ],
   "miercoles": [
@@ -49123,6 +49387,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-32",
       "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title10",
+      "art-70",
+      "Artículo 70. Graduación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -49271,6 +49541,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-53",
       "Artículo 53. Participación de administraciones públicas"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-46",
+      "Artículo 46. Entidad constitutiva de propiedad minorita"
     ]
   ],
   "mida": [
@@ -50939,6 +51215,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-14",
       "Artículo 14. Otras fórmulas de colaboración público-pri"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de sensibilización social e inform"
     ]
   ],
   "mitos": [
@@ -52081,6 +52369,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-115",
       "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-149",
+      "Artículo 149. El control contable y los principios cont"
     ]
   ],
   "mitigarlos": [
@@ -52555,6 +52849,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-15",
       "Artículo 15. Imputación temporal. Inscripción contable "
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-26",
+      "Artículo 26. Atribución del impuesto complementario pri"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-45",
+      "Artículo 45. Régimen de distribución imponible."
     ]
   ],
   "midad": [
@@ -53291,6 +53597,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-23",
       "Artículo 23. Acumulación y compatibilidad de las ayudas"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-15",
+      "Artículo 15. Registro general de subvenciones de la Com"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title10",
+      "art-33",
+      "Artículo 33. Exclusión de minimis."
     ]
   ],
   "mibgas": [
@@ -54643,6 +54961,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
     ]
   ],
   "mintur": [
@@ -57013,6 +57337,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-48",
       "Artículo 48. Iniciación del procedimiento. Forma y luga"
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "microtitulos": [
@@ -57873,6 +58203,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
     ]
   ],
   "minetur": [
@@ -57917,6 +58253,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "microimpresion": [
@@ -58255,6 +58597,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "mieres": [
@@ -58459,6 +58807,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-24",
+      "Artículo 24. Evaluación climática estratégica de planes"
     ]
   ],
   "microbiota": [
@@ -59557,6 +59911,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-19",
       "Artículo 19. Acceso al crédito."
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title3",
+      "art-12",
+      "Artículo 12. Financiación privada de la investigación, "
     ]
   ],
   "militen": [
@@ -59653,6 +60013,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "minorizados": [
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-9",
+      "Artículo 9. Bases reguladoras de la concesión de las su"
+    ]
+  ],
+  "micropigmentacion": [
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title3",
+      "art-52",
+      "Artículo 52. Los servicios mínimos de los entes locales"
+    ]
+  ],
+  "mimica": [
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

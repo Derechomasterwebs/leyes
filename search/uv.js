@@ -790,5 +790,13 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
     ]
+  ],
+  "uvif": [
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-66",
+      "Artículo 66. Especialización del personal funcionario y"
+    ]
   ]
 };

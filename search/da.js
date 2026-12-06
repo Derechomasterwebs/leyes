@@ -12777,6 +12777,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-93",
       "Artículo 93. Derechos, deberes y prohibiciones de las p"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-13",
+      "Artículo 13. Tramitación de obras de competencia de las"
     ]
   ],
   "danoso": [
@@ -13711,6 +13717,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-8",
+      "Artículo 8. Del patrimonio escénico."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-10",
+      "Artículo 10. De la coordinación y colaboración de los ó"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
     ]
   ],
   "darsele": [
@@ -13749,6 +13785,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-19",
       "Artículo 19. Condiciones especiales de compatibilidad."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
     ]
   ],
   "daria": [
@@ -16145,6 +16193,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-178",
       "Artículo 178. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de las subvenciones concedida"
     ]
   ],
   "danar": [

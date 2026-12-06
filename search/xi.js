@@ -1455,6 +1455,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-98",
       "Artículo 98. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title5",
+      "art-47",
+      "Artículo 47. Órganos competentes para el ejercicio de l"
     ]
   ],
   "xiii": [

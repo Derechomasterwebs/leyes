@@ -24731,6 +24731,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-68",
       "Artículo 68. Potestades de la comarca."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-13",
+      "Artículo 13. De los teatros, salas, auditorios y otros "
     ]
   ],
   "ciclica": [
@@ -24841,6 +24847,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "citaciones": [
@@ -29263,6 +29275,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-133",
       "Artículo 133. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-10",
+      "Artículo 10. Filmación de escenas ficticias."
     ]
   ],
   "cigarritos": [
@@ -30481,6 +30499,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title6",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "circunscripcion": [
@@ -31849,6 +31891,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-32",
+      "Artículo 32. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cinegeticos": [
@@ -33541,6 +33595,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-20",
       "Artículo 20. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-8",
+      "Artículo 8. Del patrimonio escénico."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-15",
+      "Artículo 15. De las actividades de los teatros, salas, "
     ]
   ],
   "cibir": [
@@ -35061,6 +35145,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-51",
       "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-6",
+      "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
+    ],
+    [
+      "BOE-A-1999-12496",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "circulares": [
@@ -38077,6 +38173,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-131",
       "Artículo 131. Rentas exentas."
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title7",
+      "art-15",
+      "Artículo 15. Obligaciones de la fundación."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title7",
+      "art-49",
+      "Artículo 49. Régimen de traslados en el interior de Nav"
     ]
   ],
   "cinematograficas": [
@@ -39835,6 +39943,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-23",
+      "Artículo 23. Atención psicológica."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de fomento de la exhibición en iti"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de fomento de Redes y circuitos. F"
     ]
   ],
   "cigarrillos": [
@@ -43211,6 +43337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios básicos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-92",
+      "Artículo 92. Proceso del gasto."
     ]
   ],
   "circos": [
@@ -43285,6 +43417,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Tenencia y cría en cautividad de fauna sil"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "ciclomotores": [
@@ -45613,6 +45757,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de bonificación."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-21",
+      "Artículo 21. Criterios a tener en cuenta en las medidas"
     ]
   ],
   "circuito": [
@@ -46335,6 +46491,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2002, de 20 de may"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de fomento de Redes y circuitos. F"
     ]
   ],
   "circunstanciada": [
@@ -46917,6 +47079,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title8",
+      "art-65",
+      "Artículo 65. Personación en los procedimientos penales "
     ]
   ],
   "cia": [
@@ -47495,6 +47663,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-35",
       "Artículo 35. Definición."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-55",
+      "Artículo 55. Contenido de los presupuestos generales."
     ]
   ],
   "circulo": [
@@ -48685,6 +48859,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-61",
       "Artículo 61. Criterios para la ordenación urbanística."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "ciberneticos": [
@@ -52449,6 +52635,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-134",
       "Artículo 134. Reparos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-123",
+      "Artículo 123. Reparos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-124",
+      "Artículo 124. Discrepancias."
     ]
   ],
   "cite": [
@@ -54227,6 +54425,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-55",
       "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "circunscriba": [
@@ -54557,6 +54761,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-70",
       "Artículo 70. Apoyo a las producciones locales y el cons"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title4",
+      "art-29",
+      "Artículo 29. Utilización de la huella de carbono en la "
     ]
   ],
   "citi": [
@@ -56295,6 +56505,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-83",
       "Artículo 83. Cierres, suspensiones de funcionamiento y "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-86",
+      "Artículo 86. Deber de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-102",
+      "Artículo 102. Aprovechamiento de proyecto de edificació"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades permitidas, autorizables y pr"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
     ]
   ],
   "ciemat": [
@@ -57745,6 +57979,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-53",
+      "Artículo 53. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. Movilidad sostenible."
     ]
   ],
   "circunstanciales": [
@@ -58881,6 +59127,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Zona de Influencia Forestal."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen del suelo rústico."
     ]
   ],
   "cinematograficos": [
@@ -59945,6 +60203,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-46",
       "Artículo 46. Consentimiento por sustitución."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ciprian": [
@@ -60137,6 +60401,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-108",
       "Artículo 108. Facilidad de acceso, inspección e investi"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-49",
+      "Artículo 49. Determinaciones que constituyen la ordenac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-201",
+      "Artículo 201. Competencias y facultades del Servicio de"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cinturones": [
@@ -60709,6 +60997,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1990-2732",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "cifraran": [
@@ -61871,6 +62165,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-90",
+      "Artículo 90. Suelo urbano."
     ]
   ],
   "circunvalaciones": [
@@ -62231,6 +62531,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-54",
       "Artículo 54. Parámetros urbanísticos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-192",
+      "Artículo 192. Actos sujetos a declaración responsable o"
     ]
   ],
   "cito": [
@@ -63799,6 +64105,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cion": [
@@ -64977,6 +65289,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Encargos a entes instrumentales."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
     ]
   ],
   "cinematografo": [
@@ -65365,6 +65683,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-90",
       "Artículo 90. Políticas de prevención en materia de rela"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión para el Fomento del Civismo en Zo"
     ]
   ],
   "ciberamenaza": [
@@ -65927,6 +66251,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ciempozuelos": [
@@ -67159,6 +67495,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ]
+  ],
+  "cij": [
+    [
+      "BOE-A-2020-17017",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación económica extraordinaria en la"
     ]
   ]
 };

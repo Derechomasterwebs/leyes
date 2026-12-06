@@ -4031,6 +4031,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "isletas": [
@@ -5341,6 +5359,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "isba": [
+    [
+      "BOE-A-2021-4805",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción excepcional y temporal del tipo d"
     ]
   ]
 };

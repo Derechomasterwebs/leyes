@@ -8267,6 +8267,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-2981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "eco": [
@@ -9165,6 +9171,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-5",
       "Artículo 5. Definición y delimitación del Espacio Natur"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-121",
+      "Artículo 121. Supuestos expropiatorios."
     ]
   ],
   "ecologicos": [
@@ -11881,6 +11893,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-43",
+      "Artículo 43. Destino del Fondo de residuos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "eci": [

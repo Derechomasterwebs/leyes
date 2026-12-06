@@ -10387,6 +10387,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas para impulsar la búsqueda de famili"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
     ]
   ],
   "bucodental": [
@@ -10587,6 +10593,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-50",
       "Artículo 50. Atención primaria."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title2",
+      "art-6",
+      "Artículo 6. Las prestaciones en materia de salud públic"
     ]
   ],
   "buscando": [
@@ -11095,6 +11107,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios básicos y objetivos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
     ]
   ],
   "burunduky": [
@@ -11417,6 +11435,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-101",
       "Artículo 101. La calidad y excelencia de las actividade"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title2",
+      "art-14",
+      "Artículo 14. Red Local por el Clima."
     ]
   ],
   "burgos": [
@@ -12311,6 +12341,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title5",
+      "art-40",
+      "Artículo 40. Integración de la perspectiva climática en"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones y programas."
     ]
   ],
   "buzon": [

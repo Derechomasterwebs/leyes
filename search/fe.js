@@ -4085,6 +4085,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-10",
       "Artículo 10. Violencia de género."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -7045,6 +7051,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios de Policía Local."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-54",
+      "Artículo 54. Jornadas y horarios."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "fenomenos": [
@@ -7911,6 +7959,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-34",
       "Artículo 34. El voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-78-ter",
+      "Artículo 78 ter. Criterios para la redacción del Plan."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-44",
+      "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de los servicios meteorológicos, cli"
     ]
   ],
   "fechadas": [
@@ -14017,6 +14095,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-50",
       "Artículo 50. Eventos artesanos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "ferroviarios": [
@@ -16185,6 +16281,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title5",
+      "art-40",
+      "Artículo 40. Detección y atención en materia de mutilac"
     ]
   ],
   "fedatario": [
@@ -16619,6 +16727,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-98",
       "Artículo 98. Régimen jurídico de los valores representa"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title5",
+      "art-164",
+      "Artículo 164. Características de las operaciones financ"
     ]
   ],
   "federal": [
@@ -19501,6 +19615,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-23",
       "Artículo 23. La integración del principio de igualdad e"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "federativa": [
@@ -20491,6 +20611,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-71",
       "Artículo 71. Empresas de turismo activo y ecoturismo."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-34",
+      "Artículo 34. Presentación y proclamación de candidatos."
     ]
   ],
   "federatario": [
@@ -21579,6 +21705,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-2",
+      "Artículo 2. Compensación por los elementos variables co"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-4",
+      "Artículo 4. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-7",
+      "Artículo 7. Crédito horario sindical."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-57",
+      "Artículo 57. Conceptos retributivos."
     ]
   ],
   "ferreas": [
@@ -22393,6 +22567,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-33",
       "Artículo 33. Control de calidad."
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title5",
+      "art-38",
+      "Artículo 38. Gestión del impuesto."
     ]
   ],
   "feminizadas": [
@@ -26529,6 +26709,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-26",
       "Artículo 26. Fomento de los festivales andaluces."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de fomento de Redes y circuitos. F"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-29",
+      "Artículo 29. Del público en la recepción escénica."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-35",
+      "Artículo 35. Del fomento de la animación escénica."
     ]
   ],
   "fechando": [
@@ -26775,6 +26973,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-25",
       "Artículo 25. Entidades colaboradoras de protección anim"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title5",
+      "art-28",
+      "Artículo 28. Control de poblaciones de animales en zona"
     ]
   ],
   "feriados": [
@@ -26905,6 +27109,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-57",
+      "Artículo 57. Conceptos retributivos."
     ]
   ],
   "festividad": [
@@ -27113,6 +27323,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "feministas": [
@@ -28423,6 +28639,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "federico": [

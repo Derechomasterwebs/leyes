@@ -721,6 +721,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title4",
       "art-81",
       "Artículo 81. Aprobación y efectos de los instrumentos d"
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación electrónica del procedimiento d"
     ]
   ],
   "http": [

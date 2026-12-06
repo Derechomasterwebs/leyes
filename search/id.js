@@ -14757,6 +14757,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-16",
       "Artículo 16. Venta de productos y prestación de servici"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-12",
+      "Artículo 12. Sujetos obligados y modalidades de contrat"
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición y reglas de funcionamiento de "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-21",
+      "Artículo 21. Criterios a tener en cuenta en las medidas"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-36",
+      "Artículo 36. Del fomento de las Artes Escénicas no prof"
     ]
   ],
   "identificarse": [
@@ -18275,6 +18305,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11003",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de emergencia en materia de viv"
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "identificativa": [
@@ -19809,6 +19851,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-151-bis",
       "Artículo 151 bis. Ámbito de aplicación, finalidad y pri"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-138",
+      "Artículo 138. Supervisión continua del sector público i"
     ]
   ],
   "ideologicas": [
@@ -19955,6 +20009,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligación de suministrar información."
     ]
   ],
   "idae": [
@@ -21381,6 +21441,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-76",
       "Artículo 76. Diálogo competitivo."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes que participan en la obra pública."
     ]
   ],
   "identifique": [
@@ -23837,6 +23903,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-15",
       "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivo y ámbito."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
     ]
   ],
   "identidades": [
@@ -24513,6 +24591,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-91",
       "Artículo 91. Proyecto de fusión"
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-8",
+      "Artículo 8. Datos no protegidos."
     ]
   ],
   "identificador": [
@@ -25097,6 +25181,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-150",
       "Artículo 150. Identificación."
+    ],
+    [
+      "BOE-A-1991-3217",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "identificables": [
@@ -25621,6 +25711,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-31",
       "Artículo 31. Transparencia en la ordenación del territo"
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-12",
+      "Artículo 12. Tramitación en caso de obras de competenci"
     ]
   ],
   "ida": [
@@ -28401,6 +28503,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes que participan en la obra pública."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-42",
+      "Artículo 42. Obligaciones de la empresa constructora."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title5",
+      "art-44",
+      "Artículo 44. Control y seguimiento de la ejecución de l"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title6",
+      "art-53",
+      "Artículo 53. Arbitraje y otras formas de resolución con"
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Junta Vecinal."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de Concejo."
     ]
   ],
   "ideales": [
@@ -30017,6 +30155,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-119",
       "Artículo 119. Infracciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identificaciones": [

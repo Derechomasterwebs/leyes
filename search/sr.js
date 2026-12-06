@@ -160,5 +160,19 @@ window.BOE_SEARCH_SHARDS["sr"] = {
       "art-34",
       "Artículo 34. Suelo rústico: categorías y subcategorías."
     ]
+  ],
+  "srg": [
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ]
   ]
 };

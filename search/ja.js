@@ -1471,6 +1471,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-79",
       "Artículo 79. Patrimonio histórico y artístico."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
     ]
   ],
   "jardineria": [
@@ -1935,6 +1941,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-37",
       "Artículo 37. El aprovechamiento circular de recursos y "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-119",
+      "Artículo 119. Documentación técnica para la solicitud d"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-139",
+      "Artículo 139. Gastos de urbanización."
     ]
   ],
   "jaen": [
@@ -2195,6 +2213,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "jai": [
@@ -2409,6 +2433,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1990-2732",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "jable": [

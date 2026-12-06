@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-26",
       "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "rias": [
@@ -3721,6 +3727,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-84",
       "Artículo 84. Normas peculiares y su modificación."
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title3",
+      "art-9",
+      "Artículo 9. Publicidad de las secciones registrales y d"
+    ],
+    [
+      "BOE-A-1997-1256",
+      "title4",
+      "art-12",
+      "Artículo 12. Declaración de bienes y derechos."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias delegadas."
     ]
   ],
   "rinones": [
@@ -5107,6 +5137,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Protocolo de exhumación y convenios."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-17",
+      "Artículo 17. Proyectos."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-27",
+      "Artículo 27. Auditoría técnica."
     ]
   ],
   "ritmo": [
@@ -5571,6 +5613,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-139",
       "Artículo 139. Expediente de tramitación anticipada."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento de autorización del gasto y "
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title3",
+      "art-99",
+      "Artículo 99. Proceso del pago."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rigen": [
@@ -9843,6 +9903,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-41",
       "Artículo 41. El diseño de lotes."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-182",
+      "Artículo 182. Facultades de la Comisión gestora para la"
     ]
   ],
   "rite": [
@@ -11761,6 +11827,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-116",
       "Artículo 116. Empresas, industrias y cooperativas fores"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento y apoyo a la creación e"
     ]
   ],
   "riadas": [
@@ -12297,6 +12369,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-80",
       "Artículo 80. Graves."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "rio": [
@@ -13461,6 +13545,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-145",
       "Artículo 145. Distintivo de calidad ambiental de la Adm"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
     ]
   ],
   "rieles": [
@@ -14233,6 +14323,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "ritmos": [
@@ -15227,6 +15323,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ribadeo": [
@@ -16483,6 +16585,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-46",
       "Artículo 46. Suelo no urbanizable genérico."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actuación pública con relación "
     ]
   ],
   "rioseco": [
@@ -16621,6 +16729,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-17",
       "Artículo 17. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2020-5021",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas extraordinarias en relación con la "
     ]
   ],
   "rifa": [
@@ -16641,6 +16755,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "rindio": [
@@ -18495,6 +18615,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de Junta Vecinal."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de Concejo."
     ]
   ],
   "rigidizadas": [
@@ -19015,6 +19147,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-71",
       "Artículo 71. Fases del procedimiento de la gestión de l"
+    ]
+  ],
+  "ritmicos": [
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

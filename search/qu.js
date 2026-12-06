@@ -8857,6 +8857,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-112",
+      "Artículo 112. Actividades y usos autorizables en suelo "
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title1",
+      "art-2",
+      "Artículo 2. La arquitectura y sus valores."
     ]
   ],
   "quality": [
@@ -9143,6 +9155,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. Asistencia sanitaria a través del Servicio"
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "quinientos": [
@@ -14637,6 +14655,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-35",
       "Artículo 35. Cese."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-37",
+      "Artículo 37. Transmisión de elementos patrimoniales."
     ]
   ],
   "queja": [
@@ -18131,6 +18155,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-134",
       "Artículo 134. Reparos."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-123",
+      "Artículo 123. Reparos."
     ]
   ],
   "quebrados": [
@@ -27717,6 +27747,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-71",
+      "Artículo 71. Sanciones."
     ]
   ],
   "quincena": [
@@ -28563,6 +28599,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-55",
       "Artículo 55. Prestaciones ortoprotésicas."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "queriendo": [
@@ -29653,6 +29695,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-131",
       "Artículo 131. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-111",
+      "Artículo 111. Actividades prohibidas e incompatibles."
     ]
   ],
   "quieren": [
@@ -30437,6 +30485,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-74",
       "Artículo 74. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "quisieren": [
@@ -31791,6 +31845,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Expediente personal del menor en la ejecuc"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
     ]
   ],
   "quincenales": [
@@ -32119,6 +32179,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-32",
+      "Artículo 32. Convocatoria."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-37",
+      "Artículo 37. Mandato y constitución."
     ]
   ],
   "quincenas": [
@@ -34219,6 +34291,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-15",
       "Artículo 15. Protección de la avifauna y de los quirópt"
+    ]
+  ],
+  "quimioprofilaxis": [
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-18",
+      "Artículo 18. De la asistencia sanitaria pública."
+    ]
+  ],
+  "quoum": [
+    [
+      "BOE-A-2020-13916",
+      "title8",
+      "art-37",
+      "Artículo 37. Quóum y votaciones."
     ]
   ]
 };

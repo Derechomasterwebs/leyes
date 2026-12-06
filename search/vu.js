@@ -805,6 +805,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-211",
       "Artículo 211. Mantenimiento de su equilibrio económico."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-212",
+      "Artículo 212. Definición de infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-115",
+      "Artículo 115. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title5",
+      "art-66",
+      "Artículo 66. Las infracciones."
     ]
   ],
   "vulnerar": [
@@ -1407,6 +1425,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-48",
       "Artículo 48. Consultas preliminares del mercado."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-77",
+      "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-194",
+      "Artículo 194. Competencia y procedimiento para el otorg"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-201",
+      "Artículo 201. Competencias y facultades del Servicio de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title9",
+      "art-254",
+      "Artículo 254. Infracciones de las entidades privadas co"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "vulnerado": [
@@ -1739,6 +1787,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-220",
       "Artículo 220. Personas responsables."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-212",
+      "Artículo 212. Definición de infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-213",
+      "Artículo 213. Personas responsables."
     ]
   ],
   "vuelva": [
@@ -2149,6 +2209,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2021-4805",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen excepcional de revocación de la ren"
     ]
   ],
   "vulnera": [
@@ -5093,6 +5165,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title19",
       "art-262",
       "Artículo 262. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para establecimientos de alojamient"
     ]
   ],
   "vuelo": [
@@ -8387,6 +8465,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-36",
+      "Artículo 36. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-149",
+      "Artículo 149. El control contable y los principios cont"
     ]
   ],
   "vuelvan": [
@@ -9533,6 +9623,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-132",
       "Artículo 132. Acta de inspección."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
     ]
   ],
   "vulnerabilidades": [
@@ -9847,6 +9943,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de acción local por el clima."
     ]
   ],
   "vuelven": [
@@ -10167,6 +10269,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-166",
       "Artículo 166. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "vuelto": [

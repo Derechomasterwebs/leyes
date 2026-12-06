@@ -6785,6 +6785,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-65",
       "Artículo 65. Uso silvopastoral."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-9",
+      "Artículo 9. Certámenes y otras concertaciones."
     ]
   ],
   "raza": [
@@ -11627,6 +11633,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-160",
       "Artículo 160. Causas de resolución de los contratos adm"
+    ],
+    [
+      "BOE-A-2023-3294",
+      "title7",
+      "art-26",
+      "Artículo 26. Actuaciones y consideraciones para la impl"
     ]
   ],
   "razonable": [
@@ -19297,6 +19309,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-171",
       "Artículo 171. Fijación de precios en el caso de modific"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title8",
+      "art-48",
+      "Artículo 48. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-12",
+      "Artículo 12. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas provisionales."
     ]
   ],
   "ratificar": [
@@ -19875,6 +19905,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Planes territoriales de protección civil m"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-42",
+      "Artículo 42. Funciones en relación con la modificación,"
     ]
   ],
   "rastrojeras": [
@@ -24731,6 +24767,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-128",
       "Artículo 128. Orden del día."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-12",
+      "Artículo 12. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas provisionales."
     ]
   ],
   "ratifican": [
@@ -27573,6 +27627,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-201",
       "Artículo 201. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-198",
+      "Artículo 198. Ordenes de ejecución."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-106",
+      "Artículo 106. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-1",
+      "Artículo 1. Tramitación de procedimientos administrativ"
     ]
   ],
   "ratio": [
@@ -28421,6 +28499,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Solvencia económica y financiera."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza y dependencia orgánica."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
     ]
   ],
   "ratios": [
@@ -28801,6 +28891,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-41",
       "Artículo 41. Reducción de ratios por agrupamientos de a"
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-21",
+      "Artículo 21. Ratios por habitante."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title3",
+      "art-22",
+      "Artículo 22. Estructura de las Policías Locales de Nava"
     ]
   ],
   "rangos": [
@@ -30193,6 +30295,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de fomento de Redes y circuitos. F"
     ]
   ],
   "ramos": [
@@ -31579,6 +31687,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-38",
+      "Artículo 38. Calidad urbana y cohesión social."
     ]
   ],
   "razonamiento": [
@@ -34921,6 +35041,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actuación pública con relación "
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Retención de pagos."
     ]
   ],
   "razonar": [
@@ -35701,6 +35845,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias en materia de vivienda."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-35",
+      "Artículo 35. Sectores."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-25",
+      "Artículo 25. Régimen de personal."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-132",
+      "Artículo 132. Contenido del control financiero permanen"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title2",
+      "art-13",
+      "Artículo 13. De los teatros, salas, auditorios y otros "
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title2",
+      "art-23",
+      "Artículo 23. Difusión general."
     ]
   ],
   "radica": [
@@ -35967,6 +36141,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Elementos del municipio."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-8",
+      "Artículo 8. Localización de las entidades constitutivas"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-11",
+      "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title6",
+      "art-20",
+      "Artículo 20. Atribución específica de los impuestos cub"
     ]
   ],
   "radiotelevision": [
@@ -36793,6 +37003,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-45",
       "Artículo 45. Concurrencia de utilidades o interés públi"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-8",
+      "Artículo 8. Localización de las entidades constitutivas"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
     ]
   ],
   "radicara": [
@@ -39393,6 +39633,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-30-bis",
       "Artículo 30 bis. Derecho a la protección en caso de cat"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-55",
+      "Artículo 55. Intervención administrativa en protección "
     ]
   ],
   "racionalmente": [
@@ -39881,6 +40127,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-189",
       "Artículo 189. Permutas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actuación pública con relación "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-219",
+      "Artículo 219. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "ratificando": [
@@ -40359,6 +40623,114 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title4",
+      "art-8",
+      "Artículo 8. Localización de las entidades constitutivas"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-14",
+      "Artículo 14. Exclusión de rentas vinculadas a la sustan"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title5",
+      "art-15",
+      "Artículo 15. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-24",
+      "Artículo 24. Cuota del Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-26",
+      "Artículo 26. Atribución del impuesto complementario pri"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-30",
+      "Artículo 30. Impuesto complementario adicional."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title10",
+      "art-33",
+      "Artículo 33. Exclusión de minimis."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-37",
+      "Artículo 37. Transmisión de elementos patrimoniales."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-40",
+      "Artículo 40. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-41",
+      "Artículo 41. Entidad matriz última sujeta a un régimen "
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title11",
+      "art-42",
+      "Artículo 42. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title12",
+      "art-47",
+      "Artículo 47. Obligación de información."
     ]
   ],
   "ratificarla": [
@@ -40813,6 +41185,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-101",
       "Artículo 101. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas provisionales."
     ]
   ],
   "razone": [
@@ -41417,6 +41795,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores que informan esta ley f"
     ]
   ],
   "radiactivos": [
@@ -44023,6 +44407,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rastreo": [
@@ -44943,6 +45333,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-97",
       "Artículo 97. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-1616",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
     ]
   ],
   "radiofarmaceuticas": [
@@ -46245,6 +46641,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-87",
       "Artículo 87. Parque público de vivienda de Andalucía."
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title8",
+      "art-24",
+      "Artículo 24. Cuota del Impuesto Complementario."
     ]
   ],
   "radioavisos": [
@@ -47511,6 +47913,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-80",
       "Artículo 80. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-49",
+      "Artículo 49. Determinaciones que constituyen la ordenac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-91",
+      "Artículo 91. Solar."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-22",
+      "Artículo 22. Condición de solar."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-37",
+      "Artículo 37. Protección del Patrimonio Cultural."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-38",
+      "Artículo 38. Calidad urbana y cohesión social."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-49",
+      "Artículo 49. Planes especiales de reforma interior."
     ]
   ],
   "ratificandolo": [
@@ -48033,6 +48477,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-69-bis",
       "Artículo 69 bis. Disposiciones específicas relativas al"
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
     ]
   ],
   "raspadura": [
@@ -49505,6 +49955,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-40",
       "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-10",
+      "Artículo 10. Estudio informativo o anteproyecto: defini"
     ]
   ],
   "ralentizaran": [
@@ -50885,6 +51341,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-15",
       "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-52",
+      "Artículo 52. Determinaciones sobre desarrollo sostenibl"
     ]
   ],
   "ratificandola": [
@@ -51939,6 +52401,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
     ]
   ],
   "rastreos": [
@@ -54961,6 +55429,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
     ]
   ],
   "rajada": [
@@ -56801,6 +57275,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "ralentizar": [
@@ -56835,6 +57315,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-15",
       "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-44",
+      "Artículo 44. Régimen de las autorizaciones y ratificaci"
     ]
   ],
   "rabo": [
@@ -59099,6 +59585,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-22",
       "Artículo 22. De las subvenciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-126",
+      "Artículo 126. El Jurado de Expropiación de Navarra."
     ]
   ],
   "racializadas": [
@@ -59411,6 +59903,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ]
+  ],
+  "raiguer": [
+    [
+      "BOE-A-1999-11707",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ]
+  ],
+  "radiosondeo": [
+    [
+      "BOE-A-2026-5549",
+      "title6",
+      "art-42",
+      "Artículo 42. La Red de observación meteorológica y clim"
+    ]
+  ],
+  "rayuela": [
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación electrónica del procedimiento d"
     ]
   ]
 };

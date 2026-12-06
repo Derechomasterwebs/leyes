@@ -2633,6 +2633,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-56",
       "Artículo 56. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title8",
+      "art-142",
+      "Artículo 142. Reglas para la información pública."
     ]
   ],
   "edicto": [
@@ -10613,6 +10619,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-147",
       "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-87",
+      "Artículo 87. Alturas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-245",
+      "Artículo 245. Modo de ejercicio de los derechos de tant"
     ]
   ],
   "edificar": [
@@ -12977,6 +13007,72 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-188",
       "Artículo 188. Enajenación de bienes patrimoniales a tít"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-139",
+      "Artículo 139. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-147",
+      "Artículo 147. Parcelas indivisibles."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-151",
+      "Artículo 151. Criterios de temporalidad de las cargas e"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-12",
+      "Artículo 12. Categorías de suelo urbano."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36",
+      "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-45",
+      "Artículo 45. Estudios de detalle."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-73",
+      "Artículo 73. Unidades de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-84",
+      "Artículo 84. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-94",
+      "Artículo 94. Convenios urbanísticos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-104",
+      "Artículo 104. Limitaciones a las licencias de parcelaci"
     ]
   ],
   "editores": [
@@ -17461,6 +17557,66 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-76",
       "Artículo 76. Cambio de uso de locales a vivienda."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-150",
+      "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-151",
+      "Artículo 151. Criterios de temporalidad de las cargas e"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36",
+      "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificaciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejecución de la urbanización."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-75",
+      "Artículo 75. Proyectos de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-157",
+      "Artículo 157. Reglas especiales para la gestión de las "
     ]
   ],
   "editando": [
@@ -17879,6 +18035,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-36",
       "Artículo 36. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-240",
+      "Artículo 240. Extinción."
+    ],
+    [
+      "BOE-A-2007-14801",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación de los proyectos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-31",
+      "Artículo 31. Régimen del suelo urbano."
     ]
   ],
   "edificatorio": [
@@ -18061,6 +18241,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-37",
       "Artículo 37. Actuaciones en materia de rehabilitación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-109",
+      "Artículo 109. Venta y sustitución forzosas."
     ]
   ],
   "editado": [
@@ -19191,6 +19377,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-124-bis",
       "Artículo 124 bis. Delimitación de ámbitos de actuación "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinaciones sobre vivienda."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-61",
+      "Artículo 61. Planes Especiales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-90",
+      "Artículo 90. Suelo urbano."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36",
+      "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de ordenación detallada."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de actuaciones compatibles con e"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-14",
+      "Artículo 14. Proyectos de desarrollo de viviendas de ti"
     ]
   ],
   "editen": [
@@ -19605,6 +19845,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-134",
       "Artículo 134. Actuaciones edificatorias en suelo urbano"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-87",
+      "Artículo 87. Alturas."
     ]
   ],
   "edificarlos": [
@@ -19637,6 +19883,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-44",
       "Artículo 44. Derechos y deberes en suelo urbano."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-31",
+      "Artículo 31. Régimen del suelo urbano."
     ]
   ],
   "edificare": [
@@ -19911,6 +20169,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title3",
+      "art-25",
+      "Artículo 25. Convenios de gestión."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-154",
+      "Artículo 154. Reparcelación económica."
     ]
   ],
   "edifica": [
@@ -19949,6 +20219,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-11",
       "Artículo 11. Derechos del ciudadano."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-240",
+      "Artículo 240. Extinción."
     ]
   ],
   "edafoclimaticas": [
@@ -20275,6 +20551,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-28",
       "Artículo 28. Deberes de las actuaciones de mejora."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-63",
+      "Artículo 63. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-96",
+      "Artículo 96. Deberes de los propietarios de suelo urban"
     ]
   ],
   "edifico": [
@@ -20501,6 +20789,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-15",
       "Artículo 15. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "edu": [
@@ -20859,6 +21159,90 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-37",
       "Artículo 37. Planes de actuación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones de rehabilitación, regeneració"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-90",
+      "Artículo 90. Suelo urbano."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-96",
+      "Artículo 96. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-101",
+      "Artículo 101. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-4",
+      "Artículo 4. Agilización de procedimientos administrativ"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-6",
+      "Artículo 6. Viviendas protegidas públicas."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones y requisitos para su ejecución."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de planificación y ejecución "
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de actuaciones compatibles con e"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen aplicable a las actuaciones de tra"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-14",
+      "Artículo 14. Proyectos de desarrollo de viviendas de ti"
     ]
   ],
   "edafologia": [
@@ -21255,6 +21639,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-70",
+      "Artículo 70. Suspensión del otorgamiento de licencias."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-71",
+      "Artículo 71. Tramitación del Plan General Municipal."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-72",
+      "Artículo 72. Tramitación de Planes Parciales, Planes Es"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
     ]
   ],
   "edifact": [
@@ -22251,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title3",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "edificatorios": [
@@ -22453,6 +22867,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-160",
       "Artículo 160. Indivisibilidad de las parcelas."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-147",
+      "Artículo 147. Parcelas indivisibles."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-104",
+      "Artículo 104. Limitaciones a las licencias de parcelaci"
     ]
   ],
   "eduquen": [
@@ -22493,6 +22919,22 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-118",
       "Artículo 118. Régimen de infraestructuras y dotaciones "
+    ]
+  ],
+  "edicifios": [
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-110",
+      "Artículo 110. Inspección técnica de edicifios."
+    ]
+  ],
+  "educarex": [
+    [
+      "BOE-A-2020-5249",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación electrónica del procedimiento d"
     ]
   ]
 };

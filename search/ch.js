@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title6",
+      "art-185",
+      "Artículo 185. Medios de recaudación y pago."
     ]
   ],
   "cheques": [
@@ -801,6 +807,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-25",
       "Artículo 25. Ventas de mercancías y prestación de servi"
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title6",
+      "art-185",
+      "Artículo 185. Medios de recaudación y pago."
     ]
   ],
   "chipre": [
@@ -1285,6 +1297,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2026-3911",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "chinchillonas": [
@@ -1413,6 +1431,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-122",
       "Artículo 122. Determinación de la base liquidable."
+    ],
+    [
+      "BOE-A-2026-5549",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "chambel": [

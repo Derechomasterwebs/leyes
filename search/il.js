@@ -727,6 +727,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-55",
       "Artículo 55. Políticas de ordenación territorial, urban"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-8",
+      "Artículo 8. Del patrimonio escénico."
     ]
   ],
   "ilicitas": [
@@ -4249,6 +4261,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-158",
       "Artículo 158. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-209",
+      "Artículo 209. Expropiación por obras y usos ilegales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-213",
+      "Artículo 213. Personas responsables."
     ]
   ],
   "ilimitada": [
@@ -4807,6 +4831,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-46",
       "Artículo 46. Sistema Andaluz de Información y Asesorami"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-203",
+      "Artículo 203. Actividades ejecutadas ilegalmente."
     ]
   ],
   "ilicitos": [
@@ -7615,6 +7645,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibiciones para la adquisición de la co"
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title7",
+      "art-43",
+      "Artículo 43. Funciones en relación con el ejercicio de "
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title8",
+      "art-46",
+      "Artículo 46. Efectos."
     ]
   ],
   "ilegitimos": [
@@ -8383,6 +8437,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-108",
       "Artículo 108. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones de terceros que consultan o a"
     ]
   ],
   "ilimitado": [
@@ -8683,6 +8743,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho al honor, a la dignidad, a la inti"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actuación pública con relación "
+    ],
+    [
+      "BOE-A-2020-14695",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones de terceros que consultan o a"
     ]
   ],
   "ilmo": [
@@ -9503,6 +9575,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-18",
       "Artículo 18. Tratamiento de Restos Humanos."
+    ],
+    [
+      "BOE-A-2017-9366",
+      "title3",
+      "art-17",
+      "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ilimitados": [

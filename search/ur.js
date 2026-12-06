@@ -5581,6 +5581,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-8",
       "Artículo 8. Elección y escrutinio."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "urbano": [
@@ -12401,6 +12407,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-11",
       "Artículo 11. Creación de nuevos municipios."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-93",
+      "Artículo 93. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-100",
+      "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-13",
+      "Artículo 13. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de la actuación."
     ]
   ],
   "url": [
@@ -13113,6 +13149,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-44",
       "Artículo 44. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-49",
+      "Artículo 49. Determinaciones que constituyen la ordenac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-65",
+      "Artículo 65. Ordenanzas municipales de edificación y de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-69",
+      "Artículo 69. Los Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-85",
+      "Artículo 85. Deberes legales de uso, conservación y reh"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-135",
+      "Artículo 135. Proyectos de Obras Ordinarias."
     ]
   ],
   "urbanas": [
@@ -14847,6 +14913,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1993-2875",
+      "title2",
+      "art-15-quater",
+      "Artículo 15 quater."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title4",
+      "art-22",
+      "Artículo 22. Estrategia de detección y atención sanitar"
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title3",
+      "art-18",
+      "Artículo 18. De la asistencia sanitaria pública."
     ]
   ],
   "urbanizado": [
@@ -15455,6 +15539,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-44",
       "Artículo 44. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-90",
+      "Artículo 90. Suelo urbano."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación del suelo."
     ]
   ],
   "urbanizables": [
@@ -15889,6 +15985,78 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-1999-11707",
+      "title2",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-35",
+      "Artículo 35. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para el desarrollo del Plan Gene"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-53",
+      "Artículo 53. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinaciones sobre espacios dotacionale"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-61",
+      "Artículo 61. Planes Especiales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title8",
+      "art-228",
+      "Artículo 228. Expropiación para patrimonialización de s"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title3",
+      "art-36-ter",
+      "Artículo 36 ter. Eficiencia energética y energías renov"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de viviendas de titularidad pública."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito de intervención."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones y requisitos para su ejecución."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
     ]
   ],
   "urbanisticamente": [
@@ -16169,6 +16337,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-70",
       "Artículo 70. Proyecto de delimitación de fases de urban"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-91",
+      "Artículo 91. Solar."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-22",
+      "Artículo 22. Condición de solar."
     ]
   ],
   "urbanizada": [
@@ -16243,6 +16429,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-71",
       "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-194",
+      "Artículo 194. Competencia y procedimiento para el otorg"
     ]
   ],
   "urbanizar": [
@@ -16563,6 +16755,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-162",
       "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos en suelo urbano o urbanizable con"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-156",
+      "Artículo 156. Criterios y reglas para la planificación "
     ]
   ],
   "urbanizador": [
@@ -17207,6 +17423,198 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-180",
       "Artículo 180. Reservas de terrenos."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title4",
+      "art-69",
+      "Artículo 69. Los Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-92",
+      "Artículo 92. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-121",
+      "Artículo 121. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-157",
+      "Artículo 157. Sistemas de actuación."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-160",
+      "Artículo 160. Reglas generales."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-171",
+      "Artículo 171. Sistema del Agente Urbanizador."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-172",
+      "Artículo 172. Los Programas de Actuación Urbanizadora."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-18",
+      "Artículo 18. Deberes y limitaciones en suelo urbano urb"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-68",
+      "Artículo 68. Ejecución de la urbanización."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-68-bis",
+      "Artículo 68 bis. Recepción y conservación de la urbaniz"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-69",
+      "Artículo 69. Actuaciones aisladas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-70",
+      "Artículo 70. Actuaciones de urbanización."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-74",
+      "Artículo 74. Sistemas de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-75",
+      "Artículo 75. Proyectos de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-76",
+      "Artículo 76. Elaboración y aprobación de los proyectos "
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-77",
+      "Artículo 77. Efectos de los proyectos de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-78",
+      "Artículo 78. Características del sistema."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-80",
+      "Artículo 80. Características del sistema."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-83",
+      "Artículo 83. Características del sistema."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-86",
+      "Artículo 86. Características del sistema."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-87",
+      "Artículo 87. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de la actuación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-89",
+      "Artículo 89. Características del sistema."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-90",
+      "Artículo 90. Concesión."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-91",
+      "Artículo 91. Liberación."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title4",
+      "art-96",
+      "Artículo 96. Canon y garantía de urbanización."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-109",
+      "Artículo 109. Venta y sustitución forzosas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-115",
+      "Artículo 115. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-117",
+      "Artículo 117. Sanciones."
     ]
   ],
   "urbanizarse": [
@@ -17373,6 +17781,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-136",
+      "Artículo 136. Entidades para la gestión urbanística."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-165",
+      "Artículo 165. Régimen jurídico de la Junta de Compensac"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-182",
+      "Artículo 182. Facultades de la Comisión gestora para la"
     ]
   ],
   "urgentemente": [
@@ -17929,6 +18355,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-163",
       "Artículo 163. El agente urbanizador de titularidad pú­b"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación directa en supuestos de inte"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-171",
+      "Artículo 171. Sistema del Agente Urbanizador."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-172",
+      "Artículo 172. Los Programas de Actuación Urbanizadora."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-173",
+      "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-174",
+      "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-182",
+      "Artículo 182. Facultades de la Comisión gestora para la"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-184",
+      "Artículo 184. Adjudicación de terrenos."
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales de desarrollo de viviend"
     ]
   ],
   "urgel": [
@@ -18847,6 +19321,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-159",
       "Artículo 159. Selección del Programa de Actuación Urban"
+    ]
+  ],
+  "urbanizarlos": [
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes y limitaciones en suelo rústico."
     ]
   ]
 };

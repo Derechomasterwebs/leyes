@@ -493,6 +493,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16. Venta de productos y prestación de servici"
+    ],
+    [
+      "BOE-A-2014-2712",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los patronos."
     ]
   ],
   "lecho": [
@@ -17043,6 +17049,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-44",
       "Art. 44."
+    ],
+    [
+      "BOE-A-2018-16533",
+      "title1",
+      "art-12",
+      "Artículo 12. Convenios para la prestación de servicios."
     ]
   ],
   "legitimados": [
@@ -20165,6 +20177,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-68",
       "Artículo 68. Potestades de la comarca."
+    ],
+    [
+      "BOE-A-2022-12386",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades y competencias."
     ]
   ],
   "legitimacion": [
@@ -26867,6 +26885,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-29",
       "Artículo 29. Competencias y funciones de la Agencia Tri"
+    ],
+    [
+      "BOE-A-2005-20978",
+      "title3",
+      "art-34",
+      "Artículo 34. Invalidez de la resolución de concesión."
+    ],
+    [
+      "BOE-A-2024-994",
+      "title4",
+      "art-35",
+      "Artículo 35. Invalidez de la resolución de concesión."
+    ],
+    [
+      "BOE-A-2026-3217",
+      "title4",
+      "art-113",
+      "Artículo 113. Deberes y facultades del personal que eje"
     ]
   ],
   "legados": [
@@ -30165,6 +30201,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan estratégico de igualdad de oportunidad"
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title4",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "legitimos": [
@@ -34443,6 +34491,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-63",
       "Artículo 63. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-208",
+      "Artículo 208. Medidas cautelares"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title3",
+      "art-34",
+      "Artículo 34. Retención de pagos."
+    ],
+    [
+      "BOE-A-2009-18178",
+      "title4",
+      "art-60",
+      "Artículo 60. Toma de muestras y control analítico."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y mantenimiento de animales."
     ]
   ],
   "levantandose": [
@@ -34595,6 +34667,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-231",
       "Artículo 231. Cumplimiento de los contratos y recepción"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-160",
+      "Artículo 160. Reglas generales."
     ]
   ],
   "lenas": [
@@ -35547,6 +35625,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-41",
       "Artículo 41. Publicidad."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-101",
+      "Artículo 101. Efectos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105-quater",
+      "Artículo 105 quáter. Procedimiento y efectos."
     ]
   ],
   "leyendas": [
@@ -37547,6 +37637,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. Procedimiento."
+    ],
+    [
+      "BOE-A-1996-14650",
+      "title5",
+      "art-35",
+      "Artículo 35. Funciones de inspección y control."
     ]
   ],
   "letrada": [
@@ -42167,6 +42263,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-162",
       "Artículo 162. Impugnación por las entidades locales de "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title5",
+      "art-112",
+      "Artículo 112. Actividades y usos autorizables en suelo "
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-184",
+      "Artículo 184. Adjudicación de terrenos."
     ]
   ],
   "legitime": [
@@ -42343,6 +42451,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-220",
       "Artículo 220. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title9",
+      "art-155",
+      "Artículo 155. Sujetos intervinientes."
     ]
   ],
   "legado": [
@@ -44169,6 +44283,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-62",
       "Artículo 62. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-13916",
+      "title9",
+      "art-48",
+      "Artículo 48. Medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -44439,6 +44559,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-1987-5339",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "leido": [
@@ -44959,6 +45085,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-54",
       "Artículo 54. Informes y actas de inspección."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title6",
+      "art-189",
+      "Artículo 189. Ocupación directa."
     ]
   ],
   "legatarios": [
@@ -46299,6 +46431,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de suelo rústico."
     ]
   ],
   "levantarla": [
@@ -48443,6 +48581,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-138",
       "Artículo 138. Proyecto de compensación."
+    ],
+    [
+      "BOE-A-2020-9904",
+      "title4",
+      "art-18",
+      "Artículo 18. Enajenación y gravamen."
     ]
   ],
   "lento": [
@@ -51605,6 +51749,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-28",
       "Artículo 28. Acceso a la información en materia de camb"
+    ],
+    [
+      "BOE-A-2020-16422",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento y apoyo a la creación e"
     ]
   ],
   "lecto": [
@@ -52413,6 +52563,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-104",
       "Artículo 104. Sustitución del sistema de compensación p"
+    ],
+    [
+      "BOE-A-2020-5020",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen aplicable a las actuaciones de tra"
     ]
   ],
   "lejano": [
@@ -52799,6 +52955,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de información de los estable"
+    ],
+    [
+      "BOE-A-2024-994",
+      "title1",
+      "art-15",
+      "Artículo 15. Registro general de subvenciones de la Com"
     ]
   ],
   "lei": [
@@ -53099,6 +53261,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen del suelo urbano o urbanizable sin"
+    ],
+    [
+      "BOE-A-2020-2389",
+      "title4",
+      "art-12",
+      "Artículo 12. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-9942",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas provisionales."
     ]
   ],
   "leyendo": [
@@ -53725,6 +53905,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-218",
       "Artículo 218. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-214",
+      "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-221",
+      "Artículo 221. Reducción de sanciones."
     ]
   ],
   "legalizarse": [
@@ -53787,6 +53985,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-68",
       "Artículo 68. Legalización de actividades sin autorizaci"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title9",
+      "art-58",
+      "Artículo 58. Legalización de actividades."
     ]
   ],
   "levantes": [
@@ -54095,6 +54299,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-227",
       "Artículo 227. Objeto de los Planes Especiales de Regula"
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-221",
+      "Artículo 221. Reducción de sanciones."
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-117",
+      "Artículo 117. Sanciones."
     ]
   ],
   "lejona": [
@@ -54263,6 +54479,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. Actividades y usos prohibidos."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "letristas": [
@@ -54659,6 +54881,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. Actividades y usos prohibidos."
+    ],
+    [
+      "BOE-A-2015-4950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición y manifestaciones de la violenci"
     ]
   ],
   "lema": [
@@ -55573,6 +55801,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-88",
       "Artículo 88. La ejecución urbanística. Alcance y princi"
+    ],
+    [
+      "BOE-A-1999-12599",
+      "title5",
+      "art-105-quater",
+      "Artículo 105 quáter. Procedimiento y efectos."
     ]
   ],
   "legitimando": [
@@ -56701,6 +56935,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-166",
       "Artículo 166. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-220",
+      "Artículo 220. Circunstancias agravantes, atenuantes o e"
     ]
   ],
   "legitimador": [
@@ -58131,6 +58371,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-71",
       "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-9372",
+      "title1",
+      "art-6",
+      "Artículo 6. Tarifas de la modalidad de «Uso especial» d"
     ]
   ],
   "leza": [
@@ -59665,6 +59911,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-102",
       "Artículo 102. Modificación del capítulo II del título X"
+    ],
+    [
+      "BOE-A-2018-8953",
+      "title7",
+      "art-51",
+      "Artículo 51. Control de instalaciones de vertido e inci"
     ]
   ],
   "legiti": [
@@ -60517,6 +60769,22 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. Centralización y coordinación del endeudam"
+    ]
+  ],
+  "legalizarlos": [
+    [
+      "BOE-A-2017-12907",
+      "title7",
+      "art-209",
+      "Artículo 209. Expropiación por obras y usos ilegales."
+    ]
+  ],
+  "ley8": [
+    [
+      "BOE-A-2023-2981",
+      "title7",
+      "art-26",
+      "Artículo 26. Personas beneficiarias."
     ]
   ]
 };
