@@ -17793,6 +17793,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. Estatus durante una suspensión de lice"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración ciudadana."
     ]
   ],
   "climatica": [
@@ -25143,6 +25149,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-21",
       "Artículo 21. Organización."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
     ]
   ],
   "claros": [
@@ -28379,6 +28397,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglamentos sectoriales."
     ]
   ],
   "clinicas": [
@@ -32963,6 +32987,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-29",
+      "Artículo 29. Documentación aneja a la solicitud."
     ]
   ],
   "climaticamente": [
@@ -34483,6 +34513,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-12",
       "Artículo 12. Concepto y clases de personal empleado púb"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-98",
+      "Artículo 98. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clasifiquen": [
@@ -37885,6 +37927,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-11",
       "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-30",
+      "Artículo 30. Libertad de establecimiento y de prestació"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-73",
+      "Artículo 73. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-52",
+      "Artículo 52. Responsabilidad."
     ]
   ],
   "clausurar": [
@@ -38445,6 +38511,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-63",
+      "Artículo 63. Funciones de la inspección turística."
     ]
   ],
   "clasificandolas": [
@@ -39655,6 +39727,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "claren": [
@@ -40037,6 +40121,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "cl2006m": [

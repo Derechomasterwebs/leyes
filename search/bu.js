@@ -9383,6 +9383,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "butlleti": [
@@ -12707,6 +12713,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "burgos": [
@@ -13051,6 +13063,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "buceador": [
@@ -13555,6 +13573,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-11",
+      "Artículo 11. Director o directora."
     ]
   ],
   "burocraticas": [
@@ -15543,6 +15567,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-64",
+      "Artículo 64. Apartamentos turísticos."
     ]
   ],
   "buteno": [
@@ -15959,6 +15989,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-30",
       "Artículo 30. Elementos fijos de alojamiento."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "bulos": [
@@ -16193,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "burundiky": [
@@ -16267,6 +16309,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-44",
+      "Artículo 44. Apartamentos turísticos."
     ]
   ],
   "bufes": [
@@ -16373,6 +16421,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-76",
       "Artículo 76. Leves."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "butanol": [
@@ -16577,6 +16631,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "burgoa": [
@@ -16593,6 +16653,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "bungalo": [
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ]
+  ],
+  "buscandose": [
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-91",
+      "Artículo 91. Competencias y principios de actuación."
     ]
   ]
 };

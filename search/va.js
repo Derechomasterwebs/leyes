@@ -33247,6 +33247,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-61",
       "Artículo 61. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-29",
+      "Artículo 29. Concesiones zonales."
     ]
   ],
   "valorativas": [
@@ -33423,6 +33435,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Deber de secreto."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-89",
+      "Artículo 89. Reestructuración del patrimonio empresaria"
     ]
   ],
   "valiendose": [
@@ -45151,6 +45169,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas en materia de cultura, deporte, oc"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-8",
+      "Artículo 8. Reservas en los alojamientos turísticos y o"
     ]
   ],
   "valorarlo": [
@@ -46337,6 +46367,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividades deportivas ordinarias."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "validado": [
@@ -48831,6 +48867,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento."
     ]
   ],
   "variedades": [
@@ -51933,6 +51975,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones del Consejo Asesor en Investigac"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "vainilla": [
@@ -55309,6 +55357,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Toma de conciencia."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-33",
+      "Artículo 33. Principios generales de prestación de los "
     ]
   ],
   "valide": [
@@ -55905,6 +55959,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación del artículo 19 de la Ley 20/"
     ]
   ],
   "vales": [
@@ -56779,6 +56839,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Artículo 14. Promoción de la salud y prevención de la d"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "varsovia": [
@@ -58209,6 +58275,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-175",
+      "Artículo 175. Modificación del anexo 1 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-177",
+      "Artículo 177. Adición de un anexo a la Ley 4/1998."
     ]
   ],
   "valorativos": [
@@ -63069,6 +63153,108 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-36",
       "Artículo 36. Composición."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros Vascos-Euskal etxeak."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title1",
+      "art-3",
+      "Artículo 3. Miembros de las colectividades vascas."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-5",
+      "Artículo 5. Del reconocimiento de los centros vascos."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-6",
+      "Artículo 6. De las federaciones y confederaciones de ce"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-7",
+      "Artículo 7. Del Registro de Centros Vascos."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestaciones en favor de los centros vascos"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos de los miembros de las colectivida"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title3",
+      "art-10",
+      "Artículo 10. Prestaciones en favor de los miembros de l"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-12",
+      "Artículo 12. Del Consejo Asesor de Relaciones con las C"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-13",
+      "Artículo 13. Del Congreso de Colectividades Vascas."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title1",
+      "art-2",
+      "Artículo 2. Marco institucional de la salud."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones que corresponden a la Administr"
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-66",
+      "Artículo 66. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-24",
+      "Artículo 24. Tecnología e innovación."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-25",
+      "Artículo 25. Entidades tecnológicas."
     ]
   ],
   "valija": [
@@ -69487,6 +69673,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas de apoyo a la producción y a la co"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-30",
+      "Artículo 30. Industrialización de los productos del oli"
     ]
   ],
   "valladas": [
@@ -69937,6 +70129,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Controles de dopaje y controles de salud."
+    ]
+  ],
+  "vaco": [
+    [
+      "BOE-A-2012-1682",
+      "title9",
+      "art-34",
+      "Artículo 34."
     ]
   ]
 };

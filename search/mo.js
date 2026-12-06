@@ -39839,6 +39839,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-79",
+      "Artículo 79. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "montante": [
@@ -53441,6 +53459,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-69",
       "Artículo 69. Otros medios de financiación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-107",
+      "Artículo 107. Competencias, estructura y organización."
     ]
   ],
   "motivados": [
@@ -59349,6 +59373,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios comunes."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-70",
+      "Artículo 70. Funciones."
     ]
   ],
   "monte": [
@@ -65529,6 +65559,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "modificase": [
@@ -65693,6 +65729,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-52",
       "Artículo 52. Supuestos de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-51",
+      "Artículo 51. Inscripción en el Registro de Empresas y A"
     ]
   ],
   "monopolisticas": [
@@ -65793,6 +65835,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. De los créditos iniciales."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "monopolios": [
@@ -69651,6 +69699,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "morado": [
@@ -70273,6 +70327,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-11",
+      "Artículo 11. Excepciones y modulación de los criterios."
     ]
   ],
   "motivaba": [
@@ -72937,6 +72997,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-37",
       "Artículo 37. Supuestos de necesidad de los procesos de "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "moratorias": [
@@ -75899,6 +75965,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "monumento": [
@@ -76705,6 +76777,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-53",
       "Artículo 53. El Comité Regional Vitivinícola."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-20",
+      "Artículo 20. Etiquetado."
     ]
   ],
   "molturados": [
@@ -78273,6 +78363,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-71",
       "Artículo 71. Participación en el Consejo de Administrac"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-22",
+      "Artículo 22. Plan de organización turística de Galicia."
     ]
   ],
   "mostrasen": [
@@ -80959,6 +81055,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-63",
       "Artículo 63. Medidas de promoción de la eficiencia."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-31",
+      "Artículo 31. Calidad y autenticidad de los productos de"
     ]
   ],
   "monoxido": [
@@ -82073,6 +82175,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-47",
+      "Artículo 47. Exenciones y bonificaciones."
     ]
   ],
   "moleculas": [
@@ -82371,6 +82479,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las instituciones museísticas."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "modulares": [
@@ -83081,6 +83195,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-17",
       "Artículo 17. Porcentaje de ahorro de energía."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-11",
+      "Artículo 11. Excepciones y modulación de los criterios."
     ]
   ],
   "modem": [
@@ -85247,6 +85367,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-38",
       "Artículo 38. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-30",
+      "Artículo 30. Circunstancias modificativas de la respons"
     ]
   ],
   "moluscos": [
@@ -85705,6 +85831,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "molido": [
@@ -85829,6 +85979,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Licencias y autorizaciones sobre bienes in"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimientos para la adquisición de inmu"
     ]
   ],
   "montajes": [
@@ -85973,6 +86129,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del artículo 6 de la Ley 9/199"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del artículo 20 de la Ley 9/19"
     ]
   ],
   "modificandolas": [
@@ -87213,6 +87381,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-4",
+      "Artículo 4. De los usuarios."
     ]
   ],
   "montadores": [
@@ -90077,6 +90251,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-39",
+      "Artículo 39. Potestad sancionadora."
     ]
   ],
   "moderado": [
@@ -90499,6 +90679,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
     ]
   ],
   "motociclismo": [
@@ -90927,6 +91113,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title4",
+      "art-15",
+      "Artículo 15. Trámites administrativos «post mortem»."
     ]
   ],
   "moderada": [
@@ -92885,6 +93077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
     ]
   ],
   "molestar": [
@@ -93157,6 +93355,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-99",
       "Artículo 99. Reglas generales para las adquisiciones a "
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-14",
+      "Artículo 14. Medidas limitativas."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "modelizando": [
@@ -94003,6 +94213,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Análisis de impacto e integración paisajís"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración ciudadana."
     ]
   ],
   "molinos": [
@@ -94107,6 +94329,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "modelaciones": [
@@ -95011,6 +95239,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "monografia": [
@@ -95957,6 +96191,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaraciones de producción y de existenci"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "monetizarse": [
@@ -98959,6 +99247,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificaciones del trazado."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-13",
+      "Artículo 13. Ejercicio profesional forzoso."
     ]
   ],
   "monoposicion": [
@@ -99265,6 +99559,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
     ]
   ],
   "morsas": [
@@ -99723,6 +100023,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "montejicar": [
@@ -100253,6 +100559,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección expresa por la Comunidad Autónom"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "montanana": [
@@ -100409,6 +100721,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-28",
+      "Artículo 28. Servicios mínimos de los municipios turíst"
     ]
   ],
   "modernizando": [
@@ -100999,6 +101317,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-58",
       "Artículo 58. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "motivantes": [
@@ -101123,6 +101453,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-119",
       "Artículo 119. Determinaciones en suelo urbanizable."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-13",
+      "Artículo 13. Compromiso de colaboración."
     ]
   ],
   "mobbing": [
@@ -101319,6 +101655,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-91",
       "Artículo 91. Situación transitoria excepcional sin dest"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-46",
+      "Artículo 46. Organización."
     ]
   ],
   "motivaban": [
@@ -101399,6 +101741,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "motobomba": [

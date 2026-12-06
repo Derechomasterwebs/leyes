@@ -6447,6 +6447,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-70",
       "Artículo 70. Infraestructuras, obras públicas y servici"
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "hemerotecas": [
@@ -6581,6 +6593,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "herederos": [
@@ -12933,6 +12951,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-31",
       "Artículo 31. Vinos de finca calificada."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
     ]
   ],
   "hectolitro": [
@@ -19079,6 +19103,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hertzianas": [
@@ -21613,6 +21643,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-5",
       "Artículo 5. De la Administración de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a la universidad."
     ]
   ],
   "hechuras": [
@@ -21921,6 +21963,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-24",
       "Artículo 24. El testamento mancomunado."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen sucesorio."
     ]
   ],
   "hemeroteca": [
@@ -23569,6 +23617,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-22",
+      "Artículo 22. Transferencias y subvenciones en favor de "
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud, forma y momento de las consulta"
     ]
   ],
   "hemoterapicos": [
@@ -24307,6 +24373,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2012-412",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de control económico."
     ]
   ],
   "hemocromatosis": [

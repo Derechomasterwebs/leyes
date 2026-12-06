@@ -14451,6 +14451,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestaciones en favor de los centros vascos"
     ]
   ],
   "editor": [
@@ -20651,6 +20657,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración general de"
     ]
   ],
   "ede": [
@@ -22897,6 +22927,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-14",
       "Artículo 14. Pago en metálico de los costes de la actua"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-52",
+      "Artículo 52. Adquisición de edificios en construcción."
     ]
   ],
   "edifico": [
@@ -23273,6 +23309,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12. Convivencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "edu": [
@@ -23941,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-29",
+      "Artículo 29. Documentación aneja a la solicitud."
     ]
   ],
   "educacionfpydeportes": [
@@ -25121,6 +25169,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración general de"
     ]
   ],
   "edic": [
@@ -25929,6 +26001,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "edificatorios": [

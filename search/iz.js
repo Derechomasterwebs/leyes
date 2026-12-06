@@ -651,6 +651,18 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title2",
       "art-7",
       "Artículo 7. Orden de colocación de las banderas."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad de las limitaciones de acceso en"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "izado": [

@@ -2687,6 +2687,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "zoologia": [
@@ -4317,6 +4329,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-29",
+      "Artículo 29. Concesiones zonales."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-34",
+      "Artículo 34. Servicios públicos de baja utilización."
     ]
   ],
   "zoonosis": [
@@ -7233,6 +7257,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-34",
       "Artículo 34. Distribución competencial."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "zoonotico": [

@@ -15647,6 +15647,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-68",
       "Artículo 68. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-62",
+      "Artículo 62. Competencias de otras administraciones."
     ]
   ],
   "analogicamente": [
@@ -26849,6 +26855,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-36",
       "Artículo 36. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-85",
+      "Artículo 85. Anotación, cancelación y publicidad de san"
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-5",
+      "Artículo 5. Eficacia."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-49",
+      "Artículo 49. Base imponible."
     ]
   ],
   "anuncio": [
@@ -28559,6 +28583,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. Estatus durante una suspensión de lice"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "aneca": [
@@ -36441,6 +36471,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-113",
+      "Artículo 113. Defensa de los bienes y derechos."
     ]
   ],
   "aneja": [
@@ -36821,6 +36857,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-53",
       "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-58",
+      "Artículo 58. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-29",
+      "Artículo 29. Documentación aneja a la solicitud."
     ]
   ],
   "analogica": [
@@ -43617,6 +43665,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Consumo."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-18",
+      "Artículo 18. Emisión de votos particulares."
     ]
   ],
   "anejo": [
@@ -54629,6 +54683,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-30",
       "Artículo 30. Alcance de la incompatibilidad."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "anotaciones": [
@@ -61063,6 +61129,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-19",
+      "Artículo 19. Actas."
     ]
   ],
   "anunciarse": [
@@ -61467,6 +61539,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-36",
+      "Artículo 36. Acceso y permanencia en los establecimient"
     ]
   ],
   "anunciado": [
@@ -61973,6 +62051,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-70",
       "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-9",
+      "Artículo 9. El precio en los productos y servicios."
     ]
   ],
   "antecedente": [
@@ -62985,6 +63069,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades instrumentales del sistema."
     ]
   ],
   "anualizado": [
@@ -65769,6 +65859,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del derecho a la expresión antici"
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación, sustitución y revocación."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-5",
+      "Artículo 5. Eficacia."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro Vasco de Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunicación de las voluntades anticipadas "
     ]
   ],
   "anomalo": [
@@ -66367,6 +66499,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-44",
+      "Artículo 44. Análisis."
     ]
   ],
   "anadidos": [
@@ -73637,6 +73775,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Ventas en liquidación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a formular quejas y reclamaciones."
     ]
   ],
   "anuncie": [
@@ -73795,6 +73939,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-18",
+      "Artículo 18. Emisión de votos particulares."
     ]
   ],
   "anexion": [
@@ -75557,6 +75707,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
     ]
   ],
   "anule": [
@@ -76773,6 +76929,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Alcance de las facultades."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
     ]
   ],
   "ancianidad": [
@@ -79941,6 +80103,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-223",
       "Artículo 223. Denuncia y premio en el procedimiento de "
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "antecesor": [
@@ -80409,6 +80577,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title4",
+      "art-23",
+      "Artículo 23. El Plan Hidrológico de la Demarcación Hidr"
     ]
   ],
   "anomalas": [
@@ -81205,6 +81379,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-40",
+      "Artículo 40. Concesiones demaniales."
     ]
   ],
   "ancianos": [
@@ -81567,6 +81753,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "anonimizar": [
@@ -83259,6 +83451,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-58",
       "Artículo 58. Fondos y garantías financieras."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-85",
+      "Artículo 85. Anotación, cancelación y publicidad de san"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-37",
+      "Artículo 37. Límite."
     ]
   ],
   "andamios": [
@@ -86025,6 +86229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad de las limitaciones de acceso en"
     ]
   ],
   "anclajes": [
@@ -86915,6 +87125,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligación de anunciar la accesibilidad en"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos enológicos."
     ]
   ],
   "anunciadores": [
@@ -87299,6 +87521,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Actuación sobre la publicidad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-170",
+      "Artículo 170. Modificación del artículo 52 del texto re"
     ]
   ],
   "anexas": [
@@ -87649,6 +87877,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre accesibilidad"
     ]
   ],
   "antivertido": [
@@ -88385,6 +88619,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Investigación en materia de violencia sobr"
+    ],
+    [
+      "BOE-A-2012-878",
+      "title1",
+      "art-3",
+      "Artículo 3. El Plan Estratégico del Trabajo Autónomo."
     ]
   ],
   "anticompetitivas": [
@@ -88551,6 +88791,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-81",
       "Artículo 81. De las infracciones leves."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-4",
+      "Articulo 4. Identificación y propiedad de los palomos d"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "anadidas": [
@@ -89521,6 +89779,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-44",
+      "Artículo 44. Análisis."
     ]
   ],
   "anestesia": [
@@ -90323,6 +90587,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-44",
+      "Artículo 44. Análisis."
     ]
   ],
   "antropologico": [
@@ -90505,6 +90775,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "antenas": [
@@ -90995,6 +91271,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-28",
       "Artículo 28. Aves de presa en cautividad."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "anunciaran": [
@@ -92615,6 +92897,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Titulares del derecho a los servicios socia"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
     ]
   ],
   "andaluza": [
@@ -95427,6 +95715,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-83",
       "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho de información."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-77",
+      "Artículo 77. Enajenación por adjudicación directa."
     ]
   ],
   "anada": [
@@ -95513,6 +95819,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-148",
       "Artículo 148. Funciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
     ]
   ],
   "anonimos": [
@@ -96449,6 +96761,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "anticiclicos": [
@@ -96887,6 +97205,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "anclaje": [
@@ -99067,6 +99397,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-71",
       "Artículo 71. Secretario general y Servicios del Consejo"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title6",
+      "art-19",
+      "Artículo 19. Áreas territoriales de prestación conjunta"
     ]
   ],
   "animar": [
@@ -103617,6 +103953,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "anotarlo": [
@@ -105175,6 +105517,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "antebrazos": [
@@ -107233,6 +107581,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-88",
       "Artículo 88. Actuaciones transversales en el ámbito del"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "androcentrista": [
@@ -107397,6 +107751,84 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-155",
       "Artículo 155. Cuota."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "anemia": [
@@ -107877,6 +108309,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-56",
       "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "ancestros": [

@@ -2609,6 +2609,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-116",
       "Artículo 116. Auditoría."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-64",
+      "Artículo 64. Apartamentos turísticos."
     ]
   ],
   "bloqueada": [
@@ -5431,6 +5443,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
     ]
   ],
   "bloquearan": [

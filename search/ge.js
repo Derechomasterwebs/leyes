@@ -24659,6 +24659,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-28",
       "Artículo 28. Coordinación de ayudas públicas."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación del artículo 16 de la Ley 3/2"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "generalista": [
@@ -27653,6 +27671,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-141",
       "Artículo 141. Excedencia voluntaria para el cuidado de "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-17",
+      "Artículo 17. Adscripción a favor de otras administracio"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-25",
+      "Artículo 25. Mutación demanial a favor de otras adminis"
     ]
   ],
   "gestora": [
@@ -51565,6 +51595,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro vitícola."
     ]
   ],
   "gestoria": [
@@ -52641,6 +52677,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-142",
       "Artículo 142. Fines y funciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "genericamente": [
@@ -54355,6 +54397,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de acción voluntaria."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-32",
+      "Artículo 32. Promoción y comercialización."
     ]
   ],
   "geologicas": [
@@ -55583,6 +55637,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geologico": [
@@ -57039,6 +57105,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Las Estadísticas."
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
     ]
   ],
   "generarse": [
@@ -58649,6 +58721,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "generase": [
@@ -60581,6 +60659,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "generalizaran": [
@@ -64235,6 +64319,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-97",
       "Artículo 97. Generalidades."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-14",
+      "Artículo 14. Generalidades."
     ]
   ],
   "gerona": [
@@ -66913,6 +67003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-92",
       "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "gel": [
@@ -68233,6 +68329,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-53",
       "Artículo 53. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "genotipo": [
@@ -69081,6 +69183,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-25",
       "Artículo 25. Actuaciones en el ámbito social."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-5",
+      "Artículo 5. Del reconocimiento de los centros vascos."
     ]
   ],
   "generalizara": [
@@ -70585,6 +70693,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-89",
       "Artículo 89. Reversión."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title11",
+      "art-51",
+      "Artículo 51. Documentos de control."
     ]
   ],
   "geoestrategica": [
@@ -71183,6 +71297,70 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ]
+  ],
+  "generandoles": [
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "geodestinos": [
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las entidades locales supra"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-23",
+      "Artículo 23. Geodestinos turísticos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ]
+  ],
+  "geodestino": [
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-23",
+      "Artículo 23. Geodestinos turísticos."
+    ]
+  ],
+  "gestionase": [
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen de explotación."
+    ]
+  ],
+  "gestionandolos": [
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-48",
+      "Artículo 48. Tarifas."
     ]
   ]
 };

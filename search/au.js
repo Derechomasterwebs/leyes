@@ -19807,6 +19807,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Base imponible."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-15",
+      "Artículo 15. Acciones formativas."
     ]
   ],
   "autonomo": [
@@ -22507,6 +22513,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Potestades."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-26",
+      "Artículo 26. Estructura y organización de personal."
     ]
   ],
   "autoempleo": [
@@ -29423,6 +29435,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Documentación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-48",
+      "Artículo 48. Modificación del artículo 15 de la Ley 18/"
     ]
   ],
   "autos": [
@@ -37219,6 +37243,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "audiovisuales": [
@@ -39271,6 +39301,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-29",
+      "Artículo 29. Venta automática."
     ]
   ],
   "auxiliar": [
@@ -48767,6 +48803,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-10",
+      "Artículo 10. Reservas en el transporte."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title6",
+      "art-20",
+      "Artículo 20. Zonas de régimen especial."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-45",
+      "Artículo 45. Iniciativa y explotación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "autentico": [
@@ -52319,6 +52385,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Información contractual."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-16",
+      "Artículo 16. Entidades colaboradoras."
     ]
   ],
   "auditados": [
@@ -52771,6 +52843,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-18",
       "Artículo 18. Modo de ejercicio."
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-50",
+      "Artículo 50. Medios instrumentales."
     ]
   ],
   "aumentar": [
@@ -58059,6 +58143,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "autores": [
@@ -61337,6 +61427,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-39",
       "Artículo 39. Otorgamiento de licencias de taxi."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "audio": [
@@ -63041,6 +63137,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-38",
       "Artículo 38. Promoción cultural."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "aumenten": [
@@ -66189,6 +66291,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-62",
       "Artículo 62. Autonomía en la toma de decisiones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-62",
+      "Artículo 62. Competencias de otras administraciones."
     ]
   ],
   "auditoras": [
@@ -68537,6 +68645,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "autorizare": [
@@ -70621,6 +70741,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-185",
+      "Artículo 185. Modificación del artículo 110 de la Ley 2"
     ]
   ],
   "auditada": [
@@ -71313,6 +71439,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Financiación y régimen económico y de cont"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-70",
+      "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-106",
+      "Artículo 106. Fiscalización de cuentas."
     ]
   ],
   "aumentando": [
@@ -77453,6 +77591,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "autoliquidadas": [
@@ -78939,6 +79083,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-60",
       "Artículo 60. Causas de no elegibilidad."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-19",
+      "Artículo 19. Actas."
     ]
   ],
   "autoproductores": [
@@ -88769,6 +88919,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-11",
       "Artículo 11. Condiciones de accesibilidad en la socieda"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-16",
+      "Artículo 16. Medios de comunicación social, telecomunic"
     ]
   ],
   "audiodescritos": [
@@ -90811,6 +90973,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-61",
       "Artículo 61. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "automovilistas": [
@@ -91845,6 +92019,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "aumentativas": [
@@ -94527,6 +94707,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-35",
       "Artículo 35. Colaboración en la detección."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title5",
+      "art-25",
+      "Artículo 25. Reproducción."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-29",
+      "Artículo 29. Responsables."
     ]
   ],
   "autosostenida": [
@@ -99747,6 +99939,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "autoclasifica": [
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen general de inicio de la actividad "
     ]
   ]
 };

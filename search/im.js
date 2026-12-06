@@ -13243,6 +13243,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-55",
       "Artículo 55. Información y participación pública e info"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
     ]
   ],
   "imponer": [
@@ -33601,6 +33607,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-10",
       "Artículo 10. Pensión de alimentos, cargas familiares y "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-67",
+      "Artículo 67. Contratos de explotación de bienes o derec"
     ]
   ],
   "implementados": [
@@ -38087,6 +38105,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-83",
+      "Artículo 83. Modificación del artículo 24 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-46",
+      "Artículo 46. Titulaciones."
     ]
   ],
   "impartirse": [
@@ -38635,6 +38665,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-50",
+      "Artículo 50. Educación superior a lo largo de la vida."
     ]
   ],
   "implementara": [
@@ -39141,6 +39177,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
     ]
   ],
   "implicadas": [
@@ -43941,6 +43983,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-19",
       "Artículo 19. Observatorio Aragonés de la Juventud."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-26",
+      "Artículo 26. Internacionalización."
     ]
   ],
   "implementarse": [
@@ -47175,6 +47223,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "implementen": [
@@ -51101,6 +51155,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-22",
       "Artículo 22. Saldos de dudoso cobro o impagados."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento del derecho del acreedor pr"
     ]
   ],
   "implicando": [
@@ -51271,6 +51331,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de asistencia sanitaria ante e"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
     ]
   ],
   "imposibilite": [
@@ -52005,6 +52071,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-15",
+      "Artículo 15. Infracciones profesionales."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-8",
+      "Artículo 8. De las licencias y las autorizaciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-30",
+      "Artículo 30. Extinción."
     ]
   ],
   "impugnarla": [
@@ -52441,6 +52525,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-24",
       "Artículo 24. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "impedimento": [
@@ -66293,6 +66383,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-37",
       "Artículo 37. Personas responsables."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-26",
+      "Artículo 26. Órganos competentes."
     ]
   ],
   "imparta": [
@@ -67177,6 +67273,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la enseñanza y a la igualdad de o"
     ]
   ],
   "impulsara": [
@@ -69639,6 +69741,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "impuestos": [
@@ -71089,6 +71197,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-48",
       "Artículo 48. Medicamentos."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de operadores y operadoras."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos y obligaciones de los operadores y"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de actuación."
     ]
   ],
   "impusiere": [
@@ -72897,6 +73029,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-7",
       "Artículo 7. Irrenunciabilidad de los derechos del consu"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title1",
+      "art-2",
+      "Artículo 2. Desarrollo normativo."
     ]
   ],
   "implicito": [
@@ -73271,6 +73409,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripciones y desadscripciones de bienes"
     ]
   ],
   "imparcial": [
@@ -88695,6 +88839,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Definición, objetivos y naturaleza jurídica"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones generales de acceso a los esta"
     ]
   ],
   "imposibilitado": [
@@ -92151,6 +92301,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-32",
+      "Artículo 32. Tipos de uso de los bienes destinados al u"
     ]
   ],
   "implantaran": [
@@ -92825,6 +92981,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title7",
+      "art-78",
+      "Artículo 78. Función compartida."
     ]
   ],
   "imponen": [
@@ -93595,6 +93763,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "impresa": [
@@ -106111,6 +106285,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Plan metropolitano."
+    ],
+    [
+      "BOE-A-2012-2261",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de utilidad pública y necesidad"
     ]
   ],
   "imprevistas": [
@@ -106437,6 +106617,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Convocatoria y desarrollo de las sesiones "
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-20",
+      "Artículo 20. Los objetivos ambientales en los casos de "
     ]
   ],
   "imposibilitan": [
@@ -107391,6 +107577,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "imposibilitare": [
@@ -107961,6 +108153,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-39",
       "Artículo 39. Proceso de liquidación."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title4",
+      "art-15",
+      "Artículo 15. Representatividad de las asociaciones prof"
     ]
   ],
   "imputa": [
@@ -109163,6 +109361,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-56",
       "Artículo 56. Formación."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido de los contratos."
     ]
   ],
   "implicado": [
@@ -111713,6 +111917,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "imputan": [
@@ -112629,6 +112839,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-34",
       "Artículo 34. Régimen disciplinario de los alumnos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-42",
+      "Artículo 42. Deberes básicos."
     ]
   ],
   "imperiosas": [
@@ -114055,6 +114271,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la actividad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "impulsados": [
@@ -115039,6 +115261,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2012-2261",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de utilidad pública y necesidad"
     ]
   ],
   "imparciales": [
@@ -115559,6 +115787,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-18",
       "Artículo 18. Racionalización de la contratación adminis"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-29",
+      "Artículo 29. Efectos de la declaración de municipio tur"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-31",
+      "Artículo 31. Galicia como marca turística."
     ]
   ],
   "imdg": [
@@ -116545,6 +116785,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-24",
       "Artículo 24. Escuelas de educación en el tiempo libre."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-15",
+      "Artículo 15. Acciones formativas."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-51",
+      "Artículo 51. Formación práctica."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la información académica."
     ]
   ],
   "implementado": [
@@ -118011,6 +118269,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-72",
       "Artículo 72. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese, suspensión y suplencia de las vocales"
     ]
   ],
   "impedida": [
@@ -119603,6 +119867,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "imprevistos": [
@@ -121617,6 +121887,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-102",
       "Artículo 102. Ejecución y multa coercitiva."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-43",
+      "Artículo 43. Sanciones."
     ]
   ],
   "impusieren": [
@@ -121915,6 +122191,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-56",
       "Artículo 56. Protección y salvaguarda del patrimonio cu"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio general."
     ]
   ],
   "impidieren": [
@@ -122513,6 +122795,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-130",
+      "Artículo 130. Modificación del artículo 158 de la Ley 1"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-131",
+      "Artículo 131. Modificación del artículo 159 de la Ley 1"
     ]
   ],
   "imi": [
@@ -123375,6 +123669,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18",
       "Artículo 18. Promoción económica y empleo."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-65",
+      "Artículo 65. Funciones."
     ]
   ],
   "implementaran": [
@@ -124551,6 +124851,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-60",
       "Artículo 60. Impugnación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-127",
+      "Artículo 127. Infracciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
     ]
   ],
   "imaginaria": [
@@ -124827,6 +125145,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-73",
       "Artículo 73. Carácter eliminatorio del curso de formaci"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
     ]
   ],
   "importadoras": [
@@ -124985,6 +125309,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-43",
       "Artículo 43. Modificación del título XXI del texto refu"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de operadores y operadoras."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Consejo de Agricultura y Al"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-8",
+      "Artículo 8. Presidente o presidenta."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-10",
+      "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación del Consejo de Agricultura y "
     ]
   ],
   "impartirlos": [
@@ -125539,6 +125893,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-47",
+      "Artículo 47. Casas rurales."
     ]
   ],
   "implementando": [
@@ -125851,6 +126211,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-97",
       "Artículo 97. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-32",
+      "Artículo 32. Intervención del servicio."
     ]
   ],
   "improductivos": [
@@ -126783,6 +127149,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-26",
       "Artículo 26. Objeto y órganos competentes."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-119",
+      "Artículo 119. Potestad de deslinde."
     ]
   ],
   "impugnantes": [
@@ -127201,6 +127573,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "impositiva": [
@@ -128137,6 +128515,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-43",
       "Artículo 43. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-105",
+      "Artículo 105. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-133",
+      "Artículo 133. Hechos constitutivos de infracción penal."
     ]
   ],
   "imposibilitante": [
@@ -128355,6 +128745,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-38",
       "Artículo 38. Sujetos responsables administrativamente."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-107",
+      "Artículo 107. Sujetos responsables."
     ]
   ],
   "imprimirles": [
@@ -128515,6 +128911,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-21",
       "Artículo 21. Formación y capacitación."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la información académica."
     ]
   ],
   "imanes": [
@@ -132813,6 +133215,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-27",
       "Artículo 27. Formalización del acceso a la información "
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusulas generales."
     ]
   ],
   "imprevisibilidad": [
@@ -132867,6 +133275,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-17",
       "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "improductivo": [
@@ -135289,6 +135703,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "imputasen": [
@@ -135951,6 +136371,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-19",
       "Artículo 19. Racionalización de entes públicos y otros "
+    ]
+  ],
+  "impediente": [
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-39",
+      "Artículo 39. Incorporación."
     ]
   ]
 };

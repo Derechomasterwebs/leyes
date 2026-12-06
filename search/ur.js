@@ -12653,6 +12653,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "url": [
@@ -20347,6 +20353,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "urumea": [
@@ -20355,6 +20367,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "uragentzia": [

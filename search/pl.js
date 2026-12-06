@@ -17481,6 +17481,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan General del Turismo."
     ]
   ],
   "planteadas": [
@@ -20699,6 +20705,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-14",
       "Artículo 14. Provisionalidad del régimen de usos."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetividad, imparcialidad y sigilo."
     ]
   ],
   "planteara": [
@@ -21669,6 +21693,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Técnica de Coordinación en materia"
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
     ]
   ],
   "plantearse": [
@@ -24273,6 +24309,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "pluralidad": [
@@ -26603,6 +26645,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-26",
       "Artículo 26. Formación en igualdad."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "plenitud": [
@@ -29581,6 +29629,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de la acción volunt"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-24",
+      "Artículo 24. Acciones de fomento de la acción voluntari"
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "plen": [
@@ -43369,6 +43435,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-18",
       "Artículo 18. Actos de inscripción obligatoria."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencias del Presidente."
     ]
   ],
   "placa": [
@@ -46871,6 +46943,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2008."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-20",
+      "Artículo 20. Declaración."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-33",
+      "Artículo 33. Estatutos."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-34",
+      "Artículo 34. Organización mínima."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-35",
+      "Artículo 35. El órgano plenario."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-36",
+      "Artículo 36. El órgano de gobierno."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-46",
+      "Artículo 46. Organización."
     ]
   ],
   "plural": [
@@ -48171,6 +48279,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-98",
       "Artículo 98. Periodicidad de las sesiones plenarias ord"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
     ]
   ],
   "plenarios": [
@@ -50949,6 +51063,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del artículo 64 del texto refu"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title4",
+      "art-24",
+      "Artículo 24. Programa de medidas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-46",
+      "Artículo 46. Supuestos de no sujeción."
     ]
   ],
   "planificaciones": [
@@ -52027,6 +52153,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-79",
+      "Artículo 79. Cafeterías."
     ]
   ],
   "pluspeticion": [
@@ -52801,6 +52933,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-81",
       "Artículo 81. Programas de tecnificación deportiva y ser"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de Turismos Específicos."
     ]
   ],
   "plastica": [
@@ -53171,6 +53309,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Expropiaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
     ]
   ],
   "placenta": [
@@ -53745,6 +53889,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Planificación de la seguridad."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-28",
+      "Artículo 28. Instrumentos de planificación."
     ]
   ],
   "plurinacionales": [
@@ -54555,6 +54705,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro vitícola."
     ]
   ],
   "plus": [
@@ -56005,6 +56167,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-8",
+      "Artículo 8. Regularización de superficies de viñedo."
     ]
   ],
   "plantados": [
@@ -56067,6 +56235,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-48",
       "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
     ]
   ],
   "plaga": [
@@ -58919,6 +59099,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-40",
       "Artículo 40. Formación permanente."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento como museo de Euskadi."
     ]
   ],
   "plasticidad": [
@@ -59257,6 +59443,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Mecanismos de control del potencial vitícol"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plantare": [
@@ -62195,6 +62387,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "platear": [
@@ -62387,6 +62585,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ]
+  ],
+  "plumaje": [
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ]
 };

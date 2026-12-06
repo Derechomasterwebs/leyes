@@ -8473,6 +8473,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la Ley 8/2006."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title3",
+      "art-8",
+      "Artículo 8. De la adopción."
     ]
   ],
   "historica": [
@@ -29917,6 +29923,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-14",
       "Artículo 14. Inexactitud."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
     ]
   ],
   "hitos": [
@@ -33333,6 +33345,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-77",
       "Artículo 77. Clases de medidas especiales y cautelares."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-19",
+      "Artículo 19. Vigilancia y control."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "hidrologico": [
@@ -36051,6 +36075,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title13",
       "art-95",
       "Artículo 95. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title4",
+      "art-24",
+      "Artículo 24. Programa de medidas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-43",
+      "Artículo 43. Destino del tributo."
     ]
   ],
   "hidrogeologicas": [
@@ -36705,6 +36747,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-67",
       "Artículo 67. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones graves y muy graves."
     ]
   ],
   "hidroelectricas": [
@@ -42471,6 +42519,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-14",
+      "Artículo 14. Consejo del Agua del País Vasco."
     ]
   ],
   "hidromorfologicas": [
@@ -42563,6 +42617,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-49-ter",
       "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-18",
+      "Artículo 18. Masas de agua superficial artificiales o m"
     ]
   ],
   "hidrotermica": [
@@ -43539,6 +43599,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-16",
       "Artículo 16. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "hidratantes": [
@@ -44301,6 +44367,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-21",
       "Artículo 21. Hipódromos, pistas hípicas y canódromos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "hipicas": [
@@ -44865,6 +44943,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "higienizarse": [
@@ -45011,6 +45101,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-58",
       "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-26",
+      "Artículo 26. Modificaciones."
     ]
   ],
   "hidrogeologia": [

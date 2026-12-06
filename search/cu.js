@@ -29821,6 +29821,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
     ]
   ],
   "cubierto": [
@@ -52889,6 +52895,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-14",
+      "Artículo 14. Medidas limitativas."
     ]
   ],
   "culminara": [
@@ -53529,6 +53547,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25. Escolarización."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-46",
+      "Artículo 46. Titulaciones."
     ]
   ],
   "cumplimentaran": [
@@ -57111,6 +57135,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-92",
+      "Artículo 92. Los contratos-programa."
     ]
   ],
   "curriculo": [
@@ -64641,6 +64671,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-25",
       "Artículo 25. Otras contingencias."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-16",
+      "Artículo 16. Pólizas de seguro."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos."
     ]
   ],
   "cualificados": [
@@ -67245,6 +67287,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-33",
       "Artículo 33. Estatutos."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "culpa": [
@@ -72027,6 +72075,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones leves."
     ]
   ],
   "custodiar": [
@@ -82271,6 +82325,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-61",
       "Artículo 61. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "cumplimentarse": [
@@ -88717,6 +88777,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Control de consumos."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "cursara": [
@@ -90971,6 +91037,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-15",
       "Artículo 15. Idoneidad de la contratación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-35",
+      "Artículo 35. Transportes regulares temporales."
     ]
   ],
   "cumpliria": [
@@ -92281,6 +92353,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-65",
       "Artículo 65. Incorporación de servicios, adjudicación y"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de medidas cautelares en supuesto"
     ]
   ],
   "cubriera": [
@@ -94743,6 +94821,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-28",
       "Artículo 28. Deberes de abstención y lealtad."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title7",
+      "art-42",
+      "Artículo 42. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-121",
+      "Artículo 121. Inscripción."
     ]
   ],
   "cuantificandolos": [
@@ -95073,6 +95163,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-7",
       "Artículo 7. Clasificación."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatuto personal de las vocales y los voca"
     ]
   ],
   "curve": [
@@ -97223,6 +97319,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicaciones promovidas por el departamen"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "cultivadas": [
@@ -97603,6 +97705,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-79",
       "Artículo 79. Creación y características del Fondo de Ti"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "cuarter": [
@@ -101219,6 +101327,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos de las personas destinatarias de "
     ]
   ],
   "cumplidamente": [
@@ -102689,6 +102803,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
     ]
   ],
   "cubre": [
@@ -103521,6 +103641,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-25",
       "Artículo 25. Medidas cautelares o provisionales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-108",
+      "Artículo 108. Custodia de títulos."
     ]
   ],
   "curacion": [
@@ -104021,6 +104147,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios programáticos de organización y "
     ]
   ],
   "cultiven": [
@@ -106813,6 +106945,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Acceso a la cultura y al patrimonio cultur"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicio a la sociedad."
     ]
   ],
   "cuidando": [
@@ -107151,6 +107295,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación de emprendedores y reemprendedore"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección de los derechos de las personas"
     ]
   ],
   "cuantificado": [
@@ -108753,6 +108903,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación del artículo 69 del texto refu"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-50",
+      "Artículo 50. Tipo de gravamen y cuota."
     ]
   ],
   "cup": [
@@ -109333,6 +109489,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title3",
+      "art-24",
+      "Artículo 24. Elegibles."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-63",
+      "Artículo 63. Posadas."
     ]
   ],
   "cumplirla": [
@@ -110347,6 +110515,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cosecha y perfección de"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-105",
+      "Artículo 105. Autorización de costes de personal."
     ]
   ],
   "cuatrienal": [
@@ -110961,6 +111135,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Plan metropolitano."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-12",
+      "Artículo 12. Del Consejo Asesor de Relaciones con las C"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-13",
+      "Artículo 13. Del Congreso de Colectividades Vascas."
     ]
   ],
   "cuadriciclos": [
@@ -114583,6 +114769,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title13",
       "art-69",
       "Artículo 69. Sanciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-19",
+      "Artículo 19. El contrato-programa."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-121",
+      "Artículo 121. Conciliación, reparación y rectificación."
     ]
   ],
   "cualitativamente": [
@@ -114761,6 +114959,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Adquirentes de naturaleza privada."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
     ]
   ],
   "cuestionario": [
@@ -115087,6 +115291,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-17",
+      "Artículo 17. Pruebas de aptitud."
     ]
   ],
   "cultivada": [
@@ -115221,6 +115431,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
     ]
   ],
   "cuestionarios": [
@@ -115887,6 +116103,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-16",
+      "Artículo 16. Convocatoria de las sesiones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-16",
+      "Artículo 16. Cambios de adscripción por reestructuració"
     ]
   ],
   "cualificar": [
@@ -116179,6 +116407,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-77",
       "Artículo 77. Voto presencial anticipado."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-50",
+      "Artículo 50. Registro de Empresas y Actividades Turísti"
     ]
   ],
   "cursarla": [
@@ -117007,6 +117241,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-50",
       "Artículo 50. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-185",
+      "Artículo 185. Modificación del artículo 110 de la Ley 2"
     ]
   ],
   "curiosidad": [
@@ -119967,6 +120207,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Plan estratégico de acción exterior y de r"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-20",
+      "Artículo 20. Planes estratégicos."
     ]
   ],
   "cumplimentando": [
@@ -120385,6 +120631,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Adjudicación de licencias de taxi."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
     ]
   ],
   "cuchara": [
@@ -123009,6 +123261,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito material de la Estadística de la Com"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title5",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "cuatrocientos": [
@@ -126749,6 +127013,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-95",
+      "Artículo 95. Precios públicos."
     ]
   ],
   "cuero": [
@@ -127955,6 +128225,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-48",
       "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-26",
+      "Artículo 26. Plazo de emisión de los dictámenes."
     ]
   ],
   "cuestionarlo": [
@@ -130667,6 +130943,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. El Parlamento de Cataluña."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title3",
+      "art-13",
+      "Artículo 13. Promoción de la accesibilidad."
     ]
   ],
   "cuadrienales": [
@@ -130675,6 +130957,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. El plan director."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title3",
+      "art-13",
+      "Artículo 13. Promoción de la accesibilidad."
     ]
   ],
   "cuestaciones": [

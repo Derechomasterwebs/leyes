@@ -23397,6 +23397,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-49",
+      "Artículo 49. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
     ]
   ],
   "ordenadora": [
@@ -25793,6 +25805,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
     ]
   ],
   "ordena": [
@@ -28193,6 +28211,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios comunes."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de la acción volunt"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-13",
+      "Artículo 13. Compromiso de colaboración."
     ]
   ],
   "ordenara": [
@@ -32577,6 +32607,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-26",
       "Artículo 26. Divulgación de la prevención."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestaciones en favor de los centros vascos"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-39",
+      "Artículo 39. Incorporación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-52",
+      "Artículo 52. Responsabilidad."
     ]
   ],
   "organizarse": [
@@ -33949,6 +33997,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-31",
       "Artículo 31. Bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-84",
+      "Artículo 84. Clasificación de las agencias de viajes."
     ]
   ],
   "ordenando": [
@@ -34827,6 +34881,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "ordenado": [
@@ -42561,6 +42621,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-71",
       "Artículo 71. Actividad de inspección."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-189",
+      "Artículo 189. Modificación de la disposición final segu"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title4",
+      "art-13",
+      "Artículo 13. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-79",
+      "Artículo 79. Enajenación de muebles."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-80",
+      "Artículo 80. Enajenación de derechos de propiedad incor"
     ]
   ],
   "ordenarle": [
@@ -44007,6 +44091,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen general de inicio y funcionamiento "
     ]
   ],
   "organiza": [
@@ -47141,6 +47237,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-24",
       "Artículo 24. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "organizaran": [
@@ -52139,6 +52241,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-44",
       "Artículo 44. Transformación de fundaciones en otras ent"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
     ]
   ],
   "oro": [
@@ -57921,6 +58029,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-49",
+      "Artículo 49. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-27",
+      "Artículo 27. Programas de ayudas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-41",
+      "Artículo 41. Principios ordenadores."
     ]
   ],
   "originar": [
@@ -63357,6 +63489,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-62",
       "Artículo 62. Modificación sustancial y no sustancial, c"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento para el arrendamiento de inm"
     ]
   ],
   "ordenaran": [
@@ -73463,6 +73601,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Sanciones a médicos, médicas y demás perso"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-37",
+      "Artículo 37. Objeto, fines y naturaleza del Registro de"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "organizadora": [
@@ -74167,6 +74317,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorizaciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-96",
+      "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
     ]
   ],
   "organizada": [
@@ -76017,6 +76173,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-19",
       "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "originaron": [
@@ -79633,6 +79795,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
     ]
   ],
   "orujos": [
@@ -80219,6 +80393,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-65",
       "Artículo 65. Intervención de una entidad de previsión s"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-30",
+      "Artículo 30. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-60",
+      "Artículo 60. Competencia y procedimiento."
     ]
   ],
   "orientativo": [
@@ -80953,6 +81139,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-25",
+      "Artículo 25. Otorgamiento."
     ]
   ],
   "ornamentales": [
@@ -81839,6 +82031,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la evaluación."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ortogonal": [
@@ -84213,6 +84411,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "origenes": [
@@ -85181,6 +85385,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos territoriales de explotación."
     ]
   ],
   "ortofotografias": [
@@ -86935,6 +87145,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-73",
       "Artículo 73. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "orotava": [
@@ -87039,6 +87255,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "orece": [
@@ -89319,6 +89541,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "orbigo": [

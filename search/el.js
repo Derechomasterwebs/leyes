@@ -7277,6 +7277,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos del Plan estratégico de juventud "
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-11",
+      "Artículo 11. Director o directora."
     ]
   ],
   "elaboracion": [
@@ -28489,6 +28501,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "elegiran": [
@@ -29295,6 +29313,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-50",
       "Artículo 50. Representantes de las corporaciones munici"
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de constitución."
     ]
   ],
   "electorales": [
@@ -38599,6 +38623,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglamentos sectoriales."
     ]
   ],
   "elabora": [
@@ -39249,6 +39279,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Plan general de seguridad de Euskadi."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del artículo 18 del texto refu"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-12",
+      "Artículo 12. Secretaría."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-28",
+      "Artículo 28. Sugerencias y propuestas de actuación admi"
     ]
   ],
   "elevada": [
@@ -41393,6 +41453,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-115",
       "Artículo 115. Autorización para comunicaciones electrón"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento."
     ]
   ],
   "eligen": [
@@ -44379,6 +44445,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "elevaran": [
@@ -45269,6 +45341,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-7",
+      "Artículo 7. Extensión de normas."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-12",
+      "Artículo 12. Comité de Certificación."
     ]
   ],
   "elevado": [
@@ -50843,6 +50927,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "elegidas": [
@@ -58035,6 +58125,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title4",
+      "art-45",
+      "Artículo 45. Requisitos de elegibilidad."
     ]
   ],
   "elusion": [
@@ -58867,6 +58963,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-66",
+      "Artículo 66. Composición y funcionamiento."
     ]
   ],
   "eliminarse": [
@@ -59463,6 +59565,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "electroliticos": [
@@ -62375,6 +62501,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
     ]
   ],
   "elevan": [
@@ -63143,6 +63275,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-149",
       "Artículo 149. Estructura y composición."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-28",
+      "Artículo 28. Solicitud de reconocimiento."
     ]
   ],
   "elprimer": [
@@ -64841,6 +64979,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de operadores y operadoras."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Consejo de Agricultura y Al"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-8",
+      "Artículo 8. Presidente o presidenta."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-10",
+      "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación del Consejo de Agricultura y "
     ]
   ],
   "elevo": [
@@ -67119,6 +67299,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-9",
+      "Artículo 9. Promoción."
     ]
   ],
   "eleva": [
@@ -68427,6 +68613,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Obligaciones de los explotadores autorizad"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "elimino": [

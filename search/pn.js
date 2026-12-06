@@ -464,5 +464,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-15",
       "Artículo 15. Prestación: alcance y procedimiento."
     ]
+  ],
+  "pnin": [
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ]
   ]
 };

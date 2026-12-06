@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["ok"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "okondo": [

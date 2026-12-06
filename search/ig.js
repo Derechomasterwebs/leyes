@@ -4663,6 +4663,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-131",
       "Artículo 131. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title4",
+      "art-16",
+      "Artículo 16. Régimen penitenciario."
     ]
   ],
   "iglesia": [
@@ -5397,6 +5403,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-62",
+      "Artículo 62. Facultades del departamento competente en "
     ]
   ],
   "ignorancia": [
@@ -6229,6 +6241,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-35",
       "Artículo 35. De los derechos de las personas menores de"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-31",
+      "Artículo 31. Signos distintivos y publicidad de los ser"
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "igc": [

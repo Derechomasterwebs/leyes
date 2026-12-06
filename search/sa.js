@@ -13313,6 +13313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
     ]
   ],
   "salido": [
@@ -32625,6 +32631,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-67",
       "Artículo 67. Sujetos."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-66",
+      "Artículo 66. Obligaciones de las personas administradas"
     ]
   ],
   "satisfaga": [
@@ -39025,6 +39043,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-46",
       "Artículo 46. Reincidencia y concurrencia de infraccione"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-117",
+      "Artículo 117. Modificación del artículo 99 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-108",
+      "Artículo 108. Concurrencia de sanciones y vinculaciones"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -39741,6 +39783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
     ]
   ],
   "sancionaran": [
@@ -45185,6 +45233,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de la juventud."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "saldos": [
@@ -50347,6 +50401,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerarios."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la enseñanza y a la igualdad de o"
     ]
   ],
   "salgan": [
@@ -50859,6 +50919,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sake": [
@@ -53891,6 +53963,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-175",
+      "Artículo 175. Modificación del anexo 1 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-177",
+      "Artículo 177. Adición de un anexo a la Ley 4/1998."
     ]
   ],
   "salvoconductos": [
@@ -56301,6 +56397,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-66",
+      "Artículo 66. Graduación de las sanciones."
     ]
   ],
   "saliente": [
@@ -59433,6 +59535,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-24",
       "Artículo 24. Sujetos sancionables."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-119",
+      "Artículo 119. Modificación del artículo 8 de la Ley 19/"
     ]
   ],
   "salvado": [
@@ -62977,6 +63085,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
     ]
   ],
   "sancionarla": [
@@ -63110,6 +63224,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -63301,6 +63421,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saturacion": [
@@ -63597,6 +63723,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saca": [
@@ -64931,6 +65063,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -65759,6 +65897,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Animales de abasto."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-105",
+      "Artículo 105. Autorización de costes de personal."
     ]
   ],
   "saben": [
@@ -66065,6 +66209,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salvaguardas": [
@@ -67017,6 +67167,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-64",
       "Artículo 64. Sanciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación del artículo 10 de la Ley 12/"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-157",
+      "Artículo 157. Modificación del artículo 21 de la Ley 10"
     ]
   ],
   "sanos": [
@@ -70009,6 +70171,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-39",
+      "Artículo 39. Intrusismo profesional."
     ]
   ],
   "sarias": [
@@ -71045,6 +71213,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido del plan de actuación integral."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-109",
+      "Artículo 109. Infracciones leves."
     ]
   ],
   "salamanca": [
@@ -72551,6 +72743,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "sahagun": [
@@ -73149,6 +73353,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-100",
       "Artículo 100. Determinaciones sobre uso turístico."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcos Estratégicos para la Ordenación de "
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de Recualificación de Destinos."
     ]
   ],
   "saltos": [
@@ -73417,6 +73633,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de la Administración Autonómica de "
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento del uso turístico."
     ]
   ],
   "sancionatorio": [
@@ -73563,6 +73785,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del artículo 20 de la Ley 9/19"
     ]
   ],
   "salmo": [
@@ -74625,6 +74853,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "salinizacion": [
@@ -74945,6 +75179,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sagunto": [
@@ -75157,6 +75397,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen jurídico del riego."
     ]
   ],
   "salobres": [
@@ -75393,6 +75639,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sante": [
@@ -77049,6 +77301,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-59",
+      "Artículo 59. Hotel apartamento."
     ]
   ],
   "sazonadores": [
@@ -77115,6 +77373,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "salsifies": [
@@ -78207,6 +78471,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-20",
+      "Artículo 20. Profesoras y profesores agregados."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-22",
+      "Artículo 22. Profesoras y profesores colaboradores."
     ]
   ],
   "satisfe": [
@@ -80993,6 +81269,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sacadera": [
@@ -81493,6 +81775,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "salmoneros": [
@@ -81501,6 +81807,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "salvasen": [
@@ -82099,6 +82417,112 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-15",
       "Artículo 15. Parque de la Memoria."
+    ]
+  ],
+  "salmoneras": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "sarea": [
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción y domicilio."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-11",
+      "Artículo 11. Presidencia."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-13",
+      "Artículo 13. La Secretaría General del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de funcionamiento del Consejo de A"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-15",
+      "Artículo 15. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-16",
+      "Artículo 16. Recursos económicos del ente."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal."
     ]
   ]
 };

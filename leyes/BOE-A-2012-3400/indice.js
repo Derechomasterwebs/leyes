@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2012-3400 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2012-3400"] = {
+  "idBoe": "BOE-A-2012-3400",
+  "titulo": "Ley 1/1989, de 13 de abril, por la que se modifica la calificación de determinadas infracciones administrativas en materia de caza y pesca fluvial y se elevan las cuantías de las sanciones.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "19890413",
+  "fechaPublicacion": "20120310",
+  "fechaVigencia": "19890601",
+  "fechaActualizacionBoe": "20251219T132847Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-pv/l/1989/04/13/1",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Clasificación y sanciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3400/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3400/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3400/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3400/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3400/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3400/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

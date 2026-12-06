@@ -619,6 +619,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-27",
       "Artículo 27. Tipo de infracciones."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-27",
+      "Artículo 27. Infracciones."
     ]
   ],
   "iran": [
@@ -3823,6 +3835,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-109",
       "Artículo 109. Disposiciones disciplinarias de las feder"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-19",
+      "Artículo 19. Procedimiento."
     ]
   ],
   "irregulares": [
@@ -4395,6 +4413,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-80",
       "Artículo 80. Modificación de la Ley 10/1997."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-11",
+      "Artículo 11. Intrusismo y otras actuaciones profesional"
     ]
   ],
   "irregularidades": [
@@ -7651,6 +7675,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-115",
+      "Artículo 115. Sanciones accesorias."
     ]
   ],
   "irrelevante": [
@@ -7923,6 +7953,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-40",
+      "Artículo 40. Concesiones demaniales."
     ]
   ],
   "irroguen": [
@@ -8311,6 +8353,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidades."
     ]
   ],
   "irrecurribles": [

@@ -4145,6 +4145,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-15",
       "Artículo 15. Fondo de contingencia."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-142",
+      "Artículo 142. Modificación de la rúbrica del título IV "
     ]
   ],
   "rurales": [
@@ -12369,6 +12375,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-38",
       "Artículo 38. Otras obligaciones económicas."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-77",
+      "Artículo 77. Enajenación por adjudicación directa."
     ]
   ],
   "ruinas": [
@@ -13485,6 +13497,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "rumania": [
@@ -14165,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura del registro."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "rubricaran": [

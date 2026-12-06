@@ -27839,6 +27839,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Unidad de convivencia. Criterios y reglas "
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "habilitantes": [
@@ -39989,6 +39995,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-12",
       "Artículo 12. Constitución de una entidad de previsión s"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "habidas": [
@@ -40465,6 +40477,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación. Autonomía."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-39",
+      "Artículo 39. Potestad sancionadora."
     ]
   ],
   "haberle": [
@@ -45711,6 +45735,60 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-53",
+      "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-58",
+      "Artículo 58. Clasificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-62",
+      "Artículo 62. Pensiones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65",
+      "Artículo 65. Viviendas turísticas."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-69",
+      "Artículo 69. Hospederías rurales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen de explotación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-74",
+      "Artículo 74. Albergue turístico."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title4",
+      "art-14",
+      "Artículo 14. Residencias para personas mayores."
     ]
   ],
   "haciendas": [
@@ -53275,6 +53353,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-55",
+      "Artículo 55. Adición de un artículo a la Ley 18/2002."
     ]
   ],
   "habida": [
@@ -54851,6 +54935,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-18",
+      "Artículo 18. Vehículos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
     ]
   ],
   "hayanse": [
@@ -55879,6 +55975,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-30",
+      "Artículo 30. Libertad de establecimiento y de prestació"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-36",
+      "Artículo 36. Libertad de empresa, establecimiento y pre"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-57",
+      "Artículo 57. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-60",
+      "Artículo 60. Competencia y procedimiento."
     ]
   ],
   "habiendolos": [
@@ -58005,6 +58125,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "hallada": [
@@ -58333,6 +58459,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-174",
       "Artículo 174. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title4",
+      "art-13",
+      "Artículo 13. Servicios sanitarios."
     ]
   ],
   "habla": [
@@ -59425,6 +59557,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "habilitando": [
@@ -61977,6 +62121,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-13",
+      "Artículo 13. Potestad de control e intervención de la a"
     ]
   ],
   "habilitarlos": [
@@ -63397,6 +63547,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Compra de viviendas en arrendamiento de la"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "hacerla": [
@@ -65151,6 +65307,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "habilito": [
@@ -65269,6 +65431,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-46",
       "Artículo 46. Revocación y caducidad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-87",
+      "Artículo 87. Modificación del artículo 37 de la Ley 11/"
     ]
   ],
   "habia": [
@@ -67245,6 +67413,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
     ]
   ],
   "habito": [
@@ -68661,6 +68835,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "hallaba": [
@@ -69795,6 +69975,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-27",
+      "Artículo 27. Creación, funciones y medios de la Unidad."
     ]
   ],
   "habilitarla": [
@@ -71005,6 +71191,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-49",
+      "Artículo 49. Régimen especial."
     ]
   ],
   "habitaculo": [
@@ -72019,6 +72211,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-63",
       "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "habilitaria": [
@@ -72383,6 +72581,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-36",
       "Artículo 36. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-31",
+      "Artículo 31. Necesidad de título habilitante."
     ]
   ],
   "habilitadoras": [
@@ -72547,6 +72751,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "halladas": [
@@ -73143,6 +73353,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "haciendolas": [
@@ -74617,6 +74833,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-16",
       "Artículo 16. Objetivos y finalidades."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen jurídico."
     ]
   ],
   "halepensis": [

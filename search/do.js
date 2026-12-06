@@ -8765,6 +8765,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "donaciones": [
@@ -15813,6 +15819,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "doctorado": [
@@ -18221,6 +18233,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-112",
       "Artículo 112. Carrera investigadora."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-20",
+      "Artículo 20. Profesoras y profesores agregados."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-21",
+      "Artículo 21. Profesoras y profesores adjuntos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-32",
+      "Artículo 32. Licencias y excedencias."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-57",
+      "Artículo 57. Composición del personal investigador."
     ]
   ],
   "docente": [
@@ -24757,6 +24793,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "domiciliario": [
@@ -30797,6 +30839,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Resoluciones recurribles e infracciones ale"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-12",
+      "Artículo 12. Secretaría."
     ]
   ],
   "documentales": [
@@ -42123,6 +42177,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
     ]
   ],
   "dolosa": [
@@ -42989,6 +43049,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16-ter",
       "Artículo 16 ter. Recusación."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidades."
     ]
   ],
   "dotandola": [
@@ -50783,6 +50855,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-83",
       "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "dominada": [
@@ -51341,6 +51419,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. La Academia Aragonesa de la Lengua."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-26",
+      "Artículo 26. Personal investigador no contratado."
     ]
   ],
   "doctoras": [
@@ -51723,6 +51807,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-53",
       "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-15",
+      "Artículo 15. Infracciones profesionales."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-10",
+      "Artículo 10. Requisitos generales."
     ]
   ],
   "domesticos": [
@@ -54923,6 +55019,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-44",
       "Artículo 44. Principios generales de los órganos de gob"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-114",
+      "Artículo 114. Competencia para la defensa de los bienes"
     ]
   ],
   "documentes": [
@@ -55729,6 +55831,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-92",
       "Artículo 92. Modificación de la Ley 17/1990."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "domiciliarias": [
@@ -59259,6 +59367,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-146",
       "Artículo 146. Otras reglas particulares para el caso de"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-106",
+      "Artículo 106. Fiscalización de cuentas."
     ]
   ],
   "dor": [
@@ -60517,6 +60631,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con las Administraciones Públic"
     ]
   ],
   "dotacional": [
@@ -65825,6 +65945,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las entidades de acción vo"
     ]
   ],
   "domiciliarla": [
@@ -65871,6 +65997,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al acompañamiento"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "dossier": [
@@ -68397,6 +68535,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
     ]
   ],
   "documen": [
@@ -68487,6 +68643,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-59",
+      "Artículo 59. Hotel apartamento."
     ]
   ],
   "dosificadores": [

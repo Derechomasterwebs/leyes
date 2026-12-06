@@ -23609,6 +23609,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del plan o proyect"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "fundamentada": [
@@ -24391,6 +24397,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
     ]
   ],
   "fundamento": [
@@ -36217,6 +36229,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-29",
       "Artículo 29. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
     ]
   ],
   "funiculares": [
@@ -36285,6 +36303,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-10",
+      "Artículo 10. Reservas en el transporte."
     ]
   ],
   "fuero": [
@@ -38993,6 +39017,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-29",
       "Artículo 29. Tasaciones, valoraciones e informes técnic"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-49",
+      "Artículo 49. Tasaciones, valoraciones e informes técnic"
     ]
   ],
   "funciona": [
@@ -39301,6 +39331,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-74",
+      "Artículo 74. Organización."
     ]
   ],
   "fundacional": [
@@ -43249,6 +43285,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones constitutivas de delito o fal"
     ]
   ],
   "fundadamente": [
@@ -47673,6 +47715,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-51",
       "Artículo 51. Tramitación."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "funerales": [
@@ -53331,6 +53379,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Carácter y contenido de los informes."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title9",
+      "art-110",
+      "Artículo 110. Control."
     ]
   ],
   "funcionado": [
@@ -56161,6 +56215,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Registro de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-37",
+      "Artículo 37. Cooperación empresarial."
     ]
   ],
   "funcionariado": [

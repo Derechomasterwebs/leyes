@@ -16955,6 +16955,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-16",
+      "Artículo 16. Regulación de la venta ambulante."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-153",
+      "Artículo 153. Modificación del artículo 3 de la Ley 10/"
     ]
   ],
   "ochenta": [
@@ -18693,6 +18705,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación por grupos de los establecim"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-44",
+      "Artículo 44. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
     ]
   ],
   "ocurra": [
@@ -24691,6 +24721,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la Tasa 41 por ocupación d"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-44",
+      "Artículo 44. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "oculten": [
@@ -28243,6 +28297,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización para no ocupar temporalmente l"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-27",
+      "Artículo 27. Infracciones de los usuarios."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-77",
+      "Artículo 77. Enajenación por adjudicación directa."
     ]
   ],
   "ocde": [
@@ -31109,6 +31175,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-181",
       "Artículo 181. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-31",
+      "Artículo 31. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidades."
     ]
   ],
   "ocuparan": [
@@ -36821,6 +36899,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-40",
       "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "ocasionara": [
@@ -37169,6 +37259,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
     ]
   ],
   "ocas": [
@@ -40675,6 +40771,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-146",
       "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "ocasionase": [
@@ -41145,6 +41247,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "ocupables": [

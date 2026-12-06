@@ -649,6 +649,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-4",
+      "Artículo 4. Marco de la actividad comercial."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-49",
+      "Artículo 49. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-61",
+      "Artículo 61. Modificación del artículo 26 de la Ley 12/"
     ]
   ],
   "lecho": [
@@ -1017,6 +1035,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "les": [
@@ -14427,6 +14451,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-64",
       "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
     ]
   ],
   "lenguaje": [
@@ -26159,6 +26189,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
     ]
   ],
   "legislador": [
@@ -29019,6 +29055,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
     ]
   ],
   "lenguas": [
@@ -35373,6 +35415,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen de usos existentes."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-49",
+      "Artículo 49. Modificación del artículo 70 de la Ley 18/"
     ]
   ],
   "lege": [
@@ -35653,6 +35701,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "levantarse": [
@@ -36153,6 +36207,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
     ]
   ],
   "levantandose": [
@@ -39647,6 +39707,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-85",
       "Artículo 85. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-40",
+      "Artículo 40. Actas de inspección."
     ]
   ],
   "letrada": [
@@ -40905,6 +40977,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title28",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "lesa": [
@@ -48409,6 +48487,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-57",
       "Artículo 57. Quebrantamiento de las medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-122",
+      "Artículo 122. Incoación del procedimiento sancionador."
     ]
   ],
   "legatarios": [
@@ -49935,6 +50025,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-29",
+      "Artículo 29. Prohibición de contaminación o degradación"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "levantarla": [
@@ -52181,6 +52283,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-105",
+      "Artículo 105. Deber de colaboración."
     ]
   ],
   "lento": [
@@ -52787,6 +52901,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-45",
       "Artículo 45. Traslado de los planes de previsión social"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan General del Turismo."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcos Estratégicos para la Ordenación de "
     ]
   ],
   "legitiman": [
@@ -54549,6 +54675,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Adición del artículo 76 bis al texto refun"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-47",
+      "Artículo 47. Los planes de estudios."
     ]
   ],
   "leyenda": [
@@ -54887,6 +55019,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Índice de documentación de entrega precepti"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación del personal de control de "
     ]
   ],
   "ler": [
@@ -55845,6 +55983,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-25",
       "Artículo 25. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad de las limitaciones de acceso en"
     ]
   ],
   "lenguajes": [
@@ -59145,6 +59289,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "legalizar": [
@@ -59351,6 +59501,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-137",
       "Artículo 137. Funciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-49",
+      "Artículo 49. Modificación del artículo 70 de la Ley 18/"
     ]
   ],
   "lejona": [
@@ -60101,6 +60257,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-83",
       "Artículo 83. Deber de tutelar la salud pública."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "lema": [
@@ -61319,6 +61481,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-44",
       "Artículo 44. Calidad en el empleo y el autoempleo."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-38",
+      "Artículo 38. Transportes turísticos."
     ]
   ],
   "leonardo": [
@@ -61739,6 +61907,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-101",
       "Artículo 101. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-19",
+      "Artículo 19. Procedimiento."
     ]
   ],
   "legitimaban": [
@@ -61777,6 +61951,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-62",
       "Artículo 62. Recuperación posesoria y desahucio adminis"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-124",
+      "Artículo 124. Potestad de desahucio."
     ]
   ],
   "legionaria": [
@@ -62257,6 +62437,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "legitimarse": [
@@ -64593,6 +64779,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-31",
+      "Artículo 31. Galicia como marca turística."
     ]
   ],
   "lesionada": [
@@ -64845,6 +65037,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Levantamiento de la suspensión de la posibi"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese, suspensión y suplencia de las vocales"
     ]
   ],
   "letizia": [
@@ -67673,6 +67871,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-16",
       "Artículo 16. El órgano de Coordinación Tributaria."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-12",
+      "Artículo 12. Del Consejo Asesor de Relaciones con las C"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-13",
+      "Artículo 13. Del Congreso de Colectividades Vascas."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-71",
+      "Artículo 71. Composición."
     ]
   ],
   "legem": [

@@ -15743,6 +15743,60 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-35",
       "Artículo 35. Personal directivo."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-41",
+      "Artículo 41. Modificación del artículo 11 de la Ley 3/2"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-14",
+      "Artículo 14. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-21",
+      "Artículo 21. Registro de Profesiones Tituladas."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-33",
+      "Artículo 33. Estatutos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-47",
+      "Artículo 47. Los planes de estudios."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-51",
+      "Artículo 51. Adaptación al espacio universitario europe"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-70",
+      "Artículo 70. Funciones."
     ]
   ],
   "tipificacion": [
@@ -16995,6 +17049,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-34",
       "Artículo 34. Régimen disciplinario de los alumnos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-47",
+      "Artículo 47. Casas rurales."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-19",
+      "Artículo 19. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-42",
+      "Artículo 42. Deberes básicos."
     ]
   ],
   "tipificar": [
@@ -17351,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-37",
       "Artículo 37. Objeto."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-79",
+      "Artículo 79. Criterios para la graduación de las sancio"
     ]
   ],
   "tir": [
@@ -18671,6 +18749,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación del título VII del texto refu"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "tiendan": [
@@ -19435,6 +19525,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-54",
       "Artículo 54. Fines de la coordinación universitaria."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-51",
+      "Artículo 51. Adaptación al espacio universitario europe"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-43",
+      "Artículo 43. Destino del tributo."
     ]
   ],
   "ticu": [
@@ -22513,6 +22615,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-114",
+      "Artículo 114. Modificación del artículo 96 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-67",
+      "Artículo 67. Concurrencia de sanciones."
     ]
   ],
   "titulizar": [
@@ -25083,6 +25197,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-80",
       "Artículo 80. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-10",
+      "Artículo 10. Reservas en el transporte."
     ]
   ],
   "ticulo": [
@@ -26377,6 +26497,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-80",
       "Artículo 80. Inspección e incoación del procedimiento d"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-129",
+      "Artículo 129. Competencias sancionadoras."
     ]
   ],
   "titulizadas": [
@@ -26993,6 +27119,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title15",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-5",
+      "Artículo 5. Enumeración."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-17",
+      "Artículo 17. Inhabilitación profesional."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-41",
+      "Artículo 41. Creación."
     ]
   ],
   "tintas": [
@@ -28663,6 +28813,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación del título VII del texto refu"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-16",
+      "Artículo 16. Regulación de la venta ambulante."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tipologicas": [
@@ -29471,6 +29633,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sancionadoras en materia de industri"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación del artículo 10 de la Ley 12/"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "titularidades": [
@@ -30121,6 +30295,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de la Comunidad Autónoma en re"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-15",
+      "Artículo 15. Contratos de obras en inmuebles de natural"
     ]
   ],
   "tireostatico": [
@@ -30235,6 +30415,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones formales de los obligados trib"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "tickets": [
@@ -30489,6 +30681,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-102",
       "Artículo 102. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-65",
+      "Artículo 65. Formas de explotación de los bienes o dere"
     ]
   ],
   "tipifi": [
@@ -31579,6 +31777,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-39",
       "Artículo 39. Propuesta de instrucción, resolución direc"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-67",
+      "Artículo 67. Concurrencia de sanciones."
     ]
   ],
   "ticos": [
@@ -33051,6 +33255,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-75",
       "Artículo 75. Reintegros y pagos indebidos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
     ]
   ],
   "timple": [

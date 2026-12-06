@@ -21273,6 +21273,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-38",
       "Artículo 38. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-23",
+      "Artículo 23. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-19",
+      "Artículo 19. Sanciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-128",
+      "Artículo 128. Sanciones."
     ]
   ],
   "graduaran": [
@@ -22067,6 +22091,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-9",
       "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-16",
+      "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-57",
+      "Artículo 57. Sanciones."
     ]
   ],
   "grandes": [
@@ -27111,6 +27147,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza, objeto y ámbito de aplicación."
     ]
   ],
   "gratuitas": [
@@ -34201,6 +34243,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-37",
       "Artículo 37. Actualización y revisión de la renta."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-52",
+      "Artículo 52. Declaración y liquidación."
     ]
   ],
   "graven": [
@@ -37247,6 +37295,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-28",
+      "Artículo 28. Sanciones."
     ]
   ],
   "grabado": [
@@ -38279,6 +38333,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-32",
       "Artículo 32. Autorización administrativa y personalidad"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusulas generales."
     ]
   ],
   "gravimetrica": [
@@ -39021,6 +39081,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-31",
       "Artículo 31. Naturaleza, requisitos específicos y durac"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos medioambientales para las aguas "
     ]
   ],
   "granjas": [
@@ -41909,6 +41975,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-154",
       "Artículo 154. Marca de garantía «Tierra de Sabor»."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-110",
+      "Artículo 110. Competencia."
     ]
   ],
   "granada": [
@@ -42603,6 +42675,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro vitícola."
     ]
   ],
   "granallas": [
@@ -44957,6 +45035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "grunerita": [
@@ -48467,6 +48551,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-34",
       "Artículo 34. Actividades extractivas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "gross": [
@@ -54869,6 +54959,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "grafiar": [
@@ -57569,6 +57665,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ]
+  ],
+  "groseros": [
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ]
 };

@@ -1717,6 +1717,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-18",
       "Artículo 18. El Consejo Asesor Dental."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title13",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "ods": [

@@ -26443,6 +26443,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-45",
       "Artículo 45. Delimitación de competencias."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "mineros": [
@@ -30787,6 +30793,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-9",
+      "Artículo 9. Reservas en los edificios destinados a vivi"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de visitas."
     ]
   ],
   "mitigacion": [
@@ -34365,6 +34383,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-50",
       "Artículo 50. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-9",
+      "Artículo 9. Reservas en los edificios destinados a vivi"
     ]
   ],
   "minorias": [
@@ -35015,6 +35039,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-24",
+      "Artículo 24. Acciones de fomento de la acción voluntari"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-40",
+      "Artículo 40. Disposición general."
     ]
   ],
   "microfilmes": [
@@ -47031,6 +47067,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-129",
       "Artículo 129. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
     ]
   ],
   "minorando": [
@@ -47353,6 +47395,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-83",
       "Artículo 83. Microplataformas de logística."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minore": [
@@ -48435,6 +48483,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-66",
+      "Artículo 66. Graduación de las sanciones."
     ]
   ],
   "mililitros": [
@@ -53251,6 +53305,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-53",
       "Artículo 53. Funciones del Instituto Vasco de Salud Púb"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-50",
+      "Artículo 50. Reforma de las estructuras comerciales."
     ]
   ],
   "micro": [
@@ -56487,6 +56547,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-91",
       "Artículo 91. Competencias de seguimiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-42",
+      "Artículo 42. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-59",
+      "Artículo 59. Procedimiento y competencia."
     ]
   ],
   "microcreditos": [
@@ -60355,6 +60427,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-78",
       "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
     ]
   ],
   "microorganismo": [
@@ -62473,6 +62551,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-67",
       "Artículo 67. Ecodiseño y requisitos aplicables a la con"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "minimum": [

@@ -12971,6 +12971,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-145",
       "Artículo 145. Suspensión y revocación del reconocimient"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-33",
+      "Artículo 33. Incumplimiento de las obligaciones de los "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-116",
+      "Artículo 116. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-123",
+      "Artículo 123. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-125",
+      "Artículo 125. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
     ]
   ],
   "personalidad": [
@@ -56043,6 +56073,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-25",
       "Artículo 25. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad de las limitaciones de acceso en"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-9",
+      "Artículo 9. El precio en los productos y servicios."
     ]
   ],
   "pequenas": [
@@ -63639,6 +63687,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y fines del Sistema universitario"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicio a la sociedad."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos del sistema universitario vasco."
     ]
   ],
   "persiguen": [
@@ -65595,6 +65655,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "permanentes": [
@@ -81597,6 +81669,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-24",
       "Artículo 24. Contingencias personales."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "percibida": [
@@ -85599,6 +85677,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-185",
       "Artículo 185. Plazos."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "perpetuacion": [
@@ -102731,6 +102815,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-81",
       "Artículo 81. Modificación de la Ley 13/2006."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-51",
+      "Artículo 51. Gestión."
     ]
   ],
   "perseguiran": [
@@ -103185,6 +103281,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-63",
       "Artículo 63. Bienes troncales y parentesco troncal."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
     ]
   ],
   "permaneciendo": [
@@ -104107,6 +104209,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title13",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-149",
+      "Artículo 149. Modificación del anexo 1 de la Ley 5/1998"
     ]
   ],
   "personalizadas": [
@@ -114105,6 +114213,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title8",
+      "art-41",
+      "Artículo 41. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-27",
+      "Artículo 27. Excepciones a la incorporación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-50",
+      "Artículo 50. Órganos competentes para la adquisición de"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "percibiran": [
@@ -116945,6 +117077,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-89",
       "Artículo 89. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen jurídico."
     ]
   ],
   "pedida": [
@@ -128089,6 +128227,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "permitidos": [
@@ -142579,6 +142723,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones en materia de documentación, "
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-22",
+      "Artículo 22. Venta a distancia."
     ]
   ],
   "petroleos": [
@@ -148039,6 +148189,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "persisten": [
@@ -153253,6 +153409,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
     ]
   ],
   "perturbaren": [
@@ -155797,6 +155959,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 1/2013, de 7 de mar"
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencias del Vicepresidente."
     ]
   ],
   "pedirlos": [
@@ -158837,6 +159005,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-59",
       "Artículo 59. Modificación del artículo 114 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title3",
+      "art-27",
+      "Artículo 27. Operaciones accesorias al endeudamiento."
     ]
   ],
   "perciben": [
@@ -160095,6 +160269,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-81",
+      "Artículo 81. Requisitos y procedimiento para la permuta"
     ]
   ],
   "pertenecieran": [
@@ -160271,6 +160451,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-62",
       "Artículo 62. Fusión de municipios de distintas mancomun"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-79",
+      "Artículo 79. Enajenación de muebles."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-113",
+      "Artículo 113. Defensa de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-118",
+      "Artículo 118. Premio por denuncia."
     ]
   ],
   "perteneciera": [
@@ -161483,6 +161681,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-24",
       "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas voluntarias."
     ]
   ],
   "periurbano": [
@@ -163653,6 +163857,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "perturben": [
@@ -164459,6 +164669,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibiciones de juego."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "pecuniario": [
@@ -167635,6 +167851,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-44",
+      "Artículo 44. Liquidación de autorizaciones y concesione"
     ]
   ],
   "periodistas": [
@@ -170433,6 +170655,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-16",
+      "Artículo 16. Entidades colaboradoras."
     ]
   ],
   "permitiesen": [
@@ -170995,6 +171223,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-43",
       "Artículo 43. Estatuto del Inspector de Consumo."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "periferico": [
@@ -171629,6 +171875,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "perimetros": [
@@ -172369,6 +172621,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-16",
+      "Artículo 16. Regulación de la venta ambulante."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-12",
+      "Artículo 12. La Asamblea de Usuarios."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-14",
+      "Artículo 14. Consejo del Agua del País Vasco."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-32",
+      "Artículo 32. El Registro de Zonas Protegidas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen jurídico del riego."
     ]
   ],
   "perimetro": [
@@ -175891,6 +176173,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-45",
       "Artículo 45. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-9",
+      "Artículo 9. Mantenimiento de la condición de miembro de"
     ]
   ],
   "percebeiros": [
@@ -176347,6 +176635,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-20",
+      "Artículo 20. Otras situaciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-121",
+      "Artículo 121. Conciliación, reparación y rectificación."
     ]
   ],
   "perdidos": [
@@ -182203,6 +182503,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen de patrimonio y contratación."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-79",
+      "Artículo 79. Cafeterías."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-83",
+      "Artículo 83. Agencias de viaje."
     ]
   ],
   "perfilado": [
@@ -183765,6 +184083,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-13",
+      "Artículo 13. Libre concurrencia."
     ]
   ],
   "penalice": [
@@ -185321,6 +185645,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
     ]
   ],
   "pedagogia": [
@@ -186891,6 +187221,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-60",
+      "Artículo 60. Competencia y procedimiento."
     ]
   ],
   "perfecto": [
@@ -187349,6 +187685,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Adolescentes y jóvenes embarazadas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
     ]
   ],
   "peritacion": [
@@ -189713,6 +190061,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-77",
       "Artículo 77. Los transportes turísticos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
     ]
   ],
   "percibio": [
@@ -189915,6 +190269,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-61",
       "Artículo 61. Actividades de tiempo libre."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
     ]
   ],
   "personase": [
@@ -191075,6 +191435,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-23",
       "Artículo 23. Plan de Mecenazgo Cultural de la Generalit"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-93",
+      "Artículo 93. Programa plurianual de inversión e infraes"
     ]
   ],
   "pescados": [
@@ -191287,6 +191653,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-76",
       "Artículo 76. Decomiso de artes y ejemplares pescados."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pekan": [
@@ -192189,6 +192561,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-165",
       "Artículo 165. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-49",
+      "Artículo 49. Informe potestativo previo."
     ]
   ],
   "perfecciono": [
@@ -192963,6 +193341,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-13",
       "Artículo 13. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "peatones": [
@@ -195225,6 +195609,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación del artículo 19 de la Ley 20/"
     ]
   ],
   "penalizado": [
@@ -196311,6 +196701,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-13",
+      "Artículo 13. Del Congreso de Colectividades Vascas."
     ]
   ],
   "pelagicas": [
@@ -196675,6 +197071,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-56",
       "Artículo 56. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "perpendicular": [
@@ -197411,6 +197813,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-64",
       "Artículo 64. Presas y pasos piscícolas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "percibiria": [
@@ -197923,6 +198361,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-54",
       "Artículo 54. Desafectación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-44",
+      "Artículo 44. Liquidación de autorizaciones y concesione"
     ]
   ],
   "pedirle": [
@@ -198119,6 +198563,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-19",
       "Artículo 19. Fines."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios informadores."
     ]
   ],
   "pecuniariamente": [
@@ -201187,6 +201637,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-60",
       "Artículo 60. Cupos de captura."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "personero": [
@@ -204573,6 +205041,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-33",
       "Artículo 33. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-124",
+      "Artículo 124. Potestad de desahucio."
     ]
   ],
   "perturba": [
@@ -204959,6 +205433,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "periodisticos": [
@@ -206009,6 +206489,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-81",
+      "Artículo 81. Requisitos y procedimiento para la permuta"
     ]
   ],
   "pesan": [
@@ -209455,6 +209941,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-15",
       "Artículo 15. Perfección del contrato."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatuto personal de las vocales y los voca"
     ]
   ],
   "permuto": [
@@ -211715,6 +212207,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-81",
       "Artículo 81. Comisos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pescan": [
@@ -211951,6 +212467,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-67",
+      "Artículo 67. Concurrencia de sanciones."
     ]
   ],
   "penologicas": [
@@ -215087,6 +215609,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "perdieran": [
@@ -217887,6 +218415,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-79",
       "Artículo 79. Leves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "perpetrarse": [
@@ -218067,6 +218601,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-37",
       "Artículo 37. Financiación privada, mecenazgo y crowdfun"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "permeabilimetro": [
@@ -218381,6 +218921,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Usos de los senderos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "periglaciares": [
@@ -218585,6 +219131,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "perer": [
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ]
+  ],
+  "pedregales": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ]
+  ],
+  "periuniversitaria": [
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-32",
+      "Artículo 32. Licencias y excedencias."
     ]
   ]
 };

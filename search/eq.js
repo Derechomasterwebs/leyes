@@ -6013,6 +6013,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de apoyo, compromisos de las perso"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-45",
+      "Artículo 45. Compatibilidad en el mismo inmueble de dis"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "equidad": [
@@ -7347,6 +7359,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-64",
       "Artículo 64. Emisión de informes."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-106",
+      "Artículo 106. Modificación del artículo 9 de la 25/2002"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-187",
+      "Artículo 187. Modificación de la disposición adicional "
     ]
   ],
   "eqar": [
@@ -9027,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title4",
+      "art-17",
+      "Artículo 17. Régimen laboral y de la Seguridad Social."
     ]
   ],
   "equivalentes": [
@@ -11169,6 +11199,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-153",
+      "Artículo 153. Modificación del artículo 3 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title4",
+      "art-13",
+      "Artículo 13. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "equipamiento": [
@@ -20051,6 +20099,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "equipan": [
@@ -21273,6 +21327,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones con respecto a las personas q"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "equavet": [
@@ -22895,6 +22955,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-37",
       "Artículo 37. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Viviendas de uso turístico."
     ]
   ],
   "equiparse": [
@@ -23127,6 +23193,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición."
     ]
   ],
   "equidos": [
@@ -24415,6 +24487,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title7",
+      "art-102",
+      "Artículo 102. Ejecución del planeamiento."
     ]
   ],
   "equitativamente": [
@@ -24717,6 +24795,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones propias."
     ]
   ],
   "equitacion": [

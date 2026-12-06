@@ -4583,6 +4583,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-51",
       "Artículo 51. Análisis y evaluación permanente."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación del artículo 16 de la Ley 3/2"
     ]
   ],
   "fermentacion": [
@@ -4951,6 +4963,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-26",
       "Artículo 26. Autorización excepcional. Supervisión de p"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "febrero": [
@@ -9181,6 +9199,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-77",
       "Artículo 77. Federación vasca."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title4",
+      "art-15",
+      "Artículo 15. Representatividad de las asociaciones prof"
     ]
   ],
   "federacion": [
@@ -18293,6 +18317,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-55",
       "Artículo 55. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-41",
+      "Artículo 41. Formalización."
     ]
   ],
   "federal": [
@@ -21687,6 +21717,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-45",
       "Artículo 45. Tarjeta de salud de deportista."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos de las competiciones y concurso"
     ]
   ],
   "fes": [
@@ -24731,6 +24767,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title15",
       "art-75",
       "Artículo 75. Federaciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-21",
+      "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-36",
+      "Artículo 36. Modificación del artículo 26 del texto úni"
     ]
   ],
   "federados": [
@@ -25105,6 +25153,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "federatario": [
@@ -26793,6 +26847,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "ferreas": [
@@ -27617,6 +27677,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-79",
       "Artículo 79. Órganos competentes."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-19",
+      "Artículo 19. Adición de una disposición adicional al te"
     ]
   ],
   "fechado": [
@@ -32475,6 +32541,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "fernandez": [
@@ -32983,6 +33055,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-15",
       "Artículo 15. Empleo de animales en actividades cultural"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
     ]
   ],
   "festividad": [

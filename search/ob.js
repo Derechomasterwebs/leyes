@@ -17985,6 +17985,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-146",
       "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-57",
+      "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-72",
+      "Artículo 72. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-128",
+      "Artículo 128. Sanciones."
     ]
   ],
   "obstaculizar": [
@@ -33179,6 +33209,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-63",
       "Artículo 63. Documentación de la inspección."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-42",
+      "Artículo 42. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title6",
+      "art-97",
+      "Artículo 97. Principios de gestión."
     ]
   ],
   "obrantes": [
@@ -43819,6 +43861,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-15",
+      "Artículo 15. Obligaciones y efectos de los museos y col"
     ]
   ],
   "objetiva": [
@@ -46381,6 +46429,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-50",
       "Artículo 50. Convocatoria y constitución de la asamblea"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-36",
+      "Artículo 36. Capacidad de prestar garantías."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "observado": [
@@ -47019,6 +47079,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-74",
       "Artículo 74. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución y acreditación."
     ]
   ],
   "obren": [
@@ -52133,6 +52199,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "obtuviese": [
@@ -54415,6 +54493,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title13",
       "art-94",
       "Artículo 94. Inspección en materia de aguas."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre accesibilidad"
     ]
   ],
   "obli": [
@@ -56107,6 +56191,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-78",
+      "Artículo 78. Enajenación de bienes y derechos litigioso"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title6",
+      "art-98",
+      "Artículo 98. Competencias."
     ]
   ],
   "obre": [
@@ -59721,6 +59817,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-29",
       "Artículo 29. Adjudicación y pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "obligase": [
@@ -60651,6 +60753,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-33",
       "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-60",
+      "Artículo 60. Reparación del daño causado y decomiso."
     ]
   ],
   "obstaculizada": [
@@ -61561,6 +61669,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Informes del Gabinete Jurídico."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "observaren": [
@@ -61905,6 +62019,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-31",
+      "Artículo 31. Oferta de premios o regalos mediante sorte"
     ]
   ],
   "obligandose": [
@@ -63759,6 +63879,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "obtuvo": [
@@ -72057,6 +72183,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -73827,6 +73959,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25. Escolarización."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title3",
+      "art-33",
+      "Artículo 33. Renegociación."
     ]
   ],
   "observandose": [
@@ -74923,6 +75061,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-108",
+      "Artículo 108. Concurrencia de sanciones y vinculaciones"
     ]
   ],
   "obedeciendo": [
@@ -75279,6 +75423,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-50",
       "Artículo 50. Infracciones por obstrucción a la labor in"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "obstrucciones": [
@@ -75881,6 +76031,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-118",
       "Artículo 118. Cesión gratuita de bienes muebles."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "obvio": [
@@ -76763,6 +76919,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-239",
       "Artículo 239. Ejecución."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-127",
+      "Artículo 127. Infracciones."
     ]
   ],
   "obedecidas": [
@@ -77545,6 +77707,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-239",
       "Artículo 239. Ejecución."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
     ]
   ],
   "objectives": [
@@ -78403,6 +78571,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-21",
       "Artículo 21. Pérdida del derecho al cobro y reintegro d"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
     ]
   ],
   "obviando": [
@@ -78527,6 +78701,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
     ]
   ],
   "obstinada": [

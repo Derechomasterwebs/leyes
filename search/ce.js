@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-92",
+      "Artículo 92. Medidas de promoción turística."
     ]
   ],
   "ceuta": [
@@ -16363,6 +16369,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-64",
       "Artículo 64. Presas y pasos piscícolas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "censo": [
@@ -19555,6 +19585,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-51",
       "Artículo 51. Finalización de la votación."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "certificara": [
@@ -34509,6 +34545,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-58",
       "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cerrado": [
@@ -37107,6 +37149,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo de Administración."
     ]
   ],
   "cesado": [
@@ -38727,6 +38787,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-157",
       "Artículo 157. Seguros."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-42",
+      "Artículo 42. Establecimientos en régimen de propiedad h"
     ]
   ],
   "cerrada": [
@@ -39617,6 +39683,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Candidaturas al Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "celebra": [
@@ -43471,6 +43543,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-55",
+      "Artículo 55. Adición de un artículo a la Ley 18/2002."
     ]
   ],
   "cedido": [
@@ -47649,6 +47727,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-106",
       "Artículo 106. Coordinación y colaboración."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title5",
+      "art-31",
+      "Artículo 31. Docencia y formación continuada."
     ]
   ],
   "certificarse": [
@@ -48109,6 +48193,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-22",
+      "Artículo 22. Organización rectora."
     ]
   ],
   "cederan": [
@@ -50951,6 +51041,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "celebro": [
@@ -51645,6 +51741,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-45",
       "Artículo 45. Responsabilidad de las personas infractora"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Viviendas de uso turístico."
     ]
   ],
   "cedulas": [
@@ -56159,6 +56261,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-32",
       "Artículo 32. Competencias municipales."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-39",
+      "Artículo 39. Potestad sancionadora."
     ]
   ],
   "centralicen": [
@@ -57209,6 +57317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-58",
+      "Artículo 58. Medidas accesorias."
     ]
   ],
   "cesionarios": [
@@ -57883,6 +57997,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del título III del texto refu"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-45",
+      "Artículo 45. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-82",
+      "Artículo 82. Sujetos y contenido de la cesión."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-85",
+      "Artículo 85. Vinculación al fin de los bienes o derecho"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-112",
+      "Artículo 112. Aseguramiento."
     ]
   ],
   "cedan": [
@@ -66791,6 +66929,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Cese de las personas integrantes del Consej"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese, suspensión y suplencia de las vocales"
     ]
   ],
   "centralizara": [
@@ -67775,6 +67925,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-46",
+      "Artículo 46. Ubicación."
     ]
   ],
   "cef": [
@@ -69813,6 +69969,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Acompañamiento a las personas enfermas ter"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "centenario": [
@@ -75813,6 +75975,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-33",
       "Artículo 33. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-49",
+      "Artículo 49. Base imponible."
     ]
   ],
   "certificable": [
@@ -77993,6 +78161,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-50",
+      "Artículo 50. Tipo de gravamen y cuota."
     ]
   ],
   "centralizando": [
@@ -78379,6 +78553,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "centra": [
@@ -78695,6 +78875,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "centralizadamente": [
@@ -81545,6 +81737,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cerraran": [
@@ -81691,6 +81889,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
     ]
   ],
   "cestas": [
@@ -81741,6 +81945,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cestones": [
@@ -82665,6 +82875,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-44",
+      "Artículo 44. Análisis."
     ]
   ],
   "centralmente": [
@@ -83273,6 +83489,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-7",
+      "Artículo 7. Turnos de vuelo."
     ]
   ],
   "cer": [
@@ -83595,6 +83817,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificación del artículo 6 de la Ley 2/19"
     ]
   ],
   "certificante": [
@@ -87101,6 +87335,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-57",
       "Artículo 57. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-51",
+      "Artículo 51. Inscripción en el Registro de Empresas y A"
     ]
   ],
   "centrifugo": [
@@ -90503,6 +90743,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-108",
       "Artículo 108. Designación de los Vicepresidentes, Presi"
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias de la Asamblea General."
     ]
   ],
   "ceramico": [
@@ -91175,6 +91421,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "centilitro": [
@@ -92777,6 +93029,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "centralita": [

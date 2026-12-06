@@ -4733,6 +4733,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-16-ter",
       "Artículo 16 ter. Recusación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-166",
+      "Artículo 166. Modificación del artículo 67 de la Ley 4/"
     ]
   ],
   "niegue": [
@@ -5023,6 +5029,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-102",
       "Artículo 102. Ejecución subsidiaria de medidas preventi"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "ninos": [
@@ -9117,6 +9129,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "ninas": [
@@ -11597,6 +11615,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos ambientales en materia de agua."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-32",
+      "Artículo 32. El Registro de Zonas Protegidas."
     ]
   ],
   "nieve": [
@@ -15347,6 +15371,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-146",
       "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "nitarias": [

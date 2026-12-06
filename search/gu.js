@@ -4657,6 +4657,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "guardadoras": [
@@ -7283,6 +7289,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-15",
       "Artículo 15. Carácter del personal estadístico."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-102",
+      "Artículo 102. Deberes del personal de la inspección tur"
     ]
   ],
   "guardar": [
@@ -13285,6 +13297,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-15",
       "Artículo 15. Plan rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "gubernamental": [
@@ -18251,6 +18275,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-29",
       "Artículo 29. Deberes."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes generales de los museos y coleccio"
     ]
   ],
   "guepardo": [
@@ -19983,6 +20013,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-50",
       "Artículo 50. Salud laboral."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "guardada": [
@@ -21447,6 +21483,20 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ]
+  ],
+  "guridi": [
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

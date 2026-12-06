@@ -4183,6 +4183,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "joiosa": [

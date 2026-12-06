@@ -10477,6 +10477,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones de las empresarias y empresar"
     ]
   ],
   "facultativo": [
@@ -28079,6 +28085,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios turísticos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-50",
+      "Artículo 50. Empresas de intermediación turística."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones leves."
     ]
   ],
   "factores": [
@@ -46081,6 +46111,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del título III del texto refu"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title5",
+      "art-15",
+      "Artículo 15. Tratados internacionales e impulso de la a"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-102",
+      "Artículo 102. Deberes del personal de la inspección tur"
     ]
   ],
   "favoreceran": [
@@ -49441,6 +49483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "falsee": [
@@ -52961,6 +53009,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-55",
+      "Artículo 55. Definición."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-8",
+      "Artículo 8. Red Gallega de Oficinas de Turismo."
     ]
   ],
   "facilitadas": [
@@ -53569,6 +53629,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-18",
       "Artículo 18. Publicidad y Difusión."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a formular quejas y reclamaciones."
     ]
   ],
   "favorecera": [
@@ -56549,6 +56615,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Código común de conducta."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "factoring": [
@@ -58483,6 +58561,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-109",
+      "Artículo 109. Infracciones leves."
     ]
   ],
   "fachada": [
@@ -59285,6 +59369,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-64",
       "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "falte": [
@@ -62103,6 +62193,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title14",
       "art-216",
       "Artículo 216. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -63787,6 +63883,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "factico": [
@@ -64929,6 +65055,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "falsas": [
@@ -67675,6 +67807,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10. Incremento de plantilla en ejecución de se"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "facilitados": [
@@ -72127,6 +72265,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-25",
       "Artículo 25. Adhesión al Sistema Integral de Apoyo al E"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-52",
+      "Artículo 52. Oficinas de turismo."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "favorecen": [
@@ -72393,6 +72543,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "falseando": [
@@ -73421,6 +73577,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Sanciones a médicos, médicas y demás perso"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "farmacologicos": [
@@ -73885,6 +74047,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-173",
       "Artículo 173. Listado de sustancias, grupos farmacológi"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "falseen": [
@@ -74373,6 +74541,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Vasca del Agua."
     ]
   ],
   "fallecidas": [
@@ -86309,6 +86483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-43",
       "Artículo 43. Informe sobre planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-55",
+      "Artículo 55. Definición."
     ]
   ],
   "facilitadores": [
@@ -86767,6 +86947,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
     ]
   ],
   "farmacos": [
@@ -87015,6 +87201,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-61",
       "Artículo 61. Actuaciones en farmacovigilancia."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "favorecedora": [
@@ -87833,6 +88025,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro de los Policías Locales de Aragón."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-74",
+      "Artículo 74. Organización."
     ]
   ],
   "facilitarle": [
@@ -88321,6 +88519,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas titulares de l"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "facilitarlos": [
@@ -89095,6 +89299,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de la actividad."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "faenan": [
@@ -90169,6 +90379,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-26",
+      "Artículo 26. Ámbito de la protección."
     ]
   ],
   "falsificador": [
@@ -90427,6 +90643,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. Titularidad y ejercicio de las competencia"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-20",
+      "Artículo 20. Los objetivos ambientales en los casos de "
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-21",
+      "Artículo 21. Excepciones a la consecución de los objeti"
     ]
   ],
   "fardos": [
@@ -90667,6 +90895,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "facsimiles": [
@@ -91355,6 +91589,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios programáticos de organización y "
     ]
   ],
   "factibilidad": [
@@ -91641,6 +91881,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-87",
       "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "farmacologicas": [
@@ -92729,6 +92975,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-76",
+      "Artículo 76. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-77",
+      "Artículo 77. Enajenación por adjudicación directa."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-95",
+      "Artículo 95. Enajenación de títulos representativos del"
     ]
   ],
   "falleciese": [
@@ -93919,6 +94183,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "farmacoeconomica": [
@@ -95647,6 +95917,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-44",
+      "Artículo 44. Otras actuaciones administrativas."
     ]
   ],
   "fallara": [
@@ -96213,6 +96489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "farmacognosia": [
@@ -96477,6 +96759,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-76",
       "Artículo 76. Definición de área natural singular."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
     ]
   ],
   "facturable": [
@@ -97163,6 +97451,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del derecho a la expresión antici"
     ]
   ],
   "favorecerlas": [

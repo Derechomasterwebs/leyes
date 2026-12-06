@@ -10621,6 +10621,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos del sistema universitario vasco."
     ]
   ],
   "huelga": [
@@ -11445,6 +11451,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-40",
       "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "huespedes": [
@@ -14905,6 +14917,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos del sistema universitario vasco."
     ]
   ],
   "humanitarios": [
@@ -16045,6 +16063,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
     ]
   ],
   "humillen": [
@@ -16885,6 +16909,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huerfanos": [
@@ -18587,6 +18617,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-43",
       "Artículo 43. Objetivos."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huerfano": [
@@ -22985,6 +23021,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-85",
       "Artículo 85. Zonas húmedas de interés especial."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humedal": [
@@ -23093,6 +23135,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-35",
       "Artículo 35. Centros y ámbitos de formación, fines y of"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos del sistema universitario vasco."
     ]
   ],
   "humedecida": [

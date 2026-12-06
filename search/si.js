@@ -11949,6 +11949,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "sindical": [
@@ -17289,6 +17295,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-50",
+      "Artículo 50. Reforma de las estructuras comerciales."
     ]
   ],
   "significar": [
@@ -17447,6 +17459,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-14",
       "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-38",
+      "Artículo 38. Becas, créditos y ayudas al estudio."
     ]
   ],
   "simulacion": [
@@ -23765,6 +23783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-70",
       "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-37",
+      "Artículo 37. El órgano presidencial."
     ]
   ],
   "silvestre": [
@@ -36617,6 +36641,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-30",
+      "Artículo 30. Extinción."
     ]
   ],
   "sindicato": [
@@ -37641,6 +37677,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-39",
+      "Artículo 39. Incorporación."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "sigilo": [
@@ -42105,6 +42153,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-45",
       "Artículo 45. Modificación de puntos de alta siniestrali"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title1",
+      "art-3",
+      "Artículo 3. El Plan Estratégico del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-13",
+      "Artículo 13. Potestad de control e intervención de la a"
     ]
   ],
   "significativas": [
@@ -48265,6 +48331,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-18",
       "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimientos para la adquisición de inmu"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento para el arrendamiento de inm"
     ]
   ],
   "situa": [
@@ -48633,6 +48711,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "singularidad": [
@@ -53717,6 +53801,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-36",
       "Artículo 36. Símbolo internacional de accesibilidad."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-33",
+      "Artículo 33. Clasificación administrativa de los establ"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligación de anunciar la accesibilidad en"
     ]
   ],
   "simple": [
@@ -60389,6 +60485,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-11",
+      "Artículo 11. Excepciones y modulación de los criterios."
     ]
   ],
   "significativos": [
@@ -63963,6 +64065,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-22",
       "Artículo 22. Evaluación de la responsabilidad social. L"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "significativamente": [
@@ -70235,6 +70343,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Eficiencia en la asignación y utilización d"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-24",
+      "Artículo 24. Acciones de fomento de la acción voluntari"
     ]
   ],
   "signifiquen": [
@@ -70751,6 +70871,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Plataforma del Emprendedor y de la Pyme."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-123",
+      "Artículo 123. Modificación del artículo 34 de la Ley 33"
     ]
   ],
   "sintetizarse": [
@@ -71157,6 +71283,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-23",
+      "Artículo 23. Exclusividad."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "siembra": [
@@ -72079,6 +72217,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-68",
       "Artículo 68. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-10",
+      "Artículo 10. Reservas en el transporte."
     ]
   ],
   "silla": [
@@ -73369,6 +73513,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-42",
+      "Artículo 42. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición."
     ]
   ],
   "simbologia": [
@@ -75367,6 +75529,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios turísticos."
     ]
   ],
   "singularizados": [
@@ -77271,6 +77439,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3-quater",
       "Artículo 3 quater. Determinaciones y documentación."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "simplificada": [
@@ -82361,6 +82535,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "sitges": [
@@ -83201,6 +83381,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-10",
       "Artículo 10. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-69",
+      "Artículo 69. Bienes y derechos enajenables."
     ]
   ],
   "siguio": [
@@ -85647,6 +85833,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-34",
       "Artículo 34. Efectos de la declaración de impacto ambie"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos competentes para la adscripción y "
     ]
   ],
   "sinteticos": [
@@ -86485,6 +86677,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-63",
       "Artículo 63. Entidades promotoras"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-5",
+      "Artículo 5. Situación de los fondos."
     ]
   ],
   "sincrona": [
@@ -89291,6 +89489,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
     ]
   ],
   "siniestrados": [
@@ -92643,6 +92847,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "silicatos": [
@@ -94693,6 +94903,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-64",
       "Artículo 64. Medios de comunicación social, comunicacio"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-16",
+      "Artículo 16. Medios de comunicación social, telecomunic"
     ]
   ],
   "sismorresistentes": [
@@ -96747,6 +96963,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-20",
       "Artículo 20. Funciones de las bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-98",
+      "Artículo 98. Concepto y alcance."
     ]
   ],
   "simbolicas": [
@@ -97455,6 +97677,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Beneficiarios de las políticas activas para"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "sirviendoles": [
@@ -98797,6 +99025,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-39",
       "Artículo 39. Coordinación sociosanitaria."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sinac": [
@@ -101839,6 +102073,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Deber de edificar y plazo."
+    ]
+  ],
+  "significarlo": [
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-30",
+      "Artículo 30. Resolución o disposición adoptada, notific"
     ]
   ]
 };

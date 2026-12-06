@@ -19263,6 +19263,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicios básicos y complementarios."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
     ]
   ],
   "solidos": [
@@ -34193,6 +34199,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "solicitada": [
@@ -39439,6 +39451,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Barracas y atracciones de feria."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-96",
+      "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
     ]
   ],
   "solucion": [
@@ -53173,6 +53191,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Campañas no previstas en el plan anual."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-104",
+      "Artículo 104. Obligación de protección y defensa."
     ]
   ],
   "solidaridad": [
@@ -59751,6 +59775,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-68",
       "Artículo 68. Accesibilidad a los medios de comunicación"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
     ]
   ],
   "socioeconomicas": [
@@ -69659,6 +69689,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. Duración del contrato."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción en el Registro de Museos y Cole"
     ]
   ],
   "sobrevaloracion": [
@@ -75547,6 +75589,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones de supervisión."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-39",
+      "Artículo 39. Transportes privados complementarios."
     ]
   ],
   "solicitarlos": [
@@ -78245,6 +78293,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-153",
       "Artículo 153. Normas comunes."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "sondeos": [
@@ -79305,6 +79359,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-42",
       "Artículo 42. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-128",
+      "Artículo 128. Sanciones."
     ]
   ],
   "solicitarla": [
@@ -85949,6 +86015,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos medioambientales para las aguas "
     ]
   ],
   "solicitare": [
@@ -88639,6 +88717,90 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantía de su uso."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectos de la Ley."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho al aprendizaje, conocimiento y uso "
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la Formación no reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-14",
+      "Artículo 14. Administración de Justicia."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-16",
+      "Artículo 16. Medios de comunicación social, telecomunic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-17",
+      "Artículo 17. De la Investigación."
     ]
   ],
   "sobrevengan": [
@@ -94443,6 +94605,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-12",
+      "Artículo 12. La Asamblea de Usuarios."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-14",
+      "Artículo 14. Consejo del Agua del País Vasco."
     ]
   ],
   "sobreexplotacion": [
@@ -94697,6 +94871,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-43",
       "Artículo 43. Objetivos."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen jurídico del riego."
     ]
   ],
   "sostenidas": [
@@ -96063,6 +96243,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-58",
       "Artículo 58. Horario de pesca."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de Turismos Específicos."
     ]
   ],
   "solemnidades": [
@@ -97247,6 +97433,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-88",
       "Artículo 88. Modificación de la Ley 20/2009."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-185",
+      "Artículo 185. Modificación del artículo 110 de la Ley 2"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-1",
+      "Artículo 1. Configuración."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-27",
+      "Artículo 27. Carácter de los dictámenes y acuerdos."
     ]
   ],
   "sordociegas": [
@@ -97687,6 +97903,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-61",
       "Artículo 61. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "sostuviere": [
@@ -97769,6 +97991,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-58",
       "Artículo 58. Aprendizaje en la enseñanza reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "solicitasen": [
@@ -98047,6 +98287,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-82",
       "Artículo 82. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a formular quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones de las empresarias y empresar"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-120",
+      "Artículo 120. Procedimiento de deslinde."
     ]
   ],
   "sobrevenga": [
@@ -100255,6 +100513,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-61",
       "Artículo 61. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación del Consejo de Agricultura y "
     ]
   ],
   "sospechas": [
@@ -103259,6 +103523,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-16",
       "Artículo 16. Bibliotecas de proximidad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-31",
+      "Artículo 31. Modificación del artículo 13 de la Ley 2/1"
     ]
   ],
   "socioeducativas": [
@@ -105157,6 +105427,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-93",
       "Artículo 93. Modificación de la Ley 4/1993."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sostenido": [
@@ -105393,6 +105669,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-55",
       "Artículo 55. Personal auxiliar de apoyo al puesto de fu"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "sociosanitaria": [
@@ -106199,6 +106481,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Atención integrada de carácter social y sa"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-5",
+      "Artículo 5. Sectores de actuación de la acción voluntar"
     ]
   ],
   "sociosanitarias": [
@@ -107485,6 +107773,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-32",
       "Artículo 32. Competencias municipales."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas cautelares."
     ]
   ],
   "solicitandole": [
@@ -107673,6 +107967,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-85",
       "Artículo 85. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-35",
+      "Artículo 35. Disposiciones generales."
     ]
   ],
   "solapes": [
@@ -107865,6 +108165,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-102",
       "Artículo 102. Régimen sancionador en el procedimiento."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-59",
+      "Artículo 59. Procedimiento y competencia."
     ]
   ],
   "sobrevenidamente": [
@@ -118603,6 +118915,90 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectos de la Ley."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho al aprendizaje, conocimiento y uso "
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la Formación no reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-14",
+      "Artículo 14. Administración de Justicia."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-16",
+      "Artículo 16. Medios de comunicación social, telecomunic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-17",
+      "Artículo 17. De la Investigación."
     ]
   ],
   "sobreimpresa": [
@@ -118805,6 +119201,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-15",
       "Artículo 15. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "sordociegos": [
@@ -119363,6 +119777,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-93",
       "Artículo 93. Las reservas de la biosfera en Castilla y "
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-7",
+      "Artículo 7. Turnos de vuelo."
     ]
   ],
   "sobresale": [
@@ -119633,6 +120053,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
     ]
   ],
   "sostuvieran": [
@@ -120469,6 +120907,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. Secretaría General y Secretaría del Pleno "
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones propias."
     ]
   ],
   "sorcio": [
@@ -121263,6 +121707,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-46",
+      "Artículo 46. Bajas de oficio y modificación de la clasi"
     ]
   ],
   "sometiendole": [
@@ -123255,6 +123705,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "sorban": [
@@ -123527,6 +123989,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-25",
+      "Artículo 25. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones de las empresarias y empresar"
     ]
   ],
   "socializadora": [
@@ -123943,6 +124429,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
     ]
   ],
   "sobrepongan": [
@@ -124055,6 +124553,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-33",
       "Artículo 33. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-25",
+      "Artículo 25. Sobrecontratación."
     ]
   ],
   "sociocognitivo": [
@@ -126121,6 +126625,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "soltando": [
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ]
 };

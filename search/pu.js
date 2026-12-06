@@ -21799,6 +21799,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
     ]
   ],
   "publicitarias": [
@@ -24785,6 +24797,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-118",
       "Artículo 118. Tipos de asientos."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese, suspensión y suplencia de las vocales"
     ]
   ],
   "publicacion": [
@@ -26499,6 +26517,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-25",
+      "Artículo 25. Otros profesores o profesoras."
     ]
   ],
   "publicado": [
@@ -30655,6 +30679,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "puntual": [
@@ -32815,6 +32845,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-29",
       "Artículo 29. Deberes."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "publicandose": [
@@ -34399,6 +34435,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-125",
+      "Artículo 125. Ejecución de las resoluciones sancionador"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-73",
+      "Artículo 73. Trámites previos."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title5",
+      "art-22",
+      "Artículo 22. Depósito forzoso."
     ]
   ],
   "publicarlos": [
@@ -37253,6 +37307,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicio a la sociedad."
     ]
   ],
   "pueblo": [
@@ -42129,6 +42201,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title8",
+      "art-41",
+      "Artículo 41. Régimen jurídico."
     ]
   ],
   "puentes": [
@@ -44355,6 +44433,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-30",
+      "Artículo 30. Libertad de establecimiento y de prestació"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-36",
+      "Artículo 36. Libertad de empresa, establecimiento y pre"
     ]
   ],
   "puros": [
@@ -49837,6 +49927,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-27",
       "Artículo 27. Venta de artículos fuera de temporada (out"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "puerta": [
@@ -50555,6 +50651,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-95",
+      "Artículo 95. Enajenación de títulos representativos del"
     ]
   ],
   "puerperio": [
@@ -52097,6 +52199,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-15",
       "Artículo 15. Teléfono de emergencias 1-1-2."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones generales"
     ]
   ],
   "publicandolas": [
@@ -54519,6 +54627,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "pusieren": [
@@ -54839,6 +54959,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "puntilleros": [
@@ -55873,6 +55999,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-36",
       "Artículo 36. Competencia."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-52",
+      "Artículo 52. Régimen, comunicación y publicidad de prec"
     ]
   ],
   "pupilas": [
@@ -56751,6 +56883,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-45",
       "Artículo 45. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Viviendas de uso turístico."
     ]
   ],
   "punitivo": [
@@ -59141,6 +59279,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-100",
       "Artículo 100. Objeto y normas generales."
+    ]
+  ],
+  "puntuando": [
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "puron": [
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ]
 };

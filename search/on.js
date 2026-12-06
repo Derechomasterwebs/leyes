@@ -1029,6 +1029,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "oneroso": [

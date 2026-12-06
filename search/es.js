@@ -6639,6 +6639,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de acción voluntaria."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-38",
+      "Artículo 38. Transportes turísticos."
     ]
   ],
   "esten": [
@@ -52267,6 +52285,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "estibadora": [
@@ -93373,6 +93403,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-24",
       "Artículo 24. Resolución."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-109",
+      "Artículo 109. Inscripción y anotación registral de los "
     ]
   ],
   "escuelas": [
@@ -107421,6 +107457,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Creación de Cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
     ]
   ],
   "especificadas": [
@@ -125129,6 +125171,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción de retribuciones del personal de "
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-50",
+      "Artículo 50. Medios instrumentales."
     ]
   ],
   "estatutaria": [
@@ -128479,6 +128527,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-132",
       "Artículo 132. Conceptos en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto."
     ]
   ],
   "estancados": [
@@ -129723,6 +129777,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-100",
+      "Artículo 100. Facultades de las inspectoras e inspector"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
     ]
   ],
   "escaleras": [
@@ -130103,6 +130169,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación por grupos de los establecim"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-44",
+      "Artículo 44. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-57",
+      "Artículo 57. Hoteles."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-62",
+      "Artículo 62. Pensiones."
     ]
   ],
   "estarlo": [
@@ -130687,6 +130777,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcos Estratégicos para la Ordenación de "
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de Recualificación de Destinos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-86",
+      "Artículo 86. Resolución."
     ]
   ],
   "estella": [
@@ -130919,6 +131033,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Código de Buenas Prácticas para el aprovech"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "esmeralda": [
@@ -131993,6 +132113,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-45",
+      "Artículo 45. Compatibilidad en el mismo inmueble de dis"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-58",
+      "Artículo 58. Clasificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-62",
+      "Artículo 62. Pensiones."
     ]
   ],
   "escanos": [
@@ -139647,6 +139785,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de acción positiva en la edificació"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones generales de acceso a los esta"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación del artículo 19 de la Ley 20/"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-44",
+      "Artículo 44. Modificación del artículo 50 de la Ley 20/"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-93",
+      "Artículo 93. Modificación del artículo 51 de la Ley 11/"
     ]
   ],
   "especificados": [
@@ -142053,6 +142221,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-11",
       "Artículo 11. Informe de impacto en la competencia y en "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-52",
+      "Artículo 52. Adquisición de edificios en construcción."
     ]
   ],
   "estipulados": [
@@ -147017,6 +147191,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Estructura administrativa."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-22",
+      "Artículo 22. Plan de organización turística de Galicia."
     ]
   ],
   "estimarse": [
@@ -147691,6 +147877,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-116",
+      "Artículo 116. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-123",
+      "Artículo 123. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-125",
+      "Artículo 125. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-30",
+      "Artículo 30. Concesiones y autorizaciones."
     ]
   ],
   "estipulada": [
@@ -157325,6 +157541,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Condiciones de los contratos."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "esteticas": [
@@ -159409,6 +159631,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-30",
       "Artículo 30. Criterios de intervención en bienes mueble"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones específicas de admisión."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido del plan de actuación integral."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "estacionamientos": [
@@ -172479,6 +172719,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "estampilla": [
@@ -177019,6 +177265,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3-quater",
       "Artículo 3 quater. Determinaciones y documentación."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "estructuralmente": [
@@ -178395,6 +178647,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Ordenanzas municipales reguladoras de la v"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-32",
+      "Artículo 32. Tipos de uso de los bienes destinados al u"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen jurídico del riego."
     ]
   ],
   "estimulen": [
@@ -180985,6 +181249,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-73",
       "Artículo 73. Asociaciones, fundaciones, corporaciones d"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "estamental": [
@@ -182593,6 +182863,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-8",
       "Artículo 8. Normas de convivencia."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "estandose": [
@@ -185215,6 +185491,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estuario": [
@@ -185289,6 +185571,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estratos": [
@@ -185597,6 +185885,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "espontanea": [
@@ -186139,6 +186433,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de acción voluntaria."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-30",
+      "Artículo 30. Circunstancias modificativas de la respons"
     ]
   ],
   "estribo": [
@@ -186505,6 +186811,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-90",
       "Artículo 90. Modificación de la Ley 12/1981."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación del artículo 8 de la Ley 12/1"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "espontaneamente": [
@@ -186735,6 +187053,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-74",
       "Artículo 74. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "estadio": [
@@ -188435,6 +188759,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-9",
+      "Artículo 9. El precio en los productos y servicios."
     ]
   ],
   "estacionado": [
@@ -190277,6 +190607,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-163",
       "Artículo 163. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-57",
+      "Artículo 57. Criterios para la determinación y graduaci"
     ]
   ],
   "estimarla": [
@@ -191379,6 +191715,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización."
     ]
   ],
   "estimo": [
@@ -191569,6 +191911,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones de las empresarias y empresar"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-28",
+      "Artículo 28. Incorporación por supresión de entidades p"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-40",
+      "Artículo 40. Concesiones demaniales."
     ]
   ],
   "esperado": [
@@ -193531,6 +193891,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-42",
       "Artículo 42. Sistema de información sobre el dopaje en "
+    ],
+    [
+      "BOE-A-2012-878",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación preventiva y promoción de la sal"
     ]
   ],
   "esfuercen": [
@@ -193737,6 +194103,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-50",
       "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "estandarizacion": [
@@ -194957,6 +195329,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-34",
       "Artículo 34. Actuación sobre los medios de comunicación"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "escapes": [
@@ -196421,6 +196799,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas en materia de bienestar animal en "
+    ],
+    [
+      "BOE-A-2012-541",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas financieras."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-47",
+      "Artículo 47. Libertad de pactos."
     ]
   ],
   "esth": [
@@ -196631,6 +197021,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-65",
       "Artículo 65. Incorporación de servicios, adjudicación y"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-11",
+      "Artículo 11. Plan General del Turismo."
     ]
   ],
   "esterilizadoras": [
@@ -197823,6 +198219,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de voluntariado."
     ]
   ],
   "escolarizado": [
@@ -198407,6 +198809,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-72",
       "Artículo 72. Estudios, innovación e investigaciones en "
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "escolarizar": [
@@ -199897,6 +200305,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Juventud y educación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-31",
+      "Artículo 31. Signos distintivos y publicidad de los ser"
     ]
   ],
   "estigmatizantes": [
@@ -203803,6 +204217,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-47",
       "Artículo 47. Segunda actividad."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las entidades de acción vo"
     ]
   ],
   "esporadica": [
@@ -205657,6 +206077,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios generales para la valoración de"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-45",
+      "Artículo 45. Graduación de las sanciones."
     ]
   ],
   "estatuido": [
@@ -206829,6 +207255,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "escombreras": [
@@ -206927,6 +207359,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-83",
       "Artículo 83. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "esperan": [
@@ -211741,6 +212179,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
     ]
   ],
   "espumilla": [
@@ -214191,6 +214635,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-13",
+      "Artículo 13. Reclamaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación del artículo 19 de la Ley 20/"
     ]
   ],
   "estereotipados": [
@@ -215641,6 +216097,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
     ]
   ],
   "estresantes": [
@@ -217613,6 +218075,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-105",
       "Artículo 105. Clasificación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "escombrera": [
@@ -218461,6 +218941,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de voluntariado."
     ]
   ],
   "estibador": [
@@ -219577,6 +220069,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-46",
+      "Artículo 46. Supuestos de no sujeción."
     ]
   ],
   "es010msbt011": [
@@ -220143,6 +220641,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-118",
       "Artículo 118. Cuota."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones generales de acceso a los esta"
     ]
   ],
   "escoltadas": [
@@ -220225,6 +220729,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-8",
       "Artículo 8. Visitas y salidas de las personas residente"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
     ]
   ],
   "escrituracion": [
@@ -222343,6 +222853,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-31",
+      "Artículo 31. Galicia como marca turística."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-19",
+      "Artículo 19. Carácter finalista de la adscripción."
     ]
   ],
   "establecerla": [
@@ -223241,6 +223763,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estancamientos": [
@@ -223275,6 +223803,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "estereos": [
@@ -223659,6 +224193,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "espermatica": [
@@ -226865,6 +227405,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Del Consejo Valenciano de la Innovación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del artículo 11 del texto refu"
     ]
   ],
   "esc": [
@@ -228411,6 +228957,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "estellencs": [
@@ -228623,6 +229175,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-45",
+      "Artículo 45. Compatibilidad en el mismo inmueble de dis"
     ]
   ],
   "esmaltadas": [
@@ -228657,6 +229215,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "esqueje": [
@@ -229589,6 +230153,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-53",
       "Artículo 53. Acción sobre la imagen."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
     ]
   ],
   "escuchada": [
@@ -230183,6 +230753,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-55",
       "Artículo 55. Planificación y organización de los proced"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "esconder": [
@@ -230707,6 +231283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-47",
       "Artículo 47. Atribuciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "escolarizara": [
@@ -230879,6 +231461,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "espantadas": [
@@ -230935,6 +231523,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. Actuaciones correspondientes a la Consejer"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
     ]
   ],
   "estigmatizadas": [
@@ -232031,6 +232625,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "estatuillas": [
@@ -232503,6 +233103,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-144",
       "Artículo 144. Tarifas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "esperen": [
@@ -233619,6 +234225,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ]
+  ],
+  "esturiones": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

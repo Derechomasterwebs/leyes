@@ -9761,6 +9761,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del artículo 47 del texto ref"
     ]
   ],
   "ejercitar": [
@@ -14369,6 +14375,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones constitutivas de delito o fal"
     ]
   ],
   "ejes": [
@@ -26207,6 +26219,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Duplicidad de competencias o funciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-50",
+      "Artículo 50. Órganos competentes para la adquisición de"
     ]
   ],
   "ejecutarse": [
@@ -32155,6 +32173,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-23",
       "Artículo 23. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-19",
+      "Artículo 19. Procedimiento."
     ]
   ],
   "ejecutoriedad": [
@@ -32295,6 +32325,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades y prerrogativas de la Administra"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-20",
+      "Artículo 20. Ejecutoriedad."
     ]
   ],
   "ejecutan": [
@@ -42037,6 +42073,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-60",
+      "Artículo 60. Competencia y procedimiento."
     ]
   ],
   "ejerciten": [
@@ -43213,6 +43255,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-41",
       "Artículo 41. Relación entre la evaluación ambiental est"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del anexo 1 de la Ley 6/2009."
     ]
   ],
   "ejecutoria": [
@@ -43525,6 +43573,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-36",
+      "Artículo 36. Libertad de empresa, establecimiento y pre"
     ]
   ],
   "ejercidos": [
@@ -44007,6 +44061,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-94",
       "Artículo 94. Modificación de la Ley 9/1993."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-54",
+      "Artículo 54. Modificación del artículo 93 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva autonómica de derechos de plantació"
     ]
   ],
   "ejemplaridad": [
@@ -44357,6 +44423,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-71",
       "Artículo 71. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-85",
+      "Artículo 85. Anotación, cancelación y publicidad de san"
     ]
   ],
   "ejercientes": [
@@ -45187,6 +45259,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios del control económico interno."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-35",
+      "Artículo 35. El órgano plenario."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-38",
+      "Artículo 38. Clases de colegiados."
     ]
   ],
   "ejerciente": [
@@ -46031,6 +46115,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-100",
       "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-31",
+      "Artículo 31. Necesidad de título habilitante."
     ]
   ],
   "ejercitasen": [
@@ -52675,6 +52765,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-27",
       "Artículo 27. Incompatibilidades de la Dirección."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-86",
+      "Artículo 86. Garantías."
     ]
   ],
   "ejecutarlos": [
@@ -53057,6 +53153,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-19",
       "Artículo 19. Desadscripción por incumplimiento del fin "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-20",
+      "Artículo 20. Desadscripción por incumplimiento del fin."
     ]
   ],
   "ejecutivamente": [

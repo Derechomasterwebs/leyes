@@ -679,6 +679,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-22",
       "Artículo 22. Régimen de los fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "razon": [
@@ -20221,6 +20227,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-8",
+      "Artículo 8. Pérdida de la condición de miembro de una c"
     ]
   ],
   "ratificar": [
@@ -26243,6 +26255,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-33",
       "Artículo 33. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "ratifican": [
@@ -27563,6 +27581,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-58",
       "Artículo 58. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de medidas cautelares en supuesto"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-59",
+      "Artículo 59. Procedimiento y competencia."
     ]
   ],
   "ratificase": [
@@ -28855,6 +28885,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación. Autonomía."
     ]
   ],
   "razonadamente": [
@@ -29529,6 +29577,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-64",
       "Artículo 64. Prevención del blanqueo de capitales."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-68",
+      "Artículo 68. Actas de infracción."
     ]
   ],
   "ratio": [
@@ -32857,6 +32911,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-19",
       "Artículo 19. Racionalización de entes públicos y otros "
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-62",
+      "Artículo 62. Facultades del departamento competente en "
     ]
   ],
   "ramos": [
@@ -39345,6 +39405,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción y domicilio."
     ]
   ],
   "radiotelevision": [
@@ -43781,6 +43847,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-149",
+      "Artículo 149. Modificación del anexo 1 de la Ley 5/1998"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-20",
+      "Artículo 20. Los objetivos ambientales en los casos de "
     ]
   ],
   "ratificando": [
@@ -45677,6 +45755,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "radiactivos": [
@@ -49285,6 +49369,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-24",
       "Artículo 24. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-40",
+      "Artículo 40. Actividades excluidas."
     ]
   ],
   "rampa": [
@@ -57409,6 +57499,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantía de la segunda opinión médica."
+    ],
+    [
+      "BOE-A-2012-2261",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas regables."
     ]
   ],
   "radon": [
@@ -57825,6 +57921,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-80",
+      "Artículo 80. Bares."
     ]
   ],
   "racion": [
@@ -61207,6 +61309,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "racionaliza": [
@@ -61251,6 +61359,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-98",
+      "Artículo 98. Concepto y alcance."
     ]
   ],
   "ratificare": [
@@ -61937,6 +62051,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-45",
       "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-22",
+      "Artículo 22. Promoción industrial."
     ]
   ],
   "radicando": [
@@ -63029,6 +63149,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-74",
       "Artículo 74. Limitación del derecho en función de la cl"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-32",
+      "Artículo 32. Subrogación."
     ]
   ],
   "rampante": [
@@ -64671,6 +64797,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
     ]
   ],
   "racionalicen": [

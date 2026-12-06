@@ -3193,6 +3193,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen general."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "agrupar": [
@@ -6935,6 +6941,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-75",
       "Artículo 75. Tramos de las multas."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-116",
+      "Artículo 116. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-30",
+      "Artículo 30. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-57",
+      "Artículo 57. Criterios para la determinación y graduaci"
     ]
   ],
   "agencias": [
@@ -12837,6 +12867,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-12",
       "Artículo 12. Forma."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-20",
+      "Artículo 20. Profesoras y profesores agregados."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-33",
+      "Artículo 33. Disposición general."
     ]
   ],
   "agroalimentario": [
@@ -26193,6 +26241,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-44",
       "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-14",
+      "Artículo 14. Categorías de personal docente e investiga"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-19",
+      "Artículo 19. Profesoras y profesores plenos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-20",
+      "Artículo 20. Profesoras y profesores agregados."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal investigador contratado."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen de dedicación del personal docente"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-36",
+      "Artículo 36. Retribuciones."
     ]
   ],
   "agravamiento": [
@@ -31491,6 +31581,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title14",
       "art-213",
       "Artículo 213. Sanciones en materia de ordenación de los"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del artículo 11 del texto refu"
     ]
   ],
   "agraria": [
@@ -32625,6 +32721,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-42",
       "Artículo 42. Número y funciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "agrupan": [
@@ -33119,6 +33221,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-74",
       "Artículo 74. Derecho de participación en la vida públic"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "agricultores": [
@@ -35881,6 +35989,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-5",
       "Artículo 5. Efectos y contenido de la declaración de in"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-20",
+      "Artículo 20. Ejecutoriedad."
     ]
   ],
   "agresion": [
@@ -37975,6 +38089,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title8",
+      "art-41",
+      "Artículo 41. Régimen jurídico."
     ]
   ],
   "agregar": [
@@ -38489,6 +38609,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-4",
       "Artículo 4. Deberes generales."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-173",
+      "Artículo 173. Modificación del artículo 60 del texto re"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-57",
+      "Artículo 57. Criterios para la determinación y graduaci"
     ]
   ],
   "agilizar": [
@@ -43309,6 +43441,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Clasificación profesional del personal labo"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "agilizara": [
@@ -44333,6 +44471,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-40",
       "Artículo 40. Vaciado de embalses, canales y obras de de"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "agricultora": [
@@ -45575,6 +45725,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-68",
+      "Artículo 68. Agroturismo."
     ]
   ],
   "agrupada": [
@@ -47461,6 +47623,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
     ]
   ],
   "agronomica": [
@@ -47643,6 +47811,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-85",
       "Artículo 85. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "agrupadoras": [
@@ -52411,6 +52585,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-112",
       "Artículo 112. Acuerdos particulares."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación del Consejo de Agricultura y "
     ]
   ],
   "agotando": [
@@ -52461,6 +52641,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-148",
       "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen jurídico."
     ]
   ],
   "agotarse": [
@@ -55061,6 +55247,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "agueda": [
@@ -55299,6 +55491,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-109",
       "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-47",
+      "Artículo 47. Exenciones y bonificaciones."
     ]
   ],
   "agresivas": [
@@ -55623,6 +55821,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-15",
       "Articulo 15. Grasas comestibles."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-28",
+      "Artículo 28. Servicios mínimos de los municipios turíst"
     ]
   ],
   "agradable": [
@@ -59161,6 +59365,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Oferta, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-31",
+      "Artículo 31. Oferta de premios o regalos mediante sorte"
     ]
   ],
   "aglutinadora": [
@@ -59535,6 +59745,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title14",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones generales de acceso a los esta"
     ]
   ],
   "agave": [
@@ -60679,6 +60895,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ]
+  ],
+  "agrologia": [
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
     ]
   ]
 };

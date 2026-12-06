@@ -20329,6 +20329,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3-sexies",
       "Artículo 3 sexies. Concesión, revisión, modificación y "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejo del Turismo de Galicia."
     ]
   ],
   "evaluadas": [
@@ -21943,6 +21949,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title1",
+      "art-3",
+      "Artículo 3. Miembros de las colectividades vascas."
     ]
   ],
   "evacuara": [
@@ -22961,6 +22973,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-19",
       "Artículo 19. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-152",
+      "Artículo 152. Modificación del artículo 2 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-115",
+      "Artículo 115. Sanciones accesorias."
     ]
   ],
   "evaporada": [
@@ -25519,6 +25543,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-19",
+      "Artículo 19. La aplicación de los objetivos ambientales"
     ]
   ],
   "evaluarle": [
@@ -30253,6 +30283,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-32",
       "Artículo 32. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title6",
+      "art-97",
+      "Artículo 97. Principios de gestión."
     ]
   ],
   "evacue": [
@@ -31009,6 +31045,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Elaboración del Plan estratégico de juventu"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-89",
+      "Artículo 89. Principios generales."
     ]
   ],
   "evaluadoras": [
@@ -31137,6 +31179,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Objeto y fines de la Agencia para la Calid"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-14",
+      "Artículo 14. Agentes colaboradores."
     ]
   ],
   "evocaciones": [
@@ -33707,6 +33755,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-26",
       "Artículo 26. Medición directa de la carga contaminante."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
     ]
   ],
   "evocacion": [
@@ -34707,6 +34761,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-14",
       "Artículo 14. Consultas vinculantes."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-101",
+      "Artículo 101. Modificación del artículo 3 de la Ley 25/"
     ]
   ],
   "evaluarlas": [
@@ -35803,6 +35863,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-119",
+      "Artículo 119. Modificación del artículo 8 de la Ley 19/"
     ]
   ],
   "evaluandose": [

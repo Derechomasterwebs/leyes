@@ -697,6 +697,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "rias": [
@@ -951,6 +993,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "ria": [
@@ -5827,6 +5911,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación Estadística."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-45",
+      "Artículo 45. Principios generales."
     ]
   ],
   "ritmo": [
@@ -10797,6 +10887,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-23",
       "Artículo 23. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-51",
+      "Artículo 51. Formación práctica."
     ]
   ],
   "rite": [
@@ -11963,6 +12059,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-14",
       "Artículo 14. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2012-412",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "riqueza": [
@@ -13569,6 +13671,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-29",
+      "Artículo 29. Prohibición de contaminación o degradación"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "rio": [
@@ -14781,6 +14901,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-19",
+      "Artículo 19. La aplicación de los objetivos ambientales"
     ]
   ],
   "rieles": [
@@ -15685,6 +15811,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación. Autonomía."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-19",
+      "Artículo 19. La aplicación de los objetivos ambientales"
     ]
   ],
   "ritmos": [
@@ -15885,6 +16023,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-21",
       "Artículo 21. Personal inspector administrativo."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "rindan": [
@@ -16025,6 +16169,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-4",
+      "Artículo 4. Autonomía."
     ]
   ],
   "rinv": [
@@ -22867,6 +23017,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "riostras": [
@@ -23111,6 +23267,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "riza": [

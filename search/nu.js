@@ -4661,6 +4661,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-34",
       "Artículo 34. Instrumentos para la Internacionalización."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunidades gallegas en el exterior."
     ]
   ],
   "numeracion": [
@@ -7345,6 +7351,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-33",
       "Artículo 33. Orden de sustitución y precedencias."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
     ]
   ],
   "nulo": [
@@ -17749,6 +17761,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title14",
       "art-205",
       "Artículo 205. Infracciones graves en materia de calidad"
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title7",
+      "art-68",
+      "Artículo 68. Organización."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "numericas": [
@@ -20201,6 +20225,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title21",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "num": [
@@ -24703,6 +24733,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-115",
+      "Artículo 115. Modificación del artículo 97 de la Ley 12"
     ]
   ],
   "numera": [
@@ -24777,6 +24813,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-29",
       "Artículo 29. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-132",
+      "Artículo 132. Modificación del artículo 161 de la Ley 1"
     ]
   ],
   "nutria": [
@@ -25815,6 +25857,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud, forma y momento de las consulta"
     ]
   ],
   "numerado": [
@@ -26787,6 +26835,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-44",
       "Artículo 44. Productos nutricionales."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "nutritivas": [
@@ -26891,6 +26945,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "nutriran": [
@@ -26917,6 +26977,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-112",
       "Artículo 112. Recursos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-94",
+      "Artículo 94. Régimen general."
     ]
   ],
   "nuts": [

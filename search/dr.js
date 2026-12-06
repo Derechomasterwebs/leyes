@@ -1921,6 +1921,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-18",
+      "Artículo 18. Masas de agua superficial artificiales o m"
     ]
   ],
   "dragados": [
@@ -3611,6 +3617,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-11",
       "Artículo 11. Juventud, salud y deporte."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-29",
+      "Artículo 29. Venta automática."
     ]
   ],
   "drogodependientes": [
@@ -4489,6 +4507,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-48",
       "Artículo 48. Tipología."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "drogadiccion": [

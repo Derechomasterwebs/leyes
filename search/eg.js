@@ -423,6 +423,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "egm": [

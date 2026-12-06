@@ -4443,6 +4443,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-25",
       "Artículo 25. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestación de servicios."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones generales"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-32",
+      "Artículo 32. Precios de los servicios turísticos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-68",
+      "Artículo 68. Agroturismo."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
     ]
   ],
   "ofrecer": [
@@ -13725,6 +13761,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones de las empresarias y empresar"
     ]
   ],
   "ofrecerse": [
@@ -15585,6 +15627,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-20",
       "Artículo 20. Guías de Recomendaciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación del artículo 19 de la Ley 20/"
     ]
   ],
   "ofertar": [
@@ -16367,6 +16415,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones por incumplimiento de los req"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-23",
+      "Artículo 23. Competencias de las entidades locales de G"
     ]
   ],
   "ofrecido": [
@@ -20417,6 +20471,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-21",
       "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-9",
+      "Artículo 9. El precio en los productos y servicios."
     ]
   ],
   "ofrecera": [
@@ -21969,6 +22029,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas de protección."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-28",
+      "Artículo 28. Venta en promoción."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de información."
     ]
   ],
   "ofreceran": [
@@ -24457,6 +24529,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "oferte": [
@@ -25535,6 +25613,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos del profesorado."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-4",
+      "Artículo 4. De los usuarios."
     ]
   ],
   "ofertarse": [
@@ -26577,6 +26661,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. Organización."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
     ]
   ],
   "ofimaticos": [
@@ -27381,6 +27471,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-21",
       "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-9",
+      "Artículo 9. El precio en los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho de información."
     ]
   ],
   "ofreciese": [
@@ -28179,6 +28287,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-28",
+      "Artículo 28. Venta en promoción."
     ]
   ],
   "ofrecerla": [
@@ -28567,6 +28681,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
     ]
   ],
   "ofrecerles": [
@@ -28779,6 +28899,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-35",
       "Artículo 35. Proyección internacional de la ciudadanía "
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ofenda": [
@@ -29231,6 +29357,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-30",
       "Artículo 30. Acoso sexual hacia la mujer y acoso por ra"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
     ]
   ],
   "off": [
@@ -29463,6 +29595,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-24",
+      "Artículo 24. Tecnología e innovación."
     ]
   ],
   "ofrecieran": [
@@ -30203,6 +30341,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-84",
+      "Artículo 84. Clasificación de las agencias de viajes."
     ]
   ],
   "ofimatica": [
@@ -30471,6 +30615,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-41",
       "Artículo 41. Derecho a una protección integral, real y "
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-15",
+      "Artículo 15. Infracciones profesionales."
     ]
   ],
   "oftalmologo": [
@@ -30573,6 +30723,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-48",
       "Artículo 48. Derechos individuales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "ofreciesen": [

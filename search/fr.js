@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "frecuencias": [
@@ -8789,6 +8795,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "francas": [
@@ -9689,6 +9701,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-44",
+      "Artículo 44. Otras actuaciones administrativas."
     ]
   ],
   "fraudes": [
@@ -11261,6 +11279,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-38",
       "Artículo 38. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
     ]
   ],
   "fraccionadas": [
@@ -13923,6 +13947,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "fronteriza": [
@@ -17485,6 +17515,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-72",
       "Artículo 72. Prevención y extinción de incendios, emerg"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido del plan de actuación integral."
     ]
   ],
   "fronteras": [
@@ -18321,6 +18357,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunidades gallegas en el exterior."
     ]
   ],
   "fronterizo": [
@@ -20087,6 +20129,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "fraccionados": [
@@ -24773,6 +24821,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "fracaso": [
@@ -25503,6 +25557,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglamentos sectoriales."
     ]
   ],
   "frenado": [
@@ -28985,6 +29045,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-16",
       "Artículo 16. Estudios de paisaje."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de Recualificación de Destinos."
     ]
   ],
   "franquicias": [
@@ -33807,6 +33873,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-29",
+      "Artículo 29. Prohibición de contaminación o degradación"
     ]
   ],
   "fraganti": [
@@ -34995,6 +35067,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-43",
       "Artículo 43. Frezaderos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "frondosidades": [
@@ -35287,6 +35365,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "fragmenten": [
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ]
 };

@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-115",
+      "Artículo 115. Modificación del artículo 97 de la Ley 12"
     ]
   ],
   "vulnerado": [
@@ -2243,6 +2249,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-44",
       "Artículo 44. Recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones constitutivas de delito o fal"
     ]
   ],
   "vuelva": [
@@ -2835,6 +2847,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-34",
       "Artículo 34. Limitaciones al ejercicio de actividades t"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-114",
+      "Artículo 114. Modificación del artículo 96 de la Ley 12"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-11",
+      "Artículo 11. Intrusismo y otras actuaciones profesional"
     ]
   ],
   "vulneracion": [
@@ -7769,6 +7793,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-74",
       "Artículo 74. Turismo foráneo."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title4",
+      "art-48",
+      "Artículo 48. Proclamación de candidatos y convocatoria "
     ]
   ],
   "vulnerabilidad": [
@@ -8847,6 +8877,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "vulnerada": [
@@ -8933,6 +8969,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-116",
+      "Artículo 116. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-28",
+      "Artículo 28. Sanciones."
     ]
   ],
   "vulneradas": [
@@ -9599,6 +9647,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "vuelvan": [
@@ -11003,6 +11057,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-40",
       "Artículo 40. Inspección."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-23",
+      "Artículo 23. Control de la actividad por la Administrac"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
     ]
   ],
   "vulnerabilidades": [
@@ -11775,6 +11841,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-27",
+      "Artículo 27. Infracciones."
     ]
   ],
   "vuelto": [

@@ -19097,6 +19097,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-18",
+      "Artículo 18. Masas de agua superficial artificiales o m"
     ]
   ],
   "aleatoriedad": [
@@ -23327,6 +23333,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title17",
       "art-137",
       "Artículo 137. Periodo nocturno, personal nocturno y sus"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "altas": [
@@ -24651,6 +24663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "alegado": [
@@ -29391,6 +29409,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Abstención."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "altere": [
@@ -39051,6 +39081,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación de las administraciones públicas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de operadores y operadoras."
     ]
   ],
   "almacenaran": [
@@ -50351,6 +50411,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-39",
       "Artículo 39. Resolución de discrepancias en los procedi"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-9",
+      "Artículo 9. Afectaciones secundarias."
     ]
   ],
   "alterado": [
@@ -51241,6 +51307,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-16",
       "Artículo 16. Pago anticipado de viviendas de la Adminis"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-48",
+      "Artículo 48. Tarifas."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-123",
+      "Artículo 123. Procedimiento de recuperación posesoria."
     ]
   ],
   "alentara": [
@@ -53841,6 +53919,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-52",
       "Artículo 52. Instrucción de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title9",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "alusiones": [
@@ -55967,6 +56057,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-76",
+      "Artículo 76. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-79",
+      "Artículo 79. Enajenación de muebles."
     ]
   ],
   "alzado": [
@@ -57757,6 +57859,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "alzara": [
@@ -58589,6 +58697,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Departamento competente en seguridad públic"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación por grupos de los establecim"
     ]
   ],
   "alimentario": [
@@ -59981,6 +60095,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía de la prestación de servicios en e"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-92",
+      "Artículo 92. Los contratos-programa."
     ]
   ],
   "alteraran": [
@@ -60995,6 +61115,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de patrimonio de la Comunidad Autó"
     ]
   ],
   "alojados": [
@@ -61345,6 +61471,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-36",
+      "Artículo 36. Ocupación de espacios en edificios adminis"
     ]
   ],
   "aland": [
@@ -66227,6 +66359,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
     ]
   ],
   "alcoholicas": [
@@ -70601,6 +70751,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
     ]
   ],
   "alhajas": [
@@ -75795,6 +75963,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
     ]
   ],
   "aldaia": [
@@ -79339,6 +79513,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-121",
       "Artículo 121. Actuaciones impulsadas por la Xunta de Ga"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-67",
+      "Artículo 67. Establecimientos de turismo rural."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-72",
+      "Artículo 72. Aldeas de turismo rural."
     ]
   ],
   "alcaldia": [
@@ -80381,6 +80567,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-72",
+      "Artículo 72. Aldeas de turismo rural."
     ]
   ],
   "alumbrado": [
@@ -83093,6 +83285,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-23",
+      "Artículo 23. Geodestinos turísticos."
     ]
   ],
   "alquilen": [
@@ -86337,6 +86535,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Criterios generales."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-36",
+      "Artículo 36. Cooperación en el sector transformador-com"
     ]
   ],
   "alveo": [
@@ -86649,6 +86853,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-23",
       "Artículo 23. Aguas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-47",
+      "Artículo 47. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "alegare": [
@@ -88709,6 +88925,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title13",
       "art-153",
       "Artículo 153. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-72",
+      "Artículo 72. Medidas cautelares."
     ]
   ],
   "alzo": [
@@ -89153,6 +89375,102 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-85",
       "Artículo 85. Control de la comercialización."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "albergues": [
@@ -89713,6 +90031,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicios básicos y complementarios."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-8",
+      "Artículo 8. Reservas en los alojamientos turísticos y o"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-53",
+      "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-55",
+      "Artículo 55. Tipos de establecimientos de alojamiento t"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-74",
+      "Artículo 74. Albergue turístico."
     ]
   ],
   "aljibes": [
@@ -90897,6 +91245,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-21",
+      "Artículo 21. Designación, denominación y presentación."
     ]
   ],
   "alquitranes": [
@@ -92339,6 +92693,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-12",
       "Artículo 12. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-163",
+      "Artículo 163. Modificación del artículo 64 de la Ley 4/"
     ]
   ],
   "alienables": [
@@ -92783,6 +93143,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "alimentaciones": [
@@ -93513,6 +93879,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "albergar": [
@@ -94211,6 +94583,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-39",
       "Artículo 39. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title6",
+      "art-98",
+      "Artículo 98. Competencias."
     ]
   ],
   "alimentarias": [
@@ -96561,6 +96945,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-35",
       "Artículo 35. De los derechos de las personas menores de"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-40",
+      "Artículo 40. Actividades excluidas."
     ]
   ],
   "alzarse": [
@@ -96649,6 +97045,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-181",
       "Artículo 181. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidades."
     ]
   ],
   "aleatoria": [
@@ -97947,6 +98349,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-34",
       "Artículo 34. Régimen disciplinario de los alumnos."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "alumnas": [
@@ -106373,6 +106781,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-182",
       "Artículo 182. Enajenación de títulos representativos de"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-93",
+      "Artículo 93. Adquisición de títulos representativos del"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-95",
+      "Artículo 95. Enajenación de títulos representativos del"
     ]
   ],
   "algoritmica": [
@@ -107933,6 +108353,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-44",
       "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-74",
+      "Artículo 74. Albergue turístico."
     ]
   ],
   "alcoholemia": [
@@ -110625,6 +111051,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
     ]
   ],
   "aluminios": [
@@ -112605,6 +113037,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21. Flexibilización de los requisitos de los a"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-9",
+      "Artículo 9. Reservas en los edificios destinados a vivi"
     ]
   ],
   "alineada": [
@@ -113719,6 +114157,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimientos para la adquisición de inmu"
     ]
   ],
   "alterarla": [
@@ -113963,6 +114407,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-19",
+      "Artículo 19. Adición de una disposición adicional al te"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-30",
+      "Artículo 30. Industrialización de los productos del oli"
     ]
   ],
   "almidones": [
@@ -116473,6 +116929,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones generales de acceso a los esta"
     ]
   ],
   "alcanzaba": [
@@ -117159,6 +117621,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-6",
+      "Artículo 6. Concepto de persona voluntaria."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-13",
+      "Artículo 13. Compromiso de colaboración."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-27",
+      "Artículo 27. Fomento de la acción voluntaria corporativ"
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title2",
+      "art-8",
+      "Artículo 8. De las organizaciones."
     ]
   ],
   "altruistas": [
@@ -117965,6 +118457,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10-octies",
       "Artículo 10 octies. Subcomisión Técnica de Inversiones "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-64",
+      "Artículo 64. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-69",
+      "Artículo 69. Hospederías rurales."
     ]
   ],
   "alumbrada": [
@@ -118155,6 +118659,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-59",
+      "Artículo 59. Hotel apartamento."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-64",
+      "Artículo 64. Apartamentos turísticos."
     ]
   ],
   "alineando": [
@@ -118395,6 +118911,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-36",
       "Artículo 36. Programación de inversiones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "alumbradas": [
@@ -120735,6 +121257,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de la acción volunt"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-24",
+      "Artículo 24. Acciones de fomento de la acción voluntari"
     ]
   ],
   "alces": [
@@ -121339,6 +121873,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title11",
+      "art-50",
+      "Artículo 50. Régimen de inspección."
     ]
   ],
   "alaquas": [
@@ -124003,6 +124543,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-83",
+      "Artículo 83. Agencias de viaje."
     ]
   ],
   "albergarlos": [
@@ -124971,6 +125517,20 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ]
+  ],
+  "almacenadoras": [
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación del Consejo de Agricultura y "
     ]
   ]
 };

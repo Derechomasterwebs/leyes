@@ -6501,6 +6501,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-75",
       "Artículo 75. Ordenanzas municipales complementarias de "
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "aitat": [
@@ -6715,6 +6721,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-14",
       "Artículo 14. Fomento y apoyo a las relaciones intergene"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "aislarlos": [
@@ -6883,6 +6901,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "aislaran": [

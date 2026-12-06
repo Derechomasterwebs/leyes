@@ -3007,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-14",
+      "Artículo 14. Categorías de personal docente e investiga"
     ]
   ],
   "ayudar": [
@@ -5413,6 +5419,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-70",
       "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-26",
+      "Artículo 26. Personal investigador no contratado."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-57",
+      "Artículo 57. Composición del personal investigador."
     ]
   ],
   "ayudarse": [

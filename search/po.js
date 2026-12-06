@@ -16345,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-33",
       "Artículo 33. Consumo de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones generales de acceso a los esta"
     ]
   ],
   "posterior": [
@@ -18295,6 +18301,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-69",
+      "Artículo 69. Hospederías rurales."
     ]
   ],
   "poseerse": [
@@ -32487,6 +32505,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-18",
       "Artículo 18. Promoción económica y empleo."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-92",
+      "Artículo 92. Medidas de promoción turística."
     ]
   ],
   "porcinos": [
@@ -33517,6 +33541,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Información en los centros sociales y sanit"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title4",
+      "art-15",
+      "Artículo 15. Trámites administrativos «post mortem»."
     ]
   ],
   "porciones": [
@@ -64095,6 +64125,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-109",
+      "Artículo 109. Inscripción y anotación registral de los "
     ]
   ],
   "ponderara": [
@@ -64703,6 +64739,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-21",
       "Artículo 21. Vigencia."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-46",
+      "Artículo 46. Ubicación."
     ]
   ],
   "ponerse": [
@@ -79335,6 +79377,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2012-878",
+      "title4",
+      "art-15",
+      "Artículo 15. Representatividad de las asociaciones prof"
     ]
   ],
   "potestativas": [
@@ -79951,6 +79999,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en materia educativa."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-7",
+      "Artículo 7. Del Registro de Centros Vascos."
     ]
   ],
   "porcentuales": [
@@ -81637,6 +81691,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-77",
+      "Artículo 77. Enajenación por adjudicación directa."
     ]
   ],
   "portales": [
@@ -82763,6 +82823,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. Ajustes razonables."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ponencia": [
@@ -83635,6 +83701,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-16-ter",
       "Artículo 16 ter. Recusación."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-9",
+      "Artículo 9. Secretaría Técnica."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetividad, imparcialidad y sigilo."
     ]
   ],
   "posponer": [
@@ -84661,6 +84739,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title13",
       "art-98",
       "Artículo 98. Infracciones graves sobre el dominio públi"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "potencia": [
@@ -92409,6 +92493,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-37",
       "Artículo 37. Instrumentos para la Internacionalización."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la Formación no reglada."
     ]
   ],
   "potencialmente": [
@@ -93823,6 +93913,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-97",
       "Artículo 97. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-82",
+      "Artículo 82. Clasificación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de medidas cautelares en supuesto"
     ]
   ],
   "posesionarse": [
@@ -100883,6 +100991,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-17",
       "Artículo 17. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "potencialidades": [
@@ -101613,6 +101733,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-34",
       "Artículo 34. Inmuebles vacantes."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Inmuebles vacantes y sin dueño conocid"
     ]
   ],
   "poseidas": [
@@ -101823,6 +101949,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-57",
       "Artículo 57. Federaciones deportivas aragonesas para pe"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-35",
+      "Artículo 35. Modificación del artículo 18 del texto úni"
     ]
   ],
   "ponderando": [
@@ -102335,6 +102467,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del plan o proyect"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-15",
+      "Artículo 15. Porcentaje de personal docente e investiga"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title9",
+      "art-113",
+      "Artículo 113. Del profesorado de las universidades no p"
     ]
   ],
   "potenciados": [
@@ -102633,6 +102777,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pocas": [
@@ -103021,6 +103171,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-23",
       "Artículo 23. Aguas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "poco": [
@@ -106863,6 +107019,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades, principios rectores y valores "
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-66",
+      "Artículo 66. Obligaciones de las personas administradas"
     ]
   ],
   "ponerlos": [
@@ -108609,6 +108771,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-122",
+      "Artículo 122. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-123",
+      "Artículo 123. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-125",
+      "Artículo 125. Procedimiento de desahucio."
     ]
   ],
   "poseyera": [
@@ -111341,6 +111521,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-121",
       "Artículo 121. Cancelación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-34",
+      "Artículo 34. Modificación del artículo 14 del texto úni"
     ]
   ],
   "porosos": [
@@ -112397,6 +112583,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "posautorizacion": [
@@ -113321,6 +113513,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-19",
       "Artículo 19. Clasificación de las masas de agua por sus"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "postcombustion": [
@@ -114877,6 +115075,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "postautorizacion": [
@@ -115247,6 +115451,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Compensaciones económicas."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-9",
+      "Artículo 9. Presidencia y vicepresidencia."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-10",
+      "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-22",
+      "Artículo 22. Ponencias."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-23",
+      "Artículo 23. Acreditación de trámites."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-24",
+      "Artículo 24. Ampliación de información."
     ]
   ],
   "posidonia": [
@@ -116883,6 +117117,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del anexo 1 de la Ley 6/2009."
     ]
   ],
   "poquer": [
@@ -117733,6 +117973,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen de protección."
     ]
   ],
   "postergara": [
@@ -118569,6 +118815,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de la seguridad indus"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-64",
+      "Artículo 64. Modificación del artículo 29 de la Ley 12/"
     ]
   ],
   "pollen": [
@@ -119965,6 +120217,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "portavocia": [
@@ -120153,6 +120411,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
     ]
   ],
   "portainjertos": [
@@ -120233,6 +120497,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro vitícola."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
     ]
   ],
   "povolny": [
@@ -120491,6 +120785,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-27",
       "Artículo 27. Planes de ordenación de los recursos turís"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "pormenor": [
@@ -121627,6 +121927,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Vehículos."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-18",
+      "Artículo 18. Vehículos."
     ]
   ],
   "portugalete": [
@@ -123383,6 +123689,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-103",
       "Artículo 103. Disponibilidad para la formación y la doc"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title5",
+      "art-31",
+      "Artículo 31. Docencia y formación continuada."
     ]
   ],
   "potenciadores": [
@@ -123899,6 +124211,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-77",
       "Artículo 77. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-52",
+      "Artículo 52. Responsabilidad."
     ]
   ],
   "poseyendolos": [
@@ -124173,6 +124491,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-39",
       "Artículo 39. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-7",
+      "Artículo 7. La afectación y sus formas."
     ]
   ],
   "portadora": [
@@ -125609,6 +125933,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-91",
       "Artículo 91. Funciones en materia de medicina del depor"
+    ],
+    [
+      "BOE-A-2012-540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "posologia": [
@@ -125793,6 +126123,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2012-540",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2012-540",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "positrones": [
@@ -125985,6 +126333,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación de categorías estatutarias del Se"
+    ],
+    [
+      "BOE-A-2012-540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "porteadas": [
@@ -127245,6 +127599,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-69",
       "Artículo 69. Oficina de Buen Gobierno y Lucha contra la"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-63",
+      "Artículo 63. Posadas."
     ]
   ],
   "porches": [
@@ -127837,6 +128197,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones específicas en materia de ins"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-33",
+      "Artículo 33. Principios generales de prestación de los "
     ]
   ],
   "posadas": [
@@ -127875,6 +128241,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-63",
+      "Artículo 63. Posadas."
     ]
   ],
   "polluelos": [
@@ -129513,6 +129885,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-152",
       "Artículo 152. Registro de Adopciones de Navarra."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-130",
+      "Artículo 130. Modificación del artículo 158 de la Ley 1"
     ]
   ],
   "pomatomidae": [
@@ -131755,6 +132133,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Creación, modificación y supresión de centr"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-62",
+      "Artículo 62. Facultades del departamento competente en "
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title9",
+      "art-111",
+      "Artículo 111. Reconocimiento y supresión de centros y t"
     ]
   ],
   "ponderandolas": [
@@ -134187,6 +134577,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Incorporación de iniciativas en los proceso"
+    ]
+  ],
+  "pospuestos": [
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-19",
+      "Artículo 19. Actas."
     ]
   ]
 };

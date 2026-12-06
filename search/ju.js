@@ -39227,6 +39227,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Información al avalista."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-18",
+      "Artículo 18. Vehículos."
     ]
   ],
   "jueces": [
@@ -45837,6 +45843,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-13",
       "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "jurisdiccionalmente": [
@@ -48703,6 +48715,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-112",
       "Artículo 112. Reglas generales para las enajenaciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-75",
+      "Artículo 75. Procedimiento y formas de enajenación."
     ]
   ],
   "justificarlo": [
@@ -55527,6 +55545,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Costas y gastos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "juveniles": [
@@ -56745,6 +56769,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos exclusivos."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas cautelares."
     ]
   ],
   "juezas": [
@@ -59383,6 +59413,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-24",
+      "Artículo 24. Profesoras y profesores eméritos y visitan"
     ]
   ],
   "jurista": [
@@ -62427,6 +62463,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-96",
       "Artículo 96. Modificación del texto refundido de la leg"
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "juzgada": [
@@ -62987,6 +63029,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Obligaciones del Ayuntamiento donde se pre"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de funcionamiento del Consejo de A"
     ]
   ],
   "justificasen": [
@@ -63061,6 +63109,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-22",
+      "Artículo 22. Plan de organización turística de Galicia."
     ]
   ],
   "justipreciados": [
@@ -64103,6 +64157,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-42",
       "Artículo 42. Participación en la planificación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del artículo 18 del texto refu"
     ]
   ],
   "judicatura": [
@@ -67255,6 +67315,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Baremos o criterios orientativos."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "juantegui": [
@@ -67457,6 +67523,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "juli": [
@@ -67771,6 +67843,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-47",
       "Artículo 47. Representantes de los territorios históric"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-72",
+      "Artículo 72. Incompatibilidades."
     ]
   ],
   "juntero": [

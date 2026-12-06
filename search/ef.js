@@ -12561,6 +12561,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title11",
       "art-156",
       "Artículo 156. Finalidades."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud, forma y momento de las consulta"
     ]
   ],
   "efectuara": [
@@ -18221,6 +18227,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-33",
+      "Artículo 33. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-36",
+      "Artículo 36. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-45",
+      "Artículo 45. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimientos para la adquisición de inmu"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-77",
+      "Artículo 77. Enajenación por adjudicación directa."
     ]
   ],
   "efectue": [
@@ -26367,6 +26403,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-23",
       "Artículo 23. Disponibilidad."
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "efectuarlas": [
@@ -28033,6 +28075,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-18",
       "Artículo 18. Sustitución de los municipios por la Comun"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-19",
+      "Artículo 19. Adición de una disposición adicional al te"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-33",
+      "Artículo 33. Principios generales de prestación de los "
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-35",
+      "Artículo 35. Ordenanzas locales reguladoras del servici"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Vasca del Agua."
     ]
   ],
   "efectuarle": [

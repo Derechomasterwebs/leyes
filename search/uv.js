@@ -265,6 +265,42 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-17",
       "Artículo 17. Vino de finca o vino de parcela."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "uva": [
@@ -867,6 +903,78 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-6",
       "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-19",
+      "Artículo 19. Adición de una disposición adicional al te"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-8",
+      "Artículo 8. Regularización de superficies de viñedo."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-20",
+      "Artículo 20. Etiquetado."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-23",
+      "Artículo 23. Vinos de calidad producidos en la Comunida"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
     ]
   ],
   "uve": [

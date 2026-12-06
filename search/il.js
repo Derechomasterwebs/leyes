@@ -4893,6 +4893,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho de acceso, circulación y permanenci"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-96",
+      "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
     ]
   ],
   "ilegalidades": [
@@ -6141,6 +6147,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-27",
       "Artículo 27. Sanciones a médicos, médicas y demás perso"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title4",
+      "art-14",
+      "Artículo 14. Prestación del servicio."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "ilustrisima": [
@@ -9089,6 +9107,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-33",
       "Artículo 33. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title14",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-57",
+      "Artículo 57. Sanciones."
     ]
   ],
   "ilustrada": [
@@ -10217,6 +10247,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificación del artículo 142 del texto ún"
     ]
   ],
   "ilesas": [

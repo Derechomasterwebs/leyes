@@ -3127,6 +3127,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "localizada": [
@@ -6829,6 +6835,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-44",
       "Artículo 44. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-31",
+      "Artículo 31. Galicia como marca turística."
     ]
   ],
   "lotes": [
@@ -8491,6 +8503,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
     ]
   ],
   "localizara": [
@@ -12747,6 +12765,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "localizados": [
@@ -14069,6 +14093,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-19",
+      "Artículo 19. La aplicación de los objetivos ambientales"
     ]
   ],
   "logisticas": [
@@ -15595,6 +15625,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con las Administraciones Pública"
+    ],
+    [
+      "BOE-A-2011-17402",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2011-17402",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-17402",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las funciones de Consejo Profe"
+    ],
+    [
+      "BOE-A-2011-17402",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-17402",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración General de"
     ]
   ],
   "log": [
@@ -24751,6 +24811,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "articulo-trece",
       "Artículo trece"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "localizable": [
@@ -25517,6 +25583,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con las Administraciones Pública"
+    ],
+    [
+      "BOE-A-2011-17402",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
     ]
   ],
   "lorenzo": [
@@ -25583,6 +25655,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Nombramiento y loma de posesión."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "localizarlo": [

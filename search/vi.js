@@ -26509,6 +26509,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-31",
       "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-62",
+      "Artículo 62. Facultades del departamento competente en "
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title9",
+      "art-111",
+      "Artículo 111. Reconocimiento y supresión de centros y t"
     ]
   ],
   "viabilidad": [
@@ -29943,6 +29955,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title3",
+      "art-32",
+      "Artículo 32. Elección de la Junta Directiva, del Presid"
     ]
   ],
   "vinculos": [
@@ -44267,6 +44291,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-44",
       "Artículo 44. Transformación de fundaciones en otras ent"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-39",
+      "Artículo 39. Intrusismo profesional."
     ]
   ],
   "vinieran": [
@@ -50791,6 +50821,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-23",
+      "Artículo 23. Mutación demanial."
     ]
   ],
   "viviendas": [
@@ -59187,6 +59223,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-29",
       "Artículo 29. Construcciones e Infraestructuras Educativ"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-124",
+      "Artículo 124. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-43",
+      "Artículo 43. Destino de las obras construidas por los c"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-112",
+      "Artículo 112. Aseguramiento."
     ]
   ],
   "viables": [
@@ -64083,6 +64137,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-26",
+      "Artículo 26. Estructura y organización de personal."
     ]
   ],
   "vivas": [
@@ -64727,6 +64787,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "viaductos": [
@@ -67273,6 +67339,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "vinos": [
@@ -68157,6 +68229,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la disposición adicional sé"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
     ]
   ],
   "vino": [
@@ -70815,6 +70905,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones generales para la instalación "
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-11",
+      "Artículo 11. Reservas en los sistemas de comunicación."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "vistos": [
@@ -73591,6 +73693,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-22",
       "Artículo 22. Secretaría General y Secretaría del Pleno "
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-9",
+      "Artículo 9. Aprobación de las condiciones específicas d"
     ]
   ],
   "vienen": [
@@ -75207,6 +75315,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-27",
       "Artículo 27. Programa de reeducación a hombres con prob"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones generales de acceso a los esta"
     ]
   ],
   "viven": [
@@ -79657,6 +79771,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-25",
       "Artículo 25. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-108",
+      "Artículo 108. Concurrencia de sanciones y vinculaciones"
     ]
   ],
   "vinculandose": [
@@ -80931,6 +81051,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas del sector privado."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-31",
+      "Artículo 31. Necesidad de título habilitante."
     ]
   ],
   "vive": [
@@ -86721,6 +86847,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Juventud, creatividad y espíritu emprendedo"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del derecho a la expresión antici"
     ]
   ],
   "videos": [
@@ -89947,6 +90085,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Incompatibilidades y deberes."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-80",
+      "Artículo 80. Modificación del artículo 13 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-81",
+      "Artículo 81. Modificación del artículo 15 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-138",
+      "Artículo 138. Modificación del artículo 17 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejo del Turismo de Galicia."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-9",
+      "Artículo 9. Presidencia y vicepresidencia."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-15",
+      "Artículo 15. Pleno y secciones."
     ]
   ],
   "vicerrectoras": [
@@ -90135,6 +90309,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vierte": [
@@ -90489,6 +90669,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-10",
+      "Artículo 10. De los conductores."
     ]
   ],
   "vitalicio": [
@@ -91689,6 +91875,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-76",
       "Artículo 76. Llamamiento previo a la enajenación."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones específicas de admisión."
     ]
   ],
   "viernes": [
@@ -91969,6 +92161,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-12",
       "Artículo 12. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "viniere": [
@@ -92747,6 +92945,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-146",
       "Artículo 146. Otras reglas particulares para el caso de"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-8",
+      "Artículo 8. De las licencias y las autorizaciones."
     ]
   ],
   "viuda": [
@@ -95659,6 +95863,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-108",
       "Artículo 108. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
     ]
   ],
   "virgen": [
@@ -97045,6 +97255,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-11",
+      "Artículo 11. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-21",
+      "Artículo 21. Designación, denominación y presentación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-29",
+      "Artículo 29. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
     ]
   ],
   "visitados": [
@@ -97947,6 +98229,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-46",
       "Artículo 46. Profesionalización del sector turístico."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-51",
+      "Artículo 51. Información turística."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-55",
+      "Artículo 55. Definición."
     ]
   ],
   "videojuego": [
@@ -100981,6 +101275,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Tasa para el levantamiento de acta o infor"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva autonómica de derechos de plantació"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-8",
+      "Artículo 8. Regularización de superficies de viñedo."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-68",
+      "Artículo 68. Sanciones accesorias."
     ]
   ],
   "vitivinicola": [
@@ -101661,6 +102009,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaraciones de producción y de existenci"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-35",
+      "Artículo 35. Órganos de control."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones en materia vitivinícola."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-66",
+      "Artículo 66. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen sancionador."
     ]
   ],
   "vinedos": [
@@ -101891,6 +102299,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-99",
       "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-41",
+      "Artículo 41. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-45",
+      "Artículo 45. Definición."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
     ]
   ],
   "viticola": [
@@ -102295,6 +102733,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva autonómica de derechos de plantació"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-11",
+      "Artículo 11. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro vitícola."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-45",
+      "Artículo 45. Definición."
     ]
   ],
   "viticolas": [
@@ -102459,6 +102951,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro vitícola."
     ]
   ],
   "vides": [
@@ -102575,6 +103079,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-11",
+      "Artículo 11. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
     ]
   ],
   "vitivinicolas": [
@@ -103015,6 +103543,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-133",
       "Artículo 133. Figuras de Calidad Diferenciada de Produc"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-21",
+      "Artículo 21. Designación, denominación y presentación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-26",
+      "Artículo 26. Ámbito de la protección."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "vigiladas": [
@@ -103941,6 +104529,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción y domicilio."
     ]
   ],
   "vigo": [
@@ -104701,6 +105313,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-14",
+      "Artículo 14. Categorías de personal docente e investiga"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-36",
+      "Artículo 36. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-15",
+      "Artículo 15. Obligaciones y efectos de los museos y col"
     ]
   ],
   "viceconsejeria": [
@@ -105731,6 +106367,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Mecanismos de control del potencial vitícol"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaraciones de producción y de existenci"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "viticultora": [
@@ -105939,6 +106629,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
     ]
   ],
   "vinicola": [
@@ -105983,6 +106679,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-49",
       "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-14",
+      "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-49",
+      "Artículo 49. Definición."
     ]
   ],
   "vinas": [
@@ -106165,6 +106879,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
     ]
   ],
   "vinilos": [
@@ -106571,6 +107303,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Creación."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "viticultoras": [
@@ -106749,6 +107487,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva autonómica de derechos de plantació"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-11",
+      "Artículo 11. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-28",
+      "Artículo 28. Solicitud de reconocimiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
     ]
   ],
   "vitivinicultura": [
@@ -107239,6 +108007,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "videollamadas": [
@@ -108927,6 +109701,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "viciado": [
@@ -108953,6 +109739,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-37",
       "Artículo 37. Tribunal de Justicia de la Unión Europea."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "vieren": [
@@ -111105,6 +111903,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "viviere": [
@@ -112319,6 +113123,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen sancionador."
     ]
   ],
   "victorias": [
@@ -114045,6 +114861,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-36",
       "Artículo 36. Composición."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title4",
+      "art-16",
+      "Artículo 16. Consejo Andaluz del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-66",
+      "Artículo 66. Composición y funcionamiento."
     ]
   ],
   "viroides": [
@@ -114453,6 +115299,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
     ]
   ],
   "victimocentrico": [
@@ -114815,6 +115673,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-33",
       "Artículo 33. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "vigna": [
@@ -115179,6 +116043,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-65",
       "Artículo 65. Villas, ciudad y troncalidad."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-44",
+      "Artículo 44. Apartamentos turísticos."
     ]
   ],
   "virica": [
@@ -115495,6 +116365,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-65",
       "Artículo 65. Medidas de seguridad en espectáculos y act"
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "visiten": [
@@ -117985,6 +118861,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones en materia de incendios fores"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "virutas": [
@@ -118451,6 +119333,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-11",
+      "Artículo 11. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-70",
+      "Artículo 70. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-71",
+      "Artículo 71. Incoación e instrucción del expediente."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-73",
+      "Artículo 73. Resolución del expediente."
     ]
   ],
   "visbreaking": [
@@ -118563,6 +119493,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "viciadas": [
@@ -118867,6 +119803,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "villablanca": [
@@ -119975,6 +120917,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-12",
+      "Artículo 12. Transportes."
     ]
   ],
   "vincularlos": [
@@ -120039,6 +120987,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-75",
       "Artículo 75. Formación y fomento de la transferencia te"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
     ]
   ],
   "videoatencion": [
@@ -120369,6 +121323,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title4",
+      "art-16",
+      "Artículo 16. Consejo Andaluz del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-66",
+      "Artículo 66. Composición y funcionamiento."
     ]
   ],
   "vigorosa": [
@@ -121103,6 +122075,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Afectación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-7",
+      "Artículo 7. La afectación y sus formas."
     ]
   ],
   "viandantes": [
@@ -121123,6 +122101,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "videodiscos": [

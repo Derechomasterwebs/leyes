@@ -26837,6 +26837,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-47",
       "Artículo 47. Instrumentos técnicos."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-187",
+      "Artículo 187. Modificación de la disposición adicional "
     ]
   ],
   "identificables": [
@@ -29799,6 +29805,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-40",
+      "Artículo 40. Clasificación."
     ]
   ],
   "identificandose": [
@@ -30843,6 +30855,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ideales": [
@@ -31903,6 +31921,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación, naturaleza y contenido."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos de las competiciones y concurso"
     ]
   ],
   "idi": [
@@ -32161,6 +32185,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-12",
       "Artículo 12. Convivencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos de las personas destinatarias de "
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "ideologia": [
@@ -32919,6 +32955,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos del sistema universitario vasco."
     ]
   ],
   "identificarlas": [
@@ -33553,6 +33595,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-15",
       "Artículo 15. Acreditación e identificación de los perro"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "idem": [
@@ -34471,6 +34519,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-9",
       "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de Turismos Específicos."
     ]
   ],
   "identitarias": [

@@ -15793,6 +15793,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-38",
       "Artículo 38. Aceptación o denegación de la solicitud de"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "llegado": [
@@ -18627,6 +18633,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-37",
       "Artículo 37. Competencia en materia de procedimientos d"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "llamada": [
@@ -23015,6 +23027,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-31",
       "Artículo 31. Evaluación de las políticas públicas: conc"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title6",
+      "art-19",
+      "Artículo 19. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-81",
+      "Artículo 81. Concepto."
     ]
   ],
   "llevare": [
@@ -23337,6 +23361,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "llevarlos": [
@@ -25123,6 +25153,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-45",
       "Artículo 45. Tarjeta de salud de deportista."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-45",
+      "Artículo 45. Compatibilidad en el mismo inmueble de dis"
     ]
   ],
   "llaves": [
@@ -25491,6 +25527,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-45",
+      "Artículo 45. Compatibilidad en el mismo inmueble de dis"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-64",
+      "Artículo 64. Apartamentos turísticos."
     ]
   ],
   "llevo": [
@@ -27175,6 +27223,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-80",
       "Artículo 80. Definición y clasificación de las estacion"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-43",
+      "Artículo 43. Estaciones de viajeros."
     ]
   ],
   "lleida": [
@@ -27527,6 +27581,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del artículo 8 del texto refun"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del artículo 11 del texto refu"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del artículo 35 del texto ref"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del artículo 37 del texto ref"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación del artículo 38 del texto ref"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación del artículo 39 del texto ref"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del artículo 44 del texto ref"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "llanes": [
@@ -28033,6 +28135,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "llevandolas": [

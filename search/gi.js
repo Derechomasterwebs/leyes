@@ -3619,6 +3619,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title4",
+      "art-35",
+      "Artículo 35. Constitución."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
     ]
   ],
   "giese": [
@@ -4487,6 +4505,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "girandose": [

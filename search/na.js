@@ -3843,6 +3843,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-152",
+      "Artículo 152. Modificación del artículo 2 de la Ley 10/"
     ]
   ],
   "nauticas": [
@@ -4733,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
     ]
   ],
   "navegaciones": [
@@ -11433,6 +11445,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "naval": [
@@ -13753,6 +13771,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-130",
       "Artículo 130. Comunicación previa."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-155",
+      "Artículo 155. Modificación del artículo 7 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "navegabilidad": [
@@ -17657,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-53",
       "Artículo 53. Condición de gallego/a retornado/a."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-101",
+      "Artículo 101. Modificación del artículo 3 de la Ley 25/"
     ]
   ],
   "nacido": [
@@ -29567,6 +29609,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "naranja": [
@@ -30741,6 +30801,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "naeo": [
@@ -32211,6 +32277,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "narrar": [
@@ -33747,6 +33819,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "nacra": [

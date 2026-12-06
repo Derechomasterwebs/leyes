@@ -8479,6 +8479,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-37",
       "Artículo 37. Reclamaciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-62",
+      "Artículo 62. Pensiones."
     ]
   ],
   "homogeneidad": [
@@ -11241,6 +11247,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-87",
       "Artículo 87. La formación del sector profesional."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento."
     ]
   ],
   "horarios": [
@@ -22617,6 +22629,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del título III del texto refu"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación por grupos de los establecim"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-45",
+      "Artículo 45. Compatibilidad en el mismo inmueble de dis"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-8",
+      "Artículo 8. Reservas en los alojamientos turísticos y o"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-56",
+      "Artículo 56. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-57",
+      "Artículo 57. Hoteles."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-58",
+      "Artículo 58. Clasificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-59",
+      "Artículo 59. Hotel apartamento."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-61",
+      "Artículo 61. Hotel talaso."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-62",
+      "Artículo 62. Pensiones."
     ]
   ],
   "hostales": [
@@ -22739,6 +22811,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación por grupos de los establecim"
     ]
   ],
   "hosteleria": [
@@ -30759,6 +30837,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-104",
       "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "homologada": [
@@ -31103,6 +31187,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-19445",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-19048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-18550",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-17402",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
     ]
   ],
   "hotelera": [
@@ -33145,6 +33259,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Actividades reglamentadas."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios turísticos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-68",
+      "Artículo 68. Agroturismo."
     ]
   ],
   "homologables": [
@@ -33243,6 +33369,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. La Comisión Asesora."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-46",
+      "Artículo 46. Titulaciones."
     ]
   ],
   "horquilla": [
@@ -38121,6 +38253,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-67",
+      "Artículo 67. Establecimientos de turismo rural."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-69",
+      "Artículo 69. Hospederías rurales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen de explotación."
     ]
   ],
   "hornos": [
@@ -39139,6 +39289,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title4",
+      "art-23",
+      "Artículo 23. El Plan Hidrológico de la Demarcación Hidr"
     ]
   ],
   "how": [
@@ -39655,6 +39811,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Homologación."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a la universidad."
     ]
   ],
   "homologarse": [
@@ -40915,6 +41077,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title4",
+      "art-12",
+      "Artículo 12. Medidas generales de fomento."
     ]
   ],
   "horquillas": [
@@ -40971,6 +41139,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-150",
       "Artículo 150. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-57",
+      "Artículo 57. Sanciones."
     ]
   ],
   "honorarias": [
@@ -43003,6 +43177,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Unidad de convivencia. Criterios y reglas "
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipos de establecimientos de alojamiento t"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación por grupos de los establecim"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-55",
+      "Artículo 55. Tipos de establecimientos de alojamiento t"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-56",
+      "Artículo 56. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-61",
+      "Artículo 61. Hotel talaso."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-76",
+      "Artículo 76. Exclusiones."
     ]
   ],
   "homogeneizados": [
@@ -43345,6 +43561,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "homonimas": [
@@ -43417,6 +43639,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "homogeneamente": [
@@ -43489,6 +43717,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre accesibilidad"
     ]
   ],
   "homogeneizaciones": [
@@ -43571,6 +43805,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-11",
+      "Artículo 11. Reservas en los sistemas de comunicación."
     ]
   ],
   "hostilidad": [
@@ -47251,6 +47491,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-59",
+      "Artículo 59. Hotel apartamento."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-61",
+      "Artículo 61. Hotel talaso."
     ]
   ],
   "horticultor": [
@@ -48665,6 +48923,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-65",
       "Artículo 65. Faltas muy graves en el ámbito docente."
+    ]
+  ],
+  "hostal": [
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-62",
+      "Artículo 62. Pensiones."
     ]
   ]
 };

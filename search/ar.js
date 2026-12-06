@@ -8055,6 +8055,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "arqueo": [
@@ -10383,6 +10395,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de constitución."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-17",
+      "Artículo 17. La Asamblea General."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación y elección de candidatos a la"
     ]
   ],
   "armas": [
@@ -11347,6 +11389,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "articulacion": [
@@ -13717,6 +13765,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. De la Red Gallega de Información Juvenil."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-21",
+      "Artículo 21. Programas de promoción industrial."
     ]
   ],
   "articule": [
@@ -30345,6 +30399,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-89",
       "Artículo 89. Formalización de determinados negocios jur"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-48",
+      "Artículo 48. Formalización."
     ]
   ],
   "arriben": [
@@ -38045,6 +38105,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-74",
       "Artículo 74. Modificación de la Ley 4/1980."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-19",
+      "Artículo 19. El contrato-programa."
     ]
   ],
   "aranceles": [
@@ -38539,6 +38605,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Directrices generales sobre operaciones de "
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-57",
+      "Artículo 57. Adición de las disposiciones adicionales s"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-89",
+      "Artículo 89. Reestructuración del patrimonio empresaria"
     ]
   ],
   "arbitrarse": [
@@ -38727,6 +38805,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-58",
+      "Artículo 58. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-85",
+      "Artículo 85. Vinculación al fin de los bienes o derecho"
     ]
   ],
   "arbitrara": [
@@ -39167,6 +39263,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-50",
+      "Artículo 50. Reforma de las estructuras comerciales."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-39",
+      "Artículo 39. Exenciones y reducciones de precios públic"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho a becas y créditos."
     ]
   ],
   "armonizadas": [
@@ -40533,6 +40647,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-57",
       "Artículo 57. Valoración de los servicios traspasados."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de funcionamiento del Consejo de A"
     ]
   ],
   "armonizada": [
@@ -44565,6 +44685,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Adolescentes y jóvenes embarazadas."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
     ]
   ],
   "arquitectura": [
@@ -47217,6 +47343,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificación del artículo 6 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-93",
+      "Artículo 93. Fiestas de interés turístico de Galicia."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arte": [
@@ -48583,6 +48727,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-28",
+      "Artículo 28. Servicios mínimos de los municipios turíst"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-63",
+      "Artículo 63. Posadas."
     ]
   ],
   "arruina": [
@@ -49369,6 +49525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-18",
+      "Artículo 18. Vehículos."
     ]
   ],
   "arrendador": [
@@ -52335,6 +52497,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-41",
       "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "arrendados": [
@@ -52859,6 +53027,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-39",
+      "Artículo 39. Transportes privados complementarios."
     ]
   ],
   "arquitectonicas": [
@@ -56207,6 +56381,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-23",
       "Artículo 23. Composición del Consejo Extremeño para la "
+    ],
+    [
+      "BOE-A-2012-541",
+      "title6",
+      "art-24",
+      "Artículo 24. Creación."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title6",
+      "art-25",
+      "Artículo 25. Composición."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-22",
+      "Artículo 22. Profesoras y profesores colaboradores."
     ]
   ],
   "arrendatarios": [
@@ -59451,6 +59643,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección del patrimonio natural y cultur"
     ]
   ],
   "arco": [
@@ -64423,6 +64621,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "aragones": [
@@ -69701,6 +69905,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title2",
+      "art-5",
+      "Artículo 5. Políticas activas de fomento del trabajo au"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title5",
+      "art-31",
+      "Artículo 31. Docencia y formación continuada."
     ]
   ],
   "armonico": [
@@ -70201,6 +70417,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones del Consejo de Capitalidad."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title3",
+      "art-5",
+      "Artículo 5. Planificación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title8",
+      "art-41",
+      "Artículo 41. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-21",
+      "Artículo 21. Programas de promoción industrial."
     ]
   ],
   "arroje": [
@@ -71553,6 +71793,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "arborea": [
@@ -73709,6 +73961,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-84",
       "Artículo 84. Procedimiento para la declaración de finca"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva autonómica de derechos de plantació"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-8",
+      "Artículo 8. Regularización de superficies de viñedo."
     ]
   ],
   "armonizara": [
@@ -75459,6 +75735,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "arboladas": [
@@ -78563,6 +78851,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-62",
+      "Artículo 62. Utilización del bien arrendado."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-63",
+      "Artículo 63. Resolución anticipada del contrato."
     ]
   ],
   "arrendaticia": [
@@ -81465,6 +81771,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "armonizados": [
@@ -84347,6 +84659,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos del Plan estratégico de juventud "
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber general de colaboración."
     ]
   ],
   "articuladas": [
@@ -86843,6 +87161,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "arrendar": [
@@ -87391,6 +87721,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-114",
       "Artículo 114. Régimen general."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-60",
+      "Artículo 60. Órganos competentes para el arrendamiento "
     ]
   ],
   "arrendando": [
@@ -87593,6 +87929,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "arada": [
@@ -90199,6 +90541,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Declaración de zonas de protección."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "armados": [
@@ -92009,6 +92381,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones leves."
     ]
   ],
   "arrancados": [
@@ -92211,6 +92601,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
     ]
   ],
   "arrancado": [
@@ -93515,6 +93917,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-54",
       "Artículo 54. Competencias locales."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad comercial. Concepto."
     ]
   ],
   "arreglistas": [
@@ -93887,6 +94295,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-149",
+      "Artículo 149. Modificación del anexo 1 de la Ley 5/1998"
     ]
   ],
   "arriesguen": [
@@ -95029,6 +95443,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de la violencia sobre la mujer."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-39",
+      "Artículo 39. Exenciones y reducciones de precios públic"
     ]
   ],
   "articulo102": [
@@ -95841,6 +96261,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de medidas de eficiencia energética."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
     ]
   ],
   "arbitrarias": [
@@ -98161,6 +98599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "arriar": [
@@ -98635,6 +99079,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "arlanza": [
@@ -99999,6 +100449,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "aries": [
@@ -100941,6 +101397,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligación de arranque."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-8",
+      "Artículo 8. Regularización de superficies de viñedo."
     ]
   ],
   "arcen": [
@@ -102701,6 +103163,96 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-83",
       "Artículo 83. Control de ventas."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "arrendarlos": [
@@ -104179,6 +104731,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "arrendaticios": [
@@ -105973,6 +106531,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-163",
       "Artículo 163. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-57",
+      "Artículo 57. Criterios para la determinación y graduaci"
     ]
   ],
   "aramidica": [
@@ -106743,6 +107307,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-44",
       "Artículo 44. El Consejo de Coordinación de Bienestar So"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-108",
+      "Artículo 108. Modificación del artículo 50 de la Ley 12"
     ]
   ],
   "arrancaron": [
@@ -106969,6 +107539,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas en el ámbito de la vivienda."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-49",
+      "Artículo 49. Principios ordenadores."
     ]
   ],
   "arcangel": [
@@ -107713,6 +108289,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "artificialidad": [
@@ -107915,6 +108497,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-14",
       "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "arribados": [
@@ -109017,6 +109605,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Los Programas Estadísticos Anuales."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title14",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title14",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "arbolitz": [
@@ -109071,6 +109677,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-104",
       "Artículo 104."
+    ]
+  ],
+  "arakil": [
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ]
 };

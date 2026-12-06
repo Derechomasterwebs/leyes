@@ -9143,6 +9143,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "botella": [
@@ -12085,6 +12091,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title8",
+      "art-47",
+      "Artículo 47. Exenciones y bonificaciones."
     ]
   ],
   "bombeo": [
@@ -12675,6 +12687,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bonald": [
@@ -13243,6 +13261,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-39",
       "Artículo 39. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title4",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title13",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-99",
+      "Artículo 99. Adición de una disposición adicional a la "
     ]
   ],
   "bocas": [
@@ -15435,6 +15477,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title25",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "bombas": [
@@ -17631,6 +17679,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-19",
+      "Artículo 19. Adición de una disposición adicional al te"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaraciones de producción y de existenci"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
     ]
   ],
   "bolsos": [
@@ -18119,6 +18209,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "boya": [
@@ -18163,6 +18265,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "botanico": [
@@ -21773,6 +21881,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title28",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "borrado": [
@@ -23881,6 +23995,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "boboras": [
@@ -24961,6 +25081,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-13",
       "Artículo 13. Tramitación y efectos de la delimitación d"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title3",
+      "art-13",
+      "Artículo 13. Promoción de la accesibilidad."
     ]
   ],
   "bottom": [
@@ -25029,6 +25155,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial y capitalidad."
+    ]
+  ],
+  "botrinos": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

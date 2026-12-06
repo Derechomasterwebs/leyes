@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "kmy": [

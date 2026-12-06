@@ -29093,6 +29093,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-13",
       "Artículo 13. Calificación provisional."
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-2",
+      "Artículo 2. Tipo de gravamen reducido del Impuesto Gene"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "galvanicos": [
@@ -30505,6 +30529,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-2",
+      "Artículo 2. Tipo de gravamen reducido del Impuesto Gene"
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-43",
+      "Artículo 43. Estaciones de viajeros."
     ]
   ],
   "gaseosas": [
@@ -33907,6 +33949,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-28",
+      "Artículo 28. Servicios mínimos de los municipios turíst"
     ]
   ],
   "gallegas": [
@@ -37043,6 +37091,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-20",
       "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-27",
+      "Artículo 27. Modificación del preámbulo de la Ley 2/199"
     ]
   ],
   "ganados": [
@@ -41703,6 +41757,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Clasificación de las instalaciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-159",
+      "Artículo 159. Modificación del artículo 8 de la Ley 12/"
     ]
   ],
   "gastar": [
@@ -42153,6 +42213,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "gava": [
@@ -43573,6 +43639,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-73",
       "Artículo 73. Declaración de obras de interés general."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "gandarilla": [
@@ -43643,6 +43715,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del artículo 18 del texto refu"
     ]
   ],
   "gallocanta": [
@@ -44193,6 +44271,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. La promoción y reconocimiento de los produc"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-32",
+      "Artículo 32. Promoción y comercialización."
     ]
   ],
   "gana": [
@@ -44859,6 +44949,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción y domicilio."
     ]
   ],
   "gamiento": [
@@ -46441,6 +46555,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
     ]
   ],
   "gargantillo": [
@@ -46479,6 +46599,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-30",
       "Artículo 30. Ceses."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-70",
+      "Artículo 70. Pago aplazado del precio de venta."
     ]
   ],
   "garaballes": [
@@ -46633,6 +46759,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "gayfobia": [
@@ -46767,6 +46899,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-135",
       "Artículo 135. Fomento y promoción de la calidad agroali"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "gastronomicos": [

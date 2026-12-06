@@ -2297,6 +2297,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios generales."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-36",
+      "Artículo 36. Acceso y permanencia en los establecimient"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-48",
+      "Artículo 48. Tarifas."
     ]
   ],
   "uso": [
@@ -5581,6 +5593,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "usados": [
@@ -12829,6 +12847,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-111",
       "Artículo 111. Régimen económico."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-70",
+      "Artículo 70. Pago aplazado del precio de venta."
     ]
   ],
   "usura": [
@@ -13251,6 +13275,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-25",
       "Artículo 25. Instituto Valenciano de la Exportación, SA"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "usara": [
@@ -14497,6 +14527,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Propietarios y usuarios."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-112",
+      "Artículo 112. Aseguramiento."
     ]
   ],
   "usufructuarias": [
@@ -15075,6 +15111,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-122",
+      "Artículo 122. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-127",
+      "Artículo 127. Infracciones."
     ]
   ],
   "usurpados": [
@@ -15609,6 +15657,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-9",
       "Artículo 9. Investigación, recuperación posesoria, deli"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-127",
+      "Artículo 127. Infracciones."
     ]
   ],
   "usucapir": [

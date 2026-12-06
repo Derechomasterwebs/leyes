@@ -40155,6 +40155,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del Consejo de Administración."
     ]
   ],
   "semana": [
@@ -50569,6 +50575,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-16",
       "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-9",
+      "Artículo 9. Afectaciones secundarias."
     ]
   ],
   "servidores": [
@@ -60101,6 +60113,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del título III del texto refu"
+    ],
+    [
+      "BOE-A-2011-19452",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción del empleo."
     ]
   ],
   "semestral": [
@@ -65211,6 +65229,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusulas generales."
     ]
   ],
   "senalen": [
@@ -75647,6 +75671,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Sistema de gestión de la accesibilidad uni"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "sello": [
@@ -96051,6 +96081,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-53",
       "Artículo 53. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-80",
+      "Artículo 80. Bares."
     ]
   ],
   "severa": [
@@ -96907,6 +96943,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Registro de Fianzas."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-24",
+      "Artículo 24. Venta con rebaja."
     ]
   ],
   "secuelas": [
@@ -102563,6 +102605,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "segregada": [
@@ -118255,6 +118303,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Detección de situaciones que comportan dis"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-35",
+      "Artículo 35. Modificación del artículo 18 del texto úni"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "semovientes": [
@@ -119417,6 +119483,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5",
       "Artículo 5. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "separador": [
@@ -120021,6 +120093,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-26",
       "Artículo 26. Formalización del acceso y costes."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-79",
+      "Artículo 79. Cafeterías."
     ]
   ],
   "selladas": [
@@ -120149,6 +120227,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-27",
       "Artículo 27. Obligación formal de los empresarios dedic"
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title7",
+      "art-68",
+      "Artículo 68. Organización."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "semestrales": [
@@ -123101,6 +123191,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-23",
+      "Artículo 23. Exclusividad."
     ]
   ],
   "secretariado": [
@@ -123683,6 +123779,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-44",
       "Artículo 44. Creación de nuevos servicios públicos."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-20",
+      "Artículo 20. Acuerdo de establecimiento."
     ]
   ],
   "selectiva": [
@@ -124755,6 +124857,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusulas generales."
     ]
   ],
   "servidas": [
@@ -125589,6 +125697,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-68",
       "Artículo 68. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-10",
+      "Artículo 10. Reservas en el transporte."
     ]
   ],
   "sendos": [
@@ -127687,6 +127801,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-73",
+      "Artículo 73. Trámites previos."
     ]
   ],
   "segregue": [
@@ -128645,6 +128765,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-57",
       "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "sectorialmente": [
@@ -133507,6 +133639,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-14",
       "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-56",
+      "Artículo 56. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-23",
+      "Artículo 23. Geodestinos turísticos."
     ]
   ],
   "sepa": [
@@ -134211,6 +134355,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-78",
       "Artículo 78. Planes especiales de actuación en situacio"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos medioambientales para las aguas "
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-20",
+      "Artículo 20. Los objetivos ambientales en los casos de "
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title7",
+      "art-38",
+      "Artículo 38. Obras hidráulicas de interés general de la"
     ]
   ],
   "sequia": [
@@ -135397,6 +135559,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
     ]
   ],
   "semestres": [
@@ -138199,6 +138379,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-37",
       "Artículo 37. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "serias": [
@@ -139601,6 +139787,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-19",
       "Artículo 19. Distancias y emplazamiento."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-97",
+      "Artículo 97. Modificación del artículo 6 de la Ley 31/1"
     ]
   ],
   "semiurbana": [
@@ -139627,6 +139819,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-212",
       "Artículo 212. Modificación de la Ley 31/1991 (ordenació"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-98",
+      "Artículo 98. Modificación del artículo 8 de la Ley 31/1"
     ]
   ],
   "separata": [
@@ -140089,6 +140287,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Agrupaciones empresariales innovadoras y o"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "severos": [
@@ -145707,6 +145911,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos de las competiciones y concurso"
     ]
   ],
   "semipresenciales": [
@@ -146459,6 +146669,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Ámbito material."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "semiperiodos": [
@@ -147551,6 +147767,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "semielaborado": [
@@ -147715,6 +147937,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-22",
       "Artículo 22. Composición y adscripción."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "sebc": [
@@ -147861,6 +148089,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "senalaba": [
@@ -150109,6 +150343,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-28",
       "Artículo 28. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
     ]
   ],
   "sebo": [
@@ -152683,6 +152923,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes generales de los museos y coleccio"
     ]
   ],
   "sedimentacion": [
@@ -153681,6 +153933,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio de responsabilidad social."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "secuestrados": [
@@ -154379,6 +154637,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-24",
       "Artículo 24. Implantación de redes separativas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-33",
+      "Artículo 33. Principios generales de prestación de los "
     ]
   ],
   "selector": [
@@ -155273,6 +155537,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "senalandole": [
@@ -162497,6 +162767,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-64",
       "Artículo 64. Presas y pasos piscícolas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sexenal": [
@@ -164803,6 +165079,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-59",
       "Artículo 59. Aprendizaje en la formación no reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la Formación no reglada."
     ]
   ],
   "senyor": [
@@ -165179,6 +165461,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-59",
       "Artículo 59. Declaración de utilidad pública del derrib"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "sensoras": [
@@ -166169,6 +166457,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "segregarlas": [
@@ -168445,6 +168739,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ]
+  ],
+  "segurtasun": [
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

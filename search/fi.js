@@ -41251,6 +41251,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-39",
       "Artículo 39. De las tarifas."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes de las personas voluntarias."
     ]
   ],
   "firmeza": [
@@ -56431,6 +56437,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Régimen de acceso."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-96",
+      "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
     ]
   ],
   "finalizara": [
@@ -71537,6 +71555,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Informes."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-67",
+      "Artículo 67. Planificación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-50",
+      "Artículo 50. Medios instrumentales."
     ]
   ],
   "filosoficas": [
@@ -74861,6 +74891,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-19",
+      "Artículo 19. Actas."
     ]
   ],
   "finanzas": [
@@ -78315,6 +78351,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-41",
       "Artículo 41. Tramitación."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "fiabilidad": [
@@ -82467,6 +82509,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-55",
+      "Artículo 55. Definición."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-59",
+      "Artículo 59. Calidad turística."
     ]
   ],
   "figuraban": [
@@ -84735,6 +84789,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-25",
+      "Artículo 25. Venta de saldos."
     ]
   ],
   "financien": [
@@ -85903,6 +85963,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-35",
       "Artículo 35. Forma y contenido de convocatoria de la as"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-60",
+      "Artículo 60. Órganos competentes para el arrendamiento "
     ]
   ],
   "filial": [
@@ -98369,6 +98435,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Prolongación de la permanencia en el servic"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-24",
+      "Artículo 24. Profesoras y profesores eméritos y visitan"
     ]
   ],
   "fijase": [
@@ -98401,6 +98473,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisiones de seguimiento del Fondo de Rec"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "financiables": [
@@ -102901,6 +102979,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-42",
+      "Artículo 42. Contenido."
     ]
   ],
   "filtros": [
@@ -104253,6 +104337,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
     ]
   ],
   "fitogeneticos": [
@@ -105561,6 +105651,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Límite del gasto no financiero."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-92",
+      "Artículo 92. Los contratos-programa."
     ]
   ],
   "fisionables": [
@@ -110255,6 +110351,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-24",
+      "Artículo 24. Profesoras y profesores eméritos y visitan"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title9",
+      "art-110",
+      "Artículo 110. Control."
     ]
   ],
   "fijarlas": [
@@ -112401,6 +112509,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "fideicomisaria": [
@@ -114677,6 +114791,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2011-19048",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2011-19048",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-19048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-19048",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración General de"
     ]
   ],
   "filantropicas": [
@@ -115337,6 +115475,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "fijaciones": [
@@ -116671,6 +116815,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-72",
       "Artículo 72. Preparación, adjudicación y formalización "
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
     ]
   ],
   "filtrados": [
@@ -116903,6 +117053,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2011-19048",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fisioterapico": [
@@ -118211,6 +118367,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-19",
       "Artículo 19. Racionalización de entes públicos y otros "
+    ]
+  ],
+  "figuro": [
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ]
 };

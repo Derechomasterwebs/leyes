@@ -5887,6 +5887,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-44",
       "Artículo 44. De la promoción de la pesca."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-30",
+      "Artículo 30. Concesiones y autorizaciones."
     ]
   ],
   "libremente": [
@@ -21813,6 +21819,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-26",
       "Artículo 26. Planificación de infraestructuras."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-29",
+      "Artículo 29. Concesiones zonales."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-34",
+      "Artículo 34. Servicios públicos de baja utilización."
     ]
   ],
   "liderazgo": [
@@ -31593,6 +31611,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección de los Servicios Jurídicos."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificación del artículo 142 del texto ún"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-22",
+      "Artículo 22. Profesoras y profesores colaboradores."
     ]
   ],
   "limiten": [
@@ -32989,6 +33025,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-94",
       "Artículo 94. Período de liquidación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-52",
+      "Artículo 52. Modificación del artículo 86 de la Ley 18/"
     ]
   ],
   "liquidables": [
@@ -42549,6 +42591,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-25",
       "Artículo 25. Iniciativa social."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "litoral": [
@@ -43885,6 +43933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
     ]
   ],
   "licuados": [
@@ -54891,6 +54945,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Cláusula social referente a las condiciones"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-25",
+      "Artículo 25. Otorgamiento."
     ]
   ],
   "licite": [
@@ -57427,6 +57487,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-42",
       "Artículo 42. Liquidación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-52",
+      "Artículo 52. Modificación del artículo 86 de la Ley 18/"
     ]
   ],
   "liberales": [
@@ -66603,6 +66669,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-14",
+      "Artículo 14. Medidas limitativas."
     ]
   ],
   "liquidatorios": [
@@ -67301,6 +67373,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-55",
       "Artículo 55. Inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-78",
+      "Artículo 78. Enajenación de bienes y derechos litigioso"
     ]
   ],
   "litispendencia": [
@@ -69069,6 +69147,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "librara": [
@@ -70905,6 +70989,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-58",
+      "Artículo 58. El personal docente y la investigación."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-105",
+      "Artículo 105. Autorización de costes de personal."
     ]
   ],
   "libramientos": [
@@ -72927,6 +73029,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "limpias": [
@@ -74059,6 +74167,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-42",
       "Artículo 42. Sistema de información sobre el dopaje en "
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "ligas": [
@@ -75607,6 +75721,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-19",
       "Artículo 19. Creación del Fondo de Capital Semilla Mixt"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
     ]
   ],
   "liquidan": [
@@ -77993,6 +78119,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-78",
+      "Artículo 78. Enajenación de bienes y derechos litigioso"
     ]
   ],
   "librador": [
@@ -79319,6 +79451,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-24",
       "Artículo 24. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas cautelares."
     ]
   ],
   "liberalizadoras": [
@@ -80039,6 +80177,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-45",
       "Artículo 45. Liquidación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-53",
+      "Artículo 53. Modificación del artículo 90 de la Ley 18/"
     ]
   ],
   "liquidatorias": [
@@ -85239,6 +85383,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Gestión del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
     ]
   ],
   "listo": [
@@ -93459,6 +93609,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. Particularidades de la evaluación ambienta"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "limpiara": [
@@ -93713,6 +93875,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-122",
       "Artículo 122. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-45",
+      "Artículo 45. Derecho de adquisición preferente."
     ]
   ],
   "ligadura": [
@@ -97443,6 +97611,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-57",
       "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "liderando": [

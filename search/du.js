@@ -11871,6 +11871,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-85",
       "Artículo 85. Relación de Puestos de Trabajo y Plantilla"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de medidas cautelares en supuesto"
     ]
   ],
   "duodecima": [
@@ -13385,6 +13391,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-21",
+      "Artículo 21. Excepciones a la consecución de los objeti"
     ]
   ],
   "dudar": [
@@ -13749,6 +13761,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duchas": [
@@ -13967,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "duenos": [
@@ -14587,6 +14611,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Inmuebles vacantes y sin dueño conocid"
     ]
   ],
   "duplicaran": [
@@ -15189,6 +15219,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-22",
       "Artículo 22. Saldos de dudoso cobro o impagados."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento de utilización."
     ]
   ],
   "durar": [
@@ -15589,6 +15625,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-26",
+      "Artículo 26. Plazo de emisión de los dictámenes."
     ]
   ],
   "durabilidad": [
@@ -18659,6 +18701,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "durables": [
@@ -18757,6 +18805,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "dualizacion": [
+    [
+      "BOE-A-2011-19452",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ]
 };

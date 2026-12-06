@@ -10357,6 +10357,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Locales de apuestas."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "cruces": [
@@ -30113,6 +30119,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-412",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "credenciales": [
@@ -31047,6 +31059,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
     ]
   ],
   "creibles": [
@@ -34403,6 +34421,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "crie": [
@@ -38377,6 +38401,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "criminalizacion": [
@@ -40235,6 +40283,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "cruciales": [
@@ -40583,6 +40655,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la denominación y de los f"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-29",
+      "Artículo 29. Colaboración y coordinación."
     ]
   ],
   "cronico": [
@@ -41193,6 +41271,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-20",
       "Artículo 20. El Plan Estratégico del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2012-878",
+      "title1",
+      "art-3",
+      "Artículo 3. El Plan Estratégico del Trabajo Autónomo."
     ]
   ],
   "creador": [
@@ -41401,6 +41485,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-129",
       "Artículo 129. Clasificación en cuanto a su finalidad."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de Turismos Específicos."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-153",
+      "Artículo 153. Modificación del artículo 3 de la Ley 10/"
     ]
   ],
   "creativos": [
@@ -44401,6 +44497,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "cruzamiento": [
@@ -45989,6 +46091,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-16",
       "Artículo 16. Planificación de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención de las Administraciones local"
     ]
   ],
   "cremallera": [
@@ -46153,6 +46261,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "cri": [
@@ -47651,6 +47765,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "crecido": [
@@ -47985,6 +48105,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-175",
+      "Artículo 175. Modificación del anexo 1 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-177",
+      "Artículo 177. Adición de un anexo a la Ley 4/1998."
     ]
   ],
   "criptogamas": [
@@ -48071,6 +48209,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ]
+  ],
+  "cronometrados": [
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del artículo 20 de la Ley 9/19"
+    ]
+  ],
+  "creus": [
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-177",
+      "Artículo 177. Adición de un anexo a la Ley 4/1998."
     ]
   ]
 };

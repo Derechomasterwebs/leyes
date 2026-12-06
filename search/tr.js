@@ -4203,6 +4203,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-46",
+      "Artículo 46. Ubicación."
     ]
   ],
   "trabajo": [
@@ -7229,6 +7241,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-82",
       "Artículo 82. Condiciones de los centros de transporte y"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-155",
+      "Artículo 155. Modificación del artículo 7 de la Ley 10/"
     ]
   ],
   "transparente": [
@@ -8679,6 +8697,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-26",
+      "Artículo 26. Plazo de emisión de los dictámenes."
     ]
   ],
   "tramos": [
@@ -38529,6 +38553,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-80",
       "Artículo 80. Modificación de la Ley 10/1997."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-98",
+      "Artículo 98. Modificación del artículo 8 de la Ley 31/1"
     ]
   ],
   "transferidas": [
@@ -42685,6 +42721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Objeto social del emprendedor y el trabajad"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusulas generales."
     ]
   ],
   "tripartito": [
@@ -57607,6 +57649,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Definición, objetivos y naturaleza jurídica"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-106",
+      "Artículo 106. Modificación del artículo 9 de la 25/2002"
     ]
   ],
   "transmisibles": [
@@ -74735,6 +74783,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-58",
+      "Artículo 58. Declaraciones de interés turístico de Anda"
     ]
   ],
   "transitar": [
@@ -78471,6 +78525,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-38-bis",
       "Artículo 38 bis. Divulgación de sanciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "tramitado": [
@@ -85737,6 +85797,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title8",
+      "art-41",
+      "Artículo 41. Régimen jurídico."
     ]
   ],
   "transcripcion": [
@@ -86267,6 +86333,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-40",
       "Artículo 40. Acta de la asamblea general."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad de las limitaciones de acceso en"
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "transmitan": [
@@ -87109,6 +87187,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-2",
+      "Artículo 2. Tipo de gravamen reducido del Impuesto Gene"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con las Administraciones Públic"
     ]
   ],
   "transmitidos": [
@@ -98171,6 +98261,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-34",
       "Artículo 34. Aplicación del derecho privado a los contr"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
     ]
   ],
   "tradicional": [
@@ -100451,6 +100547,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-34",
       "Artículo 34. Personal del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
     ]
   ],
   "transitorias": [
@@ -110861,6 +110963,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-27",
       "Artículo 27. Naturaleza de las prestaciones."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "trimestral": [
@@ -118337,6 +118445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
     ]
   ],
   "transferiran": [
@@ -127137,6 +127251,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-33",
       "Artículo 33. Cambios de titularidad: supuestos especial"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-77",
+      "Artículo 77. Adición de la disposición adicional séptim"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-15",
+      "Artículo 15. Transmisibilidad."
     ]
   ],
   "tributacion": [
@@ -128815,6 +128941,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-62",
       "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title11",
+      "art-51",
+      "Artículo 51. Documentos de control."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-20",
+      "Artículo 20. Etiquetado."
     ]
   ],
   "transformados": [
@@ -131083,6 +131221,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito subjetivo y contenido material del d"
     ]
   ],
   "traductores": [
@@ -131833,6 +131977,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "tratantes": [
@@ -134631,6 +134787,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "transmite": [
@@ -137585,6 +137747,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "trasbordo": [
@@ -141783,6 +141951,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido del plan de actuación integral."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección del patrimonio natural y cultur"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-93",
+      "Artículo 93. Fiestas de interés turístico de Galicia."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "tramitadas": [
@@ -142819,6 +143017,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Flexibilidad y conexiones del sistema."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-43",
+      "Artículo 43. Estaciones de viajeros."
     ]
   ],
   "transitado": [
@@ -144623,6 +144827,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-172",
       "Artículo 172. Del Defensor de la cadena alimentaria."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del Consejo de Administración."
     ]
   ],
   "trabaja": [
@@ -146425,6 +146635,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-28",
       "Artículo 28. Evaluación del impacto en el uso de medios"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-101",
+      "Artículo 101. Modificación del artículo 3 de la Ley 25/"
     ]
   ],
   "transmitidas": [
@@ -149545,6 +149761,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-81",
       "Artículo 81. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "trienio": [
@@ -151119,6 +151353,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-10",
       "Artículo 10. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-7",
+      "Artículo 7. Turnos de vuelo."
     ]
   ],
   "trebep": [
@@ -152753,6 +152993,42 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibiciones de juego."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones generales"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de las usuarias y usuarios turíst"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-15",
+      "Artículo 15. Derecho a la tranquilidad e intimidad."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-109",
+      "Artículo 109. Infracciones leves."
     ]
   ],
   "trajera": [
@@ -153419,6 +153695,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaraciones de producción y de existenci"
     ]
   ],
   "trasladarlas": [
@@ -156199,6 +156487,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-66",
       "Artículo 66. Declaración de proyectos de interés region"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title6",
+      "art-19",
+      "Artículo 19. Áreas territoriales de prestación conjunta"
     ]
   ],
   "transcendencia": [
@@ -158351,6 +158645,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Ordenanzas municipales reguladoras de la v"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-15",
+      "Artículo 15. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-95",
+      "Artículo 95. Enajenación de títulos representativos del"
     ]
   ],
   "traspasen": [
@@ -159883,6 +160189,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de acción voluntaria."
     ]
   ],
   "tributara": [
@@ -167261,6 +167573,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Plan de actuación, informe y memoria anual."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "transcurren": [
@@ -167629,6 +167947,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-152",
+      "Artículo 152. Modificación del artículo 2 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tratare": [
@@ -168549,6 +168879,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-88",
       "Artículo 88. Racionalización de los contratos de transp"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-62",
+      "Artículo 62. Utilización del bien arrendado."
     ]
   ],
   "trascender": [
@@ -168739,6 +169075,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "trabar": [
@@ -170093,6 +170435,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-162",
       "Artículo 162. Reconocimiento de las organizaciones inte"
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title4",
+      "art-12",
+      "Artículo 12. Medidas generales de fomento."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de información y apoyo a la toma d"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-36",
+      "Artículo 36. Cooperación en el sector transformador-com"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-38",
+      "Artículo 38. La cadena de valor y la relación con los t"
     ]
   ],
   "transformadora": [
@@ -170251,6 +170623,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios orientadores de la investigación"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-28",
+      "Artículo 28. Nuevas tecnologías."
     ]
   ],
   "transpone": [
@@ -170685,6 +171063,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "transfer": [
@@ -172003,6 +172387,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-10",
+      "Artículo 10. Reservas en el transporte."
     ]
   ],
   "tranvia": [
@@ -172459,6 +172849,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "transportarlos": [
@@ -173175,6 +173571,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-144",
       "Artículo 144. Adjudicación de los bienes comunicados."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la información académica."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-95",
+      "Artículo 95. Precios públicos."
     ]
   ],
   "transgenica": [
@@ -173781,6 +174189,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-84",
+      "Artículo 84. Modificación del artículo 30 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "transmitirlas": [
@@ -175695,6 +176121,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-41",
       "Artículo 41. Tramitación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones generales"
     ]
   ],
   "trasversal": [
@@ -177153,6 +177585,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Calificación provisional."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "traen": [
@@ -178397,6 +178841,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-40",
+      "Artículo 40. Actas de inspección."
     ]
   ],
   "transmitiera": [
@@ -178435,6 +178885,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-162",
       "Artículo 162. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-29",
+      "Artículo 29. Transmisión de titularidad."
     ]
   ],
   "transmitirla": [
@@ -178569,6 +179025,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-31",
       "Artículo 31. Transmisión de oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-8",
+      "Artículo 8. De las licencias y las autorizaciones."
     ]
   ],
   "traducciones": [
@@ -180623,6 +181091,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "traslacional": [
@@ -181571,6 +182045,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "trasformacion": [
@@ -182361,6 +182841,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-124",
+      "Artículo 124. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-122",
+      "Artículo 122. Potestad de recuperación posesoria."
     ]
   ],
   "tra": [
@@ -182467,6 +182959,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "traer": [
@@ -182553,6 +183051,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de voluntariado."
     ]
   ],
   "trasatlanticos": [
@@ -186951,6 +187455,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-178",
+      "Artículo 178. Modificación del artículo 10 de la Ley 26"
     ]
   ],
   "traducen": [
@@ -191211,6 +191721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "trashumantes": [
@@ -191747,6 +192263,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
     ]
   ],
   "transceptores": [
@@ -191969,6 +192491,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-56",
       "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title14",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "trla": [
@@ -195995,6 +196529,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "trasladandoles": [
@@ -197085,6 +197625,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-89",
       "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "trafiquen": [
@@ -198191,6 +198737,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-55",
       "Artículo 55. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación del artículo 32 de la Ley 12/"
     ]
   ],
   "trikitixa": [
@@ -201075,6 +201627,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-553-25",
       "Artículo 553-25. Régimen general de adopción de acuerdo"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
     ]
   ],
   "truchera": [
@@ -202093,6 +202651,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración general d"
     ]
   ],
   "trasmitirsela": [
@@ -205085,6 +205649,150 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ]
+  ],
+  "trienalmente": [
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-43",
+      "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-38",
+      "Artículo 38. Observatorio Gallego de Acción Voluntaria."
+    ]
+  ],
+  "tridente": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "trabazon": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "trucheros": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "trascendiendo": [
+    [
+      "BOE-A-2011-18153",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen competencial."
+    ]
+  ],
+  "trenbide": [
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción y domicilio."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-11",
+      "Artículo 11. Presidencia."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-13",
+      "Artículo 13. La Secretaría General del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de funcionamiento del Consejo de A"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-15",
+      "Artículo 15. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-16",
+      "Artículo 16. Recursos económicos del ente."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal."
     ]
   ]
 };

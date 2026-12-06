@@ -4555,6 +4555,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de voluntariado."
     ]
   ],
   "beneficios": [
@@ -5971,6 +5977,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-18",
       "Artículo 18. Formación y capacitación de los profesiona"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-116",
+      "Artículo 116. Graduación de las sanciones."
     ]
   ],
   "bellas": [
@@ -7639,6 +7651,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos, deberes e incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "becas": [
@@ -12277,6 +12295,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-109",
       "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva autonómica de derechos de plantació"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-7",
+      "Artículo 7. Transferencias de derechos de replantación."
     ]
   ],
   "beneficencia": [
@@ -12977,6 +13007,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-39",
       "Artículo 39. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-76",
+      "Artículo 76. Exclusiones."
     ]
   ],
   "belico": [
@@ -13311,6 +13347,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes de las personas destinatarias de l"
     ]
   ],
   "becada": [
@@ -16091,6 +16133,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-26",
+      "Artículo 26. Personal investigador no contratado."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-38",
+      "Artículo 38. Becas, créditos y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-57",
+      "Artículo 57. Composición del personal investigador."
     ]
   ],
   "becarios": [
@@ -16357,6 +16417,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-38",
       "Artículo 38. Promoción de la acción voluntaria desde la"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-26",
+      "Artículo 26. Personal investigador no contratado."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho a becas y créditos."
     ]
   ],
   "benefica": [
@@ -17253,6 +17325,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-79",
+      "Artículo 79. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-66",
+      "Artículo 66. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-128",
+      "Artículo 128. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -17579,6 +17675,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-18",
       "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "belleza": [
@@ -17887,6 +17989,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de Turismos Específicos."
     ]
   ],
   "becario": [
@@ -17997,6 +18105,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-4",
       "Artículo 4. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-21",
+      "Artículo 21. Profesoras y profesores adjuntos."
     ]
   ],
   "bev": [
@@ -18667,6 +18781,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
     ]
   ],
   "beneficiase": [
@@ -19411,6 +19531,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-38",
       "Artículo 38. Promoción de la acción voluntaria desde la"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-26",
+      "Artículo 26. Personal investigador no contratado."
     ]
   ],
   "beneficiaban": [
@@ -20851,6 +20977,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "becerro": [
@@ -21355,6 +21487,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title14",
       "art-14-14",
       "Artículo 14.2-7 Especialidades."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-21",
+      "Artículo 21. Profesoras y profesores adjuntos."
     ]
   ],
   "bebe": [
@@ -21743,6 +21881,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-36",
       "Artículo 36. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-31",
+      "Artículo 31. Necesidad de título habilitante."
     ]
   ],
   "betunes": [

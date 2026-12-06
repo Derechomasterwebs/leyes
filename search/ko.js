@@ -673,6 +673,12 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2012-412",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de control económico."
     ]
   ],
   "kortezubi": [

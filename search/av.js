@@ -6871,6 +6871,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-24",
+      "Artículo 24. Tecnología e innovación."
     ]
   ],
   "avalista": [
@@ -13347,6 +13353,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-15",
       "Artículo 15. Consideración de los riesgos."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title4",
+      "art-23",
+      "Artículo 23. El Plan Hidrológico de la Demarcación Hidr"
     ]
   ],
   "avance": [
@@ -15099,6 +15117,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-13",
       "Artículo 13. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "avenencia": [
@@ -18515,6 +18539,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "averien": [
@@ -19853,6 +19883,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-39",
+      "Artículo 39. Beneficiarios."
     ]
   ],
   "avise": [
@@ -20073,6 +20109,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-14",
       "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-21",
+      "Artículo 21. Programas de promoción industrial."
     ]
   ],
   "avituallarse": [
@@ -20915,6 +20957,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "averiguado": [
@@ -21375,6 +21423,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-37",
       "Artículo 37. Reconocimiento y calificación de modalidad"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento."
     ]
   ],
   "avd": [
@@ -21985,6 +22039,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
     ]
   ],
   "avalan": [
@@ -22465,6 +22525,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de limitación a la densidad ganader"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "avecindado": [

@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
     ]
   ],
   "cheques": [
@@ -1297,6 +1303,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-102",
       "Artículo 102. Registro de Empresas del Sector Forestal."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
     ]
   ],
   "chocolaterias": [
@@ -1385,6 +1397,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-4",
+      "Articulo 4. Identificación y propiedad de los palomos d"
     ]
   ],
   "champinones": [
@@ -3347,6 +3365,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-41",
       "Artículo 41. Concepto."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-44",
+      "Artículo 44. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-64",
+      "Artículo 64. Apartamentos turísticos."
     ]
   ],
   "chirivel": [

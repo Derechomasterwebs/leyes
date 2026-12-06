@@ -279,6 +279,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title3",
       "art-22",
       "Artículo 22. Libre acceso a las reuniones del pleno."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
     ]
   ],
   "oyentes": [
@@ -287,6 +293,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title5",
       "art-83",
       "Artículo 83. Protección de los menores en el servicio d"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "oyeron": [

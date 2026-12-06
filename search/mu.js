@@ -13705,6 +13705,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title1",
+      "art-2",
+      "Artículo 2. Marco institucional de la salud."
     ]
   ],
   "mundial": [
@@ -15437,6 +15443,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Promoción de las obras e interpretaciones "
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
     ]
   ],
   "mutuo": [
@@ -39565,6 +39577,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-50",
       "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción en el Registro de Museos y Cole"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes generales de los museos y coleccio"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-16",
+      "Artículo 16. Relaciones con redes museísticas y con otr"
     ]
   ],
   "mueble": [
@@ -40365,6 +40395,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title3",
+      "art-11",
+      "Artículo 11. Personal."
     ]
   ],
   "mutualista": [
@@ -46973,6 +47009,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "museologicos": [
@@ -47799,6 +47841,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-92",
       "Artículo 92. Modificación de la Ley 17/1990."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-15",
+      "Artículo 15. Obligaciones y efectos de los museos y col"
     ]
   ],
   "museisticos": [
@@ -49075,6 +49135,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-92",
       "Artículo 92. Modificación de la Ley 17/1990."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title7",
+      "art-31",
+      "Artículo 31. Consejo Asesor de Museos."
     ]
   ],
   "museograficos": [
@@ -54575,6 +54659,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-23",
+      "Artículo 23. Mutación demanial."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-24",
+      "Artículo 24. Órganos competentes para la mutación deman"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-25",
+      "Artículo 25. Mutación demanial a favor de otras adminis"
     ]
   ],
   "mutilado": [
@@ -58641,6 +58743,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-45",
       "Artículo 45. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos."
     ]
   ],
   "muera": [
@@ -61067,6 +61175,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales de la ley."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-20",
+      "Artículo 20. Multifuncionalidad y diversificación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
     ]
   ],
   "multilingue": [
@@ -61561,6 +61687,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-33",
       "Artículo 33. Ingresos temporales de los fondos museísti"
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-13",
+      "Artículo 13. Concepto."
     ]
   ],
   "multiplicandolo": [

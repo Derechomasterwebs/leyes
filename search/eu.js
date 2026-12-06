@@ -7153,6 +7153,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-18",
       "Artículo 18. Promoción económica y empleo."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-92",
+      "Artículo 92. Medidas de promoción turística."
     ]
   ],
   "eurorregionales": [
@@ -9307,6 +9313,156 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros Vascos-Euskal etxeak."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestaciones en favor de los centros vascos"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-22",
+      "Artículo 22. Transferencias y subvenciones en favor de "
+    ],
+    [
+      "BOE-A-2012-412",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de control económico."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-37",
+      "Artículo 37. Acceso a la universidad."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción y domicilio."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-11",
+      "Artículo 11. Presidencia."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-13",
+      "Artículo 13. La Secretaría General del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de funcionamiento del Consejo de A"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-15",
+      "Artículo 15. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-16",
+      "Artículo 16. Recursos económicos del ente."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud, forma y momento de las consulta"
     ]
   ],
   "euskera": [
@@ -10229,6 +10385,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title4",
+      "art-12",
+      "Artículo 12. Del Consejo Asesor de Relaciones con las C"
     ]
   ],
   "euid": [
@@ -10997,6 +11159,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-63",
       "Artículo 63. Comisión de Seguridad Vial de Euskadi."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-66",
+      "Artículo 66. Composición y funcionamiento."
     ]
   ],
   "euskaldunizacion": [

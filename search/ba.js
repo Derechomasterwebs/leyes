@@ -4979,6 +4979,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title25",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "bancarios": [
@@ -8415,6 +8427,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-59",
+      "Artículo 59. Hotel apartamento."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-32",
+      "Artículo 32. El Registro de Zonas Protegidas."
     ]
   ],
   "balizadas": [
@@ -19835,6 +19889,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-51",
       "Artículo 51. Medidas de sensibilización y formación."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios turísticos."
     ]
   ],
   "bajas": [
@@ -23345,6 +23405,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-77",
+      "Artículo 77. Clasificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-80",
+      "Artículo 80. Bares."
     ]
   ],
   "bancaria": [
@@ -26961,6 +27039,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-149",
+      "Artículo 149. Modificación del anexo 1 de la Ley 5/1998"
     ]
   ],
   "basa": [
@@ -29615,6 +29699,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-86",
       "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-15",
+      "Artículo 15. La Dirección."
     ]
   ],
   "bancarias": [
@@ -36911,6 +37001,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
     ]
   ],
   "bachiller": [
@@ -40317,6 +40413,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-75",
       "Artículo 75. Modificación de la Ley 13/2009."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "barrio": [
@@ -40619,6 +40721,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-114",
       "Artículo 114. Registros de entrada y salida de document"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "balear": [
@@ -42211,6 +42319,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-34",
       "Artículo 34. Usos permitidos en el área de protección a"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "barcas": [
@@ -42285,6 +42399,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "banos": [
@@ -42925,6 +43045,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios turísticos."
     ]
   ],
   "baile": [
@@ -43203,6 +43329,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Artículo 16. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
     ]
   ],
   "bajos": [
@@ -44181,6 +44313,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-28",
       "Artículo 28. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-58",
+      "Artículo 58. Clasificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
     ]
   ],
   "barracas": [
@@ -46639,6 +46795,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-4",
+      "Artículo 4. De los usuarios."
     ]
   ],
   "basando": [
@@ -46877,6 +47039,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Sector privado."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title3",
+      "art-11",
+      "Artículo 11. Prestaciones en favor de los miembros de l"
     ]
   ],
   "barrera": [
@@ -47233,6 +47401,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
     ]
   ],
   "basar": [
@@ -47885,6 +48059,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-46",
+      "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-80",
+      "Artículo 80. Bares."
     ]
   ],
   "ballenera": [
@@ -49369,6 +49555,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bastare": [
@@ -51285,6 +51477,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "banat": [
@@ -51855,6 +52053,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bastanteados": [
@@ -53967,6 +54177,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "bayona": [
@@ -54027,6 +54243,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-28",
       "Artículo 28. Determinaciones en relación con la realiza"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "barca": [
@@ -54659,6 +54881,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-31",
       "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad de las limitaciones de acceso en"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-79",
+      "Artículo 79. Cafeterías."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-80",
+      "Artículo 80. Bares."
     ]
   ],
   "banderines": [
@@ -54947,6 +55187,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
     ]
   ],
   "ballet": [
@@ -56513,6 +56759,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
     ]
   ],
   "balleneros": [
@@ -57965,6 +58217,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "barrika": [
@@ -58577,6 +58835,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "baia": [
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ]
 };

@@ -8549,6 +8549,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayuntamientos en red."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-12",
+      "Artículo 12. Créditos por plazo no superior a un año."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title3",
+      "art-33",
+      "Artículo 33. Renegociación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title6",
+      "art-98",
+      "Artículo 98. Competencias."
     ]
   ],
   "eco": [
@@ -9711,6 +9729,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-20",
       "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo a las explotaciones calificadas como"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-19",
+      "Artículo 19. La aplicación de los objetivos ambientales"
     ]
   ],
   "ecologicos": [
@@ -10749,6 +10779,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-54",
       "Artículo 54. Consejo de Consumo de Extremadura."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido del plan de actuación integral."
     ]
   ],
   "eclesiasticas": [
@@ -12431,6 +12467,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-18",
       "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del artículo 11 del texto refu"
     ]
   ],
   "ecodiseno": [
@@ -15663,6 +15705,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-28",
+      "Artículo 28. Servicios turísticos."
     ]
   ],
   "ecirpfm": [
@@ -17095,6 +17143,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de Turismos Específicos."
     ]
   ],
   "ecuestres": [

@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-74",
       "Artículo 74. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-8",
+      "Artículo 8. Administración industrial."
     ]
   ],
   "globales": [

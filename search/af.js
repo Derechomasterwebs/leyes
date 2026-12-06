@@ -16055,6 +16055,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-29",
       "Artículo 29. Expulsión de los socios."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-43",
+      "Artículo 43. Comunicación de cambios no sustanciales y "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-44",
+      "Artículo 44. Actuación administrativa de comprobación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-58",
+      "Artículo 58. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-116",
+      "Artículo 116. Procedimiento de inspección."
     ]
   ],
   "afiliado": [
@@ -16853,6 +16877,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title12",
       "art-175",
       "Artículo 175. Criterios de representatividad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-34",
+      "Artículo 34. Modificación del artículo 14 del texto úni"
     ]
   ],
   "afirmativo": [
@@ -17655,6 +17685,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-25",
+      "Artículo 25. Mutación demanial a favor de otras adminis"
     ]
   ],
   "afiliados": [
@@ -18727,6 +18763,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-16",
       "Artículo 16. Ejercicio del cargo."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-23",
+      "Artículo 23. Derechos."
     ]
   ],
   "afronta": [
@@ -21215,6 +21263,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley y principio de no discrimi"
     ]
   ],
   "afloren": [
@@ -21621,6 +21675,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de los entes locales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-9",
+      "Artículo 9. Afectaciones secundarias."
     ]
   ],
   "afectarlo": [
@@ -23851,6 +23911,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación parcial de la Ley 17/1997, de"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title3",
+      "art-13",
+      "Artículo 13. Promoción de la accesibilidad."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-28",
+      "Artículo 28. Servicios mínimos de los municipios turíst"
     ]
   ],
   "afirmada": [
@@ -26375,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-9",
+      "Artículo 9. Promoción."
     ]
   ],
   "aficion": [
@@ -26419,6 +26503,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "afiliarse": [
@@ -27121,6 +27211,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglamentaciones específicas."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-83",
+      "Artículo 83. Modificación del artículo 24 de la Ley 11/"
     ]
   ],
   "afecciones": [
@@ -28903,6 +28999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan económico-financiero de saneamiento."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-41",
+      "Artículo 41. Formalización."
     ]
   ],
   "afirma": [
@@ -30153,6 +30255,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de cobertura."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title2",
+      "art-3",
+      "Artículo 3. Administraciones públicas competentes en ma"
     ]
   ],
   "afectivo": [
@@ -32629,6 +32737,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-54",
       "Artículo 54. Órganos especiales de administración."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
     ]
   ],
   "afianzamientos": [
@@ -34409,6 +34523,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-13",
       "Artículo 13. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-34",
+      "Artículo 34. Modificación del artículo 14 del texto úni"
     ]
   ],
   "afeitado": [
@@ -35097,6 +35217,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ]
+  ],
+  "afianzadores": [
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-42",
+      "Artículo 42. Contenido."
     ]
   ]
 };

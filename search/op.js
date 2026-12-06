@@ -12149,6 +12149,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-25",
       "Artículo 25. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title4",
+      "art-13",
+      "Artículo 13. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen de explotación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "operadores": [
@@ -16163,6 +16181,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-112",
       "Artículo 112. Enseñanzas elementales y profesionales de"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "oportuna": [
@@ -28393,6 +28417,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-14",
+      "Artículo 14. Agentes colaboradores."
     ]
   ],
   "opere": [
@@ -38333,6 +38363,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura y relaciones de los planes de es"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la información académica."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-95",
+      "Artículo 95. Precios públicos."
     ]
   ],
   "opositor": [
@@ -41243,6 +41285,78 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-25",
+      "Artículo 25. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-79",
+      "Artículo 79. Adición de las disposiciones adicionales s"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-161",
+      "Artículo 161. Modificación del artículo 38 de la Ley 4/"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de operadores y operadoras."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos y obligaciones de los operadores y"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo de Agricultura y Alim"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-8",
+      "Artículo 8. Presidente o presidenta."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-10",
+      "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación del Consejo de Agricultura y "
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen sancionador."
     ]
   ],
   "operadora": [
@@ -42079,6 +42193,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-160",
+      "Artículo 160. Modificación del artículo 36 de la Ley 4/"
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de operadores y operadoras."
     ]
   ],
   "optima": [
@@ -43367,6 +43493,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-43",
       "Artículo 43. Naturaleza, competencias y representación "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-16",
+      "Artículo 16. Cambios de adscripción por reestructuració"
     ]
   ],
   "opis": [
@@ -45833,6 +45965,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. De las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 84 de la Ley 18/"
     ]
   ],
   "optare": [
@@ -46493,6 +46631,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas del sector público."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-14",
+      "Artículo 14. Atención preventiva y promoción de la salu"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title4",
+      "art-23",
+      "Artículo 23. El Plan Hidrológico de la Demarcación Hidr"
     ]
   ],
   "opcionales": [
@@ -47013,6 +47163,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
     ]
   ],
   "operados": [

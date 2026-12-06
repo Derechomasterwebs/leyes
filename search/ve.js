@@ -13807,6 +13807,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-15",
       "Artículo 15. Secreto."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title4",
+      "art-17",
+      "Artículo 17. Control de las condiciones de accesibilida"
     ]
   ],
   "verificacion": [
@@ -25131,6 +25137,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-49",
       "Artículo 49. Derechos del contratista."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-45",
+      "Artículo 45. Iniciativa y explotación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-48",
+      "Artículo 48. Tarifas."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "veinticinco": [
@@ -27989,6 +28013,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title7",
+      "art-69",
+      "Artículo 69. Informes jurídicos y técnico-económicos."
     ]
   ],
   "vendra": [
@@ -31543,6 +31573,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "veintidos": [
@@ -38345,6 +38381,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones por incumplimiento de los req"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-9",
+      "Artículo 9. El precio en los productos y servicios."
     ]
   ],
   "veintisiete": [
@@ -42179,6 +42221,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Aprendizaje del castellano."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "veraz": [
@@ -49611,6 +49659,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "vencimientos": [
@@ -52969,6 +53023,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de responsabilidad industrial."
     ]
   ],
   "ventajosa": [
@@ -53577,6 +53637,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Procedimiento de concurso."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-76",
+      "Artículo 76. Formas de enajenación."
     ]
   ],
   "venga": [
@@ -61341,6 +61407,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-19",
       "Artículo 19. Innovación y desarrollo en técnicas de seg"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-28",
+      "Artículo 28. Venta en promoción."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-42",
+      "Artículo 42. Establecimientos en régimen de propiedad h"
     ]
   ],
   "verbal": [
@@ -64127,6 +64205,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-67",
       "Artículo 67. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-44",
+      "Artículo 44. Liquidación de autorizaciones y concesione"
     ]
   ],
   "venderlos": [
@@ -70465,6 +70549,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vertederos": [
@@ -73315,6 +73411,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-64",
       "Artículo 64. Alteración de resultados de las competicio"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "verdad": [
@@ -74279,6 +74381,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Convocatoria y desarrollo de las sesiones "
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-20",
+      "Artículo 20. Planes estratégicos."
     ]
   ],
   "versado": [
@@ -79115,6 +79223,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "velando": [
@@ -80651,6 +80771,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-43",
       "Artículo 43. Entidades colaboradoras en materia de cali"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title5",
+      "art-62",
+      "Artículo 62. Facultades del departamento competente en "
     ]
   ],
   "veraces": [
@@ -83001,6 +83127,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "vestirse": [
@@ -84129,6 +84261,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "vendido": [
@@ -86021,6 +86177,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito del sistema educat"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "vertida": [
@@ -93015,6 +93177,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "veri": [
@@ -93809,6 +93977,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "vestigios": [
@@ -95189,6 +95363,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-29",
       "Artículo 29. Responsabilidad por el cálculo alzado o al"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta ocasional."
     ]
   ],
   "venceran": [
@@ -97043,6 +97223,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "velocipedos": [
@@ -98675,6 +98861,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
     ]
   ],
   "vejatorios": [
@@ -99183,6 +99375,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-63",
       "Artículo 63. Infracciones en materia de información y p"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "velan": [
@@ -100441,6 +100639,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
     ]
   ],
   "verterlas": [
@@ -101381,6 +101585,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "vetarla": [
@@ -101945,6 +102155,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-29",
       "Artículo 29. Vedados."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "venganza": [
@@ -102199,6 +102415,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "venturimetricos": [
@@ -103857,6 +104091,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "vecindarios": [

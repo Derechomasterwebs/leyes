@@ -1969,6 +1969,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "flote": [
@@ -7307,6 +7313,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-35",
       "Artículo 35. Contenido y vigencia del PORA."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del artículo 25 del texto ref"
     ]
   ],
   "flujo": [
@@ -8895,6 +8907,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-12",
       "Artículo 12. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "fletamento": [
@@ -11625,6 +11643,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2011-19452",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción del empleo."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-34",
+      "Artículo 34. Servicios públicos de baja utilización."
     ]
   ],
   "fluye": [
@@ -11675,6 +11711,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flotacion": [
@@ -12545,6 +12587,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-41",
       "Artículo 41. Modalidades."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
     ]
   ],
   "fluorados": [
@@ -14057,6 +14105,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "flegt": [
@@ -15685,6 +15739,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "florida": [
@@ -16461,6 +16521,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
     ]
   ],
   "flamencologia": [

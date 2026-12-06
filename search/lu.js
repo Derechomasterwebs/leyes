@@ -7185,6 +7185,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -9979,6 +9985,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "lucernarios": [
@@ -12099,6 +12129,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-25",
       "Artículo 25. Definición y tipología."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-34",
+      "Artículo 34. Modificación del artículo 14 del texto úni"
     ]
   ],
   "lumbreras": [

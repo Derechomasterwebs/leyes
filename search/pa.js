@@ -24543,6 +24543,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Beneficiarios de las políticas activas para"
+    ],
+    [
+      "BOE-A-2011-19452",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción del empleo."
     ]
   ],
   "participar": [
@@ -25783,6 +25789,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del título XXVI bis del texto"
+    ],
+    [
+      "BOE-A-2011-19452",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción del empleo."
     ]
   ],
   "paises": [
@@ -33653,6 +33665,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre accesibilidad"
     ]
   ],
   "pastizal": [
@@ -49353,6 +49371,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones generales"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title5",
+      "art-17",
+      "Artículo 17. De las tarifas."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones de las usuarias y usuarios tu"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones de las empresarias y empresar"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-52",
+      "Artículo 52. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento para el arrendamiento de inm"
     ]
   ],
   "parientes": [
@@ -59745,6 +59799,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones para constituir una unión de "
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-5",
+      "Artículo 5. Regulación de la relación y régimen económi"
     ]
   ],
   "pactaran": [
@@ -64023,6 +64083,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-53",
       "Artículo 53. Régimen del personal al servicio de las ma"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen sucesorio."
     ]
   ],
   "paliativos": [
@@ -72229,6 +72295,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Impuesto sobre las emisiones de dióxido de "
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title9",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "participando": [
@@ -98549,6 +98621,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Recursos económicos."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Jun"
     ]
   ],
   "participes": [
@@ -100281,6 +100359,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-32",
       "Artículo 32. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
     ]
   ],
   "pasado": [
@@ -102551,6 +102647,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Marco presupuestario a medio plazo."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipos de establecimientos de alojamiento t"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "paralice": [
@@ -104523,6 +104631,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las entidades de acción vo"
     ]
   ],
   "pasados": [
@@ -112411,6 +112525,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Ingreso por el sustituto del contribuyente"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-48",
+      "Artículo 48. Recuperación de cantidades pagadas."
     ]
   ],
   "participaba": [
@@ -113575,6 +113695,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones de los museos y colecc"
     ]
   ],
   "pague": [
@@ -119485,6 +119611,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del derecho a la expresión antici"
     ]
   ],
   "pair": [
@@ -120159,6 +120291,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-13",
       "Artículo 13. Plan de Apoyo a la Actividad Emprendedora."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-72",
+      "Artículo 72. Incompatibilidades."
     ]
   ],
   "paternofiliales": [
@@ -122703,6 +122841,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "pasivas": [
@@ -124075,6 +124225,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
     ]
   ],
   "paralizados": [
@@ -128889,6 +129045,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-53",
       "Artículo 53. Habilitación y promoción de la autonomía p"
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del derecho a la expresión antici"
     ]
   ],
   "particularidad": [
@@ -131563,6 +131725,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones."
     ]
   ],
   "paciente": [
@@ -140555,6 +140723,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantía de la segunda opinión médica."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-5",
+      "Artículo 5. Eficacia."
     ]
   ],
   "pagara": [
@@ -143851,6 +144025,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-7",
+      "Artículo 7. Ingresos."
     ]
   ],
   "pagare": [
@@ -145707,6 +145887,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de medidas cautelares en supuesto"
     ]
   ],
   "pactaren": [
@@ -154009,6 +154195,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Seguridad Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-118",
+      "Artículo 118. Premio por denuncia."
     ]
   ],
   "pacificamente": [
@@ -154241,6 +154433,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Del libro de registro de las batidas reali"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "parajes": [
@@ -158007,6 +158205,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Promoción de las obras cinematográficas y "
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación del artículo 19 de la Ley 20/"
     ]
   ],
   "pauta": [
@@ -160551,6 +160755,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-57",
       "Artículo 57. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-125",
+      "Artículo 125. Ejecución de las resoluciones sancionador"
     ]
   ],
   "pararrayos": [
@@ -161085,6 +161295,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-84",
+      "Artículo 84. Caducidad."
     ]
   ],
   "palangreros": [
@@ -161233,6 +161449,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Modalidades."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "palencia": [
@@ -165695,6 +165917,78 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-4",
+      "Articulo 4. Identificación y propiedad de los palomos d"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-6",
+      "Artículo 6. Licencia federativa."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-9",
+      "Artículo 9. Promoción."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title5",
+      "art-17",
+      "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-21",
+      "Artículo 21. Sanciones."
     ]
   ],
   "pastar": [
@@ -168923,6 +169217,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "paramagnetica": [
@@ -169313,6 +169613,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-77",
       "Artículo 77. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-52",
+      "Artículo 52. Responsabilidad."
     ]
   ],
   "paqueteria": [
@@ -172719,6 +173025,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-92",
       "Artículo 92. Cuotas."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de protección al medio ambiente."
     ]
   ],
   "pagarle": [
@@ -173784,6 +174108,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -176043,6 +176373,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "palo": [
@@ -179211,6 +179547,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "pastel": [
@@ -179363,6 +179705,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-192",
       "Artículo 192. Subrogación de la diputación foral en la "
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-22",
+      "Artículo 22. Prescripción de las sanciones."
     ]
   ],
   "particularizadas": [
@@ -180217,6 +180565,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "parafarmacia": [
@@ -180689,6 +181049,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-49",
       "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-27",
+      "Artículo 27. Medidas de carácter provisional."
     ]
   ],
   "papila": [
@@ -180829,6 +181213,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-47",
       "Artículo 47. La protección y promoción de la Colombicul"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-27",
+      "Artículo 27. Medidas de carácter provisional."
     ]
   ],
   "patricova": [
@@ -180869,6 +181277,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "paraolimpico": [
@@ -181077,6 +181491,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "pancaritats": [
@@ -181105,6 +181525,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-52",
       "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-63",
+      "Artículo 63. Posadas."
     ]
   ],
   "paraciencia": [
@@ -181507,6 +181933,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial y capitalidad."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-67",
+      "Artículo 67. Establecimientos de turismo rural."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-70",
+      "Artículo 70. Pazos y otras edificaciones singulares."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen de explotación."
     ]
   ],
   "pallozas": [
@@ -182275,6 +182719,80 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Agentes del Sistema gallego de investigació"
+    ]
+  ],
+  "palomos": [
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-4",
+      "Articulo 4. Identificación y propiedad de los palomos d"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-6",
+      "Artículo 6. Licencia federativa."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-9",
+      "Artículo 9. Promoción."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title5",
+      "art-17",
+      "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-19",
+      "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title6",
+      "art-21",
+      "Artículo 21. Sanciones."
     ]
   ]
 };

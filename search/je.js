@@ -6981,6 +6981,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-41",
       "Artículo 41. Faltas graves."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-64",
+      "Artículo 64. Los servicios de inspección turística."
     ]
   ],
   "jefa": [
@@ -8771,6 +8777,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. De los créditos iniciales."
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-20042",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "jerarquias": [

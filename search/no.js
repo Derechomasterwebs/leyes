@@ -13435,6 +13435,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Consejo de Acción Exterior y de Relaciones"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notorio": [
@@ -14073,6 +14079,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-115",
+      "Artículo 115. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-32",
+      "Artículo 32. Intervención del servicio."
     ]
   ],
   "normalidad": [
@@ -25819,6 +25843,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-32",
       "Artículo 32. Aplicación del principio non bis in ídem."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "notaria": [
@@ -30699,6 +30729,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Suspensión de la aplicación de determinados"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "normalmente": [
@@ -46135,6 +46171,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "notificarlo": [
@@ -46779,6 +46827,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes de las personas destinatarias de l"
     ]
   ],
   "normalizados": [
@@ -48163,6 +48217,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-43",
       "Artículo 43. Actividades deportivas."
+    ],
+    [
+      "BOE-A-2011-19452",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho a la inserción socio-laboral."
     ]
   ],
   "nominados": [
@@ -48609,6 +48669,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-16",
       "Artículo 16. Notificación y publicación de la declaraci"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-122",
+      "Artículo 122. Incoación del procedimiento sancionador."
     ]
   ],
   "notoriamente": [
@@ -49331,6 +49397,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-54",
       "Artículo 54. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-29",
+      "Artículo 29. Efectos de la declaración de municipio tur"
     ]
   ],
   "notifican": [
@@ -49461,6 +49539,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Otras modificaciones sobre acceso a las viv"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-60",
+      "Artículo 60. Órganos competentes para el arrendamiento "
     ]
   ],
   "nominales": [
@@ -51231,6 +51315,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-11",
       "Artículo 11. Página web corporativa de la sociedad coop"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-45",
+      "Artículo 45. Derecho de adquisición preferente."
     ]
   ],
   "norte": [
@@ -51881,6 +51971,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-92",
+      "Artículo 92. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "noches": [
@@ -53285,6 +53387,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
     ]
   ],
   "noniesdecies": [
@@ -55117,6 +55225,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
     ]
   ],
   "notoria": [
@@ -56411,6 +56525,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen sucesorio."
     ]
   ],
   "nombradas": [
@@ -59127,6 +59247,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-58",
       "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias de la Asamblea General."
     ]
   ],
   "nombrando": [
@@ -59797,6 +59923,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Idoneidad del alto cargo."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación del artículo 7 de la Ley 4/20"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
     ]
   ],
   "nominas": [
@@ -63405,6 +63543,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-94",
       "Artículo 94. Modificación de la Ley 9/1993."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del anexo 1 de la Ley 6/2009."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "notificante": [
@@ -64593,6 +64743,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-34",
       "Artículo 34. Duración del contrato."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-15",
+      "Artículo 15. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-60",
+      "Artículo 60. Órganos competentes para el arrendamiento "
     ]
   ],
   "notoriedad": [
@@ -64907,6 +65069,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-113",
       "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-29",
+      "Artículo 29. Documentación aneja a la solicitud."
     ]
   ],
   "nobiliarios": [
@@ -68085,6 +68253,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "novedad": [
@@ -68783,6 +68957,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
     ]
   ],
   "notificarselo": [
@@ -71367,6 +71547,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-26",
       "Artículo 26. Objetivos de la política de promoción indu"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-51",
+      "Artículo 51. Información turística."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-55",
+      "Artículo 55. Definición."
     ]
   ],
   "notificadores": [
@@ -72705,6 +72897,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-32",
       "Artículo 32. Aplicación del principio non bis in ídem."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-37",
+      "Artículo 37. Composición del Consejo Gallego de Acción "
     ]
   ],
   "notificandolas": [
@@ -72769,6 +72967,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Constitución de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatuto personal de las vocales y los voca"
     ]
   ],
   "noa": [

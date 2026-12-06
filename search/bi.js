@@ -8797,6 +8797,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-21",
       "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-8",
+      "Artículo 8. Derechos."
     ]
   ],
   "billetes": [
@@ -17045,6 +17051,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Bingos."
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title1",
+      "art-4",
+      "Artículo 4. Devengo."
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title1",
+      "art-8",
+      "Artículo 8. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2012-2260",
+      "title3",
+      "art-15",
+      "Artículo 15. Gestión."
     ]
   ],
   "bisuteria": [
@@ -17721,6 +17763,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
     ]
   ],
   "bim": [
@@ -18905,6 +18953,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la información académica."
     ]
   ],
   "bibliotecaria": [
@@ -25123,6 +25177,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-17",
+      "Artículo 17. De la Investigación."
     ]
   ],
   "bilingues": [
@@ -25215,6 +25287,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-58",
       "Artículo 58. Aprendizaje en la enseñanza reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones de selección."
     ]
   ],
   "bienales": [
@@ -28457,6 +28541,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "biosfera": [
@@ -29247,6 +29337,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
     ]
   ],
   "bibliometricos": [
@@ -29649,6 +29745,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "biotecnologica": [
@@ -30009,6 +30111,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title4",
+      "art-35",
+      "Artículo 35. Constitución."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Pleno."
     ]
   ],
   "biologos": [
@@ -31752,6 +31878,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -35767,6 +35899,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "biometanizables": [

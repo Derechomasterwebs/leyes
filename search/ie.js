@@ -463,6 +463,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title10",
       "art-140",
       "Artículo 140. Verificación del cumplimiento del pliego "
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento."
     ]
   ],
   "iet": [

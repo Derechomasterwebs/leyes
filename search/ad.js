@@ -8155,6 +8155,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. Del Secretario o Secretaria General."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripciones y desadscripciones de bienes"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripciones compartidas."
     ]
   ],
   "administrativas": [
@@ -28861,6 +28873,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de las supresiones de las entidade"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-24",
+      "Artículo 24. Recursos."
     ]
   ],
   "adscriba": [
@@ -29529,6 +29547,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-16",
+      "Artículo 16. Recursos económicos del ente."
     ]
   ],
   "adscritos": [
@@ -49547,6 +49577,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-16-ter",
       "Artículo 16 ter. Recusación."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-22",
+      "Artículo 22. Prestación pública y directa."
     ]
   ],
   "admitido": [
@@ -53739,6 +53775,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-25",
       "Artículo 25. Adscripción de institutos universitarios d"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripciones y desadscripciones de bienes"
     ]
   ],
   "adquiridos": [
@@ -55905,6 +55947,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-32",
       "Artículo 32. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-33",
+      "Artículo 33. Principios generales de prestación de los "
     ]
   ],
   "adquiere": [
@@ -61803,6 +61863,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio general."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-89",
+      "Artículo 89. Reestructuración del patrimonio empresaria"
     ]
   ],
   "adoptado": [
@@ -71839,6 +71911,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones de los servicios de orientación."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-38",
+      "Artículo 38. Becas, créditos y ayudas al estudio."
     ]
   ],
   "adjudicara": [
@@ -74955,6 +75033,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Juventud y voluntariado."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "adaptarlos": [
@@ -79635,6 +79719,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-22",
       "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-15",
+      "Artículo 15. Patrimonio."
     ]
   ],
   "adjudicador": [
@@ -82865,6 +82955,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento para el arrendamiento de inm"
     ]
   ],
   "adscribe": [
@@ -88233,6 +88329,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-105",
       "Artículo 105. De la subasta pública."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-67",
+      "Artículo 67. Contratos de explotación de bienes o derec"
     ]
   ],
   "aduanero": [
@@ -96157,6 +96259,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-10",
+      "Artículo 10. Desafectación de los bienes y derechos de "
     ]
   ],
   "advirtiendole": [
@@ -99611,6 +99719,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-23",
       "Artículo 23. Directorio vasco de redes de inversoras e "
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-25",
+      "Artículo 25. Dictámenes."
     ]
   ],
   "adecue": [
@@ -100087,6 +100201,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-42",
       "Artículo 42. Repoblaciones."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-25",
+      "Artículo 25. Incentivos y apoyos a entidades y personas"
     ]
   ],
   "administran": [
@@ -100805,6 +100925,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-49",
+      "Artículo 49. Tasaciones, valoraciones e informes técnic"
     ]
   ],
   "admitir": [
@@ -102665,6 +102791,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-22",
       "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "admitirse": [
@@ -115395,6 +115527,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito y extensión del control."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "admitira": [
@@ -118589,6 +118727,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-35",
       "Artículo 35. Colaboración en la detección."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-85",
+      "Artículo 85. Vinculación al fin de los bienes o derecho"
     ]
   ],
   "adjuntara": [
@@ -120719,6 +120863,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones graves y muy graves."
     ]
   ],
   "adjunte": [
@@ -122765,6 +122915,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Cumplimiento del objetivo de estabilidad pr"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "admitieran": [
@@ -124073,6 +124229,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Portal Andaluz del Emprendimiento."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-17",
+      "Artículo 17. Quórum de celebración y adopción de acuerd"
     ]
   ],
   "adjudicandose": [
@@ -124643,6 +124805,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-42",
       "Artículo 42. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-11",
+      "Artículo 11. Uso de las lenguas."
     ]
   ],
   "adjudicadoras": [
@@ -131413,6 +131581,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-11",
       "Artículo 11. Prioridad del pago de endeudamiento."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-65",
+      "Artículo 65. Modificación del artículo 30 de la Ley 12/"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "adultas": [
@@ -134147,6 +134327,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-45",
       "Artículo 45. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones demaniales."
     ]
   ],
   "administra": [
@@ -134383,6 +134569,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-75",
       "Artículo 75. Modificación de la Ley 13/2009."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-36",
+      "Artículo 36. El órgano de gobierno."
     ]
   ],
   "adolescentes": [
@@ -138973,6 +139165,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-70",
       "Artículo 70. Efectos de la inscripción en el registro."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones leves."
     ]
   ],
   "advirtiese": [
@@ -139687,6 +139885,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title5",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title13",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-21",
+      "Artículo 21. Profesoras y profesores adjuntos."
     ]
   ],
   "aducidos": [
@@ -140011,6 +140239,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-52",
       "Artículo 52. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-118",
+      "Artículo 118. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-130",
+      "Artículo 130. Prescripción."
     ]
   ],
   "adquirio": [
@@ -140935,6 +141175,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Reorganización administrativa."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-64",
+      "Artículo 64. Los servicios de inspección turística."
     ]
   ],
   "adoptarla": [
@@ -141197,6 +141443,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-17",
       "Artículo 17. Innovación en voluntariado."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title4",
+      "art-15",
+      "Artículo 15. Obligaciones y efectos de los museos y col"
     ]
   ],
   "administraran": [
@@ -142759,6 +143011,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-59",
       "Artículo 59. Responsabilidad y prescripción de las infr"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "adaptabilidad": [
@@ -144905,6 +145163,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-38-bis",
       "Artículo 38 bis. Divulgación de sanciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-67",
+      "Artículo 67. Planificación de las actuaciones inspector"
     ]
   ],
   "admisiones": [
@@ -146003,6 +146267,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de cajas y cuentas."
     ]
   ],
   "administradas": [
@@ -146395,6 +146665,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-131",
       "Artículo 131. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-66",
+      "Artículo 66. Obligaciones de las personas administradas"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-102",
+      "Artículo 102. Deberes del personal de la inspección tur"
     ]
   ],
   "adhiera": [
@@ -146961,6 +147243,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adeudarse": [
@@ -149061,6 +149349,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "adaptables": [
@@ -149597,6 +149891,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación simplificada de actuaciones de "
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de medidas cautelares en supuesto"
     ]
   ],
   "advierte": [
@@ -150143,6 +150443,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-23",
       "Artículo 23. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-8",
+      "Artículo 8. De las licencias y las autorizaciones."
     ]
   ],
   "adeude": [
@@ -158441,6 +158747,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-10",
+      "Artículo 10. Requisitos generales."
     ]
   ],
   "adiprem": [
@@ -159383,6 +159695,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-37",
       "Artículo 37. Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title5",
+      "art-52",
+      "Artículo 52. Funciones del Secretario."
     ]
   ],
   "advertirle": [
@@ -162237,6 +162555,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
     ]
   ],
   "adelantos": [
@@ -163755,6 +164079,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-90",
       "Artículo 90. Modificación de la Ley 12/1981."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación del artículo 8 de la Ley 12/1"
     ]
   ],
   "adjunten": [
@@ -165333,6 +165663,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los funcionarios de la Ge"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "adoquin": [
@@ -165631,6 +165967,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta ocasional."
     ]
   ],
   "adaptandolos": [
@@ -167779,6 +168121,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-30",
       "Artículo 30. Acceso a la vivienda protegida."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-7",
+      "Artículo 7. La afectación y sus formas."
     ]
   ],
   "adscribieron": [
@@ -167805,6 +168153,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-99",
       "Artículo 99. Incumplimiento del fin."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-20",
+      "Artículo 20. Desadscripción por incumplimiento del fin."
     ]
   ],
   "adverar": [
@@ -169827,6 +170181,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-125",
       "Artículo 125. Servicios de atención posadoptiva."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title3",
+      "art-8",
+      "Artículo 8. De la adopción."
     ]
   ],
   "adelantaran": [
@@ -170775,6 +171135,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-36",
       "Artículo 36. Recogida de firmas."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-25",
+      "Artículo 25. Dictámenes."
     ]
   ],
   "adscribirsele": [
@@ -172789,6 +173155,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-168",
+      "Artículo 168. Modificación del artículo 42 del texto re"
     ]
   ],
   "adveccion": [
@@ -173735,6 +174107,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-85",
       "Artículo 85. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-10",
+      "Artículo 10. Desafectación de los bienes y derechos de "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "adquiriendolos": [
@@ -173775,6 +174159,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-46",
       "Artículo 46. Accesibilidad de los archivos."
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-7",
+      "Artículo 7. Extensión de normas."
     ]
   ],
   "ade": [

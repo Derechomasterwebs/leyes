@@ -7415,6 +7415,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-118",
+      "Artículo 118. Premio por denuncia."
     ]
   ],
   "ostentaria": [
@@ -10001,6 +10013,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-17",
       "Artículo 17. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-66",
+      "Artículo 66. Campamentos de turismo."
     ]
   ],
   "ostentarlo": [
@@ -10713,6 +10731,72 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-23",
       "Artículo 23. Obligación de comunicación de riesgos."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-19",
+      "Artículo 19. El contrato-programa."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-20",
+      "Artículo 20. Ente público Osakidetza-Servicio Vasco de "
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-22",
+      "Artículo 22. Organización rectora."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen de gestión."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-24",
+      "Artículo 24. Recursos."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-25",
+      "Artículo 25. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-26",
+      "Artículo 26. Estructura y organización de personal."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-27",
+      "Artículo 27. Cargos directivos."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "osteomielitis": [
@@ -10823,6 +10907,66 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-95",
       "Artículo 95. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ostentes": [
@@ -10869,6 +11013,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-7",
       "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
+    ]
+  ],
+  "osasunerako": [
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

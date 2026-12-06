@@ -6579,6 +6579,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones en materia de incompatibilida"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-28",
+      "Artículo 28. Sanciones."
     ]
   ],
   "quedara": [
@@ -18001,6 +18013,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2012-412",
+      "title1",
+      "art-7",
+      "Artículo 7. Control parlamentario."
     ]
   ],
   "quieran": [
@@ -19545,6 +19563,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-46",
       "Artículo 46. Duración, cese y vacantes de los consejero"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-109",
+      "Artículo 109. Inscripción y anotación registral de los "
     ]
   ],
   "quedado": [
@@ -26049,6 +26073,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-57",
       "Artículo 57. Quebrantamiento de las medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-86",
+      "Artículo 86. Resolución."
     ]
   ],
   "quebrantado": [
@@ -28809,6 +28845,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-30",
+      "Artículo 30. Extinción."
     ]
   ],
   "quieres": [
@@ -29421,6 +29469,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-69",
       "Artículo 69. Cuantías de las multas."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title14",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones."
     ]
   ],
   "quincena": [
@@ -31045,6 +31111,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-34",
       "Artículo 34. Limitaciones al ejercicio de actividades t"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen general de inicio de la actividad "
     ]
   ],
   "quisiere": [
@@ -33973,6 +34045,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-208",
       "Artículo 208. Sanciones en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones."
     ]
   ],
   "quedasen": [
@@ -34191,6 +34269,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-16",
+      "Artículo 16. Cambios de adscripción por reestructuració"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-108",
+      "Artículo 108. Custodia de títulos."
     ]
   ],
   "queso": [
@@ -34507,6 +34597,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-35",
       "Artículo 35. Forma y contenido de convocatoria de la as"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-61",
+      "Artículo 61. Multas coercitivas."
     ]
   ],
   "quedarian": [
@@ -36721,6 +36817,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quintana": [
@@ -37360,6 +37462,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
   "quieta": [
     [
       "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

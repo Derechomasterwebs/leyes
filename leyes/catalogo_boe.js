@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T17:10:45.649108+00:00",
-  "totalNormas": 4730,
+  "actualizado": "2026-12-06T17:35:12.567157+00:00",
+  "totalNormas": 4780,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -625047,6 +625047,6995 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "4/1991"
+      ]
+    },
+    "BOE-A-2012-2260": {
+      "idBoe": "BOE-A-2012-2260",
+      "titulo": "Ley 6/1992, de 16 de octubre, del Impuesto sobre el Juego del Bingo y del recargo de la tasa sobre el juego que se desarrolla mediante máquinas o aparatos automáticos aptos para la realización de juegos de azar.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19921016",
+      "fechaPublicacion": "20120215",
+      "fechaActualizacionBoe": "20251219T132859Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19930101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1992/10/16/6",
+      "indiceScript": "leyes/BOE-A-2012-2260/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Hecho imponible.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Devengo.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Base imponible.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Base liquidable.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipo de gravamen.",
+          "nota": "Se modifica, con efectos desde el 1 de marzo de 2011, por la disposición final 5 de la Ley 5/2010, de 23 de diciembre. Ref. BOE-A-2011-2619",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Liquidación y pago.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Devengo.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Base imponible.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tipo de gravamen.",
+          "nota": "Se modifica por la disposición final 3 de la Ley 13/2019, de 27 de diciembre. Ref. BOE-A-2020-617",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Liquidación y pago.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Gestión.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Devoluciones.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sanciones.",
+          "nota": "Ref. BOE-A-2012-2260 (vigencia 1993-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/1992"
+      ]
+    },
+    "BOE-A-2012-2261": {
+      "idBoe": "BOE-A-2012-2261",
+      "titulo": "Ley 7/1992, de 21 de diciembre, que regula determinados aspectos relacionados con Zonas Regables, Planes Comarcales de Mejora y Planes Generales de Transformación.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19921221",
+      "fechaPublicacion": "20120215",
+      "fechaActualizacionBoe": "20251219T132859Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19930119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1992/12/21/7",
+      "indiceScript": "leyes/BOE-A-2012-2261/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito.",
+          "nota": "Ref. BOE-A-2012-2261 (vigencia 1993-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias.",
+          "nota": "Ref. BOE-A-2012-2261 (vigencia 1993-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas regables.",
+          "nota": "Ref. BOE-A-2012-2261 (vigencia 1993-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Declaración de utilidad pública y necesidad de ocupación.",
+          "nota": "Ref. BOE-A-2012-2261 (vigencia 1993-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planes Comarcales de Mejora.",
+          "nota": "Ref. BOE-A-2012-2261 (vigencia 1993-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-2261 (vigencia 1993-01-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/1992"
+      ]
+    },
+    "BOE-A-2012-2265": {
+      "idBoe": "BOE-A-2012-2265",
+      "titulo": "Ley 2/2011, de 2 de marzo, de admisión en espectáculos públicos, actividades recreativas y establecimientos públicos de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20110302",
+      "fechaPublicacion": "20120215",
+      "fechaActualizacionBoe": "20251219T132859Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2011/03/02/2",
+      "indiceScript": "leyes/BOE-A-2012-2265/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad y objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.1 del Decreto-ley 4/2023, de 23 de noviembre. Ref. BORM-s-2023-90312#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Exclusiones.",
+          "nota": "Se modifica por la disposición final 1.2 del Decreto-ley 4/2023, de 23 de noviembre. Ref. BORM-s-2023-90312#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Límites al derecho de admisión.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Limitaciones generales de acceso a los establecimientos públicos.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Publicidad de las limitaciones de acceso en los establecimientos, locales o instalaciones.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones específicas de admisión.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Aprobación de las condiciones específicas de admisión.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen supletorio.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Servicio de control de acceso.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Reclamaciones de los usuarios.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acciones formativas.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Pruebas de aptitud.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Revocación de la habilitación y efectos.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Identificación del personal de control de acceso.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Registro de personas habilitadas para el ejercicio del control de acceso.",
+          "nota": "Ref. BOE-A-2012-2265 (vigencia 2011-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por la disposición derogatoria única.2.b) del Decreto-ley 4/2023, de 23 de noviembre. Ref. BORM-s-2023-90312#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por la disposición derogatoria única.2.b) del Decreto-ley 4/2023, de 23 de noviembre. Ref. BORM-s-2023-90312#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por la disposición derogatoria única.2.b) del Decreto-ley 4/2023, de 23 de noviembre. Ref. BORM-s-2023-90312#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por la disposición derogatoria única.2.b) del Decreto-ley 4/2023, de 23 de noviembre. Ref. BORM-s-2023-90312#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por la disposición derogatoria única.2.b) del Decreto-ley 4/2023, de 23 de noviembre. Ref. BORM-s-2023-90312#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2011"
+      ]
+    },
+    "BOE-A-2012-2266": {
+      "idBoe": "BOE-A-2012-2266",
+      "titulo": "Ley 3/2011, de 25 de marzo, de protección y ordenación de la práctica deportiva de la colombicultura y la colombofilia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20110325",
+      "fechaPublicacion": "20120215",
+      "fechaActualizacionBoe": "20251219T132859Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110421",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2011/03/25/3",
+      "indiceScript": "leyes/BOE-A-2012-2266/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Articulo 4. Identificación y propiedad de los palomos deportivos y las palomas mensajeras.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos mínimos de instalaciones.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Licencia federativa.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Turnos de vuelo.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Colaboración ciudadana.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Promoción.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deber general de colaboración.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Control e inspección.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de protección al medio ambiente.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos de las competiciones y concursos.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Control de las competiciones y concursos.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Creación.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Concepto.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Prescripción de las infracciones.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sanciones.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prescripción de las sanciones.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Concurrencia de responsabilidades.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2012-2266 (vigencia 2011-04-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2011"
+      ]
+    },
+    "BOE-A-2012-2256": {
+      "idBoe": "BOE-A-2012-2256",
+      "titulo": "Ley 2/1992, de 8 de mayo, de ordenación del personal al servicio del Consejo de Relaciones Laborales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19920508",
+      "fechaPublicacion": "20120215",
+      "fechaActualizacionBoe": "20251219T132858Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19920612",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1992/05/08/2",
+      "indiceScript": "leyes/BOE-A-2012-2256/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-2256 (vigencia 1992-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-2256 (vigencia 1992-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-2256 (vigencia 1992-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-2256 (vigencia 1992-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-2256 (vigencia 1992-06-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/1992"
+      ]
+    },
+    "BOE-A-2012-2259": {
+      "idBoe": "BOE-A-2012-2259",
+      "titulo": "Ley 5/1992, de 16 de octubre, por la que se complementa la Ley 1/1990, de 6 de abril, de determinación de la capitalidad de los Partidos Judiciales de la Comunidad Autónoma del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19921016",
+      "fechaPublicacion": "20120215",
+      "fechaActualizacionBoe": "20251219T132858Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19921103",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1992/10/16/5",
+      "indiceScript": "leyes/BOE-A-2012-2259/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-2259 (vigencia 1992-11-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-2259 (vigencia 1992-11-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/1992",
+        "1/1990"
+      ]
+    },
+    "BOE-A-2012-2014": {
+      "idBoe": "BOE-A-2012-2014",
+      "titulo": "Ley 7/1993, de 21 de diciembre, de creación de OSALAN - Instituto Vasco de Seguridad y Salud Laborales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19931221",
+      "fechaPublicacion": "20120210",
+      "fechaActualizacionBoe": "20251219T132857Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19940108",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1993/12/21/7",
+      "indiceScript": "leyes/BOE-A-2012-2014/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se modifica por el art. 1 de la Ley 10/1997, de 27 de junio. Ref. BOE-A-2012-417",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifican los apartados 2,3 y se añade el 8 por los arts. 2 y 3 de la Ley 10/1997, de 27 de junio. Ref. BOE-A-2012-417",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se modifica por el art. 4 de la Ley 10/1997, de 27 de junio. Ref. BOE-A-2012-417",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-bis",
+          "titulo": "Artículo 8 bis.",
+          "nota": "Se añade por el art. 5 de la Ley 10/1997, de 27 de junio. Ref. BOE-A-2012-417",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-2014 (vigencia 1994-01-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/1993"
+      ]
+    },
+    "BOE-A-2012-1682": {
+      "idBoe": "BOE-A-2012-1682",
+      "titulo": "Ley 11/1994, de 17 de junio, de Ordenación Farmacéutica de la Comunidad Autónoma del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19940617",
+      "fechaPublicacion": "20120204",
+      "fechaActualizacionBoe": "20251219T132856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19940804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1994/06/17/11",
+      "indiceScript": "leyes/BOE-A-2012-1682/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 14,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2012-1682 (vigencia 1994-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/1994"
+      ]
+    },
+    "BOE-A-2012-1684": {
+      "idBoe": "BOE-A-2012-1684",
+      "titulo": "Ley 13/1994, de 30 de junio, por la que se regula la Comisión Arbitral.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19940630",
+      "fechaPublicacion": "20120204",
+      "fechaActualizacionBoe": "20251219T132856Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19940816",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1994/06/30/13",
+      "indiceScript": "leyes/BOE-A-2012-1684/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 68,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 68,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2012-1684 (vigencia 1994-08-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/1994"
+      ]
+    },
+    "BOE-A-2012-1540": {
+      "idBoe": "BOE-A-2012-1540",
+      "titulo": "Ley 7/1994, de 27 de mayo, de la Actividad Comercial.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19940527",
+      "fechaPublicacion": "20120201",
+      "fechaActualizacionBoe": "20251219T132855Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19940703",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1994/05/27/7",
+      "indiceScript": "leyes/BOE-A-2012-1540/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 7,
+      "articulosConHistorial": 23,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividad comercial. Concepto.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Prestación de servicios.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Marco de la actividad comercial.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas excepcionales y prácticas no permitidas.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones para su ejercicio.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de las empresas comerciales.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones de la oferta.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El precio en los productos y servicios.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Publicidad ilícita en el ejercicio de la actividad comercial.",
+          "nota": "Se deroga el apartado 3 por la disposición derogatoria 2.d) de la Ley 6/2003, de 22 de diciembre. Ref. BOE-A-2011-18549.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Establecimiento comercial.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Licencia de apertura.",
+          "nota": "Se deroga por el art. 32 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Implantación de grandes establecimientos comerciales.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley 10/2019, de 27 de junio. Ref. BOE-A-2019-10600#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Clases.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Definición de ventas ambulantes.",
+          "nota": "Se modifica por el art. 2 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Regulación de la venta ambulante.",
+          "nota": "Se modifica por el art. 3 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Perímetro urbano exceptuado.",
+          "nota": "Se modifica por el art. 4 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Exclusiones.",
+          "nota": "Se modifica por el art. 5 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Vigilancia y control.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Venta a domicilio.",
+          "nota": "Se deroga el apartado 2.b) por el art. 6 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos.",
+          "nota": "Se modifica por el art. 7 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Venta a distancia.",
+          "nota": "Se deroga el apartado 2 y se modifica el apartado 4.a) por el art. 8 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Venta ocasional.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 9 de la Ley 7/2008, de 25 de junio. Ref. BOE-A-2011-14351.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Venta con rebaja.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Venta de saldos.",
+          "nota": "Ref. BOE-A-2012-1540 (vigencia 1994-07-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/1994"
+      ]
+    },
+    "BOE-A-2012-1541": {
+      "idBoe": "BOE-A-2012-1541",
+      "titulo": "Ley 8/1994, de 27 de mayo, de relaciones con las colectividades y centros vascos en el exterior de la Comunidad Autónoma del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19940527",
+      "fechaPublicacion": "20120201",
+      "fechaActualizacionBoe": "20251219T132855Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19940703",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1994/05/27/8",
+      "indiceScript": "leyes/BOE-A-2012-1541/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objetivos.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Centros Vascos-Euskal etxeak.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Miembros de las colectividades vascas.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Financiación.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Del reconocimiento de los centros vascos.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De las federaciones y confederaciones de centros vascos.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Del Registro de Centros Vascos.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prestaciones en favor de los centros vascos.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de los miembros de las colectividades vascas.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prestaciones en favor de los miembros de las colectividades vascas.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Prestaciones en favor de los miembros de las colectividades vascas a que se refiere el artículo 3, apartados 1 y 2.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Del Consejo Asesor de Relaciones con las Colectividades Vascas.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Del Congreso de Colectividades Vascas.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De los acuerdo de cooperación con otras Comunidades Autónomas.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Tratados internacionales e impulso de la actividad del Estado.",
+          "nota": "Ref. BOE-A-2012-1541 (vigencia 1994-07-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/1994"
+      ]
+    },
+    "BOE-A-2012-1256": {
+      "idBoe": "BOE-A-2012-1256",
+      "titulo": "Ley 11/2011, de 28 de diciembre, de medidas fiscales para el fomento de la venta y rehabilitación de viviendas y otras medidas tributarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111228",
+      "fechaPublicacion": "20120127",
+      "fechaActualizacionBoe": "20251219T132854Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2011/12/28/11",
+      "indiceScript": "leyes/BOE-A-2012-1256/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Tipos de gravamen reducidos aplicables en el Impuesto General Indirecto Canario.",
+          "nota": "Ref. BOE-A-2012-1256 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Tipo de gravamen reducido del Impuesto General Indirecto Canario aplicable a las entregas de determinadas viviendas.",
+          "nota": "Ref. BOE-A-2012-1256 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del texto refundido de las disposiciones legales vigentes dictadas por la Comunidad Autónoma de Canarias en materia de tributos cedidos aprobado por Decreto legislativo 1/2009, de 21 de abril.",
+          "nota": "Ref. BOE-A-2012-1256 (vigencia 2011-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2011"
+      ]
+    },
+    "BOE-A-2012-876": {
+      "idBoe": "BOE-A-2012-876",
+      "titulo": "Ley 13/2011, de 23 de diciembre, del Turismo de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111223",
+      "fechaPublicacion": "20120120",
+      "fechaActualizacionBoe": "20251219T132852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120131",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2011/12/23/13",
+      "indiceScript": "leyes/BOE-A-2012-876/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 86,
+      "totalBloques": 8,
+      "articulosConHistorial": 18,
+      "modificadosUltimaPasada": 86,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad de la Ley.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias de la Administración de la Junta de Andalucía.",
+          "nota": "Se modifica el apartado 1.e) por el art. 17.1 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de los municipios.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Las relaciones interadministrativas.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos.",
+          "nota": "Se modifica por el art. 17.2 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Consejo Andaluz del Turismo.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Comisión Interdepartamental en Materia de Turismo.",
+          "nota": "Se suprime por el art. 17.3 Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acciones de ordenación y fomento.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Plan General del Turismo.",
+          "nota": "Se modifica por el art. 3.1 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Marcos Estratégicos para la Ordenación de los Recursos y las Actividades Turísticas.",
+          "nota": "Se modifica por el art. 3.2 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estrategia de Turismo Sostenible de Andalucía.",
+          "nota": "Se suprime por el art. 17.6 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Programas de Recualificación de Destinos.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planes Turísticos de Grandes Ciudades.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Programas de Turismos Específicos.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Determinaciones de los Planes de Ordenación del Territorio de ámbito subregional en materia de turismo.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Mantenimiento del uso turístico.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Definición de Municipio Turístico de Andalucía y finalidad de su declaración.",
+          "nota": "Se modifica por el art. 3.3 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Declaración.",
+          "nota": "Se modifica por el art. 3.4 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derechos.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Obligaciones.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derechos.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Obligaciones generales",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sobrecontratación.",
+          "nota": "Ref. BOE-A-2012-876 (vigencia 2012-01-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2011"
+      ]
+    },
+    "BOE-A-2012-878": {
+      "idBoe": "BOE-A-2012-878",
+      "titulo": "Ley 15/2011, de 23 de diciembre, Andaluza de Promoción del Trabajo Autónomo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111223",
+      "fechaPublicacion": "20120120",
+      "fechaActualizacionBoe": "20251219T132852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2011/12/23/15",
+      "indiceScript": "leyes/BOE-A-2012-878/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. El Plan Estratégico del Trabajo Autónomo.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sistemas de calidad de los servicios públicos.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Políticas activas de fomento del trabajo autónomo.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbitos de atención preferente en las políticas activas de fomento del trabajo autónomo.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Distintivo Andaluz al Trabajo Autónomo de Excelencia.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Promoción de la prevención de riesgos laborales.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de fomento de la prevención de riesgos laborales.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Formación preventiva y promoción de la salud de trabajadoras y trabajadores autónomos.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Programas específicos para el trabajo autónomo económicamente dependiente.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Asociaciones profesionales del trabajo autónomo de Andalucía.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro de Asociaciones Profesionales del Trabajo Autónomo de Andalucía.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Depósito y publicación de los acuerdos de interés profesional.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Representatividad de las asociaciones profesionales del trabajo autónomo de Andalucía.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Consejo Andaluz del Trabajo Autónomo.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Creación y promoción.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Conciliación preceptiva previa al ejercicio de acciones judiciales.",
+          "nota": "Ref. BOE-A-2012-878 (vigencia 2012-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2011"
+      ]
+    },
+    "BOE-A-2012-865": {
+      "idBoe": "BOE-A-2012-865",
+      "titulo": "Ley 2/1996, de 10 de mayo, de Organizaciones Interprofesionales Agroalimentarias del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19960510",
+      "fechaPublicacion": "20120120",
+      "fechaActualizacionBoe": "20251219T132851Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19960601",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1996/05/10/2",
+      "indiceScript": "leyes/BOE-A-2012-865/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto de organizaciones interprofesionales agroalimentarias.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reconocimiento.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Número de organizaciones.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Registro.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acuerdos.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Extensión de normas.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Aportación económica en caso de extensión de normas.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Audiencia a los interesados.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Revocación del reconocimiento.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Relaciones con otras organizaciones interprofesionales agroalimentarias.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracciones.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sanciones.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Consulta y asesoramiento en materia de organizaciones interprofesionales agroalimentarias.",
+          "nota": "Ref. BOE-A-2012-865 (vigencia 1996-06-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/1996"
+      ]
+    },
+    "BOE-A-2012-871": {
+      "idBoe": "BOE-A-2012-871",
+      "titulo": "Ley 8/1996, de 8 de noviembre, de Finanzas de la Comunidad Autónoma de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19961108",
+      "fechaPublicacion": "20120120",
+      "fechaActualizacionBoe": "20251219T132851Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19970101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1996/11/08/8",
+      "indiceScript": "leyes/BOE-A-2012-871/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contenido.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Situación de los fondos.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Gestión de cajas y cuentas.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ingresos.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pagos.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Mediación de las entidades de crédito.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Financiación a entidades integrantes del sector público de la Comunidad Autónoma de Euskadi.",
+          "nota": "Se modifica por la disposición final 7.1 del Decreto Legislativo 2/2007, de 6 de noviembre. Ref. BOPV-p-2008-90003.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Adquisición de activos y operaciones de depósito o de crédito.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Créditos por plazo no superior a un año.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Garantías recibidas.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Depósitos.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Gestión de garantías recibidas y de depósitos.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modelos de resguardo.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Constitución.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento de utilización.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Otras situaciones.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Transferencias y subvenciones a favor de entidades integrantes del sector público de la Comunidad Autónoma de Euskadi.",
+          "nota": "Se modifica por la disposición final 3.1 de la Ley 6/2011, de 23 de diciembre. Ref. BOE-A-2012-968.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Transferencias y subvenciones en favor de otros entes.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Capacidad.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Límite.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. El endeudamiento por plazo superior a un año.",
+          "nota": "Ref. BOE-A-2012-871 (vigencia 1997-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/1996"
+      ]
+    },
+    "BOE-A-2012-547": {
+      "idBoe": "BOE-A-2012-547",
+      "titulo": "Ley 10/2011, de 29 de diciembre, de simplificación y mejora de la regulación normativa.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111229",
+      "fechaPublicacion": "20120114",
+      "fechaActualizacionBoe": "20251219T132850Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2011/12/29/10",
+      "indiceScript": "leyes/BOE-A-2012-547/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 189,
+      "totalBloques": 9,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 189,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios de la actuación pública.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del artículo 6 de la Ley 9/1995.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del artículo 20 de la Ley 9/1995.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la disposición adicional séptima de la Ley 14/2003.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del artículo 8 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del artículo 9 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación del artículo 11 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en el DOGC núm. 6050, de 23 de enero de 2012. Ref. BOE-A-2012-2023",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del artículo 18 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación del artículo 25 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación del artículo 26 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación del artículo 35 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación del artículo 37 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación del artículo 38 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del artículo 39 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del artículo 44 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del artículo 47 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del artículo 49 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adición de una disposición adicional al texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación del artículo 7 de la Ley 4/2009.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación del artículo 14 de la Ley 6/2009.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación del artículo 15 de la Ley 6/2009.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación del artículo 16 de la Ley 6/2009.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación del anexo 1 de la Ley 6/2009.",
+          "nota": "Ref. BOE-A-2012-547 (vigencia 2011-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Modificación del artículo 8 de la Ley 12/1981.",
+          "nota": "Se modifica por el art. 90 de la la Ley 5/2012, de 20 de marzo. Ref. BOE-A-2012-4730#a90",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2011"
+      ]
+    },
+    "BOE-A-2012-550": {
+      "idBoe": "BOE-A-2012-550",
+      "titulo": "Ley 10/2011, de 28 de noviembre, de Acción Voluntaria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111128",
+      "fechaPublicacion": "20120114",
+      "fechaActualizacionBoe": "20251219T132850Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2011/11/28/10",
+      "indiceScript": "leyes/BOE-A-2012-550/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios orientadores de la acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sectores de actuación de la acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto de persona voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos de las personas voluntarias.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deberes de las personas voluntarias.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto de entidades de acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos de las entidades de acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de las entidades de acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Incumplimiento de fines y obligaciones.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Compromiso de colaboración.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acreditación identificativa.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Responsabilidad extracontractual de las entidades frente a terceros.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Pólizas de seguro.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen jurídico aplicable a la resolución de conflictos.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Concepto de persona destinataria de la acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derechos de las personas destinatarias de la acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deberes de las personas destinatarias de la acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias de las administraciones públicas de Galicia.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias de la Administración general de la Comunidad Autónoma de Galicia.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Competencias de las entidades locales de Galicia.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Acciones de fomento de la acción voluntaria.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Incentivos y apoyos a entidades y personas voluntarias.",
+          "nota": "Ref. BOE-A-2012-550 (vigencia 2011-12-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2011"
+      ]
+    },
+    "BOE-A-2012-539": {
+      "idBoe": "BOE-A-2012-539",
+      "titulo": "Ley 18/1997, de 21 de noviembre, de ejercicio de profesiones tituladas y de colegios y consejos profesionales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19971121",
+      "fechaPublicacion": "20120114",
+      "fechaActualizacionBoe": "20251219T132849Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19971231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1997/11/21/18",
+      "indiceScript": "leyes/BOE-A-2012-539/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 2,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto y clasificación.",
+          "nota": "Se modifica el apartado 3 por el art. 84 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de regulación.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principio general.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Enumeración.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Incompatibilidades.",
+          "nota": "Se modifica el apartado 2 y se añade el apartado 5 por los arts. 85 y 86 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Libertad de contratación.",
+          "nota": "Se modifica el apartado 2 por el art. 87 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen general.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formación. Autonomía.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Secreto profesional.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Intrusismo y otras actuaciones profesionales irregulares.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aseguramiento.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ejercicio profesional forzoso.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Infracciones profesionales.",
+          "nota": "Se modifica el apartado 2.g) por el art. 88 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sanciones.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inhabilitación profesional.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Prescripción.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ejecutoriedad.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Registro de Profesiones Tituladas.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Finalidad.",
+          "nota": "Se modifica por el art. 89 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Carácter colegiado de una profesión.",
+          "nota": "Se modifica por el art. 90 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Funciones propias.",
+          "nota": "Se modifica por los arts. 91 a 93 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Funciones administrativas delegadas.",
+          "nota": "Ref. BOE-A-2012-539 (vigencia 1997-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/1997"
+      ]
+    },
+    "BOE-A-2012-540": {
+      "idBoe": "BOE-A-2012-540",
+      "titulo": "Ley 19/1997, de 21 de noviembre, de creación del Colegio Profesional de Podólogos del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19971121",
+      "fechaPublicacion": "20120114",
+      "fechaActualizacionBoe": "20251219T132849Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19971212",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1997/11/21/19",
+      "indiceScript": "leyes/BOE-A-2012-540/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2012-540 (vigencia 1997-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2012-540 (vigencia 1997-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2012-540 (vigencia 1997-12-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/1997"
+      ]
+    },
+    "BOE-A-2012-541": {
+      "idBoe": "BOE-A-2012-541",
+      "titulo": "Ley 20/1997, de 4 de diciembre, para la Promoción de la Accesibilidad.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19971204",
+      "fechaPublicacion": "20120114",
+      "fechaActualizacionBoe": "20251219T132849Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19980424",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1997/12/04/20",
+      "indiceScript": "leyes/BOE-A-2012-541/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación de la ley.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Disposiciones generales sobre accesibilidad del entorno urbano y de los espacios públicos.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disposiciones generales sobre accesibilidad de la edificación.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Disposiciones generales sobre accesibilidad en el transporte.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Disposiciones generales sobre accesibilidad en los sistemas de comunicación.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reservas en el entorno urbano, espacios públicos y edificaciones de uso público.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reservas en los alojamientos turísticos y otros establecimientos.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reservas en los edificios destinados a viviendas.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reservas en el transporte.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reservas en los sistemas de comunicación.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligación de anunciar la accesibilidad en las reservas.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Promoción de la accesibilidad.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Medidas financieras.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Licencias y autorizaciones.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contratos administrativos.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Control de las condiciones de accesibilidad.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sanciones.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento y régimen sancionador.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Órganos competentes.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Personas responsables.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prescripción.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Creación.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Composición.",
+          "nota": "Ref. BOE-A-2012-541 (vigencia 1998-04-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/1997"
+      ]
+    },
+    "BOE-A-2012-412": {
+      "idBoe": "BOE-A-2012-412",
+      "titulo": "Ley 5/1997, de 30 de mayo, reguladora de utilización y control de los créditos destinados a gastos reservados.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19970530",
+      "fechaPublicacion": "20120111",
+      "fechaActualizacionBoe": "20251219T132848Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19970625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1997/05/30/5",
+      "indiceScript": "leyes/BOE-A-2012-412/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de la Ley.",
+          "nota": "Ref. BOE-A-2012-412 (vigencia 1997-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto.",
+          "nota": "Ref. BOE-A-2012-412 (vigencia 1997-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen de utilización.",
+          "nota": "Ref. BOE-A-2012-412 (vigencia 1997-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2012-412 (vigencia 1997-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de control económico.",
+          "nota": "Ref. BOE-A-2012-412 (vigencia 1997-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Declaración especial patrimonial.",
+          "nota": "Ref. BOE-A-2012-412 (vigencia 1997-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Control parlamentario.",
+          "nota": "Ref. BOE-A-2012-412 (vigencia 1997-06-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/1997"
+      ]
+    },
+    "BOE-A-2012-415": {
+      "idBoe": "BOE-A-2012-415",
+      "titulo": "Ley 8/1997, de 26 de junio, de Ordenación Sanitaria de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19970626",
+      "fechaPublicacion": "20120111",
+      "fechaActualizacionBoe": "20251219T132848Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19970722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1997/06/26/8",
+      "indiceScript": "leyes/BOE-A-2012-415/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Marco institucional de la salud.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actuaciones que corresponden a la Administración sanitaria vasca.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito subjetivo y contenido material del derecho a la protección de la salud en la Comunidad Autónoma de Euskadi.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Configuración del sistema sanitario de Euskadi.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios informadores.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ordenación territorial del sistema.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios programáticos de organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actividades instrumentales del sistema.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos y deberes de carácter instrumental y complementario.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Participación ciudadana.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Dirección, planificación y programación del sistema.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Plan de Salud de Euskadi.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 13/2023, de 30 de diciembre. Ref. BOE-A-2023-26638#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Atención preventiva y promoción de la salud.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Intervención de las Administraciones locales.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Gestión de aseguramiento y de contratación de servicios sanitarios.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actividad de provisión de servicios sanitarios.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Provisión de servicios sanitarios con medios de titularidad pública.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. El contrato-programa.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ente público Osakidetza-Servicio Vasco de Salud.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Organización rectora.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen de gestión.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-415 (vigencia 1997-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/1997"
+      ]
+    },
+    "BOE-A-2012-3400": {
+      "idBoe": "BOE-A-2012-3400",
+      "titulo": "Ley 1/1989, de 13 de abril, por la que se modifica la calificación de determinadas infracciones administrativas en materia de caza y pesca fluvial y se elevan las cuantías de las sanciones.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19890413",
+      "fechaPublicacion": "20120310",
+      "fechaActualizacionBoe": "20251219T132847Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19890601",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1989/04/13/1",
+      "indiceScript": "leyes/BOE-A-2012-3400/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Clasificación y sanciones.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley 2/2011, de 17 de marzo. Ref. BOE-A-2011-6648#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOPV núm. 194, de 16 de octubre de 1989. Ref. BOE-A-2012-3410",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOPV núm. 194, de 16 de octubre de 1989. Ref. BOE-A-2012-3410",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOPV núm. 194, de 16 de octubre de 1989. Ref. BOE-A-2012-3410",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-3400 (vigencia 1989-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-3400 (vigencia 1989-06-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/1989"
+      ]
+    },
+    "BOE-A-2011-20659": {
+      "idBoe": "BOE-A-2011-20659",
+      "titulo": "Ley 16/1998, de 25 de junio, de Cofradías de Pescadores.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19980625",
+      "fechaPublicacion": "20111231",
+      "fechaActualizacionBoe": "20251219T130804Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19980730",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1998/06/25/16",
+      "indiceScript": "leyes/BOE-A-2011-20659/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 70,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 70,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Normas de aplicación.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estatutos.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adquisición de la condición de miembro de una cofradía.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pérdida de la condición de miembro de una cofradía.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Mantenimiento de la condición de miembro de una cofradía.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos de constitución.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación y fusión.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acuerdos de colaboración.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Disolución.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Supresión.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Órganos rectores.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Duración del mandato.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La Asamblea General.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias de la Asamblea General.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La Junta Directiva.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias de la Junta Directiva.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias del Presidente.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias del Vicepresidente.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Electores.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Elegibles.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. La Comisión Electoral.",
+          "nota": "Ref. BOE-A-2011-20659 (vigencia 1998-07-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/1998"
+      ]
+    },
+    "BOE-A-2011-20660": {
+      "idBoe": "BOE-A-2011-20660",
+      "titulo": "Ley 17/1998, de 25 de junio, del Voluntariado.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19980625",
+      "fechaPublicacion": "20111231",
+      "fechaActualizacionBoe": "20251219T130804Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19980714",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1998/06/25/17",
+      "indiceScript": "leyes/BOE-A-2011-20660/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de voluntariado.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividades de interés general.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concepto de voluntario.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos del voluntario.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones del voluntario.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De las organizaciones.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias del Gobierno Vasco.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Censo General de Organizaciones del Voluntariado.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Principios inspiradores de las relaciones entre las Administraciones públicas y las organizaciones.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas generales de fomento.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración de utilidad pública.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El Consejo Vasco del Voluntariado.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición.",
+          "nota": "Ref. BOE-A-2011-20660 (vigencia 1998-07-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/1998"
+      ]
+    },
+    "BOE-A-2011-20375": {
+      "idBoe": "BOE-A-2011-20375",
+      "titulo": "Ley 11/2011, de 5 de diciembre, por la que se regula el uso de la lengua de signos española y los medios de apoyo a la comunicación oral de las personas sordas, con discapacidad auditiva y con sordoceguera en Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111205",
+      "fechaPublicacion": "20111228",
+      "fechaActualizacionBoe": "20251219T130801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2011/12/05/11",
+      "indiceScript": "leyes/BOE-A-2011-20375/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Efectos de la Ley.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personas destinatarias.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho al aprendizaje, conocimiento y uso de la LSE y la lengua oral a través de los medios de apoyo a la comunicación oral.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios generales.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del aprendizaje en la Enseñanza Reglada.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Del aprendizaje en la Formación no reglada.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Objeto.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acceso a los bienes y servicios a disposición del público.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Transportes.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Relaciones con las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Administración de Justicia.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Participación política.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medios de comunicación social, telecomunicaciones y sociedad de la información.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De la Investigación.",
+          "nota": "Ref. BOE-A-2011-20375 (vigencia 2012-01-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2011"
+      ]
+    },
+    "BOE-A-2011-20039": {
+      "idBoe": "BOE-A-2011-20039",
+      "titulo": "Ley 6/1998, de 13 de marzo, de Pesca Marítima.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19980313",
+      "fechaPublicacion": "20111223",
+      "fechaActualizacionBoe": "20251219T130756Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19980421",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1998/03/13/6",
+      "indiceScript": "leyes/BOE-A-2011-20039/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 71,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 71,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se modifica por el art. 3 de la Ley 2/2015, de 11 de junio. Ref. BOE-A-2015-7091",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2011-20039 (vigencia 1998-04-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/1998"
+      ]
+    },
+    "BOE-A-2011-20042": {
+      "idBoe": "BOE-A-2011-20042",
+      "titulo": "Ley 9/1998, de 3 de abril, para la Integración del Conservatorio de Música de grado medio de Donostia (Donostia-San Sebastián) y del Conservatorio de Música de grado medio \"Jesús Guridi\" (Vitoria-Gasteiz) en la red pública de Centros Docentes Dependiente de la Administración General de la Comunidad Autónoma del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19980403",
+      "fechaPublicacion": "20111223",
+      "fechaActualizacionBoe": "20251219T130756Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19980505",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1998/04/03/9",
+      "indiceScript": "leyes/BOE-A-2011-20042/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2011-20042 (vigencia 1998-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2011-20042 (vigencia 1998-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2011-20042 (vigencia 1998-05-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/1998"
+      ]
+    },
+    "BOE-A-2011-19452": {
+      "idBoe": "BOE-A-2011-19452",
+      "titulo": "Ley 10/2000, de 27 de diciembre, de Carta de Derechos Sociales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20001227",
+      "fechaPublicacion": "20111213",
+      "fechaActualizacionBoe": "20251219T130747Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2000/12/27/10",
+      "indiceScript": "leyes/BOE-A-2011-19452/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2011-19452 (vigencia 2001-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2011-19452 (vigencia 2001-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos sociales básicos.",
+          "nota": "Ref. BOE-A-2011-19452 (vigencia 2001-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Promoción del empleo.",
+          "nota": "Ref. BOE-A-2011-19452 (vigencia 2001-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Negociación colectiva.",
+          "nota": "Ref. BOE-A-2011-19452 (vigencia 2001-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Beneficiarios.",
+          "nota": "Se deroga por la disposición derogatoria.2.b) de la Ley 18/2008, de 23 de diciembre. Ref. BOE-A-2011-15732#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cuantía.",
+          "nota": "Se deroga por la disposición derogatoria.2.b) de la Ley 18/2008, de 23 de diciembre. Ref. BOE-A-2011-15732#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Duración.",
+          "nota": "Se deroga por la disposición derogatoria.2.b) de la Ley 18/2008, de 23 de diciembre. Ref. BOE-A-2011-15732#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho a la inserción socio-laboral.",
+          "nota": "Ref. BOE-A-2011-19452 (vigencia 2001-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Financiación.",
+          "nota": "Ref. BOE-A-2011-19452 (vigencia 2001-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2000"
+      ]
+    },
+    "BOE-A-2011-19444": {
+      "idBoe": "BOE-A-2011-19444",
+      "titulo": "Ley 2/2000, de 29 de junio, de Transporte Público Urbano e Interurbano de Viajeros en Automóviles de Turismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20000629",
+      "fechaPublicacion": "20111213",
+      "fechaActualizacionBoe": "20251219T130746Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20000802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2000/06/29/2",
+      "indiceScript": "leyes/BOE-A-2011-19444/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen competencial.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De los usuarios.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De los transportistas.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Títulos habilitantes.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De las licencias y las autorizaciones.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De los vehículos.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De los conductores.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Desempeño de la actividad y requisitos para su ejercicio.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contratación del servicio.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Objeto del servicio.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Prestación del servicio.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Documentación.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Clases de servicios: generales y especializados.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De las tarifas.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ámbito territorial del desempeño del servicio.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Áreas territoriales de prestación conjunta.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Zonas de régimen especial.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Relaciones interinstitucionales.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comisiones del Taxi.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Control de la actividad por la Administración.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Función inspectora de la Administración.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Responsabilidad administrativa.",
+          "nota": "Ref. BOE-A-2011-19444 (vigencia 2000-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2000"
+      ]
+    },
+    "BOE-A-2011-19445": {
+      "idBoe": "BOE-A-2011-19445",
+      "titulo": "Ley 3/2000, de 29 de junio, de creación del Colegio de Ingenieros en Informática del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20000629",
+      "fechaPublicacion": "20111213",
+      "fechaActualizacionBoe": "20251219T130746Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20000803",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2000/06/29/3",
+      "indiceScript": "leyes/BOE-A-2011-19445/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2011-19445 (vigencia 2000-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2011-19445 (vigencia 2000-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2011-19445 (vigencia 2000-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración General del País Vasco.",
+          "nota": "Ref. BOE-A-2011-19445 (vigencia 2000-08-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2000"
+      ]
+    },
+    "BOE-A-2011-19056": {
+      "idBoe": "BOE-A-2011-19056",
+      "titulo": "Ley 7/2002, de 12 de diciembre, de las voluntades anticipadas en el ámbito de la sanidad.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021212",
+      "fechaPublicacion": "20111203",
+      "fechaActualizacionBoe": "20251219T130738Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2002/12/12/7",
+      "indiceScript": "leyes/BOE-A-2011-19056/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2011-19056 (vigencia 2002-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contenido del derecho a la expresión anticipada de voluntades en el ámbito de la sanidad.",
+          "nota": "Ref. BOE-A-2011-19056 (vigencia 2002-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Documento de voluntades anticipadas.",
+          "nota": "Ref. BOE-A-2011-19056 (vigencia 2002-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación, sustitución y revocación.",
+          "nota": "Ref. BOE-A-2011-19056 (vigencia 2002-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Eficacia.",
+          "nota": "Ref. BOE-A-2011-19056 (vigencia 2002-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro Vasco de Voluntades Anticipadas.",
+          "nota": "Ref. BOE-A-2011-19056 (vigencia 2002-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicación de las voluntades anticipadas al centro sanitario.",
+          "nota": "Ref. BOE-A-2011-19056 (vigencia 2002-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2002"
+      ]
+    },
+    "BOE-A-2011-19058": {
+      "idBoe": "BOE-A-2011-19058",
+      "titulo": "Ley 7/2011, de 27 de octubre, del Turismo de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111027",
+      "fechaPublicacion": "20111203",
+      "fechaActualizacionBoe": "20251219T130738Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111211",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2011/10/27/7",
+      "indiceScript": "leyes/BOE-A-2011-19058/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 127,
+      "totalBloques": 10,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 127,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Administraciones públicas competentes en materia de turismo.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la Administración general de la Comunidad Autónoma de Galicia.",
+          "nota": "Se modifica la letra k) por el art. 33.1 de la Ley 7/2019, de 23 de diciembre. Ref. BOE-A-2020-1849.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias municipales.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de las entidades locales supramunicipales.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Consejo del Turismo de Galicia.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Red Gallega de Oficinas de Turismo.",
+          "nota": "Se modifica el apartado 3 por el art. 40.5 de la Ley 3/2018, de 26 de diciembre. Ref. BOE-A-2019-3997#a4",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunidades gallegas en el exterior.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto de usuaria o usuario turísticos.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de las usuarias y usuarios turísticos.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho de información.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a la calidad de los bienes y servicios adquiridos.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derecho a la seguridad.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derecho a la tranquilidad e intimidad.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho a formular quejas y reclamaciones.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho de no discriminación.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derechos de las usuarias y usuarios turísticos ante la administración.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Obligaciones de las usuarias y usuarios turísticos.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Objetivos generales.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Recursos y productos turísticos.",
+          "nota": "Se modifica por el art. 40.6 de la Ley 3/2018, de 26 de diciembre. Ref. BOE-A-2019-3997#a4",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Plan de organización turística de Galicia.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Geodestinos turísticos.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Territorios de preferente actuación turística.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento de declaración de territorio de preferente actuación turística.",
+          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2011"
+      ]
+    },
+    "BOE-A-2011-19048": {
+      "idBoe": "BOE-A-2011-19048",
+      "titulo": "Ley 1/2001, de 16 de marzo, de creación del Colegio Oficial de Fisioterapeutas del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010316",
+      "fechaPublicacion": "20111203",
+      "fechaActualizacionBoe": "20251219T130737Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010412",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2001/03/16/1",
+      "indiceScript": "leyes/BOE-A-2011-19048/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2011-19048 (vigencia 2001-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2011-19048 (vigencia 2001-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2011-19048 (vigencia 2001-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración General del País Vasco.",
+          "nota": "Ref. BOE-A-2011-19048 (vigencia 2001-04-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2001"
+      ]
+    },
+    "BOE-A-2011-18548": {
+      "idBoe": "BOE-A-2011-18548",
+      "titulo": "Ley 5/2003, de 15 de diciembre, de la Autoridad del Transporte de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031215",
+      "fechaPublicacion": "20111125",
+      "fechaActualizacionBoe": "20251219T130733Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031225",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2003/12/15/5",
+      "indiceScript": "leyes/BOE-A-2011-18548/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principio de colaboración entre Administraciones públicas.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Se añade la letra h) al apartado 1.5 por la disposición final 1 de la Ley 11/2023, de 9 de noviembre. Ref. BOE-A-2023-25012#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De los informes.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De la organización de la Autoridad del Transporte de Euskadi.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Secretaría Técnica.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones del Pleno.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones del presidente.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funcionamiento.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Secciones y ponencias.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Creación de las Autoridades Territoriales del Transporte.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen de las Autoridades Territoriales del Transporte.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Criterios de actuación.",
+          "nota": "Ref. BOE-A-2011-18548 (vigencia 2003-12-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2003"
+      ]
+    },
+    "BOE-A-2011-18550": {
+      "idBoe": "BOE-A-2011-18550",
+      "titulo": "Ley 7/2003, de 22 de diciembre, de creación del Colegio de Educadoras y Educadores Sociales del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031222",
+      "fechaPublicacion": "20111125",
+      "fechaActualizacionBoe": "20251219T130733Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2003/12/22/7",
+      "indiceScript": "leyes/BOE-A-2011-18550/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2011-18550 (vigencia 2003-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2011-18550 (vigencia 2003-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2011-18550 (vigencia 2003-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración general del País Vasco.",
+          "nota": "Ref. BOE-A-2011-18550 (vigencia 2003-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2003"
+      ]
+    },
+    "BOE-A-2011-18545": {
+      "idBoe": "BOE-A-2011-18545",
+      "titulo": "Ley 2/2003, de 7 de mayo, reguladora de las parejas de hecho.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030507",
+      "fechaPublicacion": "20111125",
+      "fechaActualizacionBoe": "20251219T130732Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030524",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2003/05/07/2",
+      "indiceScript": "leyes/BOE-A-2011-18545/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley y principio de no discriminación.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de pareja de hecho y ámbito de aplicación.",
+          "nota": "Se modifica por la disposición adicional 2.2 de la Ley 5/2015, de 25 de junio. Ref. BOE-A-2015-8273.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Constitución y acreditación.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registros de Parejas de Hecho.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Regulación de la relación y régimen económico-patrimonial.",
+          "nota": "Se modifica por la disposición adicional 2.2 de la Ley 5/2015, de 25 de junio. Ref. BOE-A-2015-8273.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cláusulas generales.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Del acogimiento de menores.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De la adopción.",
+          "nota": "Se suspende la vigencia y aplicación desde el 4 de agosto de 2003 para las partes en el proceso y desde el 20 de agosto de 2003 para para los terceros, por providencia del TC de 7 de agosto de 2003, que admite a trámite el recurso de inconstitucionalidad 5174/2003. Ref. BOE-A-2003-16485.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen sucesorio.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen fiscal.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen de función pública.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Mediación.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Servicios sanitarios.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Residencias para personas mayores.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Trámites administrativos «post mortem».",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen penitenciario.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen laboral y de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Causas de extinción.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Efectos y obligaciones derivados de la extinción.",
+          "nota": "Ref. BOE-A-2011-18545 (vigencia 2003-05-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2003"
+      ]
+    },
+    "BOE-A-2011-18152": {
+      "idBoe": "BOE-A-2011-18152",
+      "titulo": "Ley 3/2004, de 25 de febrero, del Sistema Universitario Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040225",
+      "fechaPublicacion": "20111119",
+      "fechaActualizacionBoe": "20251219T130728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040401",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2004/02/25/3",
+      "indiceScript": "leyes/BOE-A-2011-18152/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 113,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 113,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema universitario vasco.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Servicio a la sociedad.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autonomía.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funcionamiento democrático.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objetivos del sistema universitario vasco.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios informadores.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho a la enseñanza y a la igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Disposición general.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estatutos y normas de organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Uso de las lenguas.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comunidad universitaria.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Categorías de personal docente e investigador contratado.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Porcentaje de personal docente e investigador contratado.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 1.b) y el inciso destacado del c) desde el 11 de junio de 2004 para las partes del proceso y desde el 3 de agosto de 2004 para los terceros, por providencia del TC de 13 de julio de 2004 que admite a trámite el recurso de inconstitucionalidad 3799/2004 Ref. BOE-A-2004-14375.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Concurso público.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Convocatoria.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisiones de selección.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Profesoras y profesores plenos.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Profesoras y profesores agregados.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 1.c) desde el 11 de junio de 2004 para las partes del proceso y desde el 3 de agosto de 2004 para los terceros, por providencia del TC de 13 de julio de 2004 que admite a trámite el recurso de inconstitucionalidad 3799/2004 Ref. BOE-A-2004-14375.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Profesoras y profesores adjuntos.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 2.d) desde el 11 de junio de 2004 para las partes del proceso y desde el 3 de agosto de 2004 para los terceros, por providencia del TC de 13 de julio de 2004 que admite a trámite el recurso de inconstitucionalidad 3799/2004 Ref. BOE-A-2004-14375.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Profesoras y profesores colaboradores.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 2 desde el 11 de junio de 2004 para las partes del proceso y desde el 3 de agosto de 2004 para los terceros, por providencia del TC de 13 de julio de 2004 que admite a trámite el recurso de inconstitucionalidad 3799/2004 Ref. BOE-A-2004-14375.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Profesoras y profesores asociados.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Profesoras y profesores eméritos y visitantes.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Otros profesores o profesoras.",
+          "nota": "Ref. BOE-A-2011-18152 (vigencia 2004-04-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2004"
+      ]
+    },
+    "BOE-A-2011-18153": {
+      "idBoe": "BOE-A-2011-18153",
+      "titulo": "Ley 4/2004, de 18 de marzo, de Transporte de Viajeros por Carretera.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040318",
+      "fechaPublicacion": "20111119",
+      "fechaActualizacionBoe": "20251219T130728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040330",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2004/03/18/4",
+      "indiceScript": "leyes/BOE-A-2011-18153/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 60,
+      "totalBloques": 12,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 60,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen competencial.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planificación.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coordinación.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios generales de actuación administrativa.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prohibiciones.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos generales.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Excepciones y modulación de los criterios.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Libre concurrencia.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Medidas limitativas.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Transmisibilidad.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Fianza.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Vehículos.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Criterios generales.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acuerdo de establecimiento.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Regla general: Concesión administrativa.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prestación pública y directa.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Exclusividad.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Duración.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Otorgamiento.",
+          "nota": "Ref. BOE-A-2011-18153 (vigencia 2004-03-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2004"
+      ]
+    },
+    "BOE-A-2011-18154": {
+      "idBoe": "BOE-A-2011-18154",
+      "titulo": "Ley 5/2004, de 7 de mayo, de Ordenación Vitivinícola.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040507",
+      "fechaPublicacion": "20111119",
+      "fechaActualizacionBoe": "20251219T130728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040525",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2004/05/07/5",
+      "indiceScript": "leyes/BOE-A-2011-18154/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 73,
+      "totalBloques": 5,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 73,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Promoción.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Nuevas plantaciones.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Replantaciones.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reserva autonómica de derechos de plantación de viñedo.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transferencias de derechos de replantación.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Regularización de superficies de viñedo.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Clasificación de las variedades de vid y competencia.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prohibiciones.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cultivo de la vid.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Declaración de cosecha.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro vitícola.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Generalidades.",
+          "nota": "Se modifica por el art. 62 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Prácticas y tratamientos enológicos.",
+          "nota": "Se modifica el apartado 5 por el art. 63 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Productos enológicos.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Declaraciones de producción y de existencias.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Documentos de acompañamiento.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Registros.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Etiquetado.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Designación, denominación y presentación.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prohibiciones.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Vinos de calidad producidos en la Comunidad Autónoma de Euskadi.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen de protección.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Titularidad, uso y gestión.",
+          "nota": "Ref. BOE-A-2011-18154 (vigencia 2004-05-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2004"
+      ]
+    },
+    "BOE-A-2011-18155": {
+      "idBoe": "BOE-A-2011-18155",
+      "titulo": "Ley 6/2004, de 21 de mayo, de Red Ferroviaria Vasca-Euskal Trenbide Sarea.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040521",
+      "fechaPublicacion": "20111119",
+      "fechaActualizacionBoe": "20251219T130728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040902",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2004/05/21/6",
+      "indiceScript": "leyes/BOE-A-2011-18155/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Adscripción y domicilio.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objeto.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Composición del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Presidencia.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones de la Presidencia.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La Secretaría General del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de funcionamiento del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Patrimonio.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recursos económicos del ente.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen económico.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Personal.",
+          "nota": "Ref. BOE-A-2011-18155 (vigencia 2004-09-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2004"
+      ]
+    },
+    "BOE-A-2011-18157": {
+      "idBoe": "BOE-A-2011-18157",
+      "titulo": "Ley 8/2004, de 12 de noviembre, de Industria de la Comunidad Autónoma de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20041112",
+      "fechaPublicacion": "20111119",
+      "fechaActualizacionBoe": "20251219T130728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2004/11/12/8",
+      "indiceScript": "leyes/BOE-A-2011-18157/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 7,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Desarrollo normativo.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen de responsabilidad industrial.",
+          "nota": "Se modifica la letra d) del apartado 3 por el art. 22 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen general de inicio y funcionamiento de las actividades industriales. Declaración responsable, comunicación y autorización",
+          "nota": "Se modifica por el art. 23 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Registro Industrial.",
+          "nota": "Se modifica por el art. 24 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comercialización de productos industriales.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objeto de la seguridad industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Administración industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen general de autorización y funcionamiento de las instalaciones industriales.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reglamentos de seguridad industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reglamentos sectoriales.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cumplimiento reglamentario.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Potestad de control e intervención de la administración industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Agentes colaboradores.",
+          "nota": "Se modifican los apartados 1 y 7 por los arts. 25 y 26 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Consejo Vasco de Seguridad Industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Documentación técnica industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adopción de medidas cautelares en supuestos de riesgo.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Calidad industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infraestructura para la calidad industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Planes estratégicos.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Programas de promoción industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Promoción industrial.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Sociedad de la información y del conocimiento.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tecnología e innovación.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Entidades tecnológicas.",
+          "nota": "Ref. BOE-A-2011-18157 (vigencia 2004-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2004"
+      ]
+    },
+    "BOE-A-2011-18158": {
+      "idBoe": "BOE-A-2011-18158",
+      "titulo": "Ley 9/2004, de 24 de noviembre, de la Comisión Jurídica Asesora de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20041124",
+      "fechaPublicacion": "20111119",
+      "fechaActualizacionBoe": "20251219T130728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041216",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2004/11/24/9",
+      "indiceScript": "leyes/BOE-A-2011-18158/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Configuración.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia.",
+          "nota": "Téngase en cuenta que se faculta al Gobierno Vasco para que actualice el límite mínimo de cuantía en los asuntos sobre responsabilidad patrimonial mediante disposición publicada únicamente en el \"Boletín Oficial del País Vasco\", según se establece en la disposición adicional primera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deber de colaborar.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estatuto personal de las vocales y los vocales.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cese, suspensión y suplencia de las vocales y los vocales.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Presidencia y vicepresidencia.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Vocales.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Objetividad, imparcialidad y sigilo.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Secretaría.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Gabinete técnico.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen económico, patrimonial y de personal.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Pleno y secciones.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Convocatoria de las sesiones.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Quórum de celebración y adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Emisión de votos particulares.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actas.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Solicitud, forma y momento de las consultas.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Devolución de expedientes.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ponencias.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acreditación de trámites.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ampliación de información.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Dictámenes.",
+          "nota": "Ref. BOE-A-2011-18158 (vigencia 2004-12-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2004"
+      ]
+    },
+    "BOE-A-2011-17717": {
+      "idBoe": "BOE-A-2011-17717",
+      "titulo": "Ley 5/2011, de 30 de septiembre, del patrimonio de la Comunidad Autónoma de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20110930",
+      "fechaPublicacion": "20111111",
+      "fechaActualizacionBoe": "20251219T130720Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2011/09/30/5",
+      "indiceScript": "leyes/BOE-A-2011-17717/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 134,
+      "totalBloques": 9,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 134,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de patrimonio de la Comunidad Autónoma de Galicia y clasificación de los bienes y derechos integrantes del mismo.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Transacción.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La afectación y sus formas.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos competentes para la afectación de bienes y derechos.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Afectaciones secundarias.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Desafectación de los bienes y derechos de dominio público.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Adscripciones y desadscripciones de bienes y derechos demaniales.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Adscripciones compartidas.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos competentes para la adscripción y desadscripción de bienes y derechos.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Discrepancias.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Contratos de obras en inmuebles de naturaleza demanial.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cambios de adscripción por reestructuración orgánica.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adscripción a favor de otras administraciones públicas.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adscripción de bienes y derechos patrimoniales a entidades públicas instrumentales.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Carácter finalista de la adscripción.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Desadscripción por incumplimiento del fin.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Desadscripción por innecesariedad de los bienes o derechos.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recepción de los bienes.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Mutación demanial.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Órganos competentes para la mutación demanial.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Mutación demanial a favor de otras administraciones públicas.",
+          "nota": "Ref. BOE-A-2011-17717 (vigencia 2011-11-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2011"
+      ]
+    },
+    "BOE-A-2011-17494": {
+      "idBoe": "BOE-A-2011-17494",
+      "titulo": "Ley 5/2011, de 6 de octubre, del olivar de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111006",
+      "fechaPublicacion": "20111107",
+      "fechaActualizacionBoe": "20251219T130719Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111108",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2011/10/06/5",
+      "indiceScript": "leyes/BOE-A-2011-17494/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concepto y naturaleza.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Duración.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contratos territoriales de zona rural.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contratos territoriales de explotación.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Control de los compromisos adquiridos.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sistema de información y apoyo a la toma de decisiones.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Creación y funciones.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición y funcionamiento.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ayudas agrarias para el mantenimiento de la renta del olivar.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Olivar tradicional.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Olivar con desventajas naturales.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Explotación prioritaria y explotación territorial.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Igualdad de trato y oportunidades entre mujeres y hombres.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Reestructuración del cultivo del olivar.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Multifuncionalidad y diversificación.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Apoyo a las explotaciones calificadas como ecológicas o de producción integrada y a la mejora de la gestión de los recursos naturales en los territorios de olivar.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Olivar en regadío.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Uso eficiente del agua.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Concesiones de agua para el olivar.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Eficiencia energética y energías renovables.",
+          "nota": "Ref. BOE-A-2011-17494 (vigencia 2011-11-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2011"
+      ]
+    },
+    "BOE-A-2011-17408": {
+      "idBoe": "BOE-A-2011-17408",
+      "titulo": "Ley 10/2006, de 29 de diciembre, de Agricultura y Alimentación Ecológica de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061229",
+      "fechaPublicacion": "20111104",
+      "fechaActualizacionBoe": "20251219T130718Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2006/12/29/10",
+      "indiceScript": "leyes/BOE-A-2011-17408/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Registro de operadores y operadoras.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos y obligaciones de los operadores y las operadoras.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Consejo de Agricultura y Alimentación Ecológica de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones del Consejo de Agricultura y Alimentación Ecológica de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición del Consejo de Agricultura y Alimentación Ecológica de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Presidente o presidenta.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Vicepresidente o vicepresidenta.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Vocales.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Director o directora.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comité de Certificación.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Financiación del Consejo de Agricultura y Alimentación Ecológica de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2011-17408 (vigencia 2007-01-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2006"
+      ]
+    },
+    "BOE-A-2011-17402": {
+      "idBoe": "BOE-A-2011-17402",
+      "titulo": "Ley 4/2006, de 10 de noviembre, de creación del Colegio de Logopedas del País Vasco",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061110",
+      "fechaPublicacion": "20111104",
+      "fechaActualizacionBoe": "20251219T130717Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20061124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2006/11/10/4",
+      "indiceScript": "leyes/BOE-A-2011-17402/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2011-17402 (vigencia 2006-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2011-17402 (vigencia 2006-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ejercicio de las funciones de Consejo Profesional.",
+          "nota": "Ref. BOE-A-2011-17402 (vigencia 2006-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito personal.",
+          "nota": "Ref. BOE-A-2011-17402 (vigencia 2006-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración General del País Vasco.",
+          "nota": "Ref. BOE-A-2011-17402 (vigencia 2006-11-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2011-17405": {
+      "idBoe": "BOE-A-2011-17405",
+      "titulo": "Ley 7/2006, de 1 de diciembre, de Museos de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061201",
+      "fechaPublicacion": "20111104",
+      "fechaActualizacionBoe": "20251219T130717Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070318",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2006/12/01/7",
+      "indiceScript": "leyes/BOE-A-2011-17405/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 7,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto y funciones de los museos y colecciones.",
+          "nota": "Se modifica el título y se suprime el apartado 7 por los arts. 18 y 19 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias de la Administración de la Comunidad Autónoma en materia de museos y colecciones a los que se aplica esta ley.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición y naturaleza de los fondos de los museos y colecciones.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reconocimiento como museo de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reconocimiento de las colecciones de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitud de reconocimiento por parte de titulares de museos o colecciones de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro de Museos y Colecciones de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Inscripción en el Registro de Museos y Colecciones de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes generales de los museos y colecciones de Euskadi.",
+          "nota": "Se añade la letra j) por el art. 20 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Personal.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de visitas.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Concepto.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones y efectos de los museos y colecciones del Sistema Nacional de Museos de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Relaciones con redes museísticas y con otros sistemas de museos.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Definición.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento de declaración.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Efectos.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Desarrollo por convenio.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Constitución de depósitos.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Depósito forzoso.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derechos de tanteo y retracto.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Expropiación.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reproducción.",
+          "nota": "Ref. BOE-A-2011-17405 (vigencia 2007-03-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2006"
+      ]
+    },
+    "BOE-A-2011-17399": {
+      "idBoe": "BOE-A-2011-17399",
+      "titulo": "Ley 1/2006, de 23 de junio, de Aguas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060623",
+      "fechaPublicacion": "20111104",
+      "fechaActualizacionBoe": "20251219T130716Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2006/06/23/1",
+      "indiceScript": "leyes/BOE-A-2011-17399/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 64,
+      "totalBloques": 9,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 64,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Las cuencas hidrográficas de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Creación.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El personal de la Agencia Vasca del Agua.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Los recursos económicos.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Presupuesto.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Organización.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Asamblea de Usuarios.",
+          "nota": "Se suprimen las letras h) e i) por la disposición final 3.I y II de la Ley 1/2024, de 8 de febrero. Ref. BOE-A-2024-4783#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El Consejo de Administración.",
+          "nota": "Se añade la letras j) por la disposición final 3.III de la Ley 1/2024, de 8 de febrero. Ref. BOE-A-2024-4783#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consejo del Agua del País Vasco.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La Dirección.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Objetivos medioambientales para las aguas superficiales.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Objetivos medioambientales para las aguas subterráneas.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Masas de agua superficial artificiales o muy modificadas.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La aplicación de los objetivos ambientales.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Los objetivos ambientales en los casos de deterioro temporal del estado de las masas de agua.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Excepciones a la consecución de los objetivos medioambientales.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. La planificación hidrológica de la demarcación hidrográfica de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. El Plan Hidrológico de la Demarcación Hidrográfica de Euskadi.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Programa de medidas.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Planes o programas hidrológicos de detalle.",
+          "nota": "Ref. BOE-A-2011-17399 (vigencia 2007-01-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
       ]
     }
   }

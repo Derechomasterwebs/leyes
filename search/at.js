@@ -7951,6 +7951,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-28",
       "Artículo 28. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "ateniendose": [
@@ -9757,6 +9763,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-30",
+      "Artículo 30. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-57",
+      "Artículo 57. Criterios para la determinación y graduaci"
     ]
   ],
   "atender": [
@@ -13239,6 +13263,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-15",
       "Artículo 15. Detección de situaciones que comportan dis"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-116",
+      "Artículo 116. Modificación del artículo 98 de la Ley 12"
     ]
   ],
   "atiendan": [
@@ -16571,6 +16601,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-65",
       "Artículo 65. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-128",
+      "Artículo 128. Sanciones."
     ]
   ],
   "atribuir": [
@@ -27967,6 +28003,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-45",
       "Artículo 45. Tarjeta de salud de deportista."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-19",
+      "Artículo 19. La aplicación de los objetivos ambientales"
     ]
   ],
   "atribuibles": [
@@ -33627,6 +33675,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-28",
       "Artículo 28. Cambios de adscripción por reestructuració"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-16",
+      "Artículo 16. Cambios de adscripción por reestructuració"
     ]
   ],
   "atraviesa": [
@@ -34667,6 +34721,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación y ejercicio de facultades so"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-114",
+      "Artículo 114. Competencia para la defensa de los bienes"
     ]
   ],
   "atinentes": [
@@ -34777,6 +34843,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-11-2",
       "Artículo 11. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-47",
+      "Artículo 47. Los planes de estudios."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-24",
+      "Artículo 24. Ampliación de información."
     ]
   ],
   "atravesar": [
@@ -35899,6 +35977,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-54",
       "Artículo 54. Consejo de Consumo de Extremadura."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-11",
+      "Artículo 11. Participación ciudadana."
     ]
   ],
   "atribuyendole": [
@@ -42519,6 +42603,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Recursos humanos."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-44",
+      "Artículo 44. Modificación del artículo 50 de la Ley 20/"
     ]
   ],
   "atipicas": [
@@ -44123,6 +44213,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-58",
+      "Artículo 58. Declaraciones de interés turístico de Anda"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-93",
+      "Artículo 93. Fiestas de interés turístico de Galicia."
     ]
   ],
   "atraer": [
@@ -45159,6 +45267,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-18",
       "Artículo 18. Destinatarios, prestación y procedimiento."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-121",
+      "Artículo 121. Conciliación, reparación y rectificación."
     ]
   ],
   "atenderlas": [
@@ -48963,6 +49077,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicios esenciales digitales."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-100",
+      "Artículo 100. Facultades de las inspectoras e inspector"
     ]
   ],
   "aticos": [
@@ -50643,6 +50763,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-28",
+      "Artículo 28. Servicios mínimos de los municipios turíst"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "atestados": [
@@ -51803,6 +51935,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-65",
+      "Artículo 65. Formas de explotación de los bienes o dere"
     ]
   ],
   "atado": [
@@ -55277,6 +55415,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 49 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "atracan": [
@@ -55709,6 +55853,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atajadizos": [
@@ -55775,6 +55925,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Protección de la salud humana y del medio "
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-5",
+      "Artículo 5. Regulación de la relación y régimen económi"
     ]
   ],
   "atropellos": [
@@ -55985,6 +56141,22 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-98",
       "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ]
+  ],
+  "atraerla": [
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "atomizacion": [
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-50",
+      "Artículo 50. Reforma de las estructuras comerciales."
     ]
   ]
 };

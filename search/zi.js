@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "zizur": [

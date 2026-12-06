@@ -3415,6 +3415,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-48",
+      "Artículo 48. De las viviendas turísticas de alojamiento"
     ]
   ],
   "entendiendo": [
@@ -26989,6 +26995,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "entreguen": [
@@ -38987,6 +38999,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento."
     ]
   ],
   "entendimiento": [
@@ -54181,6 +54199,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-15",
       "Artículo 15. Comisión de seguimiento del plan de previs"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-12",
+      "Artículo 12. Secretaría."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-114",
+      "Artículo 114. Competencia para la defensa de los bienes"
     ]
   ],
   "entregando": [
@@ -57425,6 +57455,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-74",
       "Artículo 74. Modificación de la Ley 4/1980."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del artículo 37 del texto ref"
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-49",
+      "Artículo 49. Tasaciones, valoraciones e informes técnic"
     ]
   ],
   "enferma": [
@@ -70813,6 +70861,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-27",
+      "Artículo 27. Excepciones a la incorporación."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-69",
+      "Artículo 69. Bienes y derechos enajenables."
     ]
   ],
   "enunciado": [
@@ -72333,6 +72393,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-32",
       "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-23",
+      "Artículo 23. Acreditación de trámites."
     ]
   ],
   "enjuiciamiento": [
@@ -74775,6 +74841,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-36",
       "Artículo 36. Fusión de las entidades de previsión socia"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-10",
+      "Artículo 10. Estatutos y normas de organización y funci"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-68",
+      "Artículo 68. Administración y explotación de propiedade"
     ]
   ],
   "energias": [
@@ -75879,6 +75957,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-10",
       "Artículo 10. Objetivos del Plan gallego de investigació"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de la acción volunt"
     ]
   ],
   "envie": [
@@ -80799,6 +80883,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho de información."
     ]
   ],
   "encuadrarse": [
@@ -80963,6 +81059,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-162",
       "Artículo 162. Reconocimiento de las organizaciones inte"
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento."
     ]
   ],
   "entranar": [
@@ -81373,6 +81475,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-72",
       "Artículo 72. Decomisos."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-60",
+      "Artículo 60. Competencia y procedimiento."
     ]
   ],
   "enumerados": [
@@ -82609,6 +82729,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-103",
       "Artículo 103. Composición del Consejo Navarro de Discap"
+    ],
+    [
+      "BOE-A-2012-878",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistemas de calidad de los servicios públic"
     ]
   ],
   "entres": [
@@ -84073,6 +84199,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-101",
       "Artículo 101. Especialidades de las cooperativas de tra"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-120",
+      "Artículo 120. Modificación del artículo 31 de la Ley 19"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-16",
+      "Artículo 16. Gestión de aseguramiento y de contratación"
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-66",
+      "Artículo 66. Explotación directa de bienes o derechos p"
     ]
   ],
   "encontrandose": [
@@ -86343,6 +86493,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Enumeración de órganos."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-13",
+      "Artículo 13. Compromiso de colaboración."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-5",
+      "Artículo 5. Enumeración."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-14",
+      "Artículo 14. Atención preventiva y promoción de la salu"
     ]
   ],
   "ensayo": [
@@ -88913,6 +89081,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-58",
       "Artículo 58. Derecho a la información para el retorno."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicidad ilícita en el ejercicio de la a"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicio a la sociedad."
     ]
   ],
   "encargos": [
@@ -95983,6 +96163,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-7",
+      "Artículo 7. Ordenación territorial del sistema."
     ]
   ],
   "enmendar": [
@@ -96171,6 +96357,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-33",
+      "Artículo 33. Incumplimiento de las obligaciones de los "
     ]
   ],
   "entonces": [
@@ -102555,6 +102747,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-25",
       "Artículo 25. Actuaciones en el ámbito social."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-101",
+      "Artículo 101. Deberes de las personas titulares de empr"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de patrimonio de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "entiendase": [
@@ -103029,6 +103239,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación, delimitación y extensión de l"
+    ],
+    [
+      "BOE-A-2011-19452",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos sociales básicos."
     ]
   ],
   "envilecimiento": [
@@ -114337,6 +114553,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "encontraren": [
@@ -116511,6 +116733,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantía de la segunda opinión médica."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "enfrentamientos": [
@@ -120197,6 +120425,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos enológicos."
     ]
   ],
   "enclavados": [
@@ -121023,6 +121257,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-69",
       "Artículo 69. Visita a las instalaciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-4",
+      "Artículo 4. De los usuarios."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-36",
+      "Artículo 36. Ocupación de espacios en edificios adminis"
     ]
   ],
   "energeticas": [
@@ -122289,6 +122559,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la economía circular."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title5",
+      "art-21",
+      "Artículo 21. Programas de promoción industrial."
     ]
   ],
   "enajenarse": [
@@ -122561,6 +122837,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-4",
+      "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-73",
+      "Artículo 73. Trámites previos."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-78",
+      "Artículo 78. Enajenación de bienes y derechos litigioso"
     ]
   ],
   "enaire": [
@@ -128417,6 +128711,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "enganosos": [
@@ -128835,6 +129135,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-32",
       "Artículo 32. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-21",
+      "Artículo 21. Designación, denominación y presentación."
     ]
   ],
   "entablados": [
@@ -135539,6 +135845,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-29",
+      "Artículo 29. Venta automática."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
     ]
   ],
   "envuelven": [
@@ -136431,6 +136749,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento para la creación por segrega"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "encontrada": [
@@ -137409,6 +137733,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-75",
       "Artículo 75. Enajenación de varias fincas."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-73",
+      "Artículo 73. Trámites previos."
     ]
   ],
   "enajenado": [
@@ -137797,6 +138127,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-208",
       "Artículo 208. Sanciones en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones."
     ]
   ],
   "encargarlo": [
@@ -138261,6 +138597,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title4",
+      "art-15",
+      "Artículo 15. Trámites administrativos «post mortem»."
     ]
   ],
   "endoso": [
@@ -140891,6 +141233,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title14",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "envolvente": [
@@ -144883,6 +145237,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-14",
       "Artículo 14. Régimen de las actividades físico recreati"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-21",
+      "Artículo 21. Profesoras y profesores adjuntos."
     ]
   ],
   "enviando": [
@@ -145475,6 +145835,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación social."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-49",
+      "Artículo 49. Modificación del artículo 70 de la Ley 18/"
     ]
   ],
   "encuadernadas": [
@@ -146361,6 +146727,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Extensión de los plazos de vencimiento y de"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas excepcionales y prácticas no permit"
     ]
   ],
   "entro": [
@@ -148671,6 +149043,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento de autorización y homologació"
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglamentos de seguridad industrial."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-26",
+      "Artículo 26. Plazo de emisión de los dictámenes."
     ]
   ],
   "entregarle": [
@@ -149097,6 +149481,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la disposición adicional sé"
     ]
   ],
   "entrego": [
@@ -149477,6 +149867,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunicación de las voluntades anticipadas "
     ]
   ],
   "encuesta": [
@@ -152487,6 +152889,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "enajenante": [
@@ -153935,6 +154349,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "enrolado": [
@@ -154355,6 +154775,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
     ]
   ],
   "enfoscadas": [
@@ -155193,6 +155625,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "envasador": [
@@ -155399,6 +155843,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "encaminen": [
@@ -155437,6 +155887,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-71",
       "Artículo 71. Plan especial de renovación urbana."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "enlazado": [
@@ -155805,6 +156261,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Seguridad Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "entrerrenglonadura": [
@@ -156841,6 +157303,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de la Administración del Princ"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "encaminadores": [
@@ -157339,6 +157807,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en materia de violencia sobre la"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "enviandolas": [
@@ -157773,6 +158247,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-63",
       "Artículo 63. Responsables."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-34",
+      "Artículo 34. Responsables."
     ]
   ],
   "enterrado": [
@@ -157885,6 +158365,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "encubierta": [
@@ -158311,6 +158797,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "enmascarar": [
@@ -160653,6 +161145,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-118",
       "Artículo 118. Pago en especie en los contratos de obras"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-69",
+      "Artículo 69. Bienes y derechos enajenables."
     ]
   ],
   "encamine": [
@@ -161591,6 +162089,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-25",
       "Artículo 25. Zonas aptas y zonas de interés."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "encontrarian": [
@@ -162563,6 +163067,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-30",
+      "Artículo 30. Industrialización de los productos del oli"
     ]
   ],
   "englobando": [
@@ -163029,6 +163539,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "entorpecerse": [
@@ -165027,6 +165549,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. Estatus durante una suspensión de lice"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
     ]
   ],
   "enfria": [
@@ -167155,6 +167683,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Continuidad de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title8",
+      "art-41",
+      "Artículo 41. Régimen jurídico."
     ]
   ],
   "encubridor": [
@@ -168137,6 +168671,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "enfriado": [
@@ -170053,6 +170593,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos enológicos."
     ]
   ],
   "endulzamiento": [
@@ -170419,6 +170971,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-25",
       "Artículo 25. Prácticas enológicas de los productos vití"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-15",
+      "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos enológicos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "entranasen": [
@@ -173121,6 +173691,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "encubrio": [
@@ -173513,6 +174089,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-42",
       "Artículo 42. Información sobre endeudamientos y avales."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-107",
+      "Artículo 107. Transferencias de créditos, endeudamiento"
     ]
   ],
   "encaperuzado": [
@@ -173901,6 +174483,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-58",
       "Artículo 58."
+    ]
+  ],
+  "entrenarla": [
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "engarzandolo": [
+    [
+      "BOE-A-2011-18153",
+      "title3",
+      "art-5",
+      "Artículo 5. Planificación."
+    ]
+  ],
+  "encomendase": [
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-66",
+      "Artículo 66. Explotación directa de bienes o derechos p"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-68",
+      "Artículo 68. Administración y explotación de propiedade"
     ]
   ]
 };

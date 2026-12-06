@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["ue"] = {
       "title10",
       "art-110",
       "Artículo 110. Contenido."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-185",
+      "Artículo 185. Modificación del artículo 110 de la Ley 2"
     ]
   ],
   "uex": [

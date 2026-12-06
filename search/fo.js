@@ -14091,6 +14091,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificación de la Tasa 23 por inscripción"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "formulados": [
@@ -46921,6 +46927,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-38",
+      "Artículo 38. Observatorio Gallego de Acción Voluntaria."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "formadas": [
@@ -55661,6 +55679,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-47",
       "Artículo 47. Información."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
     ]
   ],
   "forense": [
@@ -66571,6 +66595,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-15",
       "Artículo 15. Otros efectos de la unión de hecho formali"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-37",
+      "Artículo 37. Límite."
     ]
   ],
   "forzoso": [
@@ -71343,6 +71373,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-83",
       "Artículo 83. Suspensión del procedimiento."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-115",
+      "Artículo 115. Facultad de inspección e investigación."
     ]
   ],
   "forzosos": [
@@ -71939,6 +71975,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title9",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-98",
+      "Artículo 98. Modificación del artículo 8 de la Ley 31/1"
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusulas generales."
     ]
   ],
   "formalizando": [
@@ -76203,6 +76257,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-96",
+      "Artículo 96. Fomento de los estudios turísticos."
     ]
   ],
   "fotogrametria": [
@@ -77139,6 +77199,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-124",
       "Artículo 124. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "fotovoltaicas": [
@@ -78361,6 +78427,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-94",
       "Artículo 94. Modificación de la Ley 9/1993."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title9",
+      "art-178",
+      "Artículo 178. Modificación del artículo 10 de la Ley 26"
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación, sustitución y revocación."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatuto personal de las vocales y los voca"
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese, suspensión y suplencia de las vocales"
     ]
   ],
   "forestalmente": [
@@ -78887,6 +78983,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-60",
+      "Artículo 60. Reparación del daño causado y decomiso."
     ]
   ],
   "forjado": [
@@ -80199,6 +80301,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención de las Administraciones local"
     ]
   ],
   "forrajes": [
@@ -83165,6 +83273,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -83323,6 +83437,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación. Autonomía."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-123",
+      "Artículo 123. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-125",
+      "Artículo 125. Procedimiento de desahucio."
     ]
   ],
   "foliado": [
@@ -83591,6 +83723,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-74",
       "Artículo 74. Documentación social."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-49",
+      "Artículo 49. Modificación del artículo 70 de la Ley 18/"
     ]
   ],
   "fortaleceran": [
@@ -84405,6 +84543,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-54",
       "Artículo 54. Oferta pública de arrendamiento de fincas."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title4",
+      "art-41",
+      "Artículo 41. Formalización."
     ]
   ],
   "fonprode": [
@@ -86571,6 +86715,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
     ]
   ],
   "folclore": [
@@ -87319,6 +87469,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title4",
+      "art-9",
+      "Artículo 9. Prohibiciones."
     ]
   ],
   "forrajeros": [
@@ -89019,6 +89175,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "formalizarlo": [
@@ -89949,6 +90111,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-28",
+      "Artículo 28. Sugerencias y propuestas de actuación admi"
     ]
   ],
   "fogasa": [

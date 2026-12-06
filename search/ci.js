@@ -4883,6 +4883,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Pago a proveedores."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ciudadano": [
@@ -32387,6 +32399,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-107",
       "Artículo 107. Programas de actuación conjunta."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades de interés general."
     ]
   ],
   "civica": [
@@ -35183,6 +35201,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-95",
       "Artículo 95. Desarrollo de la función inspectora."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-66",
+      "Artículo 66. Obligaciones de las personas administradas"
     ]
   ],
   "circular": [
@@ -40715,6 +40739,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposiciones generales sobre accesibilidad"
     ]
   ],
   "circuitos": [
@@ -47077,6 +47107,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "cif": [
@@ -48959,6 +48995,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-82",
       "Artículo 82. Constancia en la escritura de enajenación "
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "cincos": [
@@ -49287,6 +49329,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-41",
       "Artículo 41. Reparación de daños."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "cia": [
@@ -51215,6 +51263,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Zonas Básicas de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-31",
+      "Artículo 31. Definición, estructura y funcionamiento."
     ]
   ],
   "ciclista": [
@@ -54565,6 +54625,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-35",
+      "Artículo 35. Ordenanzas locales reguladoras del servici"
     ]
   ],
   "circularan": [
@@ -61183,6 +61249,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cibelina": [
@@ -64085,6 +64157,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-87",
       "Artículo 87. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-165",
+      "Artículo 165. Modificación del artículo 66 de la Ley 4/"
     ]
   ],
   "citarle": [
@@ -68309,6 +68387,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Protección Internacio"
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "cimiento": [
@@ -69341,6 +69425,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title5",
+      "art-14",
+      "Artículo 14. Medidas limitativas."
     ]
   ],
   "cicera": [
@@ -70067,6 +70157,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de adaptabilidad."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title4",
+      "art-51",
+      "Artículo 51. Adaptación al espacio universitario europe"
     ]
   ],
   "circunden": [
@@ -70769,6 +70865,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-28",
       "Artículo 28. De los usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "ciervo": [
@@ -71447,6 +71549,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "cirauqui": [
@@ -72309,6 +72417,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-18",
       "Artículo 18. Centros de documentación."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-33",
+      "Artículo 33. Sección de entidades de acción voluntaria."
     ]
   ],
   "cifp": [
@@ -72919,6 +73033,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13. Clases."
+    ]
+  ],
+  "cinese": [
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-13",
+      "Artículo 13. Ejercicio profesional forzoso."
     ]
   ]
 };

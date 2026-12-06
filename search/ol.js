@@ -413,6 +413,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-49",
       "Artículo 49. Controles de dopaje a realizar en competic"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-35",
+      "Artículo 35. Modificación del artículo 18 del texto úni"
     ]
   ],
   "oleaginosos": [
@@ -933,6 +939,48 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-28",
+      "Artículo 28. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-32",
+      "Artículo 32. Promoción y comercialización."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-34",
+      "Artículo 34. Acción colectiva."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "olimpicas": [
@@ -1945,6 +1993,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "oleoducto": [
@@ -2183,6 +2237,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones en los casos de incumplimiento"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-31",
+      "Artículo 31. Calidad y autenticidad de los productos de"
     ]
   ],
   "olvidar": [
@@ -2251,6 +2311,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-31",
       "Artículo 31. Profesionales de salud pública."
+    ],
+    [
+      "BOE-A-2011-19452",
+      "title2",
+      "art-5",
+      "Artículo 5. Negociación colectiva."
     ]
   ],
   "olivenza": [
@@ -2349,6 +2415,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-20",
+      "Artículo 20. Multifuncionalidad y diversificación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-22",
+      "Artículo 22. Olivar en regadío."
     ]
   ],
   "olea": [
@@ -2593,6 +2671,204 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title8",
       "art-136",
       "Artículo 136. Concepto y desarrollo de la industria de "
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-7",
+      "Artículo 7. Duración."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-8",
+      "Artículo 8. Contratos territoriales de zona rural."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos territoriales de explotación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de información y apoyo a la toma d"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación y funciones."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-14",
+      "Artículo 14. Ayudas agrarias para el mantenimiento de l"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-16",
+      "Artículo 16. Olivar con desventajas naturales."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-18",
+      "Artículo 18. Igualdad de trato y oportunidades entre mu"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-19",
+      "Artículo 19. Reestructuración del cultivo del olivar."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-20",
+      "Artículo 20. Multifuncionalidad y diversificación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo a las explotaciones calificadas como"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-22",
+      "Artículo 22. Olivar en regadío."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-24",
+      "Artículo 24. Concesiones de agua para el olivar."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-26",
+      "Artículo 26. Generación y fomento de la calidad del emp"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-27",
+      "Artículo 27. Investigación, desarrollo, innovación y fo"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-28",
+      "Artículo 28. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-30",
+      "Artículo 30. Industrialización de los productos del oli"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-31",
+      "Artículo 31. Calidad y autenticidad de los productos de"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-32",
+      "Artículo 32. Promoción y comercialización."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-33",
+      "Artículo 33. El Plan Director como instrumento de coord"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-35",
+      "Artículo 35. Cooperación en el sector productor."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-36",
+      "Artículo 36. Cooperación en el sector transformador-com"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-37",
+      "Artículo 37. Cooperación empresarial."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-38",
+      "Artículo 38. La cadena de valor y la relación con los t"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "oleoso": [
@@ -2675,6 +2951,36 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-11",
       "Artículo 11. Suministro de información."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de información y apoyo a la toma d"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-26",
+      "Artículo 26. Generación y fomento de la calidad del emp"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-31",
+      "Artículo 31. Calidad y autenticidad de los productos de"
     ]
   ],
   "olivarera": [
@@ -2683,6 +2989,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-8",
+      "Artículo 8. Contratos territoriales de zona rural."
     ]
   ],
   "oleosa": [
@@ -2839,6 +3151,42 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-87",
       "Artículo 87. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-16",
+      "Artículo 16. Olivar con desventajas naturales."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo a las explotaciones calificadas como"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "olfativo": [
@@ -2937,6 +3285,36 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-10",
       "Artículo 10. Conocimiento de los olivos monumentales y "
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-29",
+      "Artículo 29. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-37",
+      "Artículo 37. Cooperación empresarial."
     ]
   ],
   "ollas": [
@@ -3049,6 +3427,60 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos territoriales de explotación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-16",
+      "Artículo 16. Olivar con desventajas naturales."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-19",
+      "Artículo 19. Reestructuración del cultivo del olivar."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo a las explotaciones calificadas como"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-25",
+      "Artículo 25. Eficiencia energética y energías renovable"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-30",
+      "Artículo 30. Industrialización de los productos del oli"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title4",
+      "art-31",
+      "Artículo 31. Calidad y autenticidad de los productos de"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-36",
+      "Artículo 36. Cooperación en el sector transformador-com"
     ]
   ],
   "olistostromicas": [
@@ -3435,6 +3867,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-14",
       "Artículo 14. Aprovechamiento agrícola y fomento."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ],
   "olfatometria": [
@@ -3545,6 +3989,22 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ]
+  ],
+  "olivicola": [
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de información y apoyo a la toma d"
+    ]
+  ],
+  "olivareros": [
+    [
+      "BOE-A-2011-17494",
+      "title6",
+      "art-39",
+      "Artículo 39. El olivar y el patrimonio natural e histór"
     ]
   ]
 };

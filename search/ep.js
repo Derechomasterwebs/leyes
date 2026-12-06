@@ -1359,6 +1359,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-9",
       "Artículo 9. Lugares de la Memoria."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "epidemiologica": [
@@ -4835,6 +4859,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "epidemiologicas": [
@@ -5541,6 +5571,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-53",
       "Artículo 53. Sistema de información en salud pública de"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades instrumentales del sistema."
     ]
   ],
   "epizootias": [
@@ -8935,6 +8971,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2012-412",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de control económico."
     ]
   ],
   "epoxido": [

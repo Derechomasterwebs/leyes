@@ -3789,6 +3789,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre convenios, acuerdos de a"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-49",
+      "Artículo 49. Régimen especial."
     ]
   ],
   "tarifario": [
@@ -7181,6 +7187,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-61",
       "Artículo 61. Personas responsables."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title6",
+      "art-29",
+      "Artículo 29. Responsables."
     ]
   ],
   "tareas": [
@@ -9125,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-39",
       "Artículo 39. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad de las limitaciones de acceso en"
     ]
   ],
   "tarde": [
@@ -10893,6 +10911,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento y régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripciones y desadscripciones de bienes"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-60",
+      "Artículo 60. Órganos competentes para el arrendamiento "
     ]
   ],
   "tablon": [
@@ -14715,6 +14757,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas financieras."
     ]
   ],
   "tabaquica": [
@@ -15957,6 +16005,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Potestades."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-48",
+      "Artículo 48. Tarifas."
     ]
   ],
   "tardar": [
@@ -18405,6 +18459,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-52",
       "Artículo 52. Junta de Valoración y Adquisición de Biene"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-49",
+      "Artículo 49. Tasaciones, valoraciones e informes técnic"
     ]
   ],
   "tarifa": [
@@ -19687,6 +19747,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripciones y desadscripciones de bienes"
     ]
   ],
   "tasador": [
@@ -30453,6 +30519,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title5",
+      "art-17",
+      "Artículo 17. De las tarifas."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "taxi": [
@@ -32119,6 +32197,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-9",
       "Artículo 9. Contenido de los Programas de Actuación Edi"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas comunes de los estatutos jurídicos "
     ]
   ],
   "taras": [
@@ -33483,6 +33567,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-96",
+      "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
     ]
   ],
   "tapa": [
@@ -34003,6 +34093,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-43",
       "Artículo 43. Sistemas complementarios de recogida selec"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-80",
+      "Artículo 80. Bares."
     ]
   ],
   "tardiamente": [
@@ -35969,6 +36065,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-12",
+      "Artículo 12. La Asamblea de Usuarios."
     ]
   ],
   "tasarse": [
@@ -36803,6 +36905,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "tallas": [
@@ -36913,6 +37039,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-59",
       "Artículo 59. Tallas."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "tacos": [
@@ -37109,6 +37241,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones y aplicación supletoria."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-96",
+      "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
     ]
   ],
   "tampon": [
@@ -39097,6 +39235,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Tasa 05 por servicios en"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "taludes": [
@@ -41183,6 +41333,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
     ]
   ],
   "tallar": [
@@ -43123,6 +43279,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen competencial."
     ]
   ],
   "tados": [
@@ -43375,6 +43537,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title6",
+      "art-88",
+      "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "tapiz": [
@@ -43669,6 +43843,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title4",
+      "art-13",
+      "Artículo 13. Objeto del servicio."
     ]
   ],
   "talarse": [
@@ -43933,6 +44113,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "tambe": [
@@ -44081,6 +44267,28 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-92",
       "Artículo 92. Modificación de la Ley 17/1990."
+    ]
+  ],
+  "talasos": [
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-58",
+      "Artículo 58. Clasificación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-61",
+      "Artículo 61. Hotel talaso."
+    ]
+  ],
+  "talaso": [
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-61",
+      "Artículo 61. Hotel talaso."
     ]
   ]
 };

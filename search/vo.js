@@ -12911,6 +12911,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-29",
       "Artículo 29. Prescripción."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-48",
+      "Artículo 48. Prescripción."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-18",
+      "Artículo 18. Prescripción."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-118",
+      "Artículo 118. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -16945,6 +16969,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección del patrimonio natural y cultur"
     ]
   ],
   "volcanicas": [
@@ -18737,6 +18767,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-41",
       "Artículo 41. Prescripciones de infracciones y sanciones"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-38",
+      "Artículo 38. Prescripción."
     ]
   ],
   "voluntarios": [
@@ -21721,6 +21757,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-25",
       "Artículo 25. Definición y tipología."
+    ],
+    [
+      "BOE-A-2011-17408",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación del Consejo de Agricultura y "
     ]
   ],
   "volcanologia": [
@@ -23613,6 +23655,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-26",
       "Artículo 26. Autorización excepcional. Supervisión de p"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-21",
+      "Artículo 21. Designación, denominación y presentación."
     ]
   ],
   "vocalia": [
@@ -24383,6 +24431,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-37",
+      "Artículo 37. Composición del Consejo Gallego de Acción "
     ]
   ],
   "voluminosos": [
@@ -25363,6 +25417,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la adecuación del esfue"
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del derecho a la expresión antici"
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación, sustitución y revocación."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-5",
+      "Artículo 5. Eficacia."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro Vasco de Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunicación de las voluntades anticipadas "
     ]
   ],
   "volviesen": [

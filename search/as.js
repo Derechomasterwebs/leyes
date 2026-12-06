@@ -7089,6 +7089,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Centros museísticos dependientes de la Com"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-92",
+      "Artículo 92. Los contratos-programa."
     ]
   ],
   "asistencia": [
@@ -14769,6 +14775,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos exigidos."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones que corresponden a la Administr"
     ]
   ],
   "asimilables": [
@@ -37759,6 +37777,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-58",
       "Artículo 58. Aprendizaje en la enseñanza reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la información académica."
     ]
   ],
   "asignaturas": [
@@ -57855,6 +57885,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "asistenciales": [
@@ -64947,6 +64983,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación por grupos de los establecim"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-44",
+      "Artículo 44. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-57",
+      "Artículo 57. Hoteles."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-62",
+      "Artículo 62. Pensiones."
     ]
   ],
   "asesorara": [
@@ -65495,6 +65555,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title7",
+      "art-22",
+      "Artículo 22. Comisiones del Taxi."
     ]
   ],
   "asesoria": [
@@ -73007,6 +73073,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-865",
+      "title1",
+      "art-12",
+      "Artículo 12. Relaciones con otras organizaciones interp"
     ]
   ],
   "asume": [
@@ -82983,6 +83055,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-46-ter",
       "Artículo 46 ter. Medidas provisionales durante el proce"
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "asegurase": [
@@ -84575,6 +84653,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "asegurables": [
@@ -85095,6 +85179,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title3",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "asimiladas": [
@@ -88421,6 +88511,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Bibliotecas centrales territoriales."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title3",
+      "art-10",
+      "Artículo 10. Prestaciones en favor de los miembros de l"
     ]
   ],
   "asta": [
@@ -94355,6 +94451,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Porcentaje de reducción de las sanciones en"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "asciendan": [
@@ -95921,6 +96023,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "asignarles": [
@@ -97089,6 +97197,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios programáticos de organización y "
     ]
   ],
   "asequible": [
@@ -98267,6 +98381,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre transmisiones patrimoniales "
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title3",
+      "art-15",
+      "Artículo 15. Olivar tradicional."
     ]
   ],
   "asociativo": [
@@ -99237,6 +99357,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Voluntariado en el ámbito de la protección "
+    ],
+    [
+      "BOE-A-2012-871",
+      "title3",
+      "art-27",
+      "Artículo 27. Operaciones accesorias al endeudamiento."
     ]
   ],
   "asistente": [
@@ -102145,6 +102271,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-100",
       "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-10",
+      "Artículo 10. De los conductores."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-52",
+      "Artículo 52. Responsabilidad."
     ]
   ],
   "aseguraba": [
@@ -102683,6 +102821,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "asignandoseles": [
@@ -103409,6 +103553,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-21",
       "Artículo 21. Aseos."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "asesoras": [
@@ -103981,6 +104131,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-53",
       "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title6",
+      "art-74",
+      "Artículo 74. Organización."
     ]
   ],
   "asumirse": [
@@ -104569,6 +104725,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title6",
+      "art-96",
+      "Artículo 96. Edificios administrativos."
     ]
   ],
   "asistent": [
@@ -107729,6 +107891,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Codesarrollo."
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-5",
+      "Artículo 5. Del reconocimiento de los centros vascos."
     ]
   ],
   "ascensor": [
@@ -108905,6 +109073,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-10",
       "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "astilladas": [
@@ -109019,6 +109193,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-38",
       "Artículo 38. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title10",
+      "art-49",
+      "Artículo 49. Régimen especial."
     ]
   ],
   "asimetria": [
@@ -109933,6 +110113,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-59",
+      "Artículo 59. Hotel apartamento."
     ]
   ],
   "aspiradoras": [
@@ -110481,6 +110679,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayuda y su cuantía."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "asimilar": [
@@ -111201,6 +111405,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-25",
       "Artículo 25. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "aspiracion": [
@@ -115147,6 +115363,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Archivos de gestión."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "ason": [
@@ -120547,6 +120769,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-84",
       "Artículo 84. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "asociaron": [
@@ -120809,6 +121037,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ]
+  ],
+  "asilvestradas": [
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
+    ]
+  ],
+  "astacicultura": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "asua": [
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ]
 };

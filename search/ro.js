@@ -4701,6 +4701,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al acompañamiento"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-115",
+      "Artículo 115. Modificación del artículo 97 de la Ley 12"
     ]
   ],
   "ropas": [
@@ -5427,6 +5433,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-60",
       "Artículo 60. Régimen de las fusiones de municipios."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-46",
+      "Artículo 46. Organización."
     ]
   ],
   "rotulacion": [
@@ -5729,6 +5741,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "roca": [
@@ -5875,6 +5893,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rotura": [
@@ -7513,6 +7537,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title25",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "rodadura": [
@@ -9255,6 +9297,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-36",
       "Artículo 36. Ámbito y contenido."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-23",
+      "Artículo 23. Geodestinos turísticos."
     ]
   ],
   "rotaciones": [
@@ -9601,6 +9649,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "rodea": [
@@ -15283,6 +15337,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-18",
       "Artículo 18. Funciones de la Presidencia."
+    ]
+  ],
+  "rodes": [
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ]
+  ],
+  "robadores": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

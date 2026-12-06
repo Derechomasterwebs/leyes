@@ -129,6 +129,96 @@ window.BOE_SEARCH_SHARDS["ls"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectos de la Ley."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho al aprendizaje, conocimiento y uso "
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la Formación no reglada."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-12",
+      "Artículo 12. Transportes."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-14",
+      "Artículo 14. Administración de Justicia."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-15",
+      "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-16",
+      "Artículo 16. Medios de comunicación social, telecomunic"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-17",
+      "Artículo 17. De la Investigación."
     ]
   ],
   "lsovalerica": [

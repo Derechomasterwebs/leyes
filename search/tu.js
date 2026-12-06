@@ -7531,6 +7531,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-130",
+      "Artículo 130. Modificación del artículo 158 de la Ley 1"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido de los contratos."
     ]
   ],
   "tutora": [
@@ -17571,6 +17583,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Escolarización."
+    ],
+    [
+      "BOE-A-2012-550",
+      "title3",
+      "art-24",
+      "Artículo 24. Acciones de fomento de la acción voluntari"
     ]
   ],
   "turistico": [
@@ -23531,6 +23549,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-37",
       "Artículo 37. Colaboración en la formación en alternanci"
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-41",
+      "Artículo 41. Derechos básicos."
     ]
   ],
   "turbinado": [
@@ -23985,6 +24009,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de Turismos Específicos."
     ]
   ],
   "turba": [
@@ -24515,6 +24545,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-34",
       "Artículo 34. Aplicación del derecho privado a los contr"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-101",
+      "Artículo 101. Modificación del artículo 3 de la Ley 25/"
     ]
   ],
   "tutelante": [
@@ -28259,6 +28295,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-10",
+      "Artículo 10. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-51",
+      "Artículo 51. Información turística."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title6",
+      "art-55",
+      "Artículo 55. Definición."
     ]
   ],
   "tundido": [
@@ -29009,6 +29069,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-42",
       "Artículo 42. Promoción del turismo."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones generales"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title4",
+      "art-27",
+      "Artículo 27. Creación, funciones y medios de la Unidad."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "turia": [
@@ -29318,6 +29402,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
     ],
     [
       "BOE-A-2010-18559",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -30605,6 +30695,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-12",
+      "Artículo 12. Marcos Estratégicos para la Ordenación de "
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de Recualificación de Destinos."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title4",
+      "art-28",
+      "Artículo 28. Servicios mínimos de los municipios turíst"
     ]
   ],
   "tutti": [

@@ -5737,6 +5737,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "utiles": [
@@ -11543,6 +11549,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-20",
       "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-86",
+      "Artículo 86. Resolución."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidades."
     ]
   ],
   "utilizada": [
@@ -16145,6 +16163,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-58",
       "Artículo 58. Medidas para garantizar la accesibilidad."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento de utilización."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
     ]
   ],
   "utensilios": [
@@ -16645,6 +16687,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-28",
       "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-115",
+      "Artículo 115. Modificación del artículo 97 de la Ley 12"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-149",
+      "Artículo 149. Modificación del anexo 1 de la Ley 5/1998"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-10",
+      "Artículo 10. Reservas en el transporte."
     ]
   ],
   "utilizo": [
@@ -17345,6 +17405,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-21",
       "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-31",
+      "Artículo 31. Necesidad de título habilitante."
     ]
   ],
   "utiliza": [
@@ -18611,6 +18683,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-14",
       "Artículo 14. Medidas de acción positiva para el acceso "
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-46",
+      "Artículo 46. Ubicación."
     ]
   ],
   "utilidades": [
@@ -18913,6 +18997,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-113",
+      "Artículo 113. Defensa de los bienes y derechos."
     ]
   ],
   "utilizable": [
@@ -19161,6 +19251,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-16",
+      "Artículo 16. Productos enológicos."
     ]
   ],
   "utilizaciones": [
@@ -19595,6 +19691,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de visitas."
     ]
   ],
   "uti": [
@@ -20047,6 +20149,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "uterinos": [

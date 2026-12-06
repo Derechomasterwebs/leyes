@@ -405,6 +405,18 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del artículo 18 del texto refu"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
   ],
   "ebu": [

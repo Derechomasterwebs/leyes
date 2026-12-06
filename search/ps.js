@@ -6771,6 +6771,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Información en los centros sociales y sanit"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title3",
+      "art-35",
+      "Artículo 35. Modificación del artículo 18 del texto úni"
     ]
   ],
   "psiquicos": [
@@ -10957,6 +10963,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-67",
       "Artículo 67. Centros de recuperación integral."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-134",
+      "Artículo 134. Adición de una disposición adicional a la"
     ]
   ],
   "psicofisico": [
@@ -13831,6 +13843,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-13",
       "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title6",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "psitacidas": [
@@ -14143,6 +14161,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-30",
       "Artículo 30. Equipos profesionales de servicios sociale"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
     ]
   ],
   "psicometricas": [

@@ -14601,6 +14601,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-16",
       "Artículo 16. El órgano de Coordinación Tributaria."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title2",
+      "art-6",
+      "Artículo 6. Cláusulas generales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-60",
+      "Artículo 60. Órganos competentes para el arrendamiento "
     ]
   ],
   "negociados": [
@@ -25511,6 +25523,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-38",
       "Artículo 38. Actas de la inspección."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "necesitados": [
@@ -31277,6 +31295,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title7",
+      "art-66",
+      "Artículo 66. Obligaciones de las personas administradas"
     ]
   ],
   "negada": [
@@ -31545,6 +31569,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción de medidas cautelares en supuesto"
     ]
   ],
   "negativas": [
@@ -33617,6 +33653,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-21",
       "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-113",
+      "Artículo 113. Modificación del artículo 89 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "negar": [
@@ -35713,6 +35761,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-27",
       "Artículo 27. Mandatario o mandataria."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
     ]
   ],
   "negros": [
@@ -37161,6 +37215,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-105",
+      "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-40",
+      "Artículo 40. Actas de inspección."
     ]
   ],
   "neutros": [
@@ -40289,6 +40355,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-181",
       "Artículo 181. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidades."
     ]
   ],
   "neea": [

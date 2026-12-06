@@ -933,6 +933,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "labor": [
@@ -11943,6 +11949,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-152",
+      "Artículo 152. Modificación del artículo 2 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lagunas": [
@@ -12497,6 +12515,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-152",
+      "Artículo 152. Modificación del artículo 2 de la Ley 10/"
     ]
   ],
   "laboratorio": [
@@ -13671,6 +13695,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lactantes": [
@@ -15515,6 +15545,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. De los centros colaboradores de la gallegu"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title2",
+      "art-5",
+      "Artículo 5. Del reconocimiento de los centros vascos."
     ]
   ],
   "lamina": [
@@ -17409,6 +17445,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-66",
       "Artículo 66. Armas prohibidas para el ejercicio de la c"
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lados": [
@@ -18539,6 +18581,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-79",
       "Artículo 79. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title7",
+      "art-41",
+      "Artículo 41. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -23581,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "late": [
@@ -24445,6 +24499,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-15",
       "Art. 15. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
     ]
   ],
   "lanzarse": [
@@ -26563,6 +26623,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "laxantes": [
@@ -27627,6 +27693,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "lamparilla": [
@@ -27925,6 +27997,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "laneko": [
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

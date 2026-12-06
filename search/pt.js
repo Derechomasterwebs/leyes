@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title14",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "ptn": [

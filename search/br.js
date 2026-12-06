@@ -11082,5 +11082,13 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
     ]
+  ],
+  "brindarles": [
+    [
+      "BOE-A-2012-2265",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
   ]
 };

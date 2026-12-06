@@ -2405,6 +2405,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-21",
       "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones demaniales."
     ]
   ],
   "uniformes": [
@@ -3115,6 +3121,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title6",
+      "art-97",
+      "Artículo 97. Principios de gestión."
     ]
   ],
   "unicamente": [
@@ -22483,6 +22495,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title5",
+      "art-61",
+      "Artículo 61. Modificación del artículo 26 de la Ley 12/"
+    ],
+    [
+      "BOE-A-2012-415",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "unificacion": [
@@ -24745,6 +24775,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-18",
       "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de Municipio Turístico de Andal"
     ]
   ],
   "univocamente": [
@@ -31789,6 +31825,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65",
+      "Artículo 65. Viviendas turísticas."
     ]
   ],
   "unir": [
@@ -35741,6 +35789,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-34",
+      "Artículo 34. Acción colectiva."
     ]
   ],
   "unicas": [
@@ -38563,6 +38617,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-25",
       "Artículo 25. Otras contingencias."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de pareja de hecho y ámbito de apl"
     ]
   ],
   "unificadas": [
@@ -39973,6 +40039,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-28",
+      "Artículo 28. Unificación de concesiones."
     ]
   ],
   "unirse": [
@@ -40371,6 +40443,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-47",
       "Artículo 47. Modificación de la Ley 5/2010, de 14 de ma"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-28",
+      "Artículo 28. Unificación de concesiones."
     ]
   ],
   "unitarias": [
@@ -40835,6 +40919,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2012-2256",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "unifilar": [
@@ -43149,6 +43239,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2012-871",
+      "title2",
+      "art-22",
+      "Artículo 22. Transferencias y subvenciones en favor de "
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud, forma y momento de las consulta"
     ]
   ],
   "unieran": [
@@ -43279,6 +43387,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "unipersonalmente": [
@@ -43395,6 +43509,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Integración e inclusión de la actividad fí"
+    ]
+  ],
+  "unirles": [
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-73",
+      "Artículo 73. Responsables de las infracciones."
     ]
   ]
 };

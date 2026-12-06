@@ -4947,6 +4947,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-64",
       "Artículo 64. Presas y pasos piscícolas."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pisos": [
@@ -5585,6 +5591,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-13",
       "Artículo 13. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-64",
+      "Artículo 64. Apartamentos turísticos."
     ]
   ],
   "pignoraticios": [
@@ -6683,6 +6695,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-21",
       "Artículo 21. Pérdida de la condición de socio."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-102",
+      "Artículo 102. Modificación del artículo 4 de la Ley 25/"
     ]
   ],
   "pignoracion": [
@@ -8407,6 +8425,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-14",
       "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pinos": [
@@ -9121,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-18",
       "Artículo 18. La asamblea general."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-115",
+      "Artículo 115. Modificación del artículo 97 de la Ley 12"
     ]
   ],
   "pidieren": [
@@ -10243,6 +10279,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-35",
       "Artículo 35. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "piedra": [
@@ -11541,6 +11589,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-1256",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de las dis"
     ]
   ],
   "pivat": [
@@ -16151,6 +16205,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "pipa": [
@@ -17529,6 +17589,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del artículo 6 de la Ley 9/199"
     ]
   ],
   "pignorado": [
@@ -17691,6 +17757,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pisshiki": [
@@ -23175,6 +23247,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-10",
       "Artículo 10. Ámbito de aplicación personal."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title2",
+      "art-10",
+      "Artículo 10. Desafectación de los bienes y derechos de "
     ]
   ],
   "piadosas": [
@@ -23473,6 +23551,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-15",
       "Artículo 15. Consideración de los riesgos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pizarra": [
@@ -24411,6 +24495,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-30",
+      "Artículo 30. Venta en cadena o en pirámide."
     ]
   ],
   "picos": [
@@ -24675,6 +24765,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-62",
       "Artículo 62. Ordenación, organización, calificación y a"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "pisar": [
@@ -26661,6 +26757,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-90",
       "Artículo 90. Prohibición de las ventas piramidales."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-30",
+      "Artículo 30. Venta en cadena o en pirámide."
     ]
   ],
   "pindal": [
@@ -26873,6 +26975,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ]
+  ],
+  "pica": [
+    [
+      "BOE-A-2012-2266",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "pintos": [
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

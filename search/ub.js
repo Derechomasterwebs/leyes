@@ -4365,6 +4365,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-1",
       "Artículo 1. Actuaciones territoriales estratégicas. Def"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title9",
+      "art-46",
+      "Artículo 46. Ubicación."
     ]
   ],
   "ubicaciones": [
@@ -9609,6 +9621,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-69",
+      "Artículo 69. Hospederías rurales."
     ]
   ],
   "ubicara": [
@@ -9869,6 +9887,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas de colaboración interadministrativ"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ubicuidad": [
@@ -10077,6 +10101,20 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento para el arrendamiento de inm"
+    ]
+  ],
+  "ubicua": [
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

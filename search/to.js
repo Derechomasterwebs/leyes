@@ -637,6 +637,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-19",
+      "Artículo 19. Actas."
     ]
   ],
   "totalidad": [
@@ -14341,6 +14347,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "toxinicas": [
@@ -24401,6 +24413,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "toxicos": [
@@ -27551,6 +27569,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2012-415",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "totalizador": [
@@ -29761,6 +29785,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "toleren": [
@@ -31069,6 +31099,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-96",
+      "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
     ]
   ],
   "totalizadas": [
@@ -34195,6 +34231,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen de usos existentes."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-35",
+      "Artículo 35. Ordenanzas locales reguladoras del servici"
     ]
   ],
   "toleradas": [
@@ -34593,6 +34635,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
   ],
   "tolerarla": [

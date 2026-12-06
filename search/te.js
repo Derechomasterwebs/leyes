@@ -30243,6 +30243,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición y funcionamiento."
     ]
   ],
   "terrorismo": [
@@ -56639,6 +56645,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-72",
       "Artículo 72. Adquisición preferente de los bienes tronc"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title5",
+      "art-17",
+      "Artículo 17. De las tarifas."
     ]
   ],
   "testigo": [
@@ -57891,6 +57903,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-35",
       "Artículo 35. Atención temprana."
+    ],
+    [
+      "BOE-A-2011-18157",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones leves."
     ]
   ],
   "tecnologicos": [
@@ -61025,6 +61043,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Promoción de las obras teatrales y de repr"
+    ],
+    [
+      "BOE-A-2012-2265",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de control de acceso."
     ]
   ],
   "telefericos": [
@@ -63249,6 +63273,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-28",
       "Artículo 28. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-32",
+      "Artículo 32. El Registro de Zonas Protegidas."
     ]
   ],
   "television": [
@@ -72225,6 +72261,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-53",
       "Artículo 53. Sistema de información en salud pública de"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos medioambientales para las aguas "
     ]
   ],
   "tendranla": [
@@ -73129,6 +73171,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
     ]
   ],
   "terminados": [
@@ -80003,6 +80051,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-67",
       "Artículo 67. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-871",
+      "title3",
+      "art-33",
+      "Artículo 33. Renegociación."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-78",
+      "Artículo 78. Restaurantes."
     ]
   ],
   "telecomunicacion": [
@@ -84221,6 +84281,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-20",
+      "Artículo 20. Profesoras y profesores agregados."
     ]
   ],
   "termica": [
@@ -87543,6 +87609,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2012-541",
+      "title2",
+      "art-7",
+      "Artículo 7. Reservas en el entorno urbano, espacios púb"
     ]
   ],
   "teleasistencia": [
@@ -88399,6 +88471,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "tervicies": [
@@ -95373,6 +95451,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Promoción de la sucesión testamentaria en "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "terminara": [
@@ -95909,6 +95993,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-30",
       "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "tenerlos": [
@@ -96557,6 +96647,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Promoción de infraestructuras de telecomuni"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "terna": [
@@ -102967,6 +103063,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Programas, ejes prioritarios, retos u otro"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-29",
+      "Artículo 29. Actividades con incidencia en el ámbito tu"
     ]
   ],
   "tensiones": [
@@ -103993,6 +104095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-42",
       "Artículo 42. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17405",
+      "title5",
+      "art-21",
+      "Artículo 21. Constitución de depósitos."
     ]
   ],
   "tenian": [
@@ -104589,6 +104697,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-24",
       "Artículo 24. Agencia Valenciana de la Energía (AVEN)."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-45",
+      "Artículo 45. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title5",
+      "art-89",
+      "Artículo 89. Reestructuración del patrimonio empresaria"
     ]
   ],
   "tenderse": [
@@ -115729,6 +115849,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "terraplen": [
@@ -121927,6 +122053,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-114",
+      "Artículo 114. Modificación del artículo 96 de la Ley 12"
     ]
   ],
   "teniendola": [
@@ -123753,6 +123885,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-98",
       "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-24",
+      "Artículo 24. Venta con rebaja."
     ]
   ],
   "telescopicas": [
@@ -127047,6 +127185,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes en materia de protección civil."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title6",
+      "art-25",
+      "Artículo 25. Otorgamiento."
     ]
   ],
   "telecopia": [
@@ -127715,6 +127859,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "termicamente": [
@@ -128117,6 +128267,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-33",
+      "Artículo 33. Principios generales de prestación de los "
     ]
   ],
   "temporeros": [
@@ -132471,6 +132627,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "tenencias": [
@@ -135531,6 +135693,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Normas generales."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title3",
+      "art-12",
+      "Artículo 12. Transportes."
     ]
   ],
   "telecabinas": [
@@ -135895,6 +136069,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ]
+  ],
+  "teleinterprete": [
+    [
+      "BOE-A-2011-20375",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "termas": [
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-60",
+      "Artículo 60. Hotel balneario."
     ]
   ]
 };

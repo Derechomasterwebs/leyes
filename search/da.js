@@ -7219,6 +7219,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-51",
       "Artículo 51. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title9",
+      "art-59",
+      "Artículo 59. Procedimiento y competencia."
     ]
   ],
   "dato": [
@@ -11693,6 +11699,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación del Decreto 74/2011, de 20 de "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-108",
+      "Artículo 108. Concurrencia de sanciones y vinculaciones"
     ]
   ],
   "dada": [
@@ -13137,6 +13149,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-22",
       "Artículo 22. Mecenazgo cultural de iniciativa privada e"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-42",
+      "Artículo 42. Establecimientos en régimen de propiedad h"
     ]
   ],
   "danoso": [
@@ -17725,6 +17743,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "danando": [
@@ -20139,6 +20163,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-123",
+      "Artículo 123. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-125",
+      "Artículo 125. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidades."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title9",
+      "art-132",
+      "Artículo 132. Ejecución."
     ]
   ],
   "damasquinados": [
@@ -23459,6 +23507,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-77",
       "Artículo 77. Lugar, forma y plazo del ingreso."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title2",
+      "art-9",
+      "Artículo 9. Promoción."
     ]
   ],
   "damnificada": [

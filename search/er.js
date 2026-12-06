@@ -4811,6 +4811,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-44",
+      "Artículo 44. Liquidación de autorizaciones y concesione"
     ]
   ],
   "erupciones": [
@@ -9325,6 +9331,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ero": [
@@ -9871,6 +9883,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-2266",
+      "title3",
+      "art-11",
+      "Artículo 11. Control e inspección."
     ]
   ],
   "errante": [
@@ -10153,6 +10171,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-44",
       "Artículo 44. Información."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "errada": [

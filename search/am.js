@@ -13939,6 +13939,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Abstención."
+    ],
+    [
+      "BOE-A-2011-20660",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de voluntariado."
     ]
   ],
   "ampliables": [
@@ -15311,6 +15317,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title6",
+      "art-18",
+      "Artículo 18. Ámbito territorial del desempeño del servi"
     ]
   ],
   "ampliaciones": [
@@ -17259,6 +17271,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-34",
       "Artículo 34. Funciones del titular de la consejería com"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-82",
+      "Artículo 82. Clasificación."
     ]
   ],
   "amarillo": [
@@ -18253,6 +18271,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-113",
+      "Artículo 113. Defensa de los bienes y derechos."
     ]
   ],
   "ampliarse": [
@@ -26145,6 +26169,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-23",
       "Artículo 23. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-24",
+      "Artículo 24. Ampliación de información."
     ]
   ],
   "amortizada": [
@@ -26503,6 +26533,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Reordenación de efectivos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title8",
+      "art-105",
+      "Artículo 105. Autorización de costes de personal."
     ]
   ],
   "amueblados": [
@@ -26625,6 +26661,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-37",
       "Artículo 37. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-48",
+      "Artículo 48. De las viviendas turísticas de alojamiento"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Viviendas de uso turístico."
     ]
   ],
   "ambulatoria": [
@@ -27805,6 +27853,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title7",
+      "art-38",
+      "Artículo 38. Transportes turísticos."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-20",
+      "Artículo 20. Etiquetado."
     ]
   ],
   "amparara": [
@@ -28595,6 +28661,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. El principio de solidaridad y la función so"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-8",
+      "Artículo 8. De las licencias y las autorizaciones."
     ]
   ],
   "amonestados": [
@@ -30391,6 +30463,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title14",
       "art-201",
       "Artículo 201. Infracciones en materia de concentración "
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-120",
+      "Artículo 120. Procedimiento de deslinde."
     ]
   ],
   "amarres": [
@@ -36637,6 +36715,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-73",
       "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title3",
+      "art-15",
+      "Artículo 15. Definición de ventas ambulantes."
     ]
   ],
   "amparar": [
@@ -40687,6 +40771,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-28",
       "Artículo 28. Estudios, investigaciones y estadísticas."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios informadores."
     ]
   ],
   "amistosas": [
@@ -43695,6 +43785,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización de cierre de parques eólicos."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-29",
+      "Artículo 29. Prohibición de contaminación o degradación"
     ]
   ],
   "amplificacion": [
@@ -48785,6 +48881,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "amarrada": [
@@ -49307,6 +49409,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-21",
       "Artículo 21."
+    ]
+  ],
+  "amonestara": [
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-33",
+      "Artículo 33. Incumplimiento de las obligaciones de los "
     ]
   ]
 };

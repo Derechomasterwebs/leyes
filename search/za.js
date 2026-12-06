@@ -2030,5 +2030,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-5",
       "Artículo 5."
     ]
+  ],
+  "zadorra": [
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-4",
+      "Artículo 4. Las cuencas hidrográficas de Euskadi."
+    ]
   ]
 };

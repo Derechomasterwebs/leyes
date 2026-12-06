@@ -16431,6 +16431,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-49",
+      "Artículo 49. Recursos."
+    ],
+    [
+      "BOE-A-2011-18548",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación."
     ]
   ],
   "emanadas": [
@@ -19065,6 +19083,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-81",
       "Artículo 81. Modificación de la Ley 13/2006."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación del artículo 16 de la Ley 6/2"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-49",
+      "Artículo 49. Informe potestativo previo."
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "empleados": [
@@ -27041,6 +27077,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-42",
       "Artículo 42. Fomento de la contratación de mujeres."
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "empresarios": [
@@ -35435,6 +35477,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Derecho a la intimidad, confidencialidad y "
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "empleara": [
@@ -43317,6 +43365,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "empate": [
@@ -46399,6 +46453,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Condiciones de la pesca-turismo."
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
     ]
   ],
   "emita": [
@@ -47765,6 +47825,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-36",
       "Artículo 36. Funciones del Consejo de Comunidades Galle"
+    ],
+    [
+      "BOE-A-2012-1541",
+      "title3",
+      "art-11",
+      "Artículo 11. Prestaciones en favor de los miembros de l"
     ]
   ],
   "emitan": [
@@ -56177,6 +56243,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-25",
+      "Artículo 25. Dictámenes."
     ]
   ],
   "embargables": [
@@ -61193,6 +61265,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. La jurisprudencia."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title2",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "empleadora": [
@@ -61573,6 +61651,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "empatado": [
@@ -63443,6 +63527,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "eminentemente": [
@@ -66921,6 +67011,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho a la seguridad."
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen general de inicio de la actividad "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-42",
+      "Artículo 42. Cambios sustanciales en las actividades tu"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-43",
+      "Artículo 43. Comunicación de cambios no sustanciales y "
     ]
   ],
   "empresarias": [
@@ -67445,6 +67559,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Capacitación y responsabilidad social empre"
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-38",
+      "Artículo 38. Inscripción sobre la base de una declaraci"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos de las empresarias y empresarios "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones de las empresarias y empresar"
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title9",
+      "art-99",
+      "Artículo 99. Funciones de la inspección turística."
     ]
   ],
   "empezada": [
@@ -68581,6 +68719,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones para constituir una unión de "
+    ],
+    [
+      "BOE-A-2011-18545",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de pareja de hecho y ámbito de apl"
     ]
   ],
   "empadronamiento": [
@@ -69847,6 +69991,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-83",
       "Artículo 83. Gestión del Fondo de Tierras Disponibles d"
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-1682",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "emanar": [
@@ -70025,6 +70187,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Personal empleado."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-12",
+      "Artículo 12. Secretaría."
     ]
   ],
   "emitiera": [
@@ -70479,6 +70647,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2011-19058",
+      "title8",
+      "art-94",
+      "Artículo 94. Fomento del turismo."
     ]
   ],
   "emblematicos": [
@@ -71295,6 +71469,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "emblema": [
@@ -71689,6 +71869,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-18155",
+      "title4",
+      "art-16",
+      "Artículo 16. Recursos económicos del ente."
     ]
   ],
   "empece": [
@@ -71907,6 +72093,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-16",
+      "Artículo 16. Concurso público."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-24",
+      "Artículo 24. Profesoras y profesores eméritos y visitan"
     ]
   ],
   "embalses": [
@@ -73453,6 +73651,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "embarcaderos": [
@@ -74227,6 +74431,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Miembros eméritos."
+    ],
+    [
+      "BOE-A-2011-18152",
+      "title3",
+      "art-14",
+      "Artículo 14. Categorías de personal docente e investiga"
     ]
   ],
   "embarazada": [
@@ -74995,6 +75205,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Limitaciones a la promoción de bebidas alc"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-23",
+      "Artículo 23. Vinos de calidad producidos en la Comunida"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen de protección."
     ]
   ],
   "embotelladas": [
@@ -76005,6 +76227,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad urbanística pública."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-98",
+      "Artículo 98. Modificación del artículo 8 de la Ley 31/1"
     ]
   ],
   "emplazados": [
@@ -76181,6 +76409,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Delimitación de los Espacios y Usos Portuar"
+    ],
+    [
+      "BOE-A-2011-20039",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "emplazara": [
@@ -76709,6 +76943,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-55",
       "Artículo 55. Caducidad por falta de renovación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-106",
+      "Artículo 106. Modificación del artículo 9 de la 25/2002"
     ]
   ],
   "embargantes": [
@@ -77769,6 +78009,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Del aprendizaje en la Formación no reglada."
     ]
   ],
   "empoderamiento": [
@@ -79303,6 +79549,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-104",
+      "Artículo 104. Modificación del artículo 6 de la Ley 25/"
     ]
   ],
   "emprendidas": [
@@ -81783,6 +82035,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title5",
+      "art-51",
+      "Artículo 51. Información turística."
     ]
   ],
   "emancipado": [
@@ -82803,6 +83061,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Repotenciación."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-97",
+      "Artículo 97. Modificación del artículo 6 de la Ley 31/1"
     ]
   ],
   "emolumentos": [
@@ -83167,6 +83431,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-12",
       "Artículo 12. Territorios históricos."
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "emitiesen": [
@@ -86071,6 +86341,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación. Autonomía."
     ]
   ],
   "embrague": [
@@ -86983,6 +87259,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-41",
       "Artículo 41. Registros de entradas y salidas."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-32",
+      "Artículo 32. Fines, funciones y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
     ]
   ],
   "embotellados": [
@@ -87027,6 +87315,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-49",
       "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title4",
+      "art-27",
+      "Artículo 27. Norma específica reguladora de los vinos d"
     ]
   ],
   "embotellador": [
@@ -87065,6 +87359,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-46",
       "Artículo 46. Inscripción."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title3",
+      "art-21",
+      "Artículo 21. Designación, denominación y presentación."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-37",
+      "Artículo 37. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title5",
+      "art-43",
+      "Artículo 43. Toma de muestras."
     ]
   ],
   "eminente": [
@@ -88019,6 +88331,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-111",
       "Artículo 111. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title3",
+      "art-26",
+      "Artículo 26. Plazo de emisión de los dictámenes."
     ]
   ],
   "embarcarlos": [
@@ -89063,6 +89381,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la disposición adicional sé"
     ]
   ],
   "empene": [
@@ -89821,6 +90145,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "emulsibilidad": [
@@ -90091,6 +90421,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-15",
       "Artículo 15. Censo Virtual de Asturianos en el Exterior"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title7",
+      "art-101",
+      "Artículo 101. Modificación del artículo 3 de la Ley 25/"
     ]
   ],
   "emanase": [

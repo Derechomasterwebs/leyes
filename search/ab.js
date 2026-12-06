@@ -7835,6 +7835,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
     ]
   ],
   "abandono": [
@@ -32851,6 +32857,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2011-20659",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito territorial."
     ]
   ],
   "abonado": [
@@ -40441,6 +40453,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-61",
       "Artículo 61. Fusión de municipios y ordenación del terr"
+    ],
+    [
+      "BOE-A-2012-1540",
+      "title6",
+      "art-50",
+      "Artículo 50. Reforma de las estructuras comerciales."
     ]
   ],
   "abstenciones": [
@@ -40647,6 +40665,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-39",
       "Artículo 39. Adopción de acuerdos en la asamblea genera"
+    ],
+    [
+      "BOE-A-2012-1684",
+      "title1",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-17",
+      "Artículo 17. Quórum de celebración y adopción de acuerd"
     ]
   ],
   "abandonados": [
@@ -43743,6 +43773,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-21",
       "Artículo 21. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "absolucion": [
@@ -46351,6 +46387,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-150",
       "Artículo 150. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2012-876",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones constitutivas de delito o fal"
     ]
   ],
   "abstenga": [
@@ -49599,6 +49641,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-162",
       "Artículo 162. Reconocimiento de las organizaciones inte"
+    ],
+    [
+      "BOE-A-2011-18154",
+      "title2",
+      "art-5",
+      "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "abreviados": [
@@ -51035,6 +51089,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Redistribución de recursos procedentes de "
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title5",
+      "art-32",
+      "Artículo 32. El Registro de Zonas Protegidas."
     ]
   ],
   "abajo": [
@@ -51553,6 +51613,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-64",
       "Artículo 64. Presas y pasos piscícolas."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-176",
+      "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2012-3400",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "abonasen": [
@@ -52581,6 +52653,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2011-17399",
+      "title6",
+      "art-33",
+      "Artículo 33. Principios generales de prestación de los "
     ]
   ],
   "absolviendo": [
@@ -53301,6 +53379,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-539",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones propias."
     ]
   ],
   "abandonadas": [
@@ -53919,6 +54003,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-11",
       "Artículo 11. Registro de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2011-17494",
+      "title5",
+      "art-37",
+      "Artículo 37. Cooperación empresarial."
     ]
   ],
   "abastecidas": [
@@ -54375,6 +54465,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-81",
       "Artículo 81. Modificación de la Ley 13/2006."
+    ],
+    [
+      "BOE-A-2011-18158",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatuto personal de las vocales y los voca"
     ]
   ],
   "abastecerse": [
@@ -56443,6 +56539,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-38-bis",
       "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
+    ],
+    [
+      "BOE-A-2012-2014",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "absorber": [
@@ -58945,6 +59047,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title4",
+      "art-56",
+      "Artículo 56. Adquisiciones a título gratuito."
     ]
   ],
   "abogacias": [
@@ -59591,6 +59699,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación del artículo 11 del texto refu"
     ]
   ],
   "abandonarian": [
@@ -60515,6 +60629,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-84",
       "Artículo 84. Procedimiento para la declaración de finca"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-149",
+      "Artículo 149. Modificación del anexo 1 de la Ley 5/1998"
+    ],
+    [
+      "BOE-A-2012-547",
+      "title8",
+      "art-170",
+      "Artículo 170. Modificación del artículo 52 del texto re"
     ]
   ],
   "abastezcan": [
@@ -65375,6 +65501,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2012-2259",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "abadesses": [

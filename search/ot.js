@@ -7201,6 +7201,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-83",
       "Artículo 83. Modificación de la Ley 18/2007."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-40",
+      "Artículo 40. Concesiones demaniales."
     ]
   ],
   "otorgue": [
@@ -9109,6 +9121,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-96",
       "Artículo 96. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title7",
+      "art-103",
+      "Artículo 103. Régimen urbanístico de los inmuebles del "
     ]
   ],
   "otorgara": [
@@ -10841,6 +10859,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-27",
       "Artículo 27. Mandatario o mandataria."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-30",
+      "Artículo 30. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2011-18153",
+      "title12",
+      "art-60",
+      "Artículo 60. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-39",
+      "Artículo 39. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title3",
+      "art-42",
+      "Artículo 42. Extinción de las autorizaciones y concesio"
     ]
   ],
   "otorgaron": [
@@ -11733,6 +11775,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-22",
       "Artículo 22. Formalización y registro de las instruccio"
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title3",
+      "art-10",
+      "Artículo 10. De los conductores."
+    ],
+    [
+      "BOE-A-2011-19444",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del derecho a la expresión antici"
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación, sustitución y revocación."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-5",
+      "Artículo 5. Eficacia."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunicación de las voluntades anticipadas "
     ]
   ],
   "otorgandole": [
@@ -12775,6 +12859,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2011-19056",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro Vasco de Voluntades Anticipadas."
     ]
   ],
   "otorgaran": [
@@ -16647,6 +16737,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-17",
       "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2012-547",
+      "title6",
+      "art-85",
+      "Artículo 85. Modificación del artículo 31 de la Ley 11/"
     ]
   ],
   "otorgare": [
@@ -16939,6 +17035,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-85",
       "Artículo 85. Procedimiento de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2011-17717",
+      "title8",
+      "art-125",
+      "Artículo 125. Procedimiento de desahucio."
     ]
   ],
   "otor": [
