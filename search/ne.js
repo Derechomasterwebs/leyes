@@ -11443,6 +11443,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-38",
       "Artículo 38. Sujetos responsables administrativamente."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-29",
+      "Artículo 29. Sanciones por dolo o negligencia."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-69",
+      "Artículo 69. Sanciones."
     ]
   ],
   "negarse": [
@@ -14571,6 +14589,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Declaración de incumplimiento del deber de "
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title6",
+      "art-16",
+      "Artículo 16. El órgano de Coordinación Tributaria."
     ]
   ],
   "negociados": [
@@ -16189,6 +16219,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y deberes en el ejercicio de la pa"
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "negociadoras": [
@@ -24995,6 +25031,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title4",
+      "art-14",
+      "Artículo 14. Autorización previa para determinados cont"
     ]
   ],
   "negociadores": [
@@ -31229,6 +31271,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "negada": [
@@ -33557,6 +33605,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-68",
       "Artículo 68. Viviendas tuteladas."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-16",
+      "Artículo 16. Ayuda complementaria a la capitalización í"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
     ]
   ],
   "negar": [
@@ -34153,6 +34213,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades de los poderes públicos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -34711,6 +34789,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-132",
       "Artículo 132. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "nes": [
@@ -36227,6 +36311,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrocinio de deportistas y entidades."
     ]
   ],
   "negrita": [
@@ -38961,6 +39051,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "nevado": [
@@ -42009,6 +42105,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-100",
       "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
     ]
   ],
   "nerales": [

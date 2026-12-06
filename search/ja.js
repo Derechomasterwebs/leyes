@@ -3363,6 +3363,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación del título XII del texto refu"
     ]
   ],
   "jamas": [
@@ -3895,6 +3901,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "jarreta": [

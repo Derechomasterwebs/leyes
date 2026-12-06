@@ -11359,6 +11359,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "geograficos": [
@@ -19021,6 +19033,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-17",
+      "Artículo 17. Servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-87",
+      "Artículo 87. Modificación del Decreto legislativo 1/200"
     ]
   ],
   "gestionan": [
@@ -32413,6 +32437,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-35",
       "Artículo 35. Actuación en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Cooperación Bibliotecaria de Gal"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-14",
+      "Artículo 14. Bibliotecas centrales territoriales."
     ]
   ],
   "geotermicos": [
@@ -38447,6 +38483,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "gestiones": [
@@ -46977,6 +47019,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-14",
+      "Artículo 14. Provisionalidad del régimen de usos."
     ]
   ],
   "gestacion": [
@@ -51505,6 +51553,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayuntamientos en red."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title7",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "gestoria": [
@@ -52829,6 +52889,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "geoportal": [
@@ -53173,6 +53245,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-64",
       "Artículo 64. Actividades arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "geodesia": [
@@ -53561,6 +53639,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "geofisicos": [
@@ -54645,6 +54729,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-6",
+      "Artículo 6. Área de encinares cantábricos."
     ]
   ],
   "geologicos": [
@@ -56943,6 +57033,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-5",
+      "Artículo 5. Las Estadísticas."
     ]
   ],
   "generarse": [
@@ -63475,6 +63571,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. Procedimiento de emergencia."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-quater",
+      "Artículo 3 quater. Determinaciones y documentación."
     ]
   ],
   "geologica": [
@@ -65471,6 +65573,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "geoparques": [
@@ -69885,6 +69993,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "gelves": [
@@ -69907,6 +70027,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "generalife": [
@@ -70475,6 +70601,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "getaria": [
@@ -70489,6 +70627,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-232",
       "Artículo 232. Tasa T-7. Aparcamiento."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "genesis": [

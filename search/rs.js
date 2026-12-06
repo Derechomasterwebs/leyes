@@ -174,5 +174,19 @@ window.BOE_SEARCH_SHARDS["rs"] = {
       "art-5",
       "Artículo 5. Red y Registro de Senderos Señalizados."
     ]
+  ],
+  "rse": [
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenidos curriculares."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacitación y responsabilidad social empre"
+    ]
   ]
 };

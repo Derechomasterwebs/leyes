@@ -46273,6 +46273,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-30",
       "Artículo 30. Funciones del Laboratorio de salud pública"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencia para la realización de los con"
     ]
   ],
   "fiel": [
@@ -53237,6 +53243,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-104",
       "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-50",
+      "Artículo 50. Convocatoria y constitución de la asamblea"
     ]
   ],
   "fijo": [
@@ -62569,6 +62581,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-51",
       "Artículo 51. Finalización de la votación."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración de funciones."
     ]
   ],
   "fijando": [
@@ -70899,6 +70935,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-24",
       "Artículo 24. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "fiscalizadora": [
@@ -71441,6 +71489,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-43",
       "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-62",
+      "Artículo 62. Objeto."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-11",
+      "Artículo 11. Iniciativa y elaboración del Programa anua"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de actuación."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-13",
+      "Artículo 13. Informes."
     ]
   ],
   "filosoficas": [
@@ -77479,6 +77575,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title4",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "finalizados": [
@@ -82237,6 +82339,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificación de la Ley 11/2006, de 22 de d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad de la lista de sustancias y mét"
     ]
   ],
   "fidelizacion": [
@@ -97361,6 +97469,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-37",
       "Artículo 37. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-10",
+      "Artículo 10. Materias objeto de fiscalización."
     ]
   ],
   "fiador": [
@@ -100767,6 +100881,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Integración del personal laboral procedent"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración de funciones."
     ]
   ],
   "figuracion": [
@@ -101361,6 +101481,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-134",
       "Artículo 134. Reparos de fiscalización."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-13",
+      "Artículo 13. Informes."
     ]
   ],
   "fiscalizaciones": [
@@ -105423,6 +105555,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Regla de gasto."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title3",
+      "art-13",
+      "Artículo 13. Límite del gasto no financiero."
     ]
   ],
   "fisionables": [
@@ -105779,6 +105917,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-23",
       "Artículo 23. Encomienda de gestión o delegación de comp"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-28",
+      "Artículo 28. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title6",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "fiscalizado": [
@@ -105991,6 +106141,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title14",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
     ]
   ],
   "fideicomisos": [
@@ -111425,6 +111587,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "finalizador": [
@@ -111669,6 +111837,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazo."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title4",
+      "art-20",
+      "Artículo 20. Financiación y régimen económico."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-14",
+      "Artículo 14. Financiación y régimen económico y de cont"
     ]
   ],
   "financiadora": [
@@ -114747,6 +114927,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title13",
       "art-244",
       "Artículo 244. Exenciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "fijaren": [
@@ -117437,6 +117623,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "fiskalen": [
@@ -117839,6 +118031,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Artículo 37. Estatuto personal."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "fibromialgia": [

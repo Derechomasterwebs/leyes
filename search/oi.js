@@ -5106,5 +5106,21 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
+  ],
+  "oiz": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "oion": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
   ]
 };

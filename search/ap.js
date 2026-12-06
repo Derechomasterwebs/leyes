@@ -1883,6 +1883,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-36",
       "Artículo 36. Servicios de capacitación sociolaboral."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "apto": [
@@ -27939,6 +27945,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ],
   "apoyen": [
@@ -28289,6 +28301,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-25",
       "Artículo 25. Inversores privados o business angels."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-8",
+      "Artículo 8. Coordinación de políticas de apoyo a empren"
     ]
   ],
   "aprendizaje": [
@@ -40997,6 +41015,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-23",
       "Artículo 23. Regulación específica de los casinos en Ce"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglamentaciones específicas."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-17",
+      "Artículo 17. Locales de apuestas."
     ]
   ],
   "apreciara": [
@@ -48581,6 +48617,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-14",
       "Artículo 14. Vigencia, modificación, y revisión."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-19",
+      "Artículo 19. Presidencia."
     ]
   ],
   "aprendizajes": [
@@ -51751,6 +51793,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Garantías."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-64",
+      "Artículo 64. Prevención del blanqueo de capitales."
     ]
   ],
   "apropiadas": [
@@ -61751,6 +61799,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "aprobatorio": [
@@ -68279,6 +68333,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-110",
       "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-16",
+      "Artículo 16. Socios y personas beneficiarias."
     ]
   ],
   "aportado": [
@@ -80387,6 +80447,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-129",
       "Artículo 129. Aplazamiento del pago."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "apreciaran": [
@@ -86161,6 +86227,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-17",
       "Artículo 17. Aplicación forzosa de medidas correctoras."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "aprovisionamiento": [
@@ -92173,6 +92257,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "apartarse": [
@@ -101759,6 +101849,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-16",
       "Artículo 16. Intereses y recargos."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "aproxime": [
@@ -102597,6 +102693,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-48",
       "Artículo 48. Régimen de contratación pública."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-22",
+      "Artículo 22. Ayudas a las redes de inversoras e inverso"
     ]
   ],
   "aporofobia": [
@@ -103637,6 +103739,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-42",
       "Artículo 42. Proyectos sometidos a evaluación ambiental"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "aplazarse": [
@@ -104753,6 +104867,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-79",
       "Artículo 79. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "aplicabilidad": [
@@ -106829,6 +106949,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-129",
       "Artículo 129. Activo y pasivo sobrevenidos."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "aplicandolo": [
@@ -108737,6 +108863,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-18",
       "Artículo 18. Actividad de comprobación e inspección."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-16",
+      "Artículo 16. Ayuda complementaria a la capitalización í"
     ]
   ],
   "apremiado": [
@@ -109683,6 +109815,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "apelante": [
@@ -110623,6 +110761,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-37",
       "Artículo 37. Supuestos de necesidad de los procesos de "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "apercibiendola": [
@@ -112813,6 +112957,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title12",
       "art-121",
       "Artículo 121. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Suspensión provisional."
     ]
   ],
   "apareceran": [
@@ -113153,6 +113303,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-32",
       "Artículo 32. Inversores privados."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title7",
+      "art-36",
+      "Artículo 36. «Business angels» e inversores privados."
     ]
   ],
   "aprehendidas": [
@@ -114205,6 +114367,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-28",
       "Artículo 28. Otras medidas de simplificación administra"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "apego": [
@@ -117149,6 +117323,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-44",
       "Artículo 44. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del plan o proyect"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejecución de la actuación territorial estra"
     ]
   ],
   "aparecidos": [
@@ -122315,6 +122501,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-65",
+      "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
     ]
   ],
   "apostantes": [
@@ -122419,6 +122611,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "apostante": [
@@ -123547,6 +123751,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-37",
       "Artículo 37. Cerramientos laterales de los caminos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-17",
+      "Artículo 17. Expansión."
     ]
   ],
   "apm": [
@@ -125657,6 +125867,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "aplastar": [
@@ -126195,6 +126411,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-115",
       "Artículo 115. Procedimiento de retirada."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "aplicase": [
@@ -127355,6 +127577,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Autocontrol."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "appc": [
@@ -127877,6 +128105,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-77",
       "Artículo 77. Iniciativa y desarrollo del proceso partic"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "aparecian": [
@@ -128563,6 +128797,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "apilada": [

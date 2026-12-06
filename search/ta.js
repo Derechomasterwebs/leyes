@@ -9119,6 +9119,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-39",
+      "Artículo 39. Potestad de inspección."
     ]
   ],
   "tarde": [
@@ -14239,6 +14245,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación del título VII del texto refu"
     ]
   ],
   "taxis": [
@@ -15939,6 +15951,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-68",
       "Artículo 68. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-14",
+      "Artículo 14. Potestades."
     ]
   ],
   "tardar": [
@@ -28359,6 +28377,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-139",
       "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "tacticos": [
@@ -33355,6 +33379,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "taurina": [
@@ -35933,6 +35963,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-29",
       "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "tasarse": [
@@ -39845,6 +39881,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-50",
       "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "tacticas": [
@@ -44031,6 +44073,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-146",
       "Artículo 146. Otras reglas particulares para el caso de"
+    ]
+  ],
+  "tarraconense": [
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ]
 };

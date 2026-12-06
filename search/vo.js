@@ -12905,6 +12905,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-33",
       "Artículo 33. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-29",
+      "Artículo 29. Prescripción."
     ]
   ],
   "votado": [
@@ -14177,6 +14183,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-20",
       "Artículo 20. Carácter y elección."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-6",
+      "Artículo 6. Designación, nombramiento y cese del presid"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "voluntariado": [
@@ -18713,6 +18731,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas correctoras resultado de las inspe"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-41",
+      "Artículo 41. Prescripciones de infracciones y sanciones"
     ]
   ],
   "voluntarios": [
@@ -20883,6 +20907,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-61",
       "Artículo 61. Comisiones de investigación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
     ]
   ],
   "votara": [
@@ -21041,6 +21071,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-39",
       "Artículo 39. Adopción de acuerdos en la asamblea genera"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición."
     ]
   ],
   "votaron": [
@@ -25601,6 +25637,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-20",
       "Artículo 20. Causas de extinción."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-17",
+      "Artículo 17. Limitaciones."
     ]
   ],
   "volanta": [
@@ -27867,6 +27909,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la actividad."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación del juego."
     ]
   ],
   "vo2019": [

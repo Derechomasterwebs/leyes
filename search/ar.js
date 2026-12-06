@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-173",
       "Artículo 173. Listado de sustancias, grupos farmacológi"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
     ]
   ],
   "artificiales": [
@@ -13941,6 +13947,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "arbolada": [
@@ -26769,6 +26781,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-23",
+      "Artículo 23. Directorio vasco de redes de inversoras e "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones del Directorio vasco de redes de"
     ]
   ],
   "articularse": [
@@ -33841,6 +33865,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-35",
+      "Artículo 35. Modificación del capítulo III del título X"
     ]
   ],
   "aranes": [
@@ -37997,6 +38033,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Acciones y medidas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 6/2007."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 4/1980."
     ]
   ],
   "aranceles": [
@@ -39113,6 +39161,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-51",
       "Artículo 51. Medidas de cooperación y coordinación."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "armonizadas": [
@@ -44505,6 +44559,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Dignificación de las lenguas y modalidades "
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-5",
+      "Artículo 5. Adolescentes y jóvenes embarazadas."
     ]
   ],
   "arquitectura": [
@@ -52793,6 +52853,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "arquitectonicas": [
@@ -59379,6 +59445,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Conservación de Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "arco": [
@@ -59963,6 +60035,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-11",
       "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-17",
+      "Artículo 17. El secretario o la secretaria general."
     ]
   ],
   "archivarse": [
@@ -61459,6 +61537,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
     ]
   ],
   "armonizandolas": [
@@ -64333,6 +64417,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "aragones": [
@@ -70581,6 +70671,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-15",
+      "Artículo 15. Bajas deportivas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "arroyos": [
@@ -71439,6 +71547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
     ]
   ],
   "arborea": [
@@ -73663,6 +73777,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Programación de puestos escolares."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis."
     ]
   ],
   "armonizando": [
@@ -82129,6 +82249,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación de las administraciones públicas."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "armonica": [
@@ -82613,6 +82739,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Toma de conciencia."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-3",
+      "Artículo 3. Aspectos armonizadores con carácter general"
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "arquitecta": [
@@ -85903,6 +86071,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-14",
       "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "articulandose": [
@@ -86663,6 +86837,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisito y límite de las indemnizaciones y"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ],
   "arrendar": [
@@ -87427,6 +87607,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
     ]
   ],
   "arado": [
@@ -89069,6 +89255,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-28",
       "Art. 28."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-18",
+      "Artículo 18. Haciendas Forales."
     ]
   ],
   "arrastraran": [
@@ -93381,6 +93573,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-107",
       "Artículo 107. Colaboración interterritorial."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arenys": [
@@ -93401,6 +93605,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "arona": [
@@ -97945,6 +98155,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-34",
       "Artículo 34. Actividades extractivas."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ],
   "arriar": [
@@ -98379,6 +98595,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ],
   "arquitecturas": [
@@ -99921,6 +100143,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. La Fundación de la Comunitat Valenciana Pa"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title6",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "armadura": [
@@ -103209,6 +103437,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ars": [
@@ -104627,6 +104867,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Reintroducción en el régimen de comercio de"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación del título IV del texto refun"
     ]
   ],
   "arpsi": [
@@ -104753,6 +104999,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title2",
+      "art-3",
+      "Artículo 3. Aspectos armonizadores con carácter general"
     ]
   ],
   "argon": [
@@ -105241,6 +105493,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arrak": [
@@ -105971,6 +106229,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ariscal": [
@@ -106031,6 +106295,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "artenara": [
@@ -106893,6 +107163,246 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimientos de compatibilidad y órganos"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-2",
+      "Artículo 2. Designación."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-3",
+      "Artículo 3. Nombramiento y loma de posesión."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración de funciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-7",
+      "Artículo 7. Finalización de funciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-8",
+      "Artículo 8. Del Adjunto."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-10",
+      "Artículo 10. Actuaciones controlables."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-12",
+      "Artículo 12. Poderes inquisitivos."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-13",
+      "Artículo 13. Límites."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-14",
+      "Artículo 14. Alcance de las facultades."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-15",
+      "Artículo 15. Secreto."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-17",
+      "Artículo 17. De la iniciación."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-18",
+      "Artículo 18. Del inicio de la investigación a instancia"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-19",
+      "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-20",
+      "Artículo 20. Registro de quejas."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-21",
+      "Artículo 21. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-24",
+      "Artículo 24. Entorpecimiento a su gestión."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-26",
+      "Artículo 26. Plazos."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-28",
+      "Artículo 28. Acción por responsabilidad."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-30",
+      "Artículo 30. Del resultado de las investigaciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-32",
+      "Artículo 32. Del informe anual."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-33",
+      "Artículo 33. De los informes extraordinarios."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-35",
+      "Artículo 35. De la colaboración con el Parlamento."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title4",
+      "art-37",
+      "Articulo 37."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-38",
+      "Artículo 38. Personal."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-39",
+      "Artículo 39. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-40",
+      "Artículo 40. Cese del personal."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-41",
+      "Artículo 41. Presupuesto."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-42",
+      "Artículo 42. Autonomía del gasto."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-43",
+      "Artículo 43. Gratuidad del procedimiento."
     ]
   ],
   "arip": [
@@ -107249,6 +107759,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "artificializacio": [
@@ -107463,6 +107979,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-32",
       "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "artekaria": [
@@ -107479,6 +108007,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arana": [
@@ -107487,6 +108021,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arceniega": [
@@ -107503,6 +108043,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "aramaio": [
@@ -107553,6 +108099,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-127",
       "Artículo 127. Régimen económico matrimonial en ausencia"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arratia": [
@@ -107569,6 +108121,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arminon": [
@@ -107577,6 +108135,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arteaga": [
@@ -107585,6 +108149,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arrankudiaga": [
@@ -107593,6 +108169,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "areatza": [
@@ -107601,6 +108183,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arbatzegi": [
@@ -107609,6 +108197,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arrazua": [
@@ -107617,6 +108217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "aracaldo": [
@@ -107625,6 +108231,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "artesanado": [
@@ -107967,6 +108579,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-86",
       "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-26",
+      "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
     ]
   ],
   "arrendable": [
@@ -108227,6 +108845,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-88",
       "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "arro": [
@@ -108361,6 +108985,92 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Sede."
+    ]
+  ],
+  "arazoetarako": [
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y sede."
+    ]
+  ],
+  "araupetzea": [
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ]
+  ],
+  "ario": [
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ]
+  ],
+  "arios": [
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-7",
+      "Artículo 7. Los Programas Estadísticos Anuales."
+    ]
+  ],
+  "arbolitz": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
+    ]
+  ],
+  "arratzu": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "arqueologicamente": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
+    ]
+  ],
+  "arraia": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "arreas": [
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "armonizadoras": [
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-104",
+      "Artículo 104."
     ]
   ]
 };

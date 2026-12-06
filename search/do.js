@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
     ]
   ],
   "doce": [
@@ -1361,6 +1367,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-53",
       "Artículo 53. Convocatoria."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "dominio": [
@@ -23949,6 +23961,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-55",
       "Artículo 55. Acuerdo para la integración socioeducativa"
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "domingos": [
@@ -30773,6 +30791,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Crímenes contra la Humanidad."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Resoluciones recurribles e infracciones ale"
     ]
   ],
   "documentales": [
@@ -32639,6 +32663,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-33",
       "Artículo 33. Declaración de las mancomunidades de inter"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidad de las personas y entidades"
     ]
   ],
   "documentar": [
@@ -34903,6 +34939,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Eutanasia de animales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-45",
+      "Artículo 45. Tarjeta de salud de deportista."
     ]
   ],
   "domiciliaria": [
@@ -42075,6 +42117,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-30",
       "Artículo 30. Criterios de intervención en bienes mueble"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "dolosa": [
@@ -42923,6 +42971,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-29",
+      "Artículo 29. Sanciones por dolo o negligencia."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-69",
+      "Artículo 69. Sanciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "dotandola": [
@@ -44077,6 +44143,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-151",
       "Artículo 151. Financiación de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "documenten": [
@@ -51645,6 +51717,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-31",
       "Artículo 31. Titularidad."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ],
   "domesticos": [
@@ -54451,6 +54529,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
     ]
   ],
   "dolencias": [
@@ -54597,6 +54681,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
     ]
   ],
   "dominicales": [
@@ -54827,6 +54917,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-44",
+      "Artículo 44. Principios generales de los órganos de gob"
     ]
   ],
   "documentes": [
@@ -55235,6 +55331,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-51",
       "Artículo 51. Declaración de ruina de los bienes cultura"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "dolosas": [
@@ -55621,6 +55723,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "domiciliarias": [
@@ -60189,6 +60297,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. Áreas destinadas a actividades productivas"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "doctoradas": [
@@ -61179,6 +61293,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "dorado": [
@@ -62511,6 +62631,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal estatutario del"
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "donadas": [
@@ -65631,6 +65757,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-4",
+      "Artículo 4. Universidad."
     ]
   ],
   "dotarlas": [
@@ -65687,6 +65819,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-17",
       "Artículo 17. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de las personas titulares de "
     ]
   ],
   "domiciliarla": [
@@ -65805,6 +65943,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Orden de inicio."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación del título IV del texto refun"
     ]
   ],
   "dotarles": [
@@ -68247,6 +68391,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title12",
       "art-232",
       "Artículo 232. Tasa T-7. Aparcamiento."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "documen": [
@@ -69113,6 +69263,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-85",
       "Artículo 85. Planificación de las acciones de prevenció"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
     ]
   ],
   "dominicana": [
@@ -69301,6 +69457,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "dotandoles": [

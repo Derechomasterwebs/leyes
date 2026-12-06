@@ -3085,6 +3085,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Autoridad."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "gozar": [
@@ -8461,6 +8467,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Autoridad pública."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "gocen": [
@@ -14163,6 +14175,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "godina": [
@@ -14517,6 +14535,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "gorliz": [
@@ -14525,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "gozo": [
@@ -14539,6 +14569,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-124",
       "Artículo 124. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "gosque": [

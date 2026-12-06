@@ -6359,6 +6359,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title11",
       "art-258",
       "Artículo 258. Garantías de conservación y terminación d"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-33",
+      "Artículo 33. Procedimiento sancionador."
     ]
   ],
   "ultraperifericas": [
@@ -7553,6 +7559,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ultimamente": [

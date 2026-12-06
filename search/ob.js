@@ -43813,6 +43813,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "objetiva": [
@@ -46363,6 +46369,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Formalización y efectos de los acuerdos de "
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-56",
+      "Artículo 56. Asambleas ordinarias y extraordinarias."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-50",
+      "Artículo 50. Convocatoria y constitución de la asamblea"
     ]
   ],
   "observado": [
@@ -49017,6 +49035,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "objeciones": [
@@ -51315,6 +51339,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-112-bis",
       "Artículo 112 bis. Carrera profesional y promoción de lo"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "obtenerla": [
@@ -52091,6 +52127,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "obtuviese": [
@@ -52345,6 +52387,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-9",
       "Artículo 9. Fondo de Reserva para Deuda."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "obtiene": [
@@ -56047,6 +56095,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-48",
       "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "obre": [
@@ -60579,6 +60639,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-64",
       "Artículo 64. Informe de participación y colaboración."
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title3",
+      "art-17",
+      "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de "
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
     ]
   ],
   "obstaculizada": [
@@ -62021,6 +62093,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-40",
       "Artículo 40. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "obsolescencia": [
@@ -65167,6 +65245,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Acceso a los espacios y terrenos."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "obtuvieren": [
@@ -65235,6 +65319,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "obtuvieran": [
@@ -65411,6 +65501,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas titulares de autorizaciones para "
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-46",
+      "Artículo 46. Representantes de entidades fundadoras y c"
     ]
   ],
   "obedece": [
@@ -69503,6 +69599,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-97",
       "Artículo 97. Órganos de selección."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidad de las personas y entidades"
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "obste": [
@@ -73477,6 +73597,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-66",
       "Artículo 66. Comisiones especializadas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidad de las personas y entidades"
     ]
   ],
   "obedezcan": [
@@ -74493,6 +74625,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de los fondos bibliográficos."
     ]
   ],
   "obro": [
@@ -74773,6 +74911,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-42",
+      "Artículo 42. Concurrencia de sanciones y vinculaciones "
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "obedeciendo": [
@@ -77741,6 +77891,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Acreditación y reconocimiento."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de especial protección."
     ]
   ],
   "objetivando": [
@@ -78015,6 +78171,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-25",
       "Artículo 25. Límites y garantías del derecho de informa"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-6",
+      "Artículo 6. Obstrucción."
     ]
   ],
   "obvie": [

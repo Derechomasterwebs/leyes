@@ -13365,6 +13365,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del capítulo V del título XIV"
     ]
   ],
   "grabacion": [
@@ -19495,6 +19501,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-9",
+      "Artículo 9. Incorporación de iniciativas en los proceso"
     ]
   ],
   "grabarse": [
@@ -22043,6 +22061,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-72",
       "Artículo 72. Concepto de infracción y clasificación."
+    ],
+    [
+      "BOE-A-2012-8374",
+      "title3",
+      "art-9",
+      "Artículo 9. Sanciones."
     ]
   ],
   "grandes": [
@@ -27081,6 +27105,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-31",
       "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
     ]
   ],
   "gratuitas": [
@@ -31143,6 +31173,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-24",
       "Artículo 24. Potestades de la Agencia."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "gravados": [
@@ -38231,6 +38267,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-32",
+      "Artículo 32. Autorización administrativa y personalidad"
     ]
   ],
   "gravimetrica": [
@@ -41349,6 +41397,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "grafico": [
@@ -44877,6 +44931,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "gramenet": [
@@ -45335,6 +45395,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-42",
       "Artículo 42. De las obligaciones de las personas benefi"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "grifos": [
@@ -46807,6 +46873,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "gravasen": [
@@ -46827,6 +46899,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "gravarlos": [
@@ -47489,6 +47567,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-40",
       "Artículo 40. Apertura de datos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
     ]
   ],
   "graben": [
@@ -47569,6 +47653,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-68",
       "Artículo 68. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "graban": [
@@ -47589,6 +47679,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-33",
       "Artículo 33. Reducción de los residuos alimentarios."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación del artículo 80 del texto ref"
     ]
   ],
   "graneleros": [
@@ -54697,6 +54793,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-61",
       "Artículo 61. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 77 del texto ref"
     ]
   ],
   "graba": [

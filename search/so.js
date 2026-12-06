@@ -34181,6 +34181,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-19",
       "Artículo 19. Definición y composición de las mesas de c"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "solicitada": [
@@ -56989,6 +57001,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-59",
       "Artículo 59. La calificación de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
     ]
   ],
   "solicitan": [
@@ -78799,6 +78817,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Principios e instrumentos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "solicitase": [
@@ -84259,6 +84289,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-65",
       "Artículo 65. Repercusión del canon de gestión de depura"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
     ]
   ],
   "solido": [
@@ -85177,6 +85213,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title25",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "sobraron": [
@@ -87523,6 +87565,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-118",
       "Artículo 118. Régimen de adjudicación o cesión."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "sobreviniera": [
@@ -91387,6 +91435,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de organización territorial."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-4",
+      "Artículo 4. Creación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-39",
+      "Artículo 39. Modificación del capítulo I del título XXI"
     ]
   ],
   "sod": [
@@ -97181,6 +97241,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-88",
+      "Artículo 88. Modificación de la Ley 20/2009."
     ]
   ],
   "sordociegas": [
@@ -98497,6 +98563,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "sobrepasare": [
@@ -103175,6 +103247,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-16",
+      "Artículo 16. Bibliotecas de proximidad."
     ]
   ],
   "socioeducativas": [
@@ -105067,6 +105151,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 4/1993."
     ]
   ],
   "sostenido": [
@@ -106623,6 +106713,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-85",
       "Artículo 85. Políticas de prevención, control y sanción"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
     ]
   ],
   "sostenibiiidad": [
@@ -110699,6 +110795,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "someterlos": [
@@ -113645,6 +113747,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18. Consideraciones ambientales en la concentr"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ],
   "sobrevivir": [
@@ -121045,6 +121153,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "sordomudos": [
@@ -121741,6 +121855,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-131",
       "Artículo 131. De la obligación de someterse a los contr"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-15",
+      "Artículo 15. Bajas deportivas."
     ]
   ],
   "solventandolas": [
@@ -122721,6 +122847,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "solosancho": [
@@ -122769,6 +122901,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "soutomaior": [
@@ -122777,6 +122915,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "sorihuela": [
@@ -125097,6 +125241,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "sondika": [
@@ -125105,6 +125255,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "sobreimpresionados": [
@@ -125657,6 +125813,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios y objetivos básicos."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "sobreescritura": [
@@ -125951,6 +126113,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-22",
       "Artículo 22. Alcance del reconocimiento de la galleguid"
+    ]
+  ],
+  "sollube": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

@@ -6405,6 +6405,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10. Garantías y prerrogativas."
+    ],
+    [
+      "BOE-A-2012-5922",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "fluvial": [
@@ -10999,6 +11005,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-32",
       "Artículo 32. Directrices y principios informadores rela"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title9",
+      "art-39",
+      "Artículo 39. Flexibilización de la vida familiar, labor"
     ]
   ],
   "flexibles": [
@@ -12453,6 +12465,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-7",
       "Artículo 7. Asociaciones, organizaciones y colectivos L"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ],
   "flexibilizarse": [
@@ -13281,6 +13299,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-43",
+      "Artículo 43. Fondo de estabilización."
     ]
   ],
   "fluctuacion": [
@@ -13725,6 +13749,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-72",
       "Artículo 72. Autorización comercial autonómica."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title3",
+      "art-5",
+      "Artículo 5. Reducción de cargas administrativas."
     ]
   ],
   "flamenco": [
@@ -16679,6 +16709,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-16-decies",
       "Artículo 16 decies. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "fld": [

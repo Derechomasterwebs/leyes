@@ -102,5 +102,13 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "art-49",
       "Artículo 49. Concurrencia de sanciones."
     ]
+  ],
+  "rmi": [
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 10/1997."
+    ]
   ]
 };

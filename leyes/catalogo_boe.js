@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T16:36:18.362804+00:00",
-  "totalNormas": 4680,
+  "actualizado": "2026-12-06T17:10:45.649108+00:00",
+  "totalNormas": 4730,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -2508,7 +2508,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "1/2002"
+        "1/2002",
+        "lrfp"
       ]
     },
     "BOE-A-2004-3453": {
@@ -6143,7 +6144,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "38/2003"
+        "38/2003",
+        "lgs"
       ]
     },
     "BOE-A-2012-14301": {
@@ -8182,7 +8184,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "3/2000"
+        "3/2000",
+        "resaj"
       ]
     },
     "BOE-A-2000-11121": {
@@ -11519,7 +11522,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "13/1998"
+        "13/1998",
+        "lomt"
       ]
     },
     "BOE-A-2017-1679": {
@@ -16022,7 +16026,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "50/2002"
+        "50/2002",
+        "lf"
       ]
     },
     "BOE-A-2026-24931": {
@@ -17518,7 +17523,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "41/2002"
+        "41/2002",
+        "lap"
       ]
     },
     "BOE-A-2010-3514": {
@@ -21183,7 +21189,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "47/2003"
+        "47/2003",
+        "lgp"
       ]
     },
     "BOE-A-2021-9347": {
@@ -25694,7 +25701,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "35/2003"
+        "35/2003",
+        "liic"
       ]
     },
     "BOE-A-2009-17000": {
@@ -28790,7 +28798,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "21/2003"
+        "21/2003",
+        "lsa"
       ]
     },
     "BOE-A-2014-10517": {
@@ -37419,7 +37428,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2000"
+        "5/2000",
+        "lisos"
       ]
     },
     "BOE-A-2023-5365": {
@@ -49443,7 +49453,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "6/2002"
+        "6/2002",
+        "lopp"
       ]
     },
     "BOE-A-2011-5708": {
@@ -67491,7 +67502,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "38/1999"
+        "38/1999",
+        "loe"
       ]
     },
     "BOE-A-2010-17041": {
@@ -70680,7 +70692,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "44/1998"
+        "44/1998",
+        "lojm"
       ]
     },
     "BOE-A-1997-15810": {
@@ -75768,7 +75781,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "16/2003"
+        "16/2003",
+        "lccsns"
       ]
     },
     "BOE-A-1980-22501": {
@@ -80685,7 +80699,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "43/2002"
+        "43/2002",
+        "lsv"
       ]
     },
     "BOE-A-2025-13409": {
@@ -83764,7 +83779,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "44/2003"
+        "44/2003",
+        "lops"
       ]
     },
     "BOE-A-2024-3791": {
@@ -105961,7 +105977,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "15/1999"
+        "15/1999",
+        "lopd"
       ]
     },
     "BOE-A-1981-6683": {
@@ -137777,7 +137794,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "14/1999"
+        "14/1999",
+        "ltpp"
       ]
     },
     "BOE-A-2010-17861": {
@@ -142236,7 +142254,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "49/2003"
+        "49/2003",
+        "lar"
       ]
     },
     "BOE-A-1990-9664": {
@@ -149772,7 +149791,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2000"
+        "5/2000",
+        "lorm"
       ]
     },
     "BOE-A-2015-7391": {
@@ -165447,7 +165467,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "18/2003"
+        "18/2003",
+        "lo"
       ]
     },
     "BOE-A-2006-6248": {
@@ -345508,7 +345529,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "43/2003"
+        "43/2003",
+        "lm"
       ]
     },
     "BOE-A-2003-19457": {
@@ -347936,7 +347958,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "30/2003"
+        "30/2003",
+        "livg"
       ]
     },
     "BOE-A-2003-18091": {
@@ -348107,7 +348130,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "11/2003"
+        "11/2003",
+        "losc"
       ]
     },
     "BOE-A-2003-15481": {
@@ -348890,7 +348914,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "3/2003"
+        "3/2003",
+        "lo"
       ]
     },
     "BOE-A-2003-10288": {
@@ -350991,7 +351016,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "22/2003"
+        "22/2003",
+        "lc"
       ]
     },
     "BOE-A-2003-13864": {
@@ -351337,7 +351363,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "19/2003"
+        "19/2003",
+        "lpbc"
       ]
     },
     "BOE-A-2003-13615": {
@@ -351522,7 +351549,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "20/2003"
+        "20/2003",
+        "lpjdi"
       ]
     },
     "BOE-A-2003-12099": {
@@ -351694,7 +351722,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "12/2003"
+        "12/2003",
+        "lpbct"
       ]
     },
     "BOE-A-2003-7744": {
@@ -355114,7 +355143,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "52/2002"
+        "52/2002",
+        "lpg"
       ]
     },
     "BOE-A-2002-24906": {
@@ -358107,7 +358137,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "34/2002"
+        "34/2002",
+        "lssi"
       ]
     },
     "BOE-A-2002-13972": {
@@ -359578,7 +359609,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "12/2002"
+        "12/2002",
+        "lce"
       ]
     },
     "BOE-A-2002-9576": {
@@ -359882,7 +359914,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "11/2002"
+        "11/2002",
+        "lcni"
       ]
     },
     "BOE-A-2002-8627": {
@@ -361043,7 +361076,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2002"
+        "1/2002",
+        "lo"
       ]
     },
     "BOE-A-2002-6016": {
@@ -361883,7 +361917,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "22/2001"
+        "22/2001",
+        "lfci"
       ]
     },
     "BOE-A-2001-24964": {
@@ -362517,7 +362552,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "17/2001"
+        "17/2001",
+        "lpm"
       ]
     },
     "BOE-A-2001-22488": {
@@ -362796,7 +362832,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "4/2001"
+        "4/2001",
+        "lop"
       ]
     },
     "BOE-A-2001-20934": {
@@ -365358,7 +365395,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "10/2001"
+        "10/2001",
+        "lphn"
       ]
     },
     "BOE-A-2001-13043": {
@@ -373704,7 +373742,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "3/2000"
+        "3/2000",
+        "lpo"
       ]
     },
     "BOE-A-2000-443": {
@@ -374759,7 +374798,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/1999"
+        "1/1999",
+        "rdl"
       ]
     },
     "BOE-A-1999-24356": {
@@ -375492,7 +375532,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "45/1999"
+        "45/1999",
+        "ldt"
       ]
     },
     "BOE-A-1999-21405": {
@@ -375754,7 +375795,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "39/1999"
+        "39/1999",
+        "lcl"
       ]
     },
     "BOE-A-1999-21571": {
@@ -618083,6 +618125,6928 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "15/2012"
+      ]
+    },
+    "BOE-A-2012-9666": {
+      "idBoe": "BOE-A-2012-9666",
+      "titulo": "Ley 16/2012, de 28 de junio, de Apoyo a las Personas Emprendedoras y a la Pequeña Empresa del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120628",
+      "fechaPublicacion": "20120719",
+      "fechaActualizacionBoe": "20251219T133007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2012/06/28/16",
+      "indiceScript": "leyes/BOE-A-2012-9666/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividad emprendedora.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Educación Secundaria y Formación Profesional.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sistema universitario vasco.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reducción de cargas administrativas.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informe de impacto en la empresa.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Accesibilidad normativa.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Índice de carga y simplificación administrativa en el País Vasco.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Puntos de asesoramiento e inicio de tramitación para personas emprendedoras.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ventanilla única.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Informe de impacto en la competencia y en la libertad de empresa.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Políticas de apoyo a personas emprendedoras y a la pequeña empresa.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Plan de Apoyo a la Actividad Emprendedora.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objetivos de los programas y actuaciones de apoyo a la actividad emprendedora.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Programas y actuaciones de apoyo a la actividad emprendedora.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ayuda complementaria a la capitalización íntegra de la prestación por desempleo para aportarla a un proyecto empresarial.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Compensación de las tasas municipales vinculadas al inicio de actividad empresarial.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Medidas de apoyo a las personas emprendedoras innovadoras.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Creación del Fondo de Capital Semilla Mixto Público-Privado.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Microcréditos.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inversoras e inversores privados de carácter informal denominados «business angels».",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ayudas a las redes de inversoras e inversores privados de carácter informal.",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Directorio vasco de redes de inversoras e inversores privados de carácter informal «business angels».",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Funciones del Directorio vasco de redes de inversoras e inversores privados de carácter informal «business angels».",
+          "nota": "Ref. BOE-A-2012-9666 (vigencia 2012-07-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2012"
+      ]
+    },
+    "BOE-A-2012-9667": {
+      "idBoe": "BOE-A-2012-9667",
+      "titulo": "Ley 17/2012, de 28 de junio, de Creación del Colegio Vasco de Periodistas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120628",
+      "fechaPublicacion": "20120719",
+      "fechaActualizacionBoe": "20251219T133007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2012/06/28/17",
+      "indiceScript": "leyes/BOE-A-2012-9667/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-9667 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2012-9667 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2012-9667 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con las administraciones.",
+          "nota": "Ref. BOE-A-2012-9667 (vigencia 2012-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2012-9667 (vigencia 2012-07-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2012"
+      ]
+    },
+    "BOE-A-2012-9374": {
+      "idBoe": "BOE-A-2012-9374",
+      "titulo": "Ley 7/2012, de 13 de junio, de medidas urgentes para la ordenación urbanística sostenible.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120613",
+      "fechaPublicacion": "20120714",
+      "fechaActualizacionBoe": "20251219T133006Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120624",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2012/06/13/7",
+      "indiceScript": "leyes/BOE-A-2012-9374/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificaciones en la Ley 14/2000, de 21 de diciembre, de ordenación territorial.",
+          "nota": "Ref. BOE-A-2012-9374 (vigencia 2012-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificaciones en la Ley 12/1998, de 21 de diciembre, de patrimonio histórico de las Illes Balears.",
+          "nota": "Ref. BOE-A-2012-9374 (vigencia 2012-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación en la Ley 11/2001, de 15 de junio, de ordenación de la actividad comercial de las Illes Balears.",
+          "nota": "Ref. BOE-A-2012-9374 (vigencia 2012-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Delimitación de los ámbitos de las actuaciones de transformación urbanística.",
+          "nota": "Se deroga por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de usos detallados de equipamiento y de los sistemas de gestión.",
+          "nota": "Se deroga por la disposición derogatoria única.1.f) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificaciones en la Ley 10/1990, de 23 de octubre, de disciplina urbanística.",
+          "nota": "Ref. BOE-A-2012-9374 (vigencia 2012-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de junio, de medidas urgentes para el impulso de la inversión en las Illes Balears.",
+          "nota": "Ref. BOE-A-2012-9374 (vigencia 2012-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de julio, del suelo rústico de las Illes Balears.",
+          "nota": "Ref. BOE-A-2012-9374 (vigencia 2012-06-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2012"
+      ]
+    },
+    "BOE-A-2012-9063": {
+      "idBoe": "BOE-A-2012-9063",
+      "titulo": "Ley 5/2012, de 7 de junio, de Estabilidad Presupuestaria de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120607",
+      "fechaPublicacion": "20120706",
+      "fechaActualizacionBoe": "20251219T133001Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120619",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2012/06/07/5",
+      "indiceScript": "leyes/BOE-A-2012-9063/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 6,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación objetivo.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación subjetivo.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estabilidad presupuestaria.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Plurianualidad.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transparencia.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sostenibilidad financiera.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Eficiencia en la asignación y utilización de recursos públicos.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Responsabilidad.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Instrumentación del principio de estabilidad presupuestaria.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Déficit estructural.",
+          "nota": "Se modifica por el art. 26.1 de la Ley 2/2014, de 23 de enero. Ref. BOE-A-2014-1510#a2-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Déficit adicional por inversiones productivas.",
+          "nota": "Se suprime por el art. 26.2 de la Ley 2/2014, de 23 de enero. Ref. BOE-A-2014-1510#a2-8",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Escenario presupuestario plurianual.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Límite del gasto no financiero.",
+          "nota": "Se modifica el apartado 2 y se añade el 3 por el art. 26.4 de la Ley 2/2014, de 23 de enero. Ref. BOE-A-2014-1510#a2-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cumplimiento del objetivo de estabilidad presupuestaria.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Fondo de contingencia.",
+          "nota": "Se modifica el apartado 3 por el art. 32 de la Ley 2/2016, de 28 de enero. Ref. BOE-A-2016-2408",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificaciones de crédito.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actuaciones en la liquidación de los presupuestos.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deuda pública autonómica.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Instrumentación del principio de transparencia.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Informe sobre el grado de cumplimiento del objetivo de estabilidad presupuestaria.",
+          "nota": "Ref. BOE-A-2012-9063 (vigencia 2012-06-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2012"
+      ]
+    },
+    "BOE-A-2012-9010": {
+      "idBoe": "BOE-A-2012-9010",
+      "titulo": "Ley 12/2012, de 21 de junio, contra el Dopaje en el Deporte.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120621",
+      "fechaPublicacion": "20120705",
+      "fechaActualizacionBoe": "20251219T133000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120928",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2012/06/21/12",
+      "indiceScript": "leyes/BOE-A-2012-9010/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 6,
+      "articulosConHistorial": 32,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto de dopaje y ámbito de aplicación.",
+          "nota": "Se añaden los apartados 7 y 8 por el art. único.1 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Responsabilidades de las y los deportistas.",
+          "nota": "Se añaden las letras i) a m) por el art. único.2 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsabilidades del personal del entorno de las y los deportistas y de los animales que participan en competiciones deportivas.",
+          "nota": "Se añade la letra j) al apartado 1 por el art. único.3 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidades de los poderes públicos.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Responsabilidades de las entidades deportivas.",
+          "nota": "Se añade la letra o) al apartado 1 por el art. único.4 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsabilidad de las personas y entidades organizadoras de eventos deportivos.",
+          "nota": "Se añade la letra ñ) por el art. único. 5 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de las y los deportistas.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Patrocinio de deportistas y entidades.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias de la Administración Pública de la Comunidad Autónoma del País Vasco.",
+          "nota": "Se modifica la letra u) del apartado 1 y el apartado 2 por los arts. 1 y 2 de la Ley 1/2018, de 7 de junio. Ref. BOE-A-2018-11063",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Consultivo y Comité Vasco de Autorizaciones de Uso Terapéutico (COVAUT).",
+          "nota": "Se modifica el apartado 4 por el art. 3 de la Ley 1/2018, de 7 de junio. Ref. BOE-A-2018-11063",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deportistas con obligación de someterse a control de dopaje.",
+          "nota": "Se modifica el apartado 9 por el art. 4 de la Ley 1/2018, de 7 de junio. Ref. BOE-A-2018-11063",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De las garantías en los controles y de los efectos legales de los mismos.",
+          "nota": "Se modifican los apartados 6, 12.c), 13 y se añaden los apartados 14 a 16, por el art. único.6 a 10 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones accesorias y autorizaciones de uso terapéutico.",
+          "nota": "Se modifican los apartados 2, 8 y 9 por el art. único.11 y 12 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Bajas deportivas.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Controles de dopaje y controles de salud.",
+          "nota": "Se añade el apartado 8 por el art. único.13 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Planificación y gestión de los controles.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencia para la realización de los controles.",
+          "nota": "Se modifica el apartado 3 y se añade el 7 por el art. único.14 y 15 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Publicidad de la lista de sustancias y métodos prohibidos en el deporte.",
+          "nota": "Se modifica el apartado 1 y se añaden los apartados 3 y 4 por el art. único.16 y 17 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ámbito de aplicación del régimen disciplinario.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ámbito de aplicación del régimen administrativo sancionador.",
+          "nota": "Se modifica el apartado 1 por el art. 10 de la Ley 1/2018, de 7 de junio. Ref. BOE-A-2018-11063",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Responsabilidad de deportistas y de su entorno.",
+          "nota": "Ref. BOE-A-2012-9010 (vigencia 2012-09-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22-bis",
+          "titulo": "Artículo 22 bis. Suspensión provisional.",
+          "nota": "Se añade el apartado 6 por el art. único.18 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Tipificación de infracciones.",
+          "nota": "Se modifica el apartado 1 y se añade el 4 por el art. único.19 a 21 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sanciones a deportistas.",
+          "nota": "Se modifica el apartado 2 y se añaden los apartados 8 y 9 por el art. único.22 y 23 de la Ley 13/2022, de 15 de diciembre. Ref. BOE-A-2023-1404",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2012"
+      ]
+    },
+    "BOE-A-2012-9061": {
+      "idBoe": "BOE-A-2012-9061",
+      "titulo": "Ley 5/2012, de 15 de junio, de bibliotecas de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120615",
+      "fechaPublicacion": "20120706",
+      "fechaActualizacionBoe": "20251219T133000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120717",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2012/06/15/5",
+      "indiceScript": "leyes/BOE-A-2012-9061/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios y valores de las bibliotecas.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definición del Sistema Gallego de Bibliotecas.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de las personas titulares de las bibliotecas integradas en el sistema.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órgano de dirección y coordinación.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo de Cooperación Bibliotecaria de Galicia.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones del Consejo de Cooperación Bibliotecaria de Galicia.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La Biblioteca de Galicia.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Definición.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Integración en la Red de Bibliotecas Públicas de Galicia.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Bibliotecas centrales territoriales.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Bibliotecas centrales municipales.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Bibliotecas de proximidad.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Bibliotecas locales.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Servicios bibliotecarios móviles.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Definición de biblioteca pública.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones de las bibliotecas públicas.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones de las personas titulares de bibliotecas públicas.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen de los fondos bibliográficos.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derechos y obligaciones de las personas usuarias de las bibliotecas públicas.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Normalización técnica.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Registro de bibliotecas y obligación estadística.",
+          "nota": "Ref. BOE-A-2012-9061 (vigencia 2012-07-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2012"
+      ]
+    },
+    "BOE-A-2012-9009": {
+      "idBoe": "BOE-A-2012-9009",
+      "titulo": "Ley 11/2012, de 14 de junio, de Cajas de Ahorros de la Comunidad Autónoma de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120614",
+      "fechaPublicacion": "20120705",
+      "fechaActualizacionBoe": "20251219T132959Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2012/06/14/11",
+      "indiceScript": "leyes/BOE-A-2012-9009/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 80,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 80,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto de las cajas.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Control del Gobierno Vasco: Principios.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOPV núm. 201, de 16 de octubre de 2012. Ref. BOPV-p-2012-90270",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Creación.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Inicio de la actividad.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Patronato inicial.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Absorciones y fusiones.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fusión por absorción.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fusión con disolución.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Control de la Administración.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Registro de Cajas de Ahorros.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ejercicio indirecto de la actividad financiera.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sistemas institucionales de protección.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Transformación en fundaciones de carácter especial.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOPV núm. 201, de 16 de octubre de 2012. Ref. BOPV-p-2012-90270",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Calificación de activos.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización previa.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Expansión.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Distribución de resultados.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Obligación de informar al Gobierno Vasco.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Información semestral.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Auditoría externa.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Obligación de reserva.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Órgano competente.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sujetos sancionables.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2012-9009 (vigencia 2012-06-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2012"
+      ]
+    },
+    "BOE-A-2012-8678": {
+      "idBoe": "BOE-A-2012-8678",
+      "titulo": "Ley 1/2012, de 12 de junio, por la que se establece y regula una red de apoyo a la mujer embarazada.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120612",
+      "fechaPublicacion": "20120629",
+      "fechaActualizacionBoe": "20251219T132958Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120720",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2012/06/12/1",
+      "indiceScript": "leyes/BOE-A-2012-8678/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Unidades de asistencia y asesoramiento a la mujer embarazada.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prioridad en las políticas sociales.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Adolescentes y jóvenes embarazadas.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Entidades de iniciativa social.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Confidencialidad de las actuaciones",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información en los centros sociales y sanitarios.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan integral de apoyo.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Fomento de la información.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Colaboración entre administraciones.",
+          "nota": "Ref. BOE-A-2012-8678 (vigencia 2012-07-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2012"
+      ]
+    },
+    "BOE-A-2012-8374": {
+      "idBoe": "BOE-A-2012-8374",
+      "titulo": "Ley 1/2012, de 26 de marzo, para la Protección de los Derechos de los Consumidores Mediante el Fomento de la Transparencia en la Contratación Hipotecaria en la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120326",
+      "fechaPublicacion": "20120622",
+      "fechaActualizacionBoe": "20251219T132957Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120702",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2012/03/26/1",
+      "indiceScript": "leyes/BOE-A-2012-8374/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-8374 (vigencia 2012-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se suspende la vigencia y aplicación desde el 2 de enero de 2013 para las partes en el proceso y desde el 17 de enero de 2013 para los terceros, por providencia del TC de 15 de enero de 2013 que admite a trámite el recurso de inconstitucionalidad 27/2013. Ref. BOE-A-2013-449.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información previa a la oferta vinculante.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 119/2018, de 31 de octubre. Ref. BOE-A-2018-16720",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Oferta vinculante.",
+          "nota": "Se suspende la vigencia y aplicación desde el 2 de enero de 2013 para las partes en el proceso y desde el 17 de enero de 2013 para los terceros, por providencia del TC de 15 de enero de 2013 que admite a trámite el recurso de inconstitucionalidad 27/2013. Ref. BOE-A-2013-449.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Información contractual.",
+          "nota": "Se suspende la vigencia y aplicación desde el 2 de enero de 2013 para las partes en el proceso y desde el 17 de enero de 2013 para los terceros, por providencia del TC de 15 de enero de 2013 que admite a trámite el recurso de inconstitucionalidad 27/2013. Ref. BOE-A-2013-449.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Información al avalista.",
+          "nota": "Ref. BOE-A-2012-8374 (vigencia 2012-07-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Potestad sancionadora.",
+          "nota": "Se suspende la vigencia y aplicación desde el 2 de enero de 2013 para las partes en el proceso y desde el 17 de enero de 2013 para los terceros, por providencia del TC de 15 de enero de 2013 que admite a trámite el recurso de inconstitucionalidad 27/2013. Ref. BOE-A-2013-449.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infracciones en materia de información al consumidor.",
+          "nota": "Se declara inconstitucional y nula la letra a) y se levanta la suspensión de todo lo demás por Sentencia del TC 119/2018, de 31 de octubre. Ref. BOE-A-2018-16720",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sanciones.",
+          "nota": "Se suspende la vigencia y aplicación desde el 2 de enero de 2013 para las partes en el proceso y desde el 17 de enero de 2013 para los terceros, por providencia del TC de 15 de enero de 2013 que admite a trámite el recurso de inconstitucionalidad 27/2013. Ref. BOE-A-2013-449.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2012"
+      ]
+    },
+    "BOE-A-2012-6932": {
+      "idBoe": "BOE-A-2012-6932",
+      "titulo": "Ley 1/2012, de 10 de mayo, de Medidas Urgentes de Impulso a la Implantación de Actuaciones Territoriales Estratégicas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120510",
+      "fechaPublicacion": "20120526",
+      "fechaActualizacionBoe": "20251219T132949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2012/05/10/1",
+      "indiceScript": "leyes/BOE-A-2012-6932/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Actuaciones territoriales estratégicas. Definición y requisitos.",
+          "nota": "Ref. BOE-A-2012-6932 (vigencia 2012-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Procedimiento para el desarrollo de una actuación territorial estratégica.",
+          "nota": "Ref. BOE-A-2012-6932 (vigencia 2012-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Iniciativa y declaración de una actuación territorial estratégica.",
+          "nota": "Ref. BOE-A-2012-6932 (vigencia 2012-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Elaboración y aprobación del plan o proyecto.",
+          "nota": "Ref. BOE-A-2012-6932 (vigencia 2012-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ejecución de la actuación territorial estratégica.",
+          "nota": "Ref. BOE-A-2012-6932 (vigencia 2012-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 8/2004, de 20 de octubre, de la Generalitat, de la vivienda de la Comunitat Valenciana.",
+          "nota": "Ref. BOE-A-2012-6932 (vigencia 2012-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de diciembre, de la Generalitat, urbanística valenciana.",
+          "nota": "Ref. BOE-A-2012-6932 (vigencia 2012-05-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2012"
+      ]
+    },
+    "BOE-A-2012-7445": {
+      "idBoe": "BOE-A-2012-7445",
+      "titulo": "Ley 3/2012, de 30 de abril, de medidas tributarias urgentes.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120430",
+      "fechaPublicacion": "20120605",
+      "fechaActualizacionBoe": "20251219T132949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2012/04/30/3",
+      "indiceScript": "leyes/BOE-A-2012-7445/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 2,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-7445 (vigencia 2012-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Tramo autonómico de la deducción por inversión en vivienda habitual en el territorio de las Illes Balears.",
+          "nota": "Se deroga por la disposición derogatoria única.b) de la Ley 15/2012, de 27 de diciembre. Ref. BOE-A-2013-631",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Deducción autonómica para el fomento del autoempleo.",
+          "nota": "Se deroga por la disposición derogatoria única.b) de la Ley 15/2012, de 27 de diciembre. Ref. BOE-A-2013-631",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deducción autonómica en concepto de inversión en la adquisición de acciones o de participaciones sociales de nuevas entidades o de reciente creación.",
+          "nota": "Se deroga por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mínimo exento.",
+          "nota": "Se deroga por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reducción en las donaciones dinerarias de padres a hijos o a otros descendientes o entre colaterales hasta el tercer grado por creación de nuevas empresas y de empleo.",
+          "nota": "Se deroga por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reducción en las adquisiciones de dinero por causa de muerte por creación de nuevas empresas y empleo.",
+          "nota": "Se deroga por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuota íntegra corregida en el Impuesto sobre sucesiones y donaciones",
+          "nota": "Ref. BOE-A-2012-7445 (vigencia 2012-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tipo de gravamen reducido aplicable a la transmisión de inmuebles que tengan que constituir la sede del domicilio fiscal o un centro de trabajo de sociedades o empresas de nueva creación.",
+          "nota": "Se deroga por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tipo de gravamen reducido aplicable a la transmisión de inmuebles incluidos en la transmisión de la totalidad del patrimonio empresarial en empresas individuales o negocios profesionales",
+          "nota": "Se deroga por la disposición derogatoria única.b) de la Ley 15/2012, de 27 de diciembre. Ref. BOE-A-2013-631",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tipo de gravamen reducido aplicable a las escrituras notariales que documenten la constitución de préstamos y créditos hipotecarios para financiar la adquisición de inmuebles que tengan que constituir el domicilio fiscal o un centro de trabajo de sociedades o empresas de nueva creación.",
+          "nota": "Se deroga por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tipo de gravamen reducido aplicable a las escrituras notariales que documenten la constitución de hipotecas unilaterales a favor de la Administración en garantía de aplazamientos o fraccionamientos de deudas.",
+          "nota": "Se deroga por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por la disposición derogatoria única.i) del Decreto Legislativo 1/2014, de 6 de junio. Ref. BOE-A-2014-6925#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ingreso por el sustituto del contribuyente.",
+          "nota": "Ref. BOE-A-2012-7445 (vigencia 2012-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Saldos de dudoso cobro o impagados.",
+          "nota": "Ref. BOE-A-2012-7445 (vigencia 2012-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Premios de recaudación.",
+          "nota": "Ref. BOE-A-2012-7445 (vigencia 2012-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2012"
+      ]
+    },
+    "BOE-A-2012-7446": {
+      "idBoe": "BOE-A-2012-7446",
+      "titulo": "Ley 4/2012, de 30 de abril, por la que se establece el régimen sancionador en diversas materias en el ámbito de la Comunidad Autónoma de las Illes Balears y se fijan medidas administrativas urgentes en materia de juego.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120430",
+      "fechaPublicacion": "20120605",
+      "fechaActualizacionBoe": "20251219T132949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2012/04/30/4",
+      "indiceScript": "leyes/BOE-A-2012-7446/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Normas sancionadoras en materia de industria.",
+          "nota": "Se modifica por la disposición final 16 de la Ley 15/2012, de 27 de diciembre. Ref. BOE-A-2013-631",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Normas sancionadoras en materia de juego.",
+          "nota": "Se deroga por la disposición derogatoria única.a) de la Ley 8/2014, de 1 de agosto. Ref. BOE-A-2014-8888#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normas sancionadoras en materia de consumo.",
+          "nota": "Ref. BOE-A-2012-7446 (vigencia 2012-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2012"
+      ]
+    },
+    "BOE-A-2012-7257": {
+      "idBoe": "BOE-A-2012-7257",
+      "titulo": "Ley 4/2012, de 26 de abril, de medidas urgentes de racionalización del sector público empresarial.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120426",
+      "fechaPublicacion": "20120601",
+      "fechaActualizacionBoe": "20251219T132948Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120511",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2012/04/26/4",
+      "indiceScript": "leyes/BOE-A-2012-7257/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Atribuciones del Gobierno de Aragón.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios financieros y presupuestarios.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Plan económico-financiero de saneamiento.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Endeudamiento y modalidades de financiación.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pago a proveedores.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prestación de garantías.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligación de información y control.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas de control.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comisión de auditoría y control.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Auditoría interna.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Autorización previa para determinados contratos.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Idoneidad de la contratación.",
+          "nota": "Ref. BOE-A-2012-7257 (vigencia 2012-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Regulación del personal que ocupe puestos de carácter directivo.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 1/2017, de 8 de febrero. Ref. BOE-A-2017-2470#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Productividad.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 1/2017, de 8 de febrero. Ref. BOE-A-2017-2470#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2012"
+      ]
+    },
+    "BOE-A-2012-7443": {
+      "idBoe": "BOE-A-2012-7443",
+      "titulo": "Ley 8/2012, de 17 de mayo, del Consejo Económico y Social Vasco/Euskadiko Ekonomia eta Gizarte Arazoetarako Batzordea.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120517",
+      "fechaPublicacion": "20120605",
+      "fechaActualizacionBoe": "20251219T132948Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120525",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2012/05/17/8",
+      "indiceScript": "leyes/BOE-A-2012-7443/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Denominación y sede.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Designación y nombramiento.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Designación, nombramiento y cese del presidente o de la presidenta.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Duración.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incompatibilidades y deberes.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos del Consejo.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de los acuerdos.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias del Pleno.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Convocatoria del Pleno.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sesiones del Pleno.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Las comisiones.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones del presidente o de la presidenta.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El secretario o la secretaria general.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reglamento de funcionamiento",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Publicidad de las sesiones y trabajos del Consejo.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Financiación y régimen económico.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen retributivo e indemnizaciones.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen del personal del Consejo.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen de patrimonio y contratación.",
+          "nota": "Ref. BOE-A-2012-7443 (vigencia 2012-05-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2012"
+      ]
+    },
+    "BOE-A-2012-6190": {
+      "idBoe": "BOE-A-2012-6190",
+      "titulo": "Ley 4/2012, de 12 de abril, del Área Metropolitana de Vigo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120412",
+      "fechaPublicacion": "20120509",
+      "fechaActualizacionBoe": "20251219T132943Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120523",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2012/04/12/4",
+      "indiceScript": "leyes/BOE-A-2012-6190/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 5,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y naturaleza.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial y capitalidad.",
+          "nota": "Se modifica el apartado 3 por el art. único.1 de la Ley 14/2016, de 27 de julio. Ref. BOE-A-2016-8274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Gobierno y administración.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 de la Ley 14/2016, de 27 de julio. Ref. BOE-A-2016-8274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estatuto de los miembros del Área Metropolitana de Vigo.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición de la asamblea metropolitana.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Elección de las concejalas y de los concejales metropolitanos.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Constitución de la asamblea metropolitana.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Atribuciones de la asamblea metropolitana.",
+          "nota": "Se modifica el apartado 1.t) y se añade el apartado 1.z) por el art. único.3 de la Ley 14/2016, de 27 de julio. Ref. BOE-A-2016-8274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funcionamiento de la asamblea metropolitana.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De la presidencia y vicepresidencias del Área Metropolitana de Vigo.",
+          "nota": "Se modifica el apartado 4 por el art. único.4 de la Ley 14/2016, de 27 de julio. Ref. BOE-A-2016-8274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Junta de gobierno metropolitana.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. único.5 de la Ley 14/2016, de 27 de julio. Ref. BOE-A-2016-8274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comité de cooperación.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Comisión especial de cuentas.",
+          "nota": "Se modifica el apartado 1 por el art. único.6 de la Ley 14/2016, de 27 de julio. Ref. BOE-A-2016-8274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Potestades.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ámbito competencial.",
+          "nota": "Se añade el apartado 2.i) por el art. único.7 de la Ley 14/2016, de 27 de julio. Ref. BOE-A-2016-8274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Plan metropolitano.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Servicios metropolitanos.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Promoción económica y empleo.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Servicios sociales.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Turismo y promoción cultural.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Transporte público de viajeros.",
+          "nota": "Ref. BOE-A-2016-8274 (vigencia 2016-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Planificación y gestión medioambiental.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Aguas.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Gestión de residuos.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Prevención y extinción de incendios.",
+          "nota": "Ref. BOE-A-2012-6190 (vigencia 2012-05-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2012"
+      ]
+    },
+    "BOE-A-2012-5927": {
+      "idBoe": "BOE-A-2012-5927",
+      "titulo": "Ley 7/1981, de 30 de junio, sobre Ley de Gobierno.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19810630",
+      "fechaPublicacion": "20120504",
+      "fechaActualizacionBoe": "20251219T132942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19810727",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1981/06/30/7",
+      "indiceScript": "leyes/BOE-A-2012-5927/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 67,
+      "totalBloques": 7,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 67,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se declara la inconstitucionalidad y nulidad del párrafo 2 por Sentencia del TC 5/1987, de 27 de enero. Ref. BOE-T-1987-3664.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se añade el apartado 2 por la disposición final 3.1 de la Ley 4/2005, de 18 de febrero. Ref. BOE-A-2011-17779.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2012-5927 (vigencia 1981-07-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/1981"
+      ]
+    },
+    "BOE-A-2012-5922": {
+      "idBoe": "BOE-A-2012-5922",
+      "titulo": "Ley 2/1981, de 12 de febrero, sobre reconocimiento de los derechos de inviolabilidad e inmunidad de los miembros del Parlamento Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19810212",
+      "fechaPublicacion": "20120504",
+      "fechaActualizacionBoe": "20251219T132941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19810410",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1981/02/12/2",
+      "indiceScript": "leyes/BOE-A-2012-5922/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se declara la desestimación del recurso de inconstitucionalidad 185/1981, por Sentencia del TC de 12 de noviembre de 1981. Ref. BOE-T-1981-26833",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Téngase en cuenta que se declaran inconstitucionales y nulos los incisos destacados del apartado 1 y el apartado 3, por Sentencia del TC de 12 de noviembre de 1981. Ref. BOE-T-1981-26833",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/1981"
+      ]
+    },
+    "BOE-A-2012-5923": {
+      "idBoe": "BOE-A-2012-5923",
+      "titulo": "Ley 3/1981, de 12 de febrero, sobre Centros de Contratación de Cargas en Transporte Terrestre de Mercancías.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19810212",
+      "fechaPublicacion": "20120504",
+      "fechaActualizacionBoe": "20251219T132941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19810410",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1981/02/12/3",
+      "indiceScript": "leyes/BOE-A-2012-5923/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 41,
+      "totalBloques": 6,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 41,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC de 16 de noviembre de 1981. Ref. BOE-T-1981-27597",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Téngase en cuenta que esta modificación prevista en el apartado 2 se establecerá por norma publicada únicamente en el Diario Oficial del País Vasco.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Redactado conforme a la corrección de erratas publicada en BOPV num. 28, de 11 de junio de 1981. Ref. BOE-A-2012-5933",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Téngase en cuenta que se declaran inconstitucionales y nulos los incisos destacados de la letra f), por Sentencia del TC de 16 de noviembre de 1981. Ref. BOE-T-1981-27597 y que el resto de la citada letra no es contrario a la Constitución en cuanto que no sea interpretado en contradicción con la doctrina de dicha sentencia.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se suspende la vigencia y aplicación de las letras e) a i) desde el 19 de junio de 1981 para las partes en el proceso y desde el 1 de julio de 1981 para los terceros, por Providencia del TC de 22 de junio de 1981 por la que se admite el recurso de inconstitucionalidad 184/1981. Ref. BOE-A-1981-14608",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se suspende la vigencia y aplicación de las letras f) y g) desde el 19 de junio de 1981 para las partes en el proceso y desde el 1 de julio de 1981 para los terceros, por Providencia del TC de 22 de junio de 1981 por la que se admite el recurso de inconstitucionalidad 184/1981. Ref. BOE-A-1981-14608",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-5923 (vigencia 1981-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se declara la desestimación del recurso de inconstitucionalidad 184/1981, por Sentencia del TC de 16 de noviembre de 1981. Ref. BOE-T-1981-27597.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 1 desde el 19 de junio de 1981 para las partes en el proceso y desde el 1 de julio de 1981 para los terceros, por Providencia del TC de 22 de junio de 1981 por la que se admite el recurso de inconstitucionalidad 184/1981. Ref. BOE-A-1981-14608",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/1981"
+      ]
+    },
+    "BOE-A-2012-5924": {
+      "idBoe": "BOE-A-2012-5924",
+      "titulo": "Ley 4/1981, de 18 de marzo, sobre Designación de Senadores representantes de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19810318",
+      "fechaPublicacion": "20120504",
+      "fechaActualizacionBoe": "20251219T132941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19810512",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1981/03/18/4",
+      "indiceScript": "leyes/BOE-A-2012-5924/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-5924 (vigencia 1981-05-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se declara la suspensión de la vigencia y aplicación de este precepto desde el 15 de julio de 1981 para las partes en el proceso y desde el 23 de julio de 1981 para los terceros, por providencia del TC de 17 de julio de 1981, que admite a trámite el recurso de inconstitucionalidad 208/1981. Ref. BOE-A-1981-16531.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-5924 (vigencia 1981-05-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-5924 (vigencia 1981-05-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se declara la suspensión de la vigencia y aplicación de los párrafos 2 a 6 desde el 15 de julio de 1981 para las partes en el proceso y desde el 23 de julio de 1981 para los terceros, por providencia del TC de 17 de julio de 1981, que admite a trámite el recurso de inconstitucionalidad 208/1981. Ref. BOE-A-1981-16531.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifica por el art. único de la Ley 1/1986, de 19 de febrero. Ref. BOE-A-2012-4372.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se declara la suspensión de la vigencia y aplicación de este precepto desde el 15 de julio de 1981 para las partes en el proceso y desde el 23 de julio de 1981 para los terceros, por providencia del TC de 17 de julio de 1981, que admite a trámite el recurso de inconstitucionalidad 208/1981. Ref. BOE-A-1981-16531.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-5924 (vigencia 1981-05-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-5924 (vigencia 1981-05-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/1981"
+      ]
+    },
+    "BOE-A-2012-5844": {
+      "idBoe": "BOE-A-2012-5844",
+      "titulo": "Ley 2/2012, de 4 de abril, de apoyo a los emprendedores y las emprendedoras y a la micro, pequeña y mediana empresa.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120404",
+      "fechaPublicacion": "20120502",
+      "fechaActualizacionBoe": "20251219T132940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120415",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2012/04/04/2",
+      "indiceScript": "leyes/BOE-A-2012-5844/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Destinatarios y destinatarias.",
+          "nota": "Se modifica el apartado 2 por la disposición final 4 de la Ley 12/2012, de 26 de septiembre. Ref. BOE-A-2012-14022",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenidos curriculares.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Universidad.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formación y readaptación profesional permanente.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Capacitación y responsabilidad social empresarial.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Simplificación administrativa en materia de creación, consolidación y crecimiento de empresas.",
+          "nota": "Se modifica por el art. 30 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Coordinación de políticas de apoyo a emprendedores y a emprendedoras y a la micro, pequeña y mediana empresa.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Servicios integrales de apoyo a la creación y la consolidación.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Infraestructuras públicas para la incubación y el desarrollo de proyectos empresariales.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Impulso a la financiación de proyectos empresariales.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Financiación pública para la creación y la consolidación de PYME.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Validación y calificación.",
+          "nota": "Ref. BOE-A-2012-5844 (vigencia 2012-04-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2012"
+      ]
+    },
+    "BOE-A-2012-5534": {
+      "idBoe": "BOE-A-2012-5534",
+      "titulo": "Ley 5/1982, de 20 de mayo, de creación del Ente Público Radio Televisión Vasca.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19820520",
+      "fechaPublicacion": "20120426",
+      "fechaActualizacionBoe": "20251219T132939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19820603",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1982/05/20/5",
+      "indiceScript": "leyes/BOE-A-2012-5534/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 49,
+      "totalBloques": 8,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 49,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se modifica por el art. 1 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifica por el art. 2 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se modifica por el art. 3 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-bis",
+          "titulo": "Artículo 7 bis.",
+          "nota": "Se añade por el art. 4 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se modifica por el art. 5 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se modifica por el art. 6 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se modifica por el art. 7 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se modifica por el art. 8 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se modifica por el art. 9 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se modifica por el art. 1 de la Ley 4/1996, de 11 de octubre. Ref. BOE-A-2012-867",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se modifica por el art. 2 de la Ley 4/1996, de 11 de octubre. Ref. BOE-A-2012-867",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se modifica por el art. 10 de la Ley 8/1998, de 27 de marzo. Ref. BOE-A-2011-20041",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2012-5534 (vigencia 1982-06-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/1982"
+      ]
+    },
+    "BOE-A-2012-5536": {
+      "idBoe": "BOE-A-2012-5536",
+      "titulo": "Ley 7/1982, de 30 de junio, de Salud Escolar.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19820630",
+      "fechaPublicacion": "20120426",
+      "fechaActualizacionBoe": "20251219T132939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19820902",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1982/06/30/7",
+      "indiceScript": "leyes/BOE-A-2012-5536/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2012-5536 (vigencia 1982-09-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/1982"
+      ]
+    },
+    "BOE-A-2012-5538": {
+      "idBoe": "BOE-A-2012-5538",
+      "titulo": "Ley 9/1982, de 24 de noviembre, por la que se crea el Ente Vasco de la Energía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19821124",
+      "fechaPublicacion": "20120426",
+      "fechaActualizacionBoe": "20251219T132939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19821216",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1982/11/24/9",
+      "indiceScript": "leyes/BOE-A-2012-5538/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se modifica por el art. 1 de la Ley 7/1998, de 13 de marzo. Ref. BOE-A-2011-20040",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se suprime el apartado 2 por el art. 2 de la Ley 7/1998, de 13 de marzo. Ref. BOE-A-2011-20040",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-5538 (vigencia 1982-12-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/1982"
+      ]
+    },
+    "BOE-A-2012-5193": {
+      "idBoe": "BOE-A-2012-5193",
+      "titulo": "Ley 27/1983, de 25 de noviembre, de Relaciones entre las Instituciones Comunes de la Comunidad Autónoma y los Órganos Forales de sus Territorios Históricos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19831125",
+      "fechaPublicacion": "20120417",
+      "fechaActualizacionBoe": "20251219T132933Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19831210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1983/11/25/27",
+      "indiceScript": "leyes/BOE-A-2012-5193/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Téngase en cuenta que se deroga el apartado a).1 en lo que se refiere a \"Normas electorales\", por la disposición derogatoria 1 de la Ley 1/1987, de 27 de marzo. Ref. BOE-A-2012-3948#ddprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Hacienda General del País Vasco.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Haciendas Forales.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2012-5193 (vigencia 1983-12-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/1983"
+      ]
+    },
+    "BOE-A-2012-5195": {
+      "idBoe": "BOE-A-2012-5195",
+      "titulo": "Ley 29/1983, de 25 de noviembre, de creación del Instituto de Alfabetización y Reeuskaldunización de Adultos y de Regulación de los Euskaltegis.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19831125",
+      "fechaPublicacion": "20120417",
+      "fechaActualizacionBoe": "20251219T132933Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19831213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1983/11/25/29",
+      "indiceScript": "leyes/BOE-A-2012-5195/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero",
+          "titulo": "Artículo primero.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo",
+          "titulo": "Artículo segundo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero",
+          "titulo": "Artículo tercero.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto",
+          "titulo": "Artículo cuarto.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto",
+          "titulo": "Artículo quinto.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto",
+          "titulo": "Artículo sexto.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-septimo",
+          "titulo": "Artículo séptimo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-octavo",
+          "titulo": "Artículo octavo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-noveno",
+          "titulo": "Artículo noveno.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimo",
+          "titulo": "Artículo décimo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-undecimo",
+          "titulo": "Artículo undécimo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-duodecimo",
+          "titulo": "Artículo duodécimo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimotercero",
+          "titulo": "Artículo decimotercero.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimocuarto",
+          "titulo": "Artículo decimocuarto.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoquinto",
+          "titulo": "Artículo decimoquinto.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimosexto",
+          "titulo": "Artículo decimosexto.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoseptimo",
+          "titulo": "Artículo decimoséptimo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoctavo",
+          "titulo": "Artículo decimoctavo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimonoveno",
+          "titulo": "Artículo decimonoveno.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-vigesimo",
+          "titulo": "Artículo vigésimo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-vigesimoprimero",
+          "titulo": "Artículo vigesimoprimero.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-vigesimosegundo",
+          "titulo": "Artículo vigesimosegundo.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-vigesimotercero",
+          "titulo": "Artículo vigesimotercero.",
+          "nota": "Ref. BOE-A-2012-5195 (vigencia 1983-12-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "29/1983"
+      ]
+    },
+    "BOE-A-2012-4730": {
+      "idBoe": "BOE-A-2012-4730",
+      "titulo": "Ley 5/2012, de 20 de marzo, de medidas fiscales, financieras y administrativas y de creación del Impuesto sobre las Estancias en Establecimientos Turísticos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120320",
+      "fechaPublicacion": "20120406",
+      "fechaActualizacionBoe": "20251219T132930Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2012/03/20/5",
+      "indiceScript": "leyes/BOE-A-2012-4730/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 116,
+      "totalBloques": 3,
+      "articulosConHistorial": 46,
+      "modificadosUltimaPasada": 116,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del artículo 15 de la Ley 8/2008.",
+          "nota": "Se deroga por la disposición derogatoria 2 y el anexo.D).15 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#an",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del artículo 2 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del artículo 64 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del artículo 66 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del artículo 67 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del artículo 69 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del artículo 71 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación del artículo 72 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Se deroga por la disposición derogatoria 2 y el anexo.D).15 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#an",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del artículo 75 del texto refundido de la legislación en materia de aguas en Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Adición del artículo 76 bis al texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación del artículo 77 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación del artículo 78 del texto refundido de la legislación en materia de aguas en Cataluña.",
+          "nota": "Se deroga por la disposición derogatoria 2 y el anexo.D).15 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#an",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación del artículo 80 del texto refundido de la legislación en materia de aguas de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de la Ley de presupuestos de la Generalidad de Cataluña para el 2012.",
+          "nota": "Se deroga por la disposición derogatoria 2 y el anexo.D).15 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#an",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del título III del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Adición del título III bis al texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Se suspende la vigencia y aplicación de este precepto, en lo relativo al art. 3.bis.1.1.1 desde el 21 de diciembre de 2012 para las partes en el proceso y desde el 17 de enero del 2013 para los terceros, por providencia del TC de 15 de enero de 2013 que admite a trámite el recurso de inconstitucionalidad 7208-2012. Ref. BOE-A-2013-447.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del título IV del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del título IV del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación del título IV del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación del título IV del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación del título VII del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Adición del título VII bis al texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación del título VIII del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Ref. BOE-A-2012-4730 (vigencia 2012-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación del título IX del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Se deroga por la disposición derogatoria 2 y el anexo.D).15 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#an",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Modificación del título XII del texto refundido de la Ley de tasas y precios públicos de la Generalidad de Cataluña.",
+          "nota": "Se deroga por la disposición derogatoria 2 y el anexo.D).15 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#an",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2012"
+      ]
+    },
+    "BOE-A-2012-4774": {
+      "idBoe": "BOE-A-2012-4774",
+      "titulo": "Ley 9/1985, de 4 de diciembre, por la que se regula el Consejo Asesor de R.T.V.E. en el País Vasco o R.T.V.E.-ren Euskadiko Aholku-Batzordea.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19851204",
+      "fechaPublicacion": "20120407",
+      "fechaActualizacionBoe": "20251219T132928Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19860127",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1985/12/04/9",
+      "indiceScript": "leyes/BOE-A-2012-4774/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-4774 (vigencia 1986-01-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/1985"
+      ]
+    },
+    "BOE-A-2012-4768": {
+      "idBoe": "BOE-A-2012-4768",
+      "titulo": "Ley 3/1985, de 27 de febrero, por la que se crea y regula la Institución del \"Ararteko\".",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19850227",
+      "fechaPublicacion": "20120407",
+      "fechaActualizacionBoe": "20251219T132927Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19850422",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1985/02/27/3",
+      "indiceScript": "leyes/BOE-A-2012-4768/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 43,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 43,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Designación.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Nombramiento y loma de posesión.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones de elegibilidad.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración de funciones.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Finalización de funciones.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del Adjunto.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuaciones controlables.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Poderes inquisitivos.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Límites.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Alcance de las facultades.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Secreto.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De la iniciación.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Del inicio de la investigación a instancia de parte.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De la forma.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Registro de quejas.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Rechazo de las quejas.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recursos.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Deber de colaborar.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Entorpecimiento a su gestión.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2012-4768 (vigencia 1985-04-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/1985"
+      ]
+    },
+    "BOE-A-2012-4377": {
+      "idBoe": "BOE-A-2012-4377",
+      "titulo": "Ley 6/1986, de 27 de mayo, del Consejo de la Juventud de Euskadi-Euskadiko Gazteriaren Kontseilua.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19860527",
+      "fechaPublicacion": "20120330",
+      "fechaActualizacionBoe": "20251219T132926Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19860611",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1986/05/27/6",
+      "indiceScript": "leyes/BOE-A-2012-4377/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-4377 (vigencia 1986-06-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/1986"
+      ]
+    },
+    "BOE-A-2012-4187": {
+      "idBoe": "BOE-A-2012-4187",
+      "titulo": "Ley 15/2011, de 15 de diciembre, de Emprendedores, Autónomos y Pymes.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111215",
+      "fechaPublicacion": "20120327",
+      "fechaActualizacionBoe": "20251219T132925Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2011/12/15/15",
+      "indiceScript": "leyes/BOE-A-2012-4187/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de emprendedor.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Asimilados al concepto de emprendedor.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Excepciones.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Desarrollo Curricular.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incorporación de iniciativas en los procesos de formación.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Impulso de la figura del emprendedor en el ámbito universitario.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Incorporación de iniciativas en los procesos de formación.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tramitación telemática de creación de empresas.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Distribución geográfica de puntos de activación y ventanillas únicas.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Adecuación de procedimientos.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Agilización de trámites.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Creación.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Articulo 15. Objeto.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias y funciones.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adscripción del Observatorio Regional de Mercado.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Indicadores de viabilidad de los proyectos.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Posición de las empresas en el mercado.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Promoción de la prevención.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Asesoramiento técnico.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Formación específica y adaptada a las peculiaridades de los trabajadores autónomos.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Medidas de promoción.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Asesoramiento técnico.",
+          "nota": "Ref. BOE-A-2012-4187 (vigencia 2012-01-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2011"
+      ]
+    },
+    "BOE-A-2012-4375": {
+      "idBoe": "BOE-A-2012-4375",
+      "titulo": "Ley 4/1986, de 23 de abril, de Estadística de la Comunidad Autónoma de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19860423",
+      "fechaPublicacion": "20120330",
+      "fechaActualizacionBoe": "20251219T132925Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19860619",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1986/04/23/4",
+      "indiceScript": "leyes/BOE-A-2012-4375/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 3,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito material de la Estadística de la Comunidad Autónoma de Euskadi.",
+          "nota": "Se modifica por la disposición final 1.1 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Normativa reguladora.",
+          "nota": "Se suprime el apartado 5 por la disposición final 1.2 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actuación Estadística.",
+          "nota": "Se modifica la letra d) del apartado 1 y se añaden los apartados 3 y 4 por la disposición final 1.3 y 4 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normalización.",
+          "nota": "Se modifica por la disposición final 1.5 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Las Estadísticas.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.6 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Plan Vasco de Estadística.",
+          "nota": "Se modifica la letra a) del apartado 5 por la disposición final 1.7 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Los Programas Estadísticos Anuales.",
+          "nota": "Se modifica los apartados 3 y 5 por la disposición final 1.8 y 9 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estadísticas no incluidas en los Planes y Programas Estadísticos Anuales.",
+          "nota": "Se modifica por la disposición final 1.10 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La información Estadística.",
+          "nota": "Se modifica por la disposición final 1.11 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sujetos obligados.",
+          "nota": "Se añade un inciso al apartado 1 por la disposición final 3 de la Ley 1/2022, de 3 de marzo. Ref. BOE-A-2022-4849",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medios de petición.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOPV núm. 234, de 27 de noviembre de 1986. Ref. BOE-A-2012-4383",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Forma.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incumplimiento.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inexactitud.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Carácter del personal estadístico.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Conservación de la información.",
+          "nota": "Se modifica por la disposición final 1.12 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Características.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Publicidad y Difusión.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Contenido.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.13 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Datos amparados.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.14 de la Ley 10/2023, de 9 de noviembre. Ref. BOE-A-2023-25011#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Vigencia.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sujetos obligados.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Incumplimiento.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sanciones.",
+          "nota": "Ref. BOE-A-2012-4375 (vigencia 1986-06-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/1986"
+      ]
+    },
+    "BOE-A-2012-3826": {
+      "idBoe": "BOE-A-2012-3826",
+      "titulo": "Ley 1/2012, de 29 de febrero, de medidas temporales en determinadas materias del empleo público de la Comunidad Autónoma de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120229",
+      "fechaPublicacion": "20120317",
+      "fechaActualizacionBoe": "20251219T132924Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120303",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2012/02/29/1",
+      "indiceScript": "leyes/BOE-A-2012-3826/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-3826 (vigencia 2012-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Incapacidad temporal.",
+          "nota": "Se deroga por la disposición derogatoria única 1.d) de la Ley 3/2018, de 26 de diciembre. Ref. BOE-A-2019-3997#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acción social.",
+          "nota": "Ref. BOE-A-2012-3826 (vigencia 2012-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del texto refundido de la Ley de la función pública de Galicia, aprobado por Decreto legislativo 1/2008, de 13 de marzo.",
+          "nota": "Ref. BOE-A-2012-3826 (vigencia 2012-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Jornada laboral.",
+          "nota": "Se deroga el apartado 3 por la disposición derogatoria única de la Ley 2/2013, de 27 de febrero. Ref. BOE-A-2013-4088",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Suspensión de la aplicación de determinados artículos del convenio colectivo.",
+          "nota": "Ref. BOE-A-2012-3826 (vigencia 2012-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Provisión de puestos de trabajo y movilidad.",
+          "nota": "Se modifica por el art. 15 de la Ley 2/2017, de 8 de febrero. Ref. BOE-A-2017-3823#a1-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen económico de aplicación a los órganos de gobierno o dirección y al personal directivo de las entidades del sector público autonómico.",
+          "nota": "Se deroga por la disposición derogatoria única.3 de la Ley 1/2016, de 18 de enero. Ref. BOE-A-2016-3190#ddunica",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2012"
+      ]
+    },
+    "BOE-A-2012-3819": {
+      "idBoe": "BOE-A-2012-3819",
+      "titulo": "Ley 14/1988, de 28 de octubre, de Retribuciones de Altos Cargos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19881028",
+      "fechaPublicacion": "20120317",
+      "fechaActualizacionBoe": "20251219T132923Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19881124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1988/10/28/14",
+      "indiceScript": "leyes/BOE-A-2012-3819/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se modifica el apartado 1 por la disposición final 5.1 de la Ley 15/2022, de 23 de diciembre. Ref. BOE-A-2023-3620",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se añade el apartado 4 por la disposición final 4 de la Ley 13/2019, de 27 de diciembre. Ref. BOE-A-2020-617",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-3819 (vigencia 1988-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-3819 (vigencia 1988-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se suprime el apartado 2 por la disposición final 5.2 de la Ley 15/2022, de 23 de diciembre. Ref. BOE-A-2023-3620",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-3819 (vigencia 1988-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-3819 (vigencia 1988-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se suprime por la disposición final 5.3 de la Ley 15/2022, de 23 de diciembre. Ref. BOE-A-2023-3620",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/1988"
+      ]
+    },
+    "BOE-A-2012-3824": {
+      "idBoe": "BOE-A-2012-3824",
+      "titulo": "Ley 4/2012, de 5 de marzo, del recurso de casación en materia de derecho civil de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120305",
+      "fechaPublicacion": "20120317",
+      "fechaActualizacionBoe": "20251219T132923Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120328",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2012/03/05/4",
+      "indiceScript": "leyes/BOE-A-2012-3824/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-3824 (vigencia 2012-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Resoluciones recurribles e infracciones alegables.",
+          "nota": "Ref. BOE-A-2012-3824 (vigencia 2012-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de acceso a la casación ante el Tribunal Superior de Justicia de Cataluña.",
+          "nota": "Ref. BOE-A-2012-3824 (vigencia 2012-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Recurso con relación a las especificidades procesales derivadas del derecho civil catalán.",
+          "nota": "Ref. BOE-A-2012-3824 (vigencia 2012-03-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2012"
+      ]
+    },
+    "BOE-A-2012-3955": {
+      "idBoe": "BOE-A-2012-3955",
+      "titulo": "Ley 8/1987, de 20 de noviembre, sobre creación de los Jurados Territoriales de Expropiación Forzosa.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19871120",
+      "fechaPublicacion": "20120322",
+      "fechaActualizacionBoe": "20251219T132923Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19871210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1987/11/20/8",
+      "indiceScript": "leyes/BOE-A-2012-3955/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-3955 (vigencia 1987-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-3955 (vigencia 1987-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-3955 (vigencia 1987-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-3955 (vigencia 1987-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-3955 (vigencia 1987-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-3955 (vigencia 1987-12-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/1987"
+      ]
+    },
+    "BOE-A-2012-3554": {
+      "idBoe": "BOE-A-2012-3554",
+      "titulo": "Ley 10/1988, de 29 de junio, para la Confluencia de las Ikastolas y la Escuela Pública.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19880629",
+      "fechaPublicacion": "20120313",
+      "fechaActualizacionBoe": "20251219T132922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19880807",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1988/06/29/10",
+      "indiceScript": "leyes/BOE-A-2012-3554/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se deroga por la disposición derogatoria 2 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217#dd-3",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-3554 (vigencia 1988-08-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/1988"
+      ]
+    },
+    "BOE-A-2012-3753": {
+      "idBoe": "BOE-A-2012-3753",
+      "titulo": "Ley 4/2012, de 23 de febrero, de Lan Harremanen Kontseilua/Consejo de Relaciones Laborales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120223",
+      "fechaPublicacion": "20120316",
+      "fechaActualizacionBoe": "20251219T132922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120306",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2012/02/23/4",
+      "indiceScript": "leyes/BOE-A-2012-3753/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Denominación y sede.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Designación.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Duración.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incompatibilidades y deberes.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cese de las personas integrantes del Consejo.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funcionamiento.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Pleno.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las comisiones.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. El presidente o la presidenta.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El secretario o la secretaria general.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Financiación y régimen económico y de control.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen de patrimonio y contratación.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen retributivo.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen del personal del Consejo.",
+          "nota": "Ref. BOE-A-2012-3753 (vigencia 2012-03-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2012"
+      ]
+    },
+    "BOE-A-2012-3754": {
+      "idBoe": "BOE-A-2012-3754",
+      "titulo": "Ley 5/2012, de 23 de febrero, sobre Entidades de Previsión Social Voluntaria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20120223",
+      "fechaPublicacion": "20120316",
+      "fechaActualizacionBoe": "20251219T132922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120307",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/2012/02/23/5",
+      "indiceScript": "leyes/BOE-A-2012-3754/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 80,
+      "totalBloques": 16,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 80,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios informadores.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito personal.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definición.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Denominación.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Clasificación.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Concepto y ámbito.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modalidades de planes de previsión social.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Denominación.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Entidades de Previsión Social Voluntaria preferentes.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Constitución de una entidad de previsión social voluntaria preferente, adquisición y pérdida de tal calificación.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes de previsión social preferentes.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos de los planes de previsión social preferentes.",
+          "nota": "Se declara inconstitucional y nulo el segundo párrafo de la letra a) por Sentencia del TC 97/2014, de 12 de junio. Ref. BOE-A-2014-7063",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comisión de seguimiento del plan de previsión social preferente.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Socios y personas beneficiarias.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Limitaciones.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Designación de beneficiarios o beneficiarias en los casos de fallecimiento.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derechos de los socios.",
+          "nota": "Se declara inconstitucional y nulo el apartado 2 por Sentencia del TC 97/2014, de 12 de junio. Ref. BOE-A-2014-7063",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Obligaciones de los socios.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derecho a elegir el perfil de inversión.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Movilización de derechos económicos.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 97/2014, de 12 de junio. Ref. BOE-A-2014-7063",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Otros derechos de los socios, complementarios a la movilización de derechos económicos.",
+          "nota": "Se declara inconstitucional y nula la letra a) del apartado 1 por Sentencia del TC 97/2014, de 12 de junio. Ref. BOE-A-2014-7063",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Contingencias personales.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Otras contingencias.",
+          "nota": "Ref. BOE-A-2012-3754 (vigencia 2012-03-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2012"
+      ]
+    },
+    "BOE-A-2012-3816": {
+      "idBoe": "BOE-A-2012-3816",
+      "titulo": "Ley 11/1988, de 29 de junio, de creación del Instituto Vasco de Educación Física.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19880629",
+      "fechaPublicacion": "20120317",
+      "fechaActualizacionBoe": "20251219T132922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19880807",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1988/06/29/11",
+      "indiceScript": "leyes/BOE-A-2012-3816/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-3816 (vigencia 1988-08-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/1988"
+      ]
+    },
+    "BOE-A-2012-3818": {
+      "idBoe": "BOE-A-2012-3818",
+      "titulo": "Ley 13/1988, de 28 de octubre, de Consejos Escolares de Euskadi.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19881028",
+      "fechaPublicacion": "20120317",
+      "fechaActualizacionBoe": "20251219T132922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19881213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1988/10/28/13",
+      "indiceScript": "leyes/BOE-A-2012-3818/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 4,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217#da-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217#da-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se añade un inciso por la disposición final 7.1 de la Ley 1/2022, de 3 de marzo. Ref. BOE-A-2022-4849",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217#da-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217#da-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se modifica por el art. 2 de la Ley 3/2018, de 28 de junio. Ref. BOE-A-2018-11065",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2012-3818 (vigencia 1988-12-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/1988"
+      ]
+    },
+    "BOE-A-2012-3444": {
+      "idBoe": "BOE-A-2012-3444",
+      "titulo": "Ley 12/2011, de 3 de noviembre, de supresión del Defensor del Pueblo de Castilla-La Mancha",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20111103",
+      "fechaPublicacion": "20120312",
+      "fechaActualizacionBoe": "20251219T132921Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2011/11/03/12",
+      "indiceScript": "leyes/BOE-A-2012-3444/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-supresion-del-defensor-del-pueblo-de-castilla",
+          "titulo": "Artículo único. Supresión del Defensor del Pueblo de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2012-3444 (vigencia 2011-12-29)",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2011"
+      ]
+    },
+    "BOE-A-2012-3545": {
+      "idBoe": "BOE-A-2012-3545",
+      "titulo": "Ley 1/1988, de 5 de febrero, del \"Tribunal Vasco de Cuentas Públicas\" / \"Herri-Kontuen Euskal Epaitegia\".",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19880205",
+      "fechaPublicacion": "20120313",
+      "fechaActualizacionBoe": "20251219T132921Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19880323",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1988/02/05/1",
+      "indiceScript": "leyes/BOE-A-2012-3545/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 3,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito y extensión del control.",
+          "nota": "Se modifica el apartado 1 por el art. 6 de la Ley 6/2012, de 1 de marzo. Ref. BOE-A-2012-4594.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actuación.",
+          "nota": "Se modifica por el art. 1 de la Ley 6/2021, de 28 de octubre. Ref. BOE-A-2021-18820",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colaboración, comprobación e inspección.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obstrucción.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Relaciones institucionales.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Accesibilidad.",
+          "nota": "Se añade el apartado 3 por el art. 2 de la Ley 6/2021, de 28 de octubre. Ref. BOE-A-2021-18820",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido.",
+          "nota": "Se modifica el apartado 4 por la disposición final 4 de la Ley 15/2022, de 23 de diciembre. Ref. BOE-A-2023-3620",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Materias objeto de fiscalización.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Iniciativa y elaboración del Programa anual de Trabajo.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medios de actuación.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informes.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 2 desde el 1 de junio de 1988 para las partes en el proceso y desde el 15 de junio de 1988 para los terceros, por providencia del TC de 6 de junio de 1988, que admite a trámite el recurso de inconstitucionalidad núm. 1013/1988. Ref. BOE-A-1988-14706.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Número.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Elección.",
+          "nota": "Se modifica por el art. 3 de la Ley 6/2021, de 28 de octubre. Ref. BOE-A-2021-18820",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ejercicio del cargo.",
+          "nota": "Se modifican loa apartados 4 y 6 y se añade el 7 por los arts. 4 a 6 de la Ley 6/2021, de 28 de octubre. Ref. BOE-A-2021-18820",
+          "derogado": false
+        },
+        {
+          "slug": "art-16-bis",
+          "titulo": "Artículo 16 bis. Abstención.",
+          "nota": "Se añade por el art. 7 de la Ley 6/2021, de 28 de octubre. Ref. BOE-A-2021-18820",
+          "derogado": false
+        },
+        {
+          "slug": "art-16-ter",
+          "titulo": "Artículo 16 ter. Recusación.",
+          "nota": "Se añade por el art. 8 de la Ley 6/2021, de 28 de octubre. Ref. BOE-A-2021-18820",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Pérdida de la condición de miembro.",
+          "nota": "Se modifica por el art. 9 de la Ley 6/2021, de 28 de octubre. Ref. BOE-A-2021-18820",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Enumeración de órganos.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Presidencia.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Vicepresidencia.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Pleno.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Secretaría General.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Disposiciones comunes.",
+          "nota": "Ref. BOE-A-2012-3545 (vigencia 1988-03-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/1988"
+      ]
+    },
+    "BOE-A-2012-3546": {
+      "idBoe": "BOE-A-2012-3546",
+      "titulo": "Ley 2/1988, de 5 de febrero, sobre creación del \"Instituto Vasco de la Mujer/Emakumearen Euskal Erakundea\".",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19880205",
+      "fechaPublicacion": "20120313",
+      "fechaActualizacionBoe": "20251219T132921Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19880324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1988/02/05/2",
+      "indiceScript": "leyes/BOE-A-2012-3546/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Se modifica por la disposición final 1.3 de la Ley 4/2005, de 18 de febrero. Ref. BOE-A-2011-17779#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Se modifica por la disposición final 1.3 de la Ley 4/2005, de 18 de febrero. Ref. BOE-A-2011-17779#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Se modifica por la disposición final 1.1 de la Ley 1/2022, de 3 de marzo. Ref. BOE-A-2022-4849",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Plan de actuación, informe y memoria anual.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley 1/2022, de 3 de marzo. Ref. BOE-A-2022-4849",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos de dirección.",
+          "nota": "Ref. BOE-A-2012-3546 (vigencia 1988-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Consejo de Dirección.",
+          "nota": "Ref. BOE-A-2012-3546 (vigencia 1988-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Director.",
+          "nota": "Ref. BOE-A-2012-3546 (vigencia 1988-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Presupuesto.",
+          "nota": "Se modifica por la disposición final 1.3 de la Ley 4/2005, de 18 de febrero. Ref. BOE-A-2011-17779#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/1988"
+      ]
+    },
+    "BOE-A-2012-3401": {
+      "idBoe": "BOE-A-2012-3401",
+      "titulo": "Ley 2/1989, de 30 de mayo, reguladora del Plan General de Carreteras del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19890530",
+      "fechaPublicacion": "20120310",
+      "fechaActualizacionBoe": "20251219T132920Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19890609",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1989/05/30/2",
+      "indiceScript": "leyes/BOE-A-2012-3401/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 3,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Corresponderá al Gobierno Vasco:",
+          "nota": "Se modifica por el art. 1 de la Ley 5/2018, de 29 de noviembre. Ref. BOE-A-2019-3701",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se modifica el apartado 1 por el art. 2 de la Ley 5/2018, de 29 de noviembre. Ref. BOE-A-2019-3701",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifica por el art. 3 de la Ley 5/2018, de 29 de noviembre. Ref. BOE-A-2019-3701",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se modifica el apartado 3 y se supriime el apartado 4 por los arts. 4 y 5 de la Ley 5/2018, de 29 de noviembre. Ref. BOE-A-2019-3701",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se modifica el apartado 1 por el art. 6 de la Ley 5/2018, de 29 de noviembre. Ref. BOE-A-2019-3701",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se declara inconstitucional y nulo el apartado 3, párrafo primero, por Sentencia del TC 132/1998, de 18 de junio. Ref. BOE-T-1998-17037",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12",
+          "nota": "Se modifica el apartado 6 y se añade el apartado 8 por los arts. 7 y 8 de la Ley 5/2018, de 29 de noviembre. Ref. BOE-A-2019-3701",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se modifica por el art. 9 de la Ley 5/2018, de 29 de noviembre. Ref. BOE-A-2019-3701",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se modifica el apartado 3 por el art. 2 de la Ley 2/1991, de 8 de noviembre. Ref. BOE-A-2012-2679",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nulo el inciso destacado del apartado 1, por Sentencia del TC 132/1998, de 18 de junio. Ref. BOE-T-1998-17037",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2012-3401 (vigencia 1989-06-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/1989"
+      ]
+    },
+    "BOE-A-2012-3402": {
+      "idBoe": "BOE-A-2012-3402",
+      "titulo": "Ley 3/1989, de 30 de mayo, de Armonización, Coordinación y Colaboración Fiscal.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19890530",
+      "fechaPublicacion": "20120310",
+      "fechaActualizacionBoe": "20251219T132920Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19890610",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1989/05/30/3",
+      "indiceScript": "leyes/BOE-A-2012-3402/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 6,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación de la ley.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Armonización.",
+          "nota": "Se modifica por el art. 1 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aspectos armonizadores con carácter general.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se modifica por el art. 2 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-bis",
+          "titulo": "Artículo 4 bis.",
+          "nota": "Se añade por el art. 3 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se modifica por el art. 4 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis.",
+          "nota": "Se añade por el art. 5 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se modifica por el art. 6 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se modifica por el art. 7 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se modifica por el art. 8 de la Ley 4/1998, de 6 de marzo. Ref. BOE-A-2011-20037",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aplicación de las leyes de armonización.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Coordinación.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes Conjuntos de Inspección.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consultas vinculantes.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1990-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Colaboración.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El órgano de Coordinación Tributaria.",
+          "nota": "Se añade el apartado 4 por la disposición final 3 de la Ley 2/2016, de 7 de abril. Ref. BOE-A-2016-4171#dftercera",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones del Órgano de Coordinación Tributaria.",
+          "nota": "Ref. BOE-A-2012-3402 (vigencia 1989-06-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/1989"
+      ]
+    },
+    "BOE-A-2012-3404": {
+      "idBoe": "BOE-A-2012-3404",
+      "titulo": "Ley 5/1989, de 6 de julio, de Protección y Ordenación de la Reserva de la Biosfera de Urdaibai.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19890706",
+      "fechaPublicacion": "20120310",
+      "fechaActualizacionBoe": "20251219T132920Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19890730",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1989/07/06/5",
+      "indiceScript": "leyes/BOE-A-2012-3404/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Se modifica el apartado 2 por el art. 1 de la Ley 15/1997, de 31 de octubre. Ref. BOE-A-2012-536",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Áreas de especial protección.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Área de la ría.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Área del litoral.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Área de encinares cantábricos.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Área de interés arqueológico.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Usos permitidos en el área de la ría.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Usos permitidos en el área del litoral.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Usos permitidos en el área de encinares cantábricos.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Usos permitidos en el área de interés arqueológico.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de autorizaciones.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de usos existentes.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Provisionalidad del régimen de usos.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Plan rector de Uso y Gestión.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Programa de armonización y desarrollo de actividades socioeconómicas y planes sectoriales.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Compatibilidad de la protección.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Patronato.",
+          "nota": "Se modifica el apartado 1 y se añade el 1 bis por los arts. 2 y 3 de la Ley 15/1997, de 31 de octubre. Ref. BOE-A-2012-536",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comisión Permanente.",
+          "nota": "Se modifica por el art. 4 de la Ley 15/1997, de 31 de octubre. Ref. BOE-A-2012-536",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Director-Conservador.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medios económicos.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Participación de corporaciones locales.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derechos de tanteo y retracto.",
+          "nota": "Téngase en cuenta que se declara la desestimación del recurso de inconstitucionalidad nº. 2145/1989, por Sentencia del TC 156/1995, de 26 de octubre. Ref. BOE-T-1995-25698",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Utilidad pública e interés social.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Indemnizaciones.",
+          "nota": "Ref. BOE-A-2012-3404 (vigencia 1989-07-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/1989"
+      ]
+    },
+    "BOE-A-2012-2855": {
+      "idBoe": "BOE-A-2012-2855",
+      "titulo": "Ley 1/1990, de 6 de abril, por la que se determina la Capitalidad de los Partidos Judiciales de la Comunidad Autónoma del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19900406",
+      "fechaPublicacion": "20120229",
+      "fechaActualizacionBoe": "20251219T132905Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19900515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1990/04/06/1",
+      "indiceScript": "leyes/BOE-A-2012-2855/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto",
+          "nota": "Ref. BOE-A-2012-2855 (vigencia 1990-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Partidos judiciales: su identificación",
+          "nota": "Ref. BOE-A-2012-2855 (vigencia 1990-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Partidos judiciales: su capitalidad y denominación",
+          "nota": "Se modifica por el art. 2 de la Ley 5/1992, de 16 de octubre. Ref. BOE-A-2012-2259.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/1990"
+      ]
+    },
+    "BOE-A-2012-2858": {
+      "idBoe": "BOE-A-2012-2858",
+      "titulo": "Ley 4/1990, de 31 de mayo, de Ordenación del Territorio del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19900531",
+      "fechaPublicacion": "20120229",
+      "fechaActualizacionBoe": "20251219T132905Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19900704",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1990/05/31/4",
+      "indiceScript": "leyes/BOE-A-2012-2858/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se añade un párrafo segundo por la disposición final 5.I de la Ley 10/2021, de 9 de diciembre. Ref. BOE-A-2022-951#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-bis",
+          "titulo": "Artículo 3 bis. Declaración de proyectos de interés público superior.",
+          "nota": "Se añade por la disposición final 5.II de la Ley 10/2021, de 9 de diciembre. Ref. BOE-A-2022-951#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-ter",
+          "titulo": "Artículo 3 ter. Otros efectos.",
+          "nota": "Se añade por la disposición final 5.III de la Ley 10/2021, de 9 de diciembre. Ref. BOE-A-2022-951#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-quater",
+          "titulo": "Artículo 3 quater. Determinaciones y documentación.",
+          "nota": "Se añade por la disposición final 5.IV de la Ley 10/2021, de 9 de diciembre. Ref. BOE-A-2022-951#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-quinquies",
+          "titulo": "Artículo 3 quinquies. Elaboración y aprobación.",
+          "nota": "Se añade por la disposición final 5.V de la Ley 10/2021, de 9 de diciembre. Ref. BOE-A-2022-951#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-sexies",
+          "titulo": "Artículo 3 sexies. Concesión, revisión, modificación y caducidad.",
+          "nota": "Se añade por la disposición final 5.VI de la Ley 10/2021, de 9 de diciembre. Ref. BOE-A-2022-951#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-septies",
+          "titulo": "Artículo 3 septies. Caducidad.",
+          "nota": "Se añade por la disposición final 5.VII de la Ley 10/2021, de 9 de diciembre. Ref. BOE-A-2022-951#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-2858 (vigencia 1990-07-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/1990"
+      ]
+    },
+    "BOE-A-2012-2861": {
+      "idBoe": "BOE-A-2012-2861",
+      "titulo": "Ley 7/1990, de 3 de julio, de Patrimonio Cultural Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19900703",
+      "fechaPublicacion": "20120229",
+      "fechaActualizacionBoe": "20251219T132905Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19900807",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1990/07/03/7",
+      "indiceScript": "leyes/BOE-A-2012-2861/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 100,
+      "totalBloques": 6,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 100,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2012-2861 (vigencia 1990-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se modifica el apartado 2 por la disposición final 3.1 del Decreto Legislativo 2/2007, de 6 de noviembre. Ref. BOPV-p-2008-90003.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/1990"
+      ]
+    },
+    "BOE-A-2012-2681": {
+      "idBoe": "BOE-A-2012-2681",
+      "titulo": "Ley 4/1991, de 8 de noviembre, reguladora del juego en la Comunidad Autónoma del País Vasco.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19911108",
+      "fechaPublicacion": "20120224",
+      "fechaActualizacionBoe": "20251219T132903Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19911126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-pv/l/1991/11/08/4",
+      "indiceScript": "leyes/BOE-A-2012-2681/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 7,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. 1 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Catálogo de Juegos.",
+          "nota": "Se añade el apartado 5 por el art. 2 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios de planificación del juego.",
+          "nota": "Se añade el último párrafo por el art. 3 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autorizaciones.",
+          "nota": "Se modifica el apartado 3 y se añade el 5 por los arts. 4 y 5 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Publicidad.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reglamentaciones específicas.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro Central del Juego.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Homologación.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Establecimientos autorizados.",
+          "nota": "Se modifica el apartado 3 por el art. 6 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Casinos de juego.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Bingos.",
+          "nota": "Se modifica el apartado 4 por el art. 7 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Máquinas y sistemas de juego y permisos de explotación.",
+          "nota": "Se modifica por el art. 8 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Salones de juego.",
+          "nota": "Se modifica el apartado 3 por el art. 9 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Salones recreativos.",
+          "nota": "Se modifica por el art. 10 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Establecimientos de hostelería.",
+          "nota": "Se modifica por el art. 11 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Locales de apuestas.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Boletos.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Autorizaciones de empresas de juego.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Empresas titulares de casinos y bingos.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Empresas operadoras de máquinas de juego.",
+          "nota": "Se modifica el apartado 4 por el art. 12 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Personal empleado.",
+          "nota": "Se modifica el apartado 1 por el art. 13 de la Ley 7/2012, de 23 de abril. Ref. BOE-A-2012-6368",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prohibiciones de juego.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones administrativas.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2012-2681 (vigencia 1991-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/1991"
       ]
     }
   }

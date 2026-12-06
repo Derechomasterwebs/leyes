@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["ek"] = {
       "art-16",
       "Artículo 16. Seguimiento y publicidad."
     ]
+  ],
+  "ekonomia": [
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y sede."
+    ]
   ]
 };

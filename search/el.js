@@ -28477,6 +28477,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-65",
       "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "elegiran": [
@@ -29277,6 +29289,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-40",
       "Artículo 40. Funciones de los/las vocales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-50",
+      "Artículo 50. Representantes de las corporaciones munici"
     ]
   ],
   "electorales": [
@@ -38239,6 +38257,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-157",
       "Artículo 157. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
     ]
   ],
   "eluda": [
@@ -41073,6 +41097,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "elijan": [
@@ -45233,6 +45263,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-48",
       "Artículo 48. Atribuciones."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "elevado": [
@@ -46823,6 +46859,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-19",
       "Artículo 19. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-50",
+      "Artículo 50. Convocatoria y constitución de la asamblea"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "electivos": [
@@ -50777,6 +50831,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-132",
       "Artículo 132. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "elegidas": [
@@ -52539,6 +52605,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Asesoramiento en derecho a las Consejerías"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-6",
+      "Artículo 6. El Plan Vasco de Estadística."
     ]
   ],
   "elevando": [
@@ -53691,6 +53763,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-44",
       "Artículo 44. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-44",
+      "Artículo 44. Principios generales de los órganos de gob"
     ]
   ],
   "eliminatorias": [
@@ -57921,6 +57999,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Pérdida de la condición de miembros del Pl"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-60",
+      "Artículo 60. Causas de no elegibilidad."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-71",
+      "Artículo 71. Participación en el Consejo de Administrac"
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 18/2007."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de elegibilidad."
     ]
   ],
   "elusion": [
@@ -58747,6 +58861,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-33",
       "Artículo 33. Seguimiento."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "eliminarse": [
@@ -59087,6 +59207,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-13",
       "Artículo 13. Revisión del modelo de financiación."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "elcano": [
@@ -60073,6 +60199,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones de la Vicepresidencia Ejecutiva."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan metropolitano."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "elevarla": [
@@ -60195,6 +60339,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones de la Secretaría."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-17",
+      "Artículo 17. El secretario o la secretaria general."
     ]
   ],
   "elevarlas": [
@@ -63215,6 +63365,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-135",
       "Artículo 135. Fomento y promoción de la calidad agroali"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-18",
+      "Artículo 18. Publicidad y Difusión."
     ]
   ],
   "electromovilidad": [
@@ -63231,6 +63387,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-32",
       "Artículo 32. Terminales de transporte, talleres de mate"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "elaborarlos": [
@@ -65043,6 +65205,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-39",
       "Artículo 39. Composición y elección del consejo rector "
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "elche": [
@@ -66339,6 +66507,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-20",
       "Artículo 20. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis."
     ]
   ],
   "electrogenos": [
@@ -67615,6 +67789,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-47",
       "Artículo 47. Transmisión de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
     ]
   ],
   "elasticidad": [
@@ -68841,6 +69021,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elgoibar": [
@@ -68855,6 +69041,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elorrio": [
@@ -68869,6 +69061,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elipometrica": [
@@ -69207,6 +69405,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elburgo": [
@@ -69215,6 +69419,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elanchove": [
@@ -69231,6 +69441,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elgeta": [
@@ -69239,6 +69455,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elvillar": [
@@ -69247,6 +69469,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elejabeitia": [
@@ -69255,6 +69483,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elabo": [
@@ -69345,6 +69579,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "elankidetza": [

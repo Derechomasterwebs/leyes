@@ -18437,6 +18437,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo electoral."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "afectarles": [
@@ -18715,6 +18721,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-3",
       "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
     ]
   ],
   "afronta": [
@@ -21941,6 +21953,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "aforamiento": [
@@ -22155,6 +22173,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos básicos del consumidor."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "afectividad": [
@@ -26079,6 +26103,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-34",
       "Artículo 34. Espectáculos y festejos taurinos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "aficionados": [
@@ -26327,6 +26363,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-27",
       "Artículo 27. Los espectadores."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "aficion": [
@@ -27067,6 +27115,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-18",
       "Artículo 18. Aforos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglamentaciones específicas."
     ]
   ],
   "afecciones": [
@@ -28837,6 +28891,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan económico-financiero de saneamiento."
     ]
   ],
   "afirma": [
@@ -33487,6 +33553,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Divulgación de sanciones."
     ]
   ],
   "afrontara": [
@@ -34817,6 +34895,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-67",
       "Artículo 67. Financiación de los proyectos arqueológico"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "afilado": [
@@ -34997,6 +35081,22 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ]
+  ],
+  "afectandole": [
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ]
+  ],
+  "afrentados": [
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ]
 };

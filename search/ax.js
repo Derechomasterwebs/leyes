@@ -106,5 +106,13 @@ window.BOE_SEARCH_SHARDS["ax"] = {
       "art-7",
       "Artículo 7. Niveles de intervención."
     ]
+  ],
+  "axpe": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
+    ]
   ]
 };

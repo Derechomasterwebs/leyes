@@ -771,6 +771,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-9",
       "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "girar": [
@@ -3601,6 +3607,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-96",
       "Artículo 96. Ordenación sucesoria del caserío."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "giese": [
@@ -4673,6 +4691,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-26",
       "Artículo 26. GITPA."
+    ]
+  ],
+  "gizarte": [
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y sede."
     ]
   ]
 };

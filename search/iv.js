@@ -1720,5 +1720,13 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-27",
       "Artículo 27. Instituto Valenciano de Vivienda, SA (IVVS"
     ]
+  ],
+  "ivef": [
+    [
+      "BOE-A-2012-3816",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ]
   ]
 };

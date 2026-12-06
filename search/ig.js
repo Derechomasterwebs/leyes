@@ -8801,6 +8801,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-58",
       "Artículo 58. Progresión horizontal."
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "igualara": [
@@ -9177,6 +9183,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ignoraran": [

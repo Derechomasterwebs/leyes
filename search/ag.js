@@ -3181,6 +3181,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-16",
       "Artículo 16. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-15",
+      "Artículo 15. Bajas deportivas."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen general."
     ]
   ],
   "agrupar": [
@@ -3861,6 +3873,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios sobre la implantación de titulaci"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agente": [
@@ -12807,6 +12831,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-56",
       "Artículo 56. Demarcaciones territoriales de las cámaras"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-12",
+      "Artículo 12. Forma."
     ]
   ],
   "agroalimentario": [
@@ -28813,6 +28843,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title3",
+      "art-5",
+      "Artículo 5. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-13",
+      "Artículo 13. Agilización de trámites."
     ]
   ],
   "agrupa": [
@@ -37927,6 +37969,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Infraestructuras de abastecimiento y saneam"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "agregar": [
@@ -39519,6 +39567,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "agil": [
@@ -42977,6 +43031,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-84",
       "Artículo 84. Acuerdos del consejo social."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title4",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "agruparan": [
@@ -47769,6 +47829,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Efectos vinculados a la declaración de proy"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-13",
+      "Artículo 13. Validación y calificación."
     ]
   ],
   "agregadurias": [
@@ -49229,6 +49295,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-44",
       "Artículo 44. Recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen general."
     ]
   ],
   "agotasen": [
@@ -50393,6 +50465,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "age": [
@@ -51359,6 +51437,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-38",
       "Artículo 38. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "agonistas": [

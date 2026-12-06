@@ -7189,6 +7189,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-5",
+      "Artículo 5. Inicio de la actividad."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 18/2007."
     ]
   ],
   "otorgue": [
@@ -15769,6 +15781,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-9",
       "Artículo 9. Centros de apoyo a la docencia y la investi"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "otorgaren": [
@@ -16055,6 +16073,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "otorgandose": [
@@ -16279,6 +16303,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas en materia de empleo."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-56",
+      "Artículo 56. Asambleas ordinarias y extraordinarias."
     ]
   ],
   "otc": [
@@ -17221,6 +17251,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "otorrinolaringologicos": [

@@ -2471,6 +2471,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la Tasa 41 por ocupación d"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "aereas": [

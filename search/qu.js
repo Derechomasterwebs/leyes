@@ -9061,6 +9061,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibiciones posteriores al cese como car"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "quality": [
@@ -9569,6 +9575,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14",
       "Artículo 14. Complemento por incapacidad temporal, emba"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-24",
+      "Artículo 24. Contingencias personales."
     ]
   ],
   "quinientos": [
@@ -15327,6 +15339,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-61",
       "Artículo 61. Cese del comisionado o comisionada."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-2",
+      "Artículo 2. Designación."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-7",
+      "Artículo 7. Finalización de funciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "queja": [
@@ -19081,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-19",
+      "Artículo 19. Autorizaciones de empresas de juego."
     ]
   ],
   "quedase": [
@@ -29645,6 +29687,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-29",
       "Artículo 29. Previsión y liquidación de los ajustes ent"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "quirurgicos": [
@@ -30799,6 +30853,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "querosenos": [
@@ -31273,6 +31333,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Intervención del sector público autonómico "
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-19",
+      "Artículo 19. Presidencia."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-20",
+      "Artículo 20. Vicepresidencia."
     ]
   ],
   "quita": [
@@ -32199,6 +32271,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
     ]
   ],
   "quemador": [
@@ -34107,6 +34185,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-72",
       "Artículo 72. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "queso": [
@@ -36125,6 +36209,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-85",
       "Artículo 85. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2012-7446",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas sancionadoras en materia de consumo."
     ]
   ],
   "quebraren": [
@@ -37385,6 +37475,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-52",
       "Artículo 52. Derecho civil aranés."
+    ]
+  ],
+  "quebradas": [
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ]
 };

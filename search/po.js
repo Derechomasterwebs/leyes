@@ -27573,6 +27573,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title12",
       "art-115",
       "Artículo 115. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones y medidas cautelares y complemen"
     ]
   ],
   "posibiliten": [
@@ -32469,6 +32481,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y fines del Sistema universitario"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
     ]
   ],
   "porcinos": [
@@ -33493,6 +33511,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación de la Tasa 39 por inscripción"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "porciones": [
@@ -42093,6 +42117,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Sistema gallego de investigación e innovaci"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de biblioteca pública."
     ]
   ],
   "positiva": [
@@ -48429,6 +48459,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-54",
       "Artículo 54. Competencias locales."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones institucionales."
     ]
   ],
   "portavoces": [
@@ -64053,6 +64089,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-53",
       "Artículo 53. Forma, plazo y presentación de la reclamac"
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "ponderara": [
@@ -64649,6 +64691,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-50",
       "Artículo 50. Constitución de los consorcios provinciale"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-21",
+      "Artículo 21. Vigencia."
     ]
   ],
   "ponerse": [
@@ -83575,6 +83629,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title13",
       "art-152",
       "Artículo 152. Tramitación de los expedientes."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "posponer": [
@@ -88595,6 +88655,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "portugues": [
@@ -91651,6 +91723,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-41",
       "Artículo 41. Los archivos históricos provinciales."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de cooperación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-30",
+      "Artículo 30. Cooperación en materia urbanística."
     ]
   ],
   "potenciaran": [
@@ -92313,6 +92403,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-42",
       "Artículo 42. Colaboración entre la Ertzaintza y las pol"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title8",
+      "art-37",
+      "Artículo 37. Instrumentos para la Internacionalización."
     ]
   ],
   "potencialmente": [
@@ -97831,6 +97927,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Impulso de la figura del emprendedor en el "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
     ]
   ],
   "potenciacion": [
@@ -99937,6 +100039,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "posicionamiento": [
@@ -100769,6 +100877,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-72",
       "Artículo 72. Estudios, innovación e investigaciones en "
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias y funciones."
     ]
   ],
   "potencialidades": [
@@ -102209,6 +102323,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de actuación en materia de calida"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del plan o proyect"
     ]
   ],
   "potenciados": [
@@ -102217,6 +102343,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "poseida": [
@@ -102883,6 +103015,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-55",
       "Artículo 55. Obras de interés de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
     ]
   ],
   "poco": [
@@ -118639,6 +118777,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-47-bis",
       "Artículo 47 Bis. Bases jurídicas para el tratamiento de"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "portarlas": [
@@ -121515,6 +121659,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "posesionara": [
@@ -123517,6 +123667,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-26",
       "Artículo 26. Recuperación del valor de las participacio"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-33",
+      "Artículo 33. Suspensión provisional."
     ]
   ],
   "portando": [
@@ -125065,6 +125221,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "ponferrada": [
@@ -126839,6 +127001,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-28",
       "Artículo 28. Objeto."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-17",
+      "Artículo 17. El secretario o la secretaria general."
     ]
   ],
   "porterias": [
@@ -134005,6 +134173,20 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Atribución de competencias."
+    ]
+  ],
+  "potenciado": [
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-9",
+      "Artículo 9. Incorporación de iniciativas en los proceso"
     ]
   ]
 };

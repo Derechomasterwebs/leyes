@@ -7137,6 +7137,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-8374",
+      "title2",
+      "art-6",
+      "Artículo 6. Información al avalista."
     ]
   ],
   "avances": [
@@ -16041,6 +16047,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ],
   "avalistas": [
@@ -20055,6 +20067,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-26",
       "Artículo 26. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
     ]
   ],
   "avituallarse": [
@@ -23459,6 +23477,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "avellanos": [

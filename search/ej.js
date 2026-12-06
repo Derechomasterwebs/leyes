@@ -25447,6 +25447,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-28",
       "Artículo 28. Arrendamiento de viviendas de protección p"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ejercerlos": [
@@ -32131,6 +32137,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-132",
       "Artículo 132. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-23",
+      "Artículo 23. Órgano competente."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-23",
+      "Artículo 23. Derechos de tanteo y retracto."
     ]
   ],
   "ejecutoriedad": [
@@ -42007,6 +42031,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ejerciten": [
@@ -43971,6 +44001,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-52",
       "Artículo 52. Creación del artículo 19 ter de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 9/1993."
     ]
   ],
   "ejemplaridad": [
@@ -46549,6 +46585,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-24",
       "Artículo 24. Las patronas y los patronos."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-23",
+      "Artículo 23. Derechos de tanteo y retracto."
     ]
   ],
   "ejecutoriados": [
@@ -46715,6 +46769,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-76",
       "Artículo 76. Reincidencia y reiteración."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ejecutaba": [
@@ -46797,6 +46857,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-37",
       "Artículo 37. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "ejecutante": [
@@ -47943,6 +48009,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-23",
+      "Artículo 23. Derechos de tanteo y retracto."
     ]
   ],
   "ejercitandose": [
@@ -52719,6 +52791,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Programación."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "ejercitan": [

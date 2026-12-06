@@ -21653,6 +21653,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-62",
       "Artículo 62. Economía circular para alcanzar los objeti"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
     ]
   ],
   "herbaceo": [
@@ -22133,6 +22139,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-31",
       "Artículo 31. Reconocimiento del sistema propulsivo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
     ]
   ],
   "hermana": [
@@ -22775,6 +22787,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "hematologicos": [
@@ -23049,6 +23067,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "helitransportadas": [
@@ -23539,6 +23563,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-87",
       "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-5",
+      "Artículo 5. Designación y nombramiento."
     ]
   ],
   "hemoterapicos": [
@@ -24063,6 +24093,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "helechal": [
@@ -24265,6 +24301,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-2",
       "Artículo 2. Regulación."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "hemocromatosis": [
@@ -24297,6 +24339,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ]
+  ],
+  "helduen": [
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ]
 };

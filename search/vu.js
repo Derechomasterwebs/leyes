@@ -1791,6 +1791,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-66",
       "Artículo 66. Otras infracciones."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title7",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "vulnerado": [
@@ -2689,6 +2695,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
     ]
   ],
   "vulnera": [
@@ -4147,6 +4159,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-26",
+      "Artículo 26. Régimen sancionador."
     ]
   ],
   "vulnerables": [
@@ -7017,6 +7035,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-43",
       "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "vuelta": [
@@ -8903,6 +8927,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "vulneradas": [
@@ -9557,6 +9587,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title14",
       "art-212",
       "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "vuelvan": [

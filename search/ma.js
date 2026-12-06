@@ -10255,6 +10255,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ],
   "mantiene": [
@@ -35409,6 +35415,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-23",
       "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
     ]
   ],
   "manejo": [
@@ -45495,6 +45507,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "mantendran": [
@@ -73101,6 +73119,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-35",
       "Artículo 35. De los derechos de las personas menores de"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-5",
+      "Artículo 5. Las Estadísticas."
     ]
   ],
   "manifestadas": [
@@ -89951,6 +89981,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-42",
       "Artículo 42. Base imponible."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title6",
+      "art-19",
+      "Artículo 19. Instrumentación del principio de transpare"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "materializan": [
@@ -98155,6 +98197,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "magistrales": [
@@ -104239,6 +104287,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
     ]
   ],
   "marital": [
@@ -104923,6 +104977,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "materializar": [
@@ -108907,6 +108967,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de los acuerdos."
     ]
   ],
   "mantenida": [
@@ -109329,6 +109395,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-8",
       "Artículo 8. Definición, objeto y función de los Program"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "mancomunen": [
@@ -114191,6 +114263,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-49",
       "Artículo 49. Condiciones de accesibilidad en la Adminis"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-12",
+      "Artículo 12. Forma."
     ]
   ],
   "macroprudencial": [
@@ -115151,6 +115229,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrumentos de ordenación de los recursos "
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "mayoracion": [
@@ -115189,6 +115273,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-51",
       "Artículo 51. Declaración de ruina de los bienes cultura"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "malicia": [
@@ -115403,6 +115493,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "mad": [
@@ -120881,6 +120977,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "malta": [
@@ -123749,6 +123857,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-45",
       "Artículo 45. De los montes denominados de varas, aberta"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ],
   "mayorista": [
@@ -124883,6 +124997,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo y objetivo."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "manejar": [
@@ -129337,6 +129457,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-11",
       "Artículo 11. Medios económicos."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-13",
+      "Artículo 13. Informes."
     ]
   ],
   "marginales": [
@@ -131543,6 +131669,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito material de la Estadística de la Com"
     ]
   ],
   "macro": [
@@ -134959,6 +135091,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-135",
       "Artículo 135. Prescripción."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "matroneria": [
@@ -136415,6 +136553,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "maestras": [
@@ -136767,6 +136911,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-115",
       "Artículo 115. Homologación de procedimientos de captura"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-5",
+      "Artículo 5. Las Estadísticas."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-9",
+      "Artículo 9. La información Estadística."
     ]
   ],
   "macroeconomicos": [
@@ -138289,6 +138445,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-20-ter",
       "Artículo 20 ter. Personas con especial vinculación."
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "marketscan": [
@@ -139859,6 +140021,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-90",
+      "Artículo 90. Modificación de la Ley 12/1981."
     ]
   ],
   "marea": [
@@ -146667,6 +146835,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-14",
       "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-39",
+      "Artículo 39. Modificación del capítulo I del título XXI"
     ]
   ],
   "macromoleculares": [
@@ -149239,6 +149413,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "marchas": [
@@ -155391,6 +155571,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "maltrataren": [
@@ -157393,6 +157579,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ],
   "manipularlo": [
@@ -157603,6 +157795,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-13",
       "Artículo 13. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
     ]
   ],
   "malintencionado": [
@@ -158331,6 +158529,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "manilva": [
@@ -161725,6 +161929,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "maruri": [
@@ -161733,6 +161943,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mallabia": [
@@ -161741,6 +161957,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "maestu": [
@@ -162865,6 +163087,44 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-22",
       "Artículo 22. Pago del precio."
+    ]
+  ],
+  "magnetoscopio": [
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "magnetoscopios": [
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-9",
+      "Artículo 9."
+    ]
+  ],
+  "matxitxako": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
+    ]
+  ],
+  "mape": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ]
 };

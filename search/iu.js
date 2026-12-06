@@ -120,5 +120,13 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "art-77",
       "Artículo 77. Medidas de seguridad y defensa de los mont"
     ]
+  ],
+  "iurreta": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
   ]
 };

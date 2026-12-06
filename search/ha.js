@@ -13301,6 +13301,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-53",
       "Artículo 53. Dominio Público."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "halle": [
@@ -39971,6 +39983,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-31",
       "Artículo 31. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title5",
+      "art-12",
+      "Artículo 12. Constitución de una entidad de previsión s"
     ]
   ],
   "habidas": [
@@ -40441,6 +40459,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-76",
       "Artículo 76. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "haberle": [
@@ -42701,6 +42725,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-139",
       "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
     ]
   ],
   "hallados": [
@@ -43057,6 +43087,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-52",
       "Artículo 52. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "habilitada": [
@@ -51467,6 +51509,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-28",
       "Artículo 28. Coordinación de Infraestructuras para el d"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-10",
+      "Artículo 10. Infraestructuras públicas para la incubaci"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "habersela": [
@@ -53215,6 +53269,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-107",
       "Artículo 107. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "habida": [
@@ -54773,6 +54833,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-52",
       "Artículo 52. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencia en materia sancionadora de car"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "hayanse": [
@@ -57915,6 +57993,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-40",
       "Artículo 40. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "hallada": [
@@ -59685,6 +59775,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de la Administración Pública "
     ]
   ],
   "habilitaran": [
@@ -64161,6 +64257,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "hablantes": [
@@ -67137,6 +67239,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-26",
       "Artículo 26. Formalización del acceso y costes."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
     ]
   ],
   "habito": [
@@ -67505,6 +67613,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la actividad."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación del juego."
     ]
   ],
   "hacerle": [
@@ -67639,6 +67753,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-120",
       "Artículo 120. Legitimación para la impugnación de actos"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "hallazgo": [
@@ -68301,6 +68421,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "hablen": [
@@ -69663,6 +69789,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-40",
       "Artículo 40. Obras de reparación, mejoras e inversiones"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "habilitarla": [
@@ -72999,6 +73131,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "haciendolas": [
@@ -74141,6 +74285,102 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. Creación del Instituto Vasco de Educación "
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-decimo",
+      "Artículo décimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimotercero",
+      "Artículo decimotercero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoctavo",
+      "Artículo decimoctavo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimo",
+      "Artículo vigésimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimoprimero",
+      "Artículo vigesimoprimero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title4",
+      "articulo-vigesimotercero",
+      "Artículo vigesimotercero."
     ]
   ],
   "harremanen": [
@@ -74149,6 +74389,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title15",
       "art-199",
       "Artículo 199. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-10",
+      "Artículo 10. El Pleno."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-12",
+      "Artículo 12. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-13",
+      "Artículo 13. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen del personal del Consejo."
     ]
   ],
   "habilitaban": [

@@ -1515,6 +1515,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-32",
       "Artículo 32. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "ilegal": [
@@ -6117,6 +6123,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-44",
       "Artículo 44. Convenios."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-25",
+      "Artículo 25. Sanciones a los clubes y equipos deportivo"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-26",
+      "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-27",
+      "Artículo 27. Sanciones a médicos, médicas y demás perso"
     ]
   ],
   "ilustrisima": [
@@ -9047,6 +9071,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-58",
       "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones y medidas cautelares y complemen"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-33",
+      "Artículo 33. Procedimiento sancionador."
     ]
   ],
   "ilustrada": [
@@ -11095,6 +11137,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "ilusion": [
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-3",
+      "Artículo 3. Educación Secundaria y Formación Profesiona"
     ]
   ]
 };

@@ -23263,6 +23263,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-24",
       "Artículo 24. Especialidades en materia de bases regulad"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
     ]
   ],
   "efectuarla": [
@@ -27345,6 +27351,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-19",
       "Artículo 19. Derechos de los miembros del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-23",
+      "Artículo 23. Derechos de tanteo y retracto."
     ]
   ],
   "efluente": [
@@ -28225,6 +28237,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-11",
       "Artículo 11. Principio de diferenciación en la concreci"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-8",
+      "Artículo 8. Coordinación de políticas de apoyo a empren"
     ]
   ],
   "efe": [
@@ -28383,6 +28401,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los entes públicos represe"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
     ]
   ],
   "efimero": [

@@ -35339,6 +35339,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del Decreto Legislativo 62/08,"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "encuentran": [
@@ -39499,6 +39511,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-37",
+      "Artículo 37. Creación."
     ]
   ],
   "enviar": [
@@ -48087,6 +48105,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-65",
       "Artículo 65. Infracciones por incumplimiento de los deb"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-21",
+      "Artículo 21. Rechazo de las quejas."
     ]
   ],
   "enmarcadas": [
@@ -52497,6 +52521,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-30",
       "Artículo 30. Mediación intercultural."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Otros efectos."
     ]
   ],
   "entenderan": [
@@ -54139,6 +54169,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-56",
       "Artículo 56. Convenio de inclusión sociolaboral con com"
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title5",
+      "art-15",
+      "Artículo 15. Comisión de seguimiento del plan de previs"
     ]
   ],
   "entregando": [
@@ -57371,6 +57413,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-100",
       "Artículo 100. Conciliación de la vida familiar y labora"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-14",
+      "Artículo 14. Bibliotecas centrales territoriales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 4/1980."
     ]
   ],
   "enferma": [
@@ -60735,6 +60789,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-15",
       "Artículo 15. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "entregado": [
@@ -61849,6 +61915,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-57",
       "Artículo 57. Comité de Recursos."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
     ]
   ],
   "entrara": [
@@ -62343,6 +62415,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-18",
       "Artículo 18. Disolución."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-13",
+      "Artículo 13. Límites."
     ]
   ],
   "encomiendas": [
@@ -70729,6 +70807,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-33",
       "Artículo 33. Cambios de titularidad: supuestos especial"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "enunciado": [
@@ -71489,6 +71573,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Calificación de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del artículo 66 del texto refu"
     ]
   ],
   "enmendados": [
@@ -74673,6 +74763,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-80",
       "Artículo 80. Modalidades y efectos."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title7",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "energias": [
@@ -76127,6 +76229,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "encuestas": [
@@ -86229,6 +86337,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-18",
+      "Artículo 18. Enumeración de órganos."
     ]
   ],
   "ensayo": [
@@ -87583,6 +87697,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-83",
       "Artículo 83. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title6",
+      "art-17",
+      "Artículo 17. Funciones del Órgano de Coordinación Tribu"
     ]
   ],
   "entregas": [
@@ -94677,6 +94797,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-38",
       "Artículo 38. Archivos centrales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
     ]
   ],
   "encaminados": [
@@ -97547,6 +97673,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title3",
+      "art-9",
+      "Artículo 9. Puntos de asesoramiento e inicio de tramita"
     ]
   ],
   "envios": [
@@ -109447,6 +109579,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "entrane": [
@@ -117267,6 +117405,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-28",
       "Artículo 28. El Pleno."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 6/2007."
     ]
   ],
   "entorpezca": [
@@ -120373,6 +120517,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-31",
       "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
     ]
   ],
   "entorpecer": [
@@ -122405,6 +122555,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "enaire": [
@@ -124309,6 +124465,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de deportistas y de su ent"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-42",
+      "Artículo 42. Sistema de información sobre el dopaje en "
     ]
   ],
   "entrenadoras": [
@@ -124455,6 +124629,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de deportistas y de su ent"
     ]
   ],
   "enajene": [
@@ -126071,6 +126257,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Sistema educativo no universitario."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title5",
+      "art-26",
+      "Artículo 26. Divulgación de la prevención."
     ]
   ],
   "entrenador": [
@@ -126565,6 +126763,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
     ]
   ],
   "enganoso": [
@@ -131221,6 +131425,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-9",
       "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-13",
+      "Artículo 13. El secretario o la secretaria general."
     ]
   ],
   "enmarquen": [
@@ -133345,6 +133555,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 1/2013, de 7 de mar"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "enviadas": [
@@ -135771,6 +135987,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "enervador": [
@@ -140165,6 +140387,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ensanches": [
@@ -144175,6 +144409,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "enclavamiento": [
@@ -145155,6 +145395,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-39",
       "Artículo 39. Criterios de intervención en bienes cultur"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 9/2011."
     ]
   ],
   "encuadernados": [
@@ -145639,6 +145885,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-52",
       "Artículo 52. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "enumerar": [
@@ -145709,6 +145961,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title2",
+      "art-4",
+      "Artículo 4. Plurianualidad."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title3",
+      "art-12",
+      "Artículo 12. Escenario presupuestario plurianual."
     ]
   ],
   "encargan": [
@@ -146525,6 +146789,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-62",
       "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-71",
+      "Artículo 71. Participación en el Consejo de Administrac"
     ]
   ],
   "envite": [
@@ -147163,6 +147433,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-32",
       "Artículo 32. Obligaciones formales sobre los tributos s"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "enmarcaran": [
@@ -148567,6 +148849,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-51",
       "Artículo 51. Accesibilidad en el transporte."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title15",
+      "art-77",
+      "Artículo 77. Consejo Vasco de Previsión Social."
     ]
   ],
   "enviarselos": [
@@ -149557,6 +149845,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-53",
       "Artículo 53. Encuestas."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-17",
+      "Artículo 17. De la iniciación."
     ]
   ],
   "enumerando": [
@@ -149651,6 +149945,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "enajenara": [
@@ -152261,6 +152561,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas para facilitar el pago de la cuota"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "enajenandolos": [
@@ -152687,6 +152993,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-110",
       "Artículo 110. Especialidades de las cooperativas de ens"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-24",
+      "Artículo 24. Entorpecimiento a su gestión."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-6",
+      "Artículo 6. Obstrucción."
     ]
   ],
   "encuadrables": [
@@ -153785,6 +154103,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-138",
       "Artículo 138. Responsabilidad."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
     ]
   ],
   "enjaular": [
@@ -154365,6 +154689,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre las estancias en establecimi"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-39",
+      "Artículo 39. Modificación del capítulo I del título XXI"
     ]
   ],
   "encendido": [
@@ -156745,6 +157075,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-16",
       "Artículo 16. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
     ]
   ],
   "ensayados": [
@@ -160989,6 +161325,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
     ]
   ],
   "envuelto": [
@@ -164679,6 +165021,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-66",
       "Artículo 66. Competiciones deportivas y eventos sociale"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "enfria": [
@@ -165475,6 +165823,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-30",
       "Artículo 30. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ],
   "encenderlo": [
@@ -168391,6 +168745,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-6",
+      "Artículo 6. Área de encinares cantábricos."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-10",
+      "Artículo 10. Usos permitidos en el área de encinares ca"
     ]
   ],
   "entomologia": [
@@ -169847,6 +170219,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-88",
       "Artículo 88. Funciones."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "enlos": [
@@ -170213,6 +170591,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-53",
       "Artículo 53. El Comité Regional Vitivinícola."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "enlances": [
@@ -170559,6 +170943,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "enfrentar": [
@@ -171339,6 +171729,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-23",
       "Artículo 23. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "enfundadas": [
@@ -171611,6 +172007,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-24",
+      "Artículo 24. Entorpecimiento a su gestión."
     ]
   ],
   "entorpecieran": [
@@ -173047,6 +173449,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-36",
       "Artículo 36. Prohibiciones de práctica."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
     ]
   ],
   "enfundada": [
@@ -173477,6 +173885,22 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ]
+  ],
+  "encubridora": [
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
+    ]
+  ],
+  "enmendarlos": [
+    [
+      "BOE-A-2012-5927",
+      "title7",
+      "art-58",
+      "Artículo 58."
     ]
   ]
 };

@@ -10083,6 +10083,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-25",
+      "Artículo 25. Otras contingencias."
     ]
   ],
   "botanica": [
@@ -13231,6 +13237,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title28",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-39",
+      "Artículo 39. Potestad de inspección."
     ]
   ],
   "bocas": [
@@ -19801,6 +19813,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-27",
       "Artículo 27. Loterías."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-18",
+      "Artículo 18. Boletos."
     ]
   ],
   "boletos": [
@@ -20157,6 +20175,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-16",
+      "Artículo 16. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-18",
+      "Artículo 18. Boletos."
     ]
   ],
   "bocadillos": [
@@ -20807,6 +20849,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-10",
+      "Artículo 10. Usos permitidos en el área de encinares ca"
     ]
   ],
   "bombeadas": [
@@ -23607,6 +23655,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "borgona": [
@@ -24765,6 +24819,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "bocaminas": [
@@ -24961,6 +25021,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ]
+  ],
+  "borben": [
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ]
 };

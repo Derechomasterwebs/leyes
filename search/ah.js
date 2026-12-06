@@ -2037,6 +2037,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-16",
       "Artículo 16. Ejemplaridad energética de la Administraci"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "ahorradoras": [
@@ -2233,6 +2239,32 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ]
+  ],
+  "aholku": [
+    [
+      "BOE-A-2012-4774",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ]
 };

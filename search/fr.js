@@ -8771,6 +8771,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-105",
       "Artículo 105. Deberes y régimen disciplinario."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "francas": [
@@ -9405,6 +9423,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-88",
       "Artículo 88. Deber de suministro de información de enti"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fraudulentas": [
@@ -9991,6 +10015,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "frecuencia": [
@@ -11847,6 +11877,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "frecuentes": [
@@ -12493,6 +12529,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "francia": [
@@ -16795,6 +16837,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "frigorifico": [
@@ -18883,6 +18931,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-76",
       "Artículo 76. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-15",
+      "Artículo 15. Bajas deportivas."
     ]
   ],
   "fronterizas": [
@@ -20015,6 +20075,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 77 del texto ref"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
     ]
   ],
   "fraccionados": [
@@ -24689,6 +24761,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-65",
       "Artículo 65. El Programa Carné Joven."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "fracaso": [
@@ -26973,6 +27057,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-23",
       "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "fracturacion": [
@@ -29467,6 +29557,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "frases": [
@@ -30197,6 +30293,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-6",
+      "Artículo 6. Suspensión de la aplicación de determinados"
     ]
   ],
   "frescura": [
@@ -32213,6 +32315,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-25",
       "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
     ]
   ],
   "fresno": [
@@ -33151,6 +33259,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
     ]
   ],
   "francobordo": [
@@ -34923,6 +35037,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "from": [

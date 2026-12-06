@@ -9021,6 +9021,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-48",
       "Artículo 48. Principios rectores de la actuación de la "
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "equivalentes": [
@@ -21173,6 +21179,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-18",
       "Artículo 18. Acceso parcial."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "equivoco": [
@@ -21901,6 +21913,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-53",
       "Artículo 53. De la protección de las especies cinegétic"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-16",
+      "Artículo 16. Programa de armonización y desarrollo de a"
     ]
   ],
   "equivalga": [
@@ -23573,6 +23591,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del título IV del texto refun"
     ]
   ],
   "equidistribucion": [
@@ -25453,6 +25477,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del título IV del texto refun"
     ]
   ],
   "equidae": [
@@ -26037,6 +26067,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ]
+  ],
+  "equiparlos": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ]
 };

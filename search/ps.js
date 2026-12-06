@@ -6765,6 +6765,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-33",
       "Artículo 33. Salud laboral."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "psiquicos": [
@@ -8833,6 +8839,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-34",
       "Artículo 34. Segunda actividad."
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "psicofisicas": [
@@ -13369,6 +13381,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "psicoterapia": [
@@ -14301,6 +14319,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "psico": [

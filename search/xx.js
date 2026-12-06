@@ -277,6 +277,30 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-39",
+      "Artículo 39. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-42",
+      "Artículo 42. Modificación del título XXI del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-43",
+      "Artículo 43. Modificación del título XXI del texto refu"
     ]
   ],
   "xxii": [
@@ -557,6 +581,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-42",
+      "Artículo 42. Modificación del título XXI del texto refu"
     ]
   ],
   "xxiv": [
@@ -679,6 +709,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-131",
       "Artículo 131. Supresión de la tasa por la verificación "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-43",
+      "Artículo 43. Modificación del título XXI del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-47",
+      "Artículo 47. Modificación del título XXIV del texto ref"
     ]
   ],
   "xxvi": [
@@ -747,6 +789,36 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-49",
+      "Artículo 49. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-50",
+      "Artículo 50. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-52",
+      "Artículo 52. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del título XXVI bis del texto"
     ]
   ],
   "xxv": [
@@ -899,6 +971,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-127",
       "Artículo 127. Modificación de la tasa por la renovación"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-48",
+      "Artículo 48. Modificación del título XXV del texto refu"
     ]
   ],
   "xxvii": [

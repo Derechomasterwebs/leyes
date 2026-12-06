@@ -4359,6 +4359,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-16",
       "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "ubicaciones": [
@@ -10021,6 +10027,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ubarrundia": [
@@ -10029,6 +10041,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ubg": [

@@ -9157,6 +9157,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencia para la realización de los con"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-77",
+      "Artículo 77. Federación vasca."
     ]
   ],
   "federacion": [
@@ -17739,6 +17763,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "fedatario": [
@@ -18257,6 +18287,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-29",
       "Artículo 29. Titulares de las autorizaciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-55",
+      "Artículo 55. Competencias de la Asamblea General."
     ]
   ],
   "federal": [
@@ -19291,6 +19327,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación del título IV del texto refun"
     ]
   ],
   "fermentada": [
@@ -21639,6 +21681,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-134",
       "Artículo 134. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-45",
+      "Artículo 45. Tarjeta de salud de deportista."
     ]
   ],
   "fes": [
@@ -23513,6 +23561,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-113",
       "Artículo 113. Derechos de las personas con licencia fed"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "federada": [
@@ -23839,6 +23893,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-77",
+      "Artículo 77. Federación vasca."
     ]
   ],
   "federativo": [
@@ -24629,6 +24695,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-200",
       "Artículo 200. Clases de infracciones administrativas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades de los poderes públicos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title15",
+      "art-75",
+      "Artículo 75. Federaciones."
     ]
   ],
   "federados": [
@@ -24985,6 +25087,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-66",
       "Artículo 66. Competiciones deportivas y eventos sociale"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "federatario": [
@@ -25057,6 +25177,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-63",
       "Artículo 63. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-55",
+      "Artículo 55. Competencias de la Asamblea General."
     ]
   ],
   "festival": [
@@ -28649,6 +28775,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
     ]
   ],
   "fega": [
@@ -36813,6 +36945,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "feriantes": [

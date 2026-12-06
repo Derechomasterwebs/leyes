@@ -223,6 +223,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-21",
       "Artículo 21. Autorizaciones de dragado."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de autorizaciones."
     ]
   ],
   "drogas": [

@@ -35723,6 +35723,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Seguridad Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-21",
+      "Artículo 21. Rechazo de las quejas."
     ]
   ],
   "perjuicios": [
@@ -39593,6 +39599,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-47",
       "Artículo 47. Clausura y precinto."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "persistido": [
@@ -41641,6 +41659,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-30",
       "Artículo 30. Acontecimiento de Interés Artesano Regiona"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "perfil": [
@@ -47805,6 +47829,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-21",
       "Artículo 21. Organización de los servicios de salud púb"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbito de actuación."
     ]
   ],
   "peculiaridades": [
@@ -81549,6 +81579,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-54",
       "Artículo 54. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title4",
+      "art-9",
+      "Artículo 9. Modalidades de planes de previsión social."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-24",
+      "Artículo 24. Contingencias personales."
     ]
   ],
   "percibida": [
@@ -86931,6 +86979,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-92",
       "Artículo 92. Pérdida del reconocimiento como Junta Agra"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-5",
+      "Artículo 5. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "percibiendo": [
@@ -91683,6 +91743,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-29",
       "Artículo 29. Expulsión de los socios."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
     ]
   ],
   "perteneciere": [
@@ -101979,6 +102045,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-82",
       "Artículo 82. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "percibe": [
@@ -102653,6 +102725,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificación del módulo económico para la "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "perseguiran": [
@@ -103649,6 +103727,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-59",
       "Artículo 59. Estatuto jurídico de los miembros del Cons"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "permanecen": [
@@ -114015,6 +114099,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "percibiran": [
@@ -115813,6 +115903,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-30",
       "Artículo 30. Voto por correo."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "pequena": [
@@ -117849,6 +117945,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "penitenciario": [
@@ -133209,6 +133311,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Principio de sostenibilidad ambiental."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-37",
+      "Artículo 37. Competencia en materia de procedimientos d"
     ]
   ],
   "perfeccion": [
@@ -139087,6 +139195,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "pesada": [
@@ -148667,6 +148781,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-41",
       "Artículo 41. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "permanencias": [
@@ -153127,6 +153247,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicios básicos y complementarios."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "perturbaren": [
@@ -155567,6 +155693,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title7",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "pertenecia": [
@@ -155741,6 +155873,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-53",
       "Artículo 53. Depósito y custodia."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "percibian": [
@@ -159139,6 +159277,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-135",
       "Artículo 135. Servicios especiales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-50",
+      "Artículo 50. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del título XXVI bis del texto"
     ]
   ],
   "peores": [
@@ -159443,6 +159593,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-13",
       "Artículo 13. Modalidades de escolarización."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "pedanias": [
@@ -164291,6 +164447,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibiciones de juego."
     ]
   ],
   "pecuniario": [
@@ -167691,6 +167859,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con las administraciones."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico."
     ]
   ],
   "percibiera": [
@@ -169825,6 +170023,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title13",
       "art-83",
       "Artículo 83. Obligados al reintegro de las compensacion"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "pedagogico": [
@@ -170211,6 +170415,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de la movilidad."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "permitiesen": [
@@ -175085,6 +175307,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-100",
       "Artículo 100. Periodos de prácticas y cursos selectivos"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-14",
+      "Artículo 14. Transformación en fundaciones de carácter "
     ]
   ],
   "permanece": [
@@ -177207,6 +177435,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "peajes": [
@@ -179117,6 +179351,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-13",
       "Artículo 13. Dictámenes facultativos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "pender": [
@@ -179289,6 +179529,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidad por la omisión en el deber"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-6",
+      "Artículo 6. Obstrucción."
     ]
   ],
   "persistiesen": [
@@ -181945,6 +182191,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-145",
       "Artículo 145. Disolución por muerte de uno de los cónyu"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de patrimonio y contratación."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de patrimonio y contratación."
     ]
   ],
   "perfilado": [
@@ -184395,6 +184653,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos del profesorado."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-decimo",
+      "Artículo décimo."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "pedagogicos": [
@@ -186597,6 +186885,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-10",
       "Artículo 10. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "perfecto": [
@@ -187049,6 +187343,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-5",
+      "Artículo 5. Adolescentes y jóvenes embarazadas."
     ]
   ],
   "peritacion": [
@@ -189223,6 +189523,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "perpetrarlas": [
@@ -191563,6 +191869,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance de la extensión de la cobertura fin"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "pecuniarios": [
@@ -193773,6 +194085,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "peninsularidad": [
@@ -195987,6 +196305,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-83",
       "Artículo 83. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "pelagicas": [
@@ -201193,6 +201517,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-56",
       "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "perifericas": [
@@ -204237,6 +204567,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-145",
       "Artículo 145. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-33",
+      "Artículo 33. Suspensión provisional."
     ]
   ],
   "perturba": [
@@ -204617,6 +204953,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-25",
       "Artículo 25. Reconocimiento como gran mecenas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "periodisticos": [
@@ -205237,6 +205579,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-48",
       "Artículo 48. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "pensamientos": [
@@ -205749,6 +206097,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "personalizaciones": [
@@ -212127,6 +212481,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "pegar": [
@@ -213311,6 +213671,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-16",
       "Artículo 16. Concepto de viviendas colaborativas de int"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24-bis",
+      "Artículo 24 bis. Sanciones por infracciones múltiples."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-26",
+      "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-27",
+      "Artículo 27. Sanciones a médicos, médicas y demás perso"
     ]
   ],
   "perceptivos": [
@@ -214765,6 +215149,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "pem": [
@@ -215141,6 +215531,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento para la concesión de las pre"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "persuasivas": [
@@ -217145,6 +217541,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "percibieren": [
@@ -217681,6 +218083,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "pendulo": [
@@ -218169,6 +218577,14 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-23",
       "Artículo 23. Currículos educativos."
+    ]
+  ],
+  "perfilando": [
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

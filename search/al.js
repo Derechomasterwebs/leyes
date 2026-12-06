@@ -16289,6 +16289,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-60",
       "Artículo 60. Contenido."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "alimentaria": [
@@ -24633,6 +24645,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-82",
       "Artículo 82. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "alegado": [
@@ -29367,6 +29385,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-51",
       "Artículo 51. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
     ]
   ],
   "altere": [
@@ -31185,6 +31209,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-82",
       "Artículo 82. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Resoluciones recurribles e infracciones ale"
     ]
   ],
   "alertas": [
@@ -52185,6 +52215,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title4",
+      "art-9",
+      "Artículo 9. Modalidades de planes de previsión social."
     ]
   ],
   "alternativamente": [
@@ -53927,6 +53963,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Campaña electoral."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "alcanzara": [
@@ -57703,6 +57745,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen jurídico de las infraestructuras de"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-13",
+      "Artículo 13. Informes."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "alzara": [
@@ -64607,6 +64661,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-65",
+      "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-16",
+      "Artículo 16. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "alcohol": [
@@ -75681,6 +75771,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos de la titularidad compartida."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "aldaia": [
@@ -75787,6 +75901,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-365",
       "Artículo 365. En actuaciones en curso de ejecución sin "
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "alimentarios": [
@@ -78989,6 +79109,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección de las concejalas y de los conceja"
     ]
   ],
   "aldeas": [
@@ -82961,6 +83087,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-38",
       "Artículo 38. Aspectos generales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "alquilen": [
@@ -86511,6 +86643,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-32",
       "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
     ]
   ],
   "alegare": [
@@ -87283,6 +87421,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
     ]
   ],
   "almagro": [
@@ -87907,6 +88051,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-57",
       "Artículo 57. Comisión Mixta de Coordinación de la Segur"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-22",
+      "Artículo 22. Sujetos obligados."
     ]
   ],
   "aludidas": [
@@ -88233,6 +88383,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-5",
       "Artículo 5. Minoración retributiva en el ejercicio 2012"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "alzadas": [
@@ -90311,6 +90467,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-59",
       "Artículo 59. Registros de enfermedades y determinantes "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ],
   "alambiques": [
@@ -92307,6 +92469,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-7",
       "Artículo 7. Medidas judiciales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "allanase": [
@@ -92419,6 +92587,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-30",
       "Artículo 30. Valoración de la prueba."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de acceso a la casación ante el "
     ]
   ],
   "alzare": [
@@ -92935,6 +93109,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-33",
       "Artículo 33. Estatuto de la oposición."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "alimenticio": [
@@ -94025,6 +94205,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-19",
       "Artículo 19. Clasificación de las masas de agua por sus"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-39",
+      "Artículo 39. Potestad de inspección."
     ]
   ],
   "alimentarias": [
@@ -96855,6 +97041,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-25",
       "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones."
     ]
   ],
   "alineamiento": [
@@ -99389,6 +99587,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Programas."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimo",
+      "Artículo vigésimo."
     ]
   ],
   "alternando": [
@@ -100263,6 +100491,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "alfabeto": [
@@ -104779,6 +105013,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-37",
       "Artículo 37. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aladas": [
@@ -107051,6 +107291,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "alterare": [
@@ -112639,6 +112885,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-113",
       "Artículo 113. Partenariado, patrocinio y mecenazgo en e"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "alternan": [
@@ -113575,6 +113827,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de los consumidores y usuarios de "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "alcazar": [
@@ -120843,6 +121101,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-31",
       "Artículo 31. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Resoluciones recurribles e infracciones ale"
     ]
   ],
   "aliado": [
@@ -123067,6 +123331,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-95",
       "Artículo 95. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-10",
+      "Artículo 10. De la presidencia y vicepresidencias del Á"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de gobierno metropolitana."
     ]
   ],
   "altipuertos": [
@@ -123127,6 +123403,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
     ]
   ],
   "alegable": [
@@ -123185,6 +123467,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-148",
       "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-9",
+      "Artículo 9. Usos permitidos en el área del litoral."
     ]
   ],
   "alergicas": [
@@ -123931,6 +124225,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "alkiza": [
@@ -123939,6 +124239,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "alegria": [
@@ -123947,6 +124253,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "altzo": [
@@ -123955,6 +124267,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "alegia": [
@@ -123963,6 +124281,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "alivien": [
@@ -124213,6 +124537,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-28",
       "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "alabeo": [
@@ -124609,6 +124939,38 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-26",
       "Artículo 26. Intervención contractual."
+    ]
+  ],
+  "alfabetatze": [
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ]
+  ],
+  "alaba": [
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "altzaga": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "alonsotegi": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ]
 };

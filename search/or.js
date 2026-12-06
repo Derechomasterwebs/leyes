@@ -23385,6 +23385,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-21",
       "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de asistencia y asesoramiento a la"
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ordenadora": [
@@ -32553,6 +32565,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-22",
       "Artículo 22. Del informador o informadora juvenil y del"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de la Administración Pública "
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title5",
+      "art-26",
+      "Artículo 26. Divulgación de la prevención."
     ]
   ],
   "organizarse": [
@@ -33125,6 +33149,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title15",
+      "art-75",
+      "Artículo 75. Federaciones."
     ]
   ],
   "organizan": [
@@ -33913,6 +33943,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-8",
       "Artículo 8. Definición, objeto y función de los Program"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title4",
+      "art-31",
+      "Artículo 31. Bibliotecas escolares."
     ]
   ],
   "ordenando": [
@@ -34785,6 +34821,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "ordenado": [
@@ -54577,6 +54619,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-19",
+      "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-32",
+      "Artículo 32. Del informe anual."
     ]
   ],
   "oral": [
@@ -57849,6 +57903,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-32",
+      "Artículo 32. Hacienda."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y extensión del control."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "originar": [
@@ -62311,6 +62383,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-11",
       "Artículo 11. Condiciones de accesibilidad en la socieda"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-6",
+      "Artículo 6. El Plan Vasco de Estadística."
     ]
   ],
   "ordenandose": [
@@ -66099,6 +66177,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificaciones sobre régimen de suelo."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de usos existentes."
     ]
   ],
   "ornamental": [
@@ -68933,6 +69017,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
     ]
   ],
   "originadas": [
@@ -73355,6 +73445,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-36",
       "Artículo 36. Prohibiciones de práctica."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidad de las personas y entidades"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-26",
+      "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-27",
+      "Artículo 27. Sanciones a médicos, médicas y demás perso"
     ]
   ],
   "organizadora": [
@@ -74053,6 +74161,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones."
     ]
   ],
   "organizada": [
@@ -75897,6 +76011,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-19",
+      "Artículo 19. De la forma."
     ]
   ],
   "originaron": [
@@ -80093,6 +80213,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-35",
       "Artículo 35. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-65",
+      "Artículo 65. Intervención de una entidad de previsión s"
     ]
   ],
   "orientativo": [
@@ -80821,6 +80947,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los planes insulares de ordena"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "ornamentales": [
@@ -83585,6 +83717,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "orquestas": [
@@ -87749,6 +87893,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencia para la realización de los con"
     ]
   ],
   "orofaringea": [
@@ -89151,6 +89313,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "orbigo": [
@@ -90127,6 +90295,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "originase": [
@@ -91095,6 +91269,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-31",
       "Artículo 31. Órganos competentes en materia de protecci"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-37",
+      "Artículo 37. Intervención."
     ]
   ],
   "organizarlos": [
@@ -91167,6 +91347,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "orce": [
@@ -91189,6 +91375,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ordizia": [
@@ -91203,6 +91395,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "orgiva": [
@@ -91225,6 +91423,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "orgaz": [
@@ -91657,6 +91861,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "orduna": [
@@ -91671,6 +91881,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "organizatoria": [
@@ -91947,6 +92163,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-26",
       "Artículo 26. La realidad LGBTI en el ámbito de la respo"
+    ]
+  ],
+  "orendain": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "orexa": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "orientes": [
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

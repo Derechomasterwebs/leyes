@@ -3705,6 +3705,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos y obligaciones de las personas us"
     ]
   ],
   "buenas": [
@@ -7935,6 +7941,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas de apoyo a las personas emprendedo"
     ]
   ],
   "busquen": [
@@ -12017,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-12",
       "Artículo 12. Convivencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "buscaran": [
@@ -13525,6 +13549,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-46",
       "Artículo 46. Programas de Colaboración Económica Munici"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "burocraticas": [
@@ -14173,6 +14203,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-21",
       "Artículo 21. Buzones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ],
   "buscadores": [
@@ -15441,6 +15477,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-13",
       "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ],
   "bubalus": [
@@ -15635,6 +15677,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-32",
       "Artículo 32. Inversores privados."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-22",
+      "Artículo 22. Ayudas a las redes de inversoras e inverso"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-23",
+      "Artículo 23. Directorio vasco de redes de inversoras e "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones del Directorio vasco de redes de"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title7",
+      "art-36",
+      "Artículo 36. «Business angels» e inversores privados."
     ]
   ],
   "buk": [
@@ -16253,6 +16331,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "burocratica": [
@@ -16479,6 +16569,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "butron": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "burgoa": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "bustarrigan": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

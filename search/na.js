@@ -9253,6 +9253,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. El Presidente."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ],
   "naviero": [
@@ -20291,6 +20297,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-79",
       "Artículo 79. Cese y sustitución."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección de las concejalas y de los conceja"
     ]
   ],
   "nauticos": [
@@ -25259,6 +25271,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-29",
+      "Artículo 29. Nacimiento del derecho."
     ]
   ],
   "navegado": [
@@ -26983,6 +27001,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ciudadanos/as gallegos/as residentes fuera "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "nacionalizado": [
@@ -33403,6 +33427,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "nafarroako": [
@@ -33833,6 +33863,20 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ]
+  ],
+  "nabarniz": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ]
 };

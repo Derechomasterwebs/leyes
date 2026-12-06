@@ -15731,6 +15731,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Educación universitaria."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-35",
+      "Artículo 35. Personal directivo."
     ]
   ],
   "tipificacion": [
@@ -18653,6 +18665,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación del título VII del texto refu"
     ]
   ],
   "tiendan": [
@@ -28639,6 +28657,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación del título VII del texto refu"
     ]
   ],
   "tipologicas": [
@@ -29435,6 +29459,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-23",
       "Artículo 23. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-7446",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sancionadoras en materia de industri"
     ]
   ],
   "titularidades": [
@@ -32619,6 +32655,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "tiem": [

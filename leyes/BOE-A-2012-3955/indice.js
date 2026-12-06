@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2012-3955 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2012-3955"] = {
+  "idBoe": "BOE-A-2012-3955",
+  "titulo": "Ley 8/1987, de 20 de noviembre, sobre creación de los Jurados Territoriales de Expropiación Forzosa.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "19871120",
+  "fechaPublicacion": "20120322",
+  "fechaVigencia": "19871210",
+  "fechaActualizacionBoe": "20251219T132923Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-pv/l/1987/11/20/8",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3955/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3955/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3955/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3955/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3955/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2012-3955/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

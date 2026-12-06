@@ -673,6 +673,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios comunes."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de los fondos bibliográficos."
     ]
   ],
   "razon": [
@@ -10393,6 +10399,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title9",
+      "art-42",
+      "Artículo 42. Creación de un plan de previsión social."
     ]
   ],
   "razonables": [
@@ -14099,6 +14111,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-41",
       "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de los acuerdos."
     ]
   ],
   "racionalizacion": [
@@ -20179,6 +20203,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-59",
       "Artículo 59. El letrado asesor."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-6",
+      "Artículo 6. Patronato inicial."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ratificar": [
@@ -20901,6 +20943,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Transformación de fundaciones ordinarias en"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-40",
+      "Artículo 40. Decomiso."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-55",
+      "Artículo 55. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-54",
+      "Artículo 54. Funciones de la junta de gobierno."
     ]
   ],
   "rastrojeras": [
@@ -26165,6 +26231,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title30",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-6",
+      "Artículo 6. Patronato inicial."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-33",
+      "Artículo 33. Procedimiento sancionador."
     ]
   ],
   "ratifican": [
@@ -27849,6 +27927,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "radiofonica": [
@@ -28765,6 +28849,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "razonadamente": [
@@ -29421,6 +29511,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-80",
       "Artículo 80. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Divulgación de sanciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-35",
+      "Artículo 35. De la colaboración con el Parlamento."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-64",
+      "Artículo 64. Prevención del blanqueo de capitales."
     ]
   ],
   "ratio": [
@@ -30907,6 +31015,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-17",
       "Artículo 17. Medidas de racionalización del gasto públi"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title6",
+      "art-19",
+      "Artículo 19. Instrumentación del principio de transpare"
     ]
   ],
   "rangos": [
@@ -39917,6 +40031,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-35",
       "Artículo 35. Control por la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "radicado": [
@@ -40653,6 +40773,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-60",
       "Artículo 60. Régimen de las fusiones de municipios."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "radioelectrico": [
@@ -43649,6 +43775,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ratificando": [
@@ -49647,6 +49779,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos de las entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de emprendedor."
     ]
   ],
   "rafagas": [
@@ -50721,6 +50859,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Principio de universalidad en el acceso al"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "rasco": [
@@ -52437,6 +52581,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-39",
       "Artículo 39. Conservación de Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "ratificandolo": [
@@ -61485,6 +61635,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "radiodifusiones": [
@@ -65129,6 +65285,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-115",
       "Artículo 115. Órganos competentes."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "racializadas": [
@@ -65905,6 +66067,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-111",
       "Artículo 111. Aprovechamiento de fincas no recolectadas"
+    ]
+  ],
+  "radiotelevisivas": [
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "rastreables": [
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-5",
+      "Artículo 5. Las Estadísticas."
     ]
   ]
 };

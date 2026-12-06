@@ -4727,6 +4727,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-34",
       "Artículo 34. Recusación."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "niegue": [
@@ -9105,6 +9111,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "ninas": [
@@ -14031,6 +14043,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-48",
       "Art. 48. Manipulación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "niebla": [
@@ -15377,6 +15395,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "nicolas": [

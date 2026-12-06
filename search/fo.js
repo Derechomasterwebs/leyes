@@ -46909,6 +46909,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-43",
       "Artículo 43. Entidades colaboradoras en materia de cali"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
     ]
   ],
   "formadas": [
@@ -67775,6 +67787,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-27",
       "Artículo 27. Obligación formal de los empresarios dedic"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "formaciones": [
@@ -76173,6 +76191,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenidos curriculares."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "fotogrametria": [
@@ -78325,6 +78355,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 9/1993."
     ]
   ],
   "forestalmente": [
@@ -80513,6 +80549,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "fosiles": [
@@ -85709,6 +85751,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-47",
       "Artículo 47. Regulación de bienes que en origen formaro"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "focit": [
@@ -89369,6 +89417,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de los grupos de clasificación de "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "fotogeologicos": [
@@ -91811,6 +91865,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-56",
       "Artículo 56. Competencias del Consejo Gallego de Univer"
+    ]
+  ],
+  "fotografie": [
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
+    ]
+  ],
+  "fornelos": [
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
+    ]
+  ],
+  "forua": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ]
 };

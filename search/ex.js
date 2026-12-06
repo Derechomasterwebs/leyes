@@ -118833,6 +118833,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title4",
+      "art-20",
+      "Artículo 20. Posición de las empresas en el mercado."
     ]
   ],
   "existiendo": [
@@ -136253,6 +136259,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-84",
       "Artículo 84. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-11",
+      "Artículo 11. Iniciativa y elaboración del Programa anua"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "excepcionado": [
@@ -137199,6 +137217,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-86",
       "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 9/2011."
     ]
   ],
   "exacta": [
@@ -142091,6 +142115,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title11",
       "art-168",
       "Artículo 168. Aportaciones económicas en caso de extens"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-63",
+      "Artículo 63. Inspección."
     ]
   ],
   "examinarse": [
@@ -147935,6 +147965,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-23",
       "Artículo 23. Otros establecimientos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación del título VII del texto refu"
     ]
   ],
   "expoliacion": [
@@ -148051,6 +148087,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-44",
       "Artículo 44. Criterios de intervención en los bienes cu"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "extienda": [
@@ -149321,6 +149363,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-21",
       "Artículo 21. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "exencion": [
@@ -151139,6 +151187,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-16",
       "Artículo 16. Relaciones de los ciudadanos con las Admin"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "extraterritorial": [
@@ -154653,6 +154719,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-29",
+      "Artículo 29. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-89",
+      "Artículo 89. Modificación de la Ley 12/1981."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-90",
+      "Artículo 90. Modificación de la Ley 12/1981."
     ]
   ],
   "expropiaciones": [
@@ -162001,6 +162091,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-84",
       "Artículo 84. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "expedidas": [
@@ -168217,6 +168313,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-43",
       "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-35",
+      "Artículo 35. Colaboración en la detección."
     ]
   ],
   "excluyendo": [
@@ -184121,6 +184223,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-31",
       "Artículo 31. Titularidad."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "eximir": [
@@ -186975,6 +187083,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-31",
       "Artículo 31. Prevención."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
     ]
   ],
   "examinen": [
@@ -187121,6 +187235,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
     ]
   ],
   "exigio": [
@@ -188311,6 +188431,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-37",
       "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-10",
+      "Artículo 10. Actuaciones controlables."
     ]
   ],
   "extendiendose": [
@@ -189077,6 +189203,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-139",
       "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "expondran": [
@@ -189915,6 +190047,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía de la prestación de servicios en e"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "extraordinariamente": [
@@ -190773,6 +190911,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "expirar": [
@@ -194367,6 +194511,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. Mandato."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "extraidos": [
@@ -202673,6 +202823,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title7",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "explanacion": [
@@ -211685,6 +211847,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Divulgación de sanciones."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "expulsada": [
@@ -219199,6 +219373,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "experimentales": [
@@ -220041,6 +220221,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-110",
       "Artículo 110. Investigación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
     ]
   ],
   "extraprocesal": [
@@ -221037,6 +221223,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-17",
+      "Artículo 17. Pérdida de la condición de miembro."
     ]
   ],
   "exprese": [
@@ -222555,6 +222747,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "extendida": [
@@ -225399,6 +225597,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Reorganización administrativa."
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "explicitadas": [
@@ -226599,6 +226803,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-18",
       "Artículo 18. Garantías para la participación de la ciud"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-8",
+      "Artículo 8. Accesibilidad."
     ]
   ],
   "explicaciones": [
@@ -228031,6 +228247,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-actos-promovidos-por-las-administraciones-pub",
       "Artículo único. Actos promovidos por las administracion"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-24",
+      "Artículo 24. Utilidad pública e interés social."
     ]
   ],
   "expansion": [
@@ -230933,6 +231155,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-12",
+      "Artículo 12. Poderes inquisitivos."
     ]
   ],
   "expone": [
@@ -232903,6 +233131,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-10",
       "Artículo 10. Difusión del patrimonio lingüístico aragon"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "exceden": [
@@ -233693,6 +233927,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-40",
       "Artículo 40. Registro de las Policías Locales."
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title2",
+      "art-8",
+      "Artículo 8. Pago a proveedores."
     ]
   ],
   "exigirsele": [
@@ -238857,6 +239097,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-28",
       "Artículo 28. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "expresivos": [
@@ -239473,6 +239719,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "externamente": [
@@ -240221,6 +240473,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title4",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "examinarlos": [
@@ -240331,6 +240601,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-95",
       "Artículo 95. Desarrollo de la función inspectora."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de la Administración Pública "
     ]
   ],
   "explicitados": [
@@ -242355,6 +242631,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades y deberes."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-7",
+      "Artículo 7. Incompatibilidades y deberes."
     ]
   ],
   "expidiera": [
@@ -242635,6 +242923,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-24",
       "Artículo 24. Masa salarial del personal laboral del sec"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ],
   "exponiendose": [
@@ -244051,6 +244345,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-38",
       "Artículo 38. Reintegro."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-35",
+      "Artículo 35. Colaboración en la detección."
     ]
   ],
   "excesivo": [
@@ -245929,6 +246229,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-27",
       "Artículo 27. Convocatoria y concesión de los premios."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "expresivo": [
@@ -249307,6 +249613,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-5",
       "Artículo 5. Acuerdos, pactos y convenios colectivos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
     ]
   ],
   "excederse": [
@@ -249673,6 +249985,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Residencia y empadronamiento."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejercicio indirecto de la actividad financ"
     ]
   ],
   "excavaciones": [
@@ -250299,6 +250617,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "expropiatorio": [
@@ -250871,6 +251201,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de uso del suelo al Fondo de Tierra"
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "expropiar": [
@@ -252709,6 +253045,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-24",
       "Artículo 24. Consejo Escolar Valenciano."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-11",
+      "Artículo 11. Consejo Consultivo y Comité Vasco de Autor"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-80",
+      "Artículo 80. Defensoría de la clientela."
     ]
   ],
   "exigente": [
@@ -255091,6 +255439,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-48",
       "Artículo 48. Expropiación de la finca."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del plan o proyect"
     ]
   ],
   "exteriormente": [
@@ -255637,6 +255991,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "eximidos": [
@@ -255987,6 +256347,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-49",
       "Artículo 49. Requisitos para la promoción."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "exponen": [
@@ -257649,6 +258015,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-9",
       "Artículo 9. Localización y ordenación del uso comercial"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "extintos": [
@@ -258043,6 +258415,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "exhibido": [
@@ -259469,6 +259847,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-82",
       "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "excusar": [
@@ -261511,6 +261907,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-81",
       "Artículo 81. Emisión del voto presencial ordinario."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ],
   "extraera": [
@@ -262109,6 +262511,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-51",
       "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "extrapolar": [
@@ -263071,6 +263479,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "extracontractual": [
@@ -263217,6 +263631,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-20",
       "Artículo 20. Responsabilidad extracontractual de las en"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "exonerarse": [
@@ -265327,6 +265747,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-35",
       "Artículo 35. Exención del requisito de la nacionalidad "
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "explanada": [
@@ -265409,6 +265835,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-12",
       "Artículo 12. Acuerdo de justiprecio."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "expropiaran": [
@@ -265449,6 +265881,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-183",
       "Artículo 183. Destino de los bienes y derechos expropia"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-28",
+      "Artículo 28. Declaración de utilidad pública de los bie"
     ]
   ],
   "expropiadas": [
@@ -266089,6 +266527,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificaciones sobre gestión urbanística."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "expropie": [
@@ -266545,6 +266995,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "explota": [
@@ -268191,6 +268647,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y objetivos fundamentales en materia "
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
     ]
   ],
   "exigiese": [
@@ -270643,6 +271105,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-42",
       "Artículo 42. Detección y asistencia."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidad de las personas y entidades"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "experimentara": [
@@ -277581,6 +278073,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-35",
       "Artículo 35. Actas."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "extenderlo": [
@@ -279075,6 +279573,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "exterminio": [
@@ -279881,6 +280385,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Exoneración del pago de la renta de vivien"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrocinio de deportistas y entidades."
     ]
   ],
   "expresandole": [
@@ -280695,6 +281205,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-42",
+      "Artículo 42. Sistema de información sobre el dopaje en "
     ]
   ],
   "exchange": [
@@ -287145,6 +287661,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-175",
       "Artículo 175. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "exponencialmente": [
@@ -289345,6 +289867,22 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-29",
       "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ]
+  ],
+  "explicitacion": [
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ]
+  ],
+  "expeditivos": [
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-12",
+      "Artículo 12. Poderes inquisitivos."
     ]
   ]
 };

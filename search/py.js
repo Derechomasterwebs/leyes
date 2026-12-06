@@ -751,6 +751,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina de Atención del Emprendedor y de l"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios y destinatarias."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-12",
+      "Artículo 12. Financiación pública para la creación y la"
     ]
   ],
   "pymes": [

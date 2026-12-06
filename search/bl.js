@@ -3021,6 +3021,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "bloqueo": [
@@ -6465,6 +6471,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "blaine": [

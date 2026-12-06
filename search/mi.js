@@ -13165,6 +13165,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. El Presidente."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo I del título XIV"
     ]
   ],
   "mientras": [
@@ -34347,6 +34359,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-30",
       "Artículo 30. Régimen de acceso."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-50",
+      "Artículo 50. Modificación del título XXVI del texto ref"
     ]
   ],
   "minorias": [
@@ -41383,6 +41401,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para la valoración de la situació"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-18",
+      "Artículo 18. Del inicio de la investigación a instancia"
     ]
   ],
   "miras": [
@@ -45055,6 +45079,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios y destinatarias."
     ]
   ],
   "minimizacion": [
@@ -52781,6 +52811,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y extensión del control."
     ]
   ],
   "mida": [
@@ -53361,6 +53397,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios y destinatarias."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-5",
+      "Artículo 5. Formación y readaptación profesional perman"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-8",
+      "Artículo 8. Coordinación de políticas de apoyo a empren"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-12",
+      "Artículo 12. Financiación pública para la creación y la"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-13",
+      "Artículo 13. Validación y calificación."
     ]
   ],
   "minoritarias": [
@@ -53573,6 +53651,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-32",
       "Artículo 32. Inversores privados."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title7",
+      "art-36",
+      "Artículo 36. «Business angels» e inversores privados."
     ]
   ],
   "minimizaran": [
@@ -54421,6 +54511,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-115",
       "Artículo 115. Ascendientes."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración del mandato."
     ]
   ],
   "milimetro": [
@@ -56291,6 +56393,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. De las demarcaciones hidrográficas en Galic"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "minusvaloren": [
@@ -56621,6 +56729,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-20",
+      "Artículo 20. Microcréditos."
     ]
   ],
   "midan": [
@@ -58993,6 +59113,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-24",
       "Artículo 24. Plan de Apoyo a la Creación de Empresas."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-13",
+      "Artículo 13. Plan de Apoyo a la Actividad Emprendedora."
     ]
   ],
   "minuciosa": [
@@ -61863,6 +61989,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "minones": [
@@ -61919,6 +62051,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-143",
       "Artículo 143. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "mitigue": [
@@ -63911,6 +64049,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-75",
       "Artículo 75. Conservación y restauración de los documen"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "milloraments": [
@@ -65027,6 +65171,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "millan": [
@@ -65041,6 +65191,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "microviolencias": [

@@ -16419,6 +16419,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-43",
       "Artículo 43. Comisiones de coordinación policial de ámb"
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title4",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "emanadas": [
@@ -19041,6 +19053,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "empleados": [
@@ -29293,6 +29317,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas correctoras resultado de las inspe"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "empleen": [
@@ -43039,6 +43069,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Promoción de la salud y prevención de la d"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-5",
+      "Artículo 5. Adolescentes y jóvenes embarazadas."
     ]
   ],
   "embriaguez": [
@@ -51495,6 +51537,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Juventud, creatividad y espíritu emprendedo"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-16",
+      "Artículo 16. Ayuda complementaria a la capitalización í"
     ]
   ],
   "emprendedores": [
@@ -57995,6 +58055,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "emisor": [
@@ -61501,6 +61567,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones del personal de las entidade"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "empatado": [
@@ -62759,6 +62831,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-49",
       "Artículo 49. Otras sustancias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-19",
+      "Artículo 19. Contenido."
     ]
   ],
   "empotrados": [
@@ -63359,6 +63437,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "eminentemente": [
@@ -63765,6 +63849,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
     ]
   ],
   "embarcar": [
@@ -66801,6 +66891,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-3",
+      "Artículo 3. Educación Secundaria y Formación Profesiona"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenidos curriculares."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacitación y responsabilidad social empre"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "empresarias": [
@@ -67301,6 +67421,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-38",
       "Artículo 38. Instrumentos para impulsar la cooperación "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-3",
+      "Artículo 3. Educación Secundaria y Formación Profesiona"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación del Fondo de Capital Semilla Mixt"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-5",
+      "Artículo 5. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacitación y responsabilidad social empre"
     ]
   ],
   "empezada": [
@@ -67959,6 +68103,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-55",
       "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-27",
+      "Artículo 27. Naturaleza de las prestaciones."
     ]
   ],
   "empezando": [
@@ -69869,6 +70019,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la confidencialidad"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal empleado."
     ]
   ],
   "emitiera": [
@@ -71527,6 +71683,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones del Consejo de Administración y "
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "empece": [
@@ -73279,6 +73441,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "embarcaderos": [
@@ -73485,6 +73659,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ],
   "embalsadas": [
@@ -74367,6 +74547,66 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-56",
       "Artículo 56. Confidencialidad."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de asistencia y asesoramiento a la"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridad en las políticas sociales."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-5",
+      "Artículo 5. Adolescentes y jóvenes embarazadas."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-7",
+      "Artículo 7. Confidencialidad de las actuaciones"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan integral de apoyo."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-10",
+      "Artículo 10. Fomento de la información."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración entre administraciones."
     ]
   ],
   "empadronado": [
@@ -79699,6 +79939,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-62",
       "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "emigracion": [
@@ -81531,6 +81777,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-28",
       "Artículo 28. Actuaciones en el ámbito económico."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "emancipado": [
@@ -85157,6 +85409,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Vinculación con Cataluña."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-17",
+      "Artículo 17. Compensación de las tasas municipales vinc"
     ]
   ],
   "emprendida": [
@@ -88713,6 +88971,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-76",
       "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias y funciones."
     ]
   ],
   "emplearlo": [
@@ -89401,6 +89665,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-29",
       "Artículo 29. Creación y composición."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-8",
+      "Artículo 8. Presupuesto."
     ]
   ],
   "emprendizaje": [

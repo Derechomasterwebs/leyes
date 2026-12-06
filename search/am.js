@@ -1535,6 +1535,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ],
   "ambiente": [
@@ -13927,6 +13933,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-57",
       "Artículo 57. Comité de Recursos."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
     ]
   ],
   "ampliables": [
@@ -15293,6 +15305,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Carácter preferente y de urgencia de los pr"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "ampliaciones": [
@@ -18229,6 +18247,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ],
   "ampliarse": [
@@ -21545,6 +21569,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Condiciones de los contratos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-91",
+      "Artículo 91. Modificación de la Ley 1/2003."
     ]
   ],
   "ambulancia": [
@@ -21999,6 +22029,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-14",
+      "Artículo 14. Provisionalidad del régimen de usos."
     ]
   ],
   "amortizaciones": [
@@ -27763,6 +27799,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ],
   "amparara": [
@@ -28479,6 +28521,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "ampararan": [
@@ -29867,6 +29915,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-72",
       "Artículo 72. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
     ]
   ],
   "amojonamiento": [
@@ -31783,6 +31837,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "amplian": [
@@ -36377,6 +36437,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ambulantes": [
@@ -37819,6 +37885,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "amiotrofica": [
@@ -42877,6 +42949,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "ambientalmente": [
@@ -44337,6 +44415,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-10",
+      "Artículo 10. Fomento de la información."
     ]
   ],
   "ambientacion": [
@@ -45159,6 +45243,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "amarillenta": [
@@ -46145,6 +46235,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-24",
       "Artículo 24. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "amenazan": [
@@ -47167,6 +47263,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-88",
       "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "amperio": [
@@ -47401,6 +47503,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "amaro": [
@@ -47643,6 +47757,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-49",
       "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
     ]
   ],
   "amics": [
@@ -48645,6 +48765,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "amoroto": [
@@ -48653,6 +48779,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "amarrada": [

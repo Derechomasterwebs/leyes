@@ -8667,6 +8667,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-79",
       "Artículo 79. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "epidermico": [
@@ -8923,6 +8929,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-2",
       "Artículo 2. Regulación."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "epoxido": [
@@ -8947,6 +8959,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "epsv": [
+    [
+      "BOE-A-2012-3754",
+      "title3",
+      "art-6",
+      "Artículo 6. Denominación."
     ]
   ]
 };

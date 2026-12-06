@@ -8667,6 +8667,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-82",
       "Artículo 82. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "tramos": [
@@ -38511,6 +38523,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Determinaciones mínimas de los instrumento"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 10/1997."
     ]
   ],
   "transferidas": [
@@ -47415,6 +47433,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-40",
       "Artículo 40. Composición."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "tratamiento": [
@@ -72715,6 +72745,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-109",
       "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-32",
+      "Artículo 32. Aplicación del principio non bis in ídem."
     ]
   ],
   "trabajasen": [
@@ -73447,6 +73483,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-88",
       "Artículo 88. Clases y procedimiento."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "trasladen": [
@@ -74687,6 +74729,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-20",
       "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "transitar": [
@@ -76625,6 +76673,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "transmisiones": [
@@ -78405,6 +78459,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Prohibición de discriminación por razón de"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Divulgación de sanciones."
     ]
   ],
   "tramitado": [
@@ -85665,6 +85731,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Planes territoriales de ordenación."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "transcripcion": [
@@ -87025,6 +87097,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenidos curriculares."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "transmitidos": [
@@ -96245,6 +96329,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-43",
       "Artículo 43. Autorizaciones de traslados."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-77",
+      "Artículo 77. Federación vasca."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "tratados": [
@@ -100343,6 +100445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-57",
       "Artículo 57. Valoración de los servicios traspasados."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-34",
+      "Artículo 34. Personal del Área Metropolitana de Vigo."
     ]
   ],
   "transitorias": [
@@ -108707,6 +108815,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-58",
       "Artículo 58. Traspaso de bienes y de documentación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
     ]
   ],
   "tramitarse": [
@@ -110741,6 +110855,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de la entidad titular de las vivie"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-27",
+      "Artículo 27. Naturaleza de las prestaciones."
     ]
   ],
   "trimestral": [
@@ -119357,6 +119477,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2012-8374",
+      "title2",
+      "art-4",
+      "Artículo 4. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-37",
+      "Artículo 37. Escisión de las entidades de previsión soc"
     ]
   ],
   "trayectorias": [
@@ -133951,6 +134083,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "trayectos": [
@@ -135209,6 +135347,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Transmisión y subrogación de las autorizac"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-37",
+      "Artículo 37. Escisión de las entidades de previsión soc"
     ]
   ],
   "trapos": [
@@ -136959,6 +137103,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-28",
       "Artículo 28. Participación en redes de cooperación terr"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "transfronterizo": [
@@ -139925,6 +140075,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Recursos humanos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-34",
+      "Artículo 34. Personal del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "tributaran": [
@@ -141615,6 +141777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "tramitadas": [
@@ -142283,6 +142451,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
     ]
   ],
   "transitos": [
@@ -149919,6 +150093,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-16",
       "Artículo 16. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-96",
+      "Artículo 96. Modificación del texto refundido de la leg"
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "transcurrida": [
@@ -152561,6 +152747,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibiciones de juego."
     ]
   ],
   "trajera": [
@@ -160533,6 +160725,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "trabajaran": [
@@ -163205,6 +163403,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-6",
+      "Artículo 6. Suspensión de la aplicación de determinados"
     ]
   ],
   "transcritas": [
@@ -163237,6 +163441,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-19",
+      "Artículo 19. De la forma."
     ]
   ],
   "trasmitirla": [
@@ -165035,6 +165245,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-87",
       "Artículo 87. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación del título IV del texto refun"
     ]
   ],
   "trazadores": [
@@ -167033,6 +167249,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas específicas de reducción de trabas "
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Plan de actuación, informe y memoria anual."
     ]
   ],
   "transcurren": [
@@ -167395,6 +167623,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "tratare": [
@@ -172187,6 +172421,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title5",
+      "art-48",
+      "Artículo 48. Obligación de declaración de datos relativ"
     ]
   ],
   "transbordando": [
@@ -172631,6 +172871,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-48",
       "Artículo 48. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
     ]
   ],
   "traduzca": [
@@ -173529,6 +173775,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-22",
       "Artículo 22. Toponimia."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "transmitirlas": [
@@ -177377,6 +177629,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Sucesión y delación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos y obligaciones de las personas us"
     ]
   ],
   "traductor": [
@@ -183473,6 +183731,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "transhumacion": [
@@ -183563,6 +183827,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-65",
       "Artículo 65. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "trasbordos": [
@@ -189095,6 +189365,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-28",
       "Artículo 28. Coordinación de Infraestructuras para el d"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-10",
+      "Artículo 10. Infraestructuras públicas para la incubaci"
     ]
   ],
   "transportando": [
@@ -189153,6 +189429,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Cooperación administrativa."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "trayendo": [
@@ -195517,6 +195799,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-47",
       "Artículo 47. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-50",
+      "Artículo 50. Convocatoria y constitución de la asamblea"
     ]
   ],
   "tradicionalista": [
@@ -196429,6 +196717,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-69",
       "Artículo 69. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo I del título XIV"
     ]
   ],
   "transferirle": [
@@ -197537,6 +197831,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-65",
       "Artículo 65. Las fundaciones bancarias."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-14",
+      "Artículo 14. Transformación en fundaciones de carácter "
     ]
   ],
   "trampones": [
@@ -197937,6 +198237,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-58",
       "Artículo 58. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "troquelar": [
@@ -199821,6 +200127,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-58",
       "Artículo 58. Traspaso de bienes y de documentación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-14",
+      "Artículo 14. Transformación en fundaciones de carácter "
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-37",
+      "Artículo 37. Escisión de las entidades de previsión soc"
     ]
   ],
   "translucidas": [
@@ -200343,6 +200661,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "trabuco": [
@@ -200373,6 +200697,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "trujillo": [
@@ -202325,6 +202655,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-3-35",
       "Artículo 3.8-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "transuretrales": [
@@ -203583,6 +203919,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "transfe": [

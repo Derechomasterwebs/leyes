@@ -15439,6 +15439,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-26",
       "Artículo 26. Organización de los centros museísticos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-80",
+      "Artículo 80. Defensoría de la clientela."
     ]
   ],
   "ocupe": [
@@ -37069,6 +37075,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-16",
       "Artículo 16. Mapa de lugares de la memoria histórica de"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "ocultase": [
@@ -37151,6 +37163,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-140",
       "Artículo 140. Ejercicio del derecho de hipoteca."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "ocas": [
@@ -38789,6 +38807,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Ingreso directo de la persona consumidora."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "ocana": [
@@ -40401,6 +40425,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-228",
       "Artículo 228. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-39",
+      "Artículo 39. Situaciones especiales."
     ]
   ],
   "ochos": [
@@ -40885,6 +40915,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title25",
       "art-167",
       "Artículo 167."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ocuparia": [
@@ -41335,6 +41377,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "ocultarlo": [
@@ -41613,6 +41661,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ]
+  ],
+  "ocex": [
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuación."
     ]
   ]
 };

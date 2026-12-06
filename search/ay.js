@@ -5407,6 +5407,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title20",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
     ]
   ],
   "ayudarse": [
@@ -6075,6 +6081,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos industriales prioritarios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "ayude": [
@@ -6365,6 +6377,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-18",
       "Artículo 18. Objetivos y Finalidad."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-12",
+      "Artículo 12. Financiación pública para la creación y la"
     ]
   ],
   "ayudara": [
@@ -6439,6 +6457,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-19",
       "Artículo 19. Promoción y protección de artistas, intérp"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de asistencia y asesoramiento a la"
     ]
   ],
   "ayudarles": [
@@ -6989,6 +7013,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ayala": [
@@ -7009,6 +7039,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-89",
       "Artículo 89. Libertad de testar en el valle de Ayala."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ayudaron": [

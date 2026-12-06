@@ -22589,6 +22589,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-19-bis",
       "Artículo 19 bis. Promoción de la excelencia de centros "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-3",
+      "Artículo 3. Educación Secundaria y Formación Profesiona"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenidos curriculares."
     ]
   ],
   "ligados": [
@@ -28795,6 +28807,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
       "Artículo único. Régimen excepcional del Fondo Canario d"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-17",
+      "Artículo 17. El secretario o la secretaria general."
     ]
   ],
   "limitrofes": [
@@ -30967,6 +30985,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Dictámenes."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
     ]
   ],
   "licenciados": [
@@ -33273,6 +33297,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-61",
+      "Artículo 61. Reducciones aplicables en las transmisione"
     ]
   ],
   "liquidado": [
@@ -36251,6 +36281,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-99",
       "Artículo 99. Clasificación y normas generales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-70",
+      "Artículo 70. Participación en la Asamblea General."
     ]
   ],
   "liquidar": [
@@ -38917,6 +38953,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-16",
       "Artículo 16. Juventud y dinamización lingüística."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 4/1993."
     ]
   ],
   "linguistica": [
@@ -43819,6 +43879,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "licuados": [
@@ -52621,6 +52687,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-35",
       "Artículo 35. Acreditación de no incompatibilidad en lic"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 4/1980."
     ]
   ],
   "licitadores": [
@@ -57633,6 +57705,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "libranzas": [
@@ -71687,6 +71765,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-15",
       "Artículo 15. Control del objetivo de estabilidad en la "
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "librados": [
@@ -73969,6 +74053,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-42",
+      "Artículo 42. Sistema de información sobre el dopaje en "
     ]
   ],
   "ligas": [
@@ -74427,6 +74517,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-26",
+      "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-27",
+      "Artículo 27. Sanciones a médicos, médicas y demás perso"
     ]
   ],
   "liga": [
@@ -75499,6 +75601,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación del Fondo de Capital Semilla Mixt"
     ]
   ],
   "liquidan": [
@@ -76007,6 +76115,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-21",
       "Artículo 21. Precio."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del capítulo V del título XIV"
     ]
   ],
   "liquidable": [
@@ -77643,6 +77757,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-27",
       "Artículo 27. Compensación de gastos en determinados sup"
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "litigiosos": [
@@ -77855,6 +77975,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-109",
       "Artículo 109. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "librador": [
@@ -78333,6 +78471,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión de residuos."
     ]
   ],
   "lisboa": [
@@ -86947,6 +87091,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "licenciatario": [
@@ -91783,6 +91933,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-77",
       "Artículo 77. Letrado o letrada asesora."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
     ]
   ],
   "liquidando": [
@@ -96619,6 +96781,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "liebres": [
@@ -98069,6 +98237,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
     ]
   ],
   "lineares": [
@@ -98571,6 +98745,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "licitatorios": [
@@ -98969,6 +99149,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de calidad institucional."
+    ]
+  ],
+  "ligazon": [
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ]
 };

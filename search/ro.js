@@ -565,6 +565,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-13",
       "Artículo 13. Transporte escolar de la Cruz Roja y centr"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "rol": [
@@ -2251,6 +2257,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-60",
       "Artículo 60. Régimen de las fusiones de municipios."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "roles": [
@@ -9797,6 +9809,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "rocas": [
@@ -14945,6 +14963,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-84",
       "Artículo 84. Acreditación administrativa."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "robot": [

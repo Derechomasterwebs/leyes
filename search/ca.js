@@ -61841,6 +61841,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-47",
       "Artículo 47. Cancelación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-29",
+      "Artículo 29. Cancelación de las infracciones."
     ]
   ],
   "campos": [
@@ -64515,6 +64521,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-3",
+      "Artículo 3. Educación Secundaria y Formación Profesiona"
     ]
   ],
   "calificaciones": [
@@ -92299,6 +92311,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-44",
       "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "carpetas": [
@@ -102379,6 +102397,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Organización de las elecciones"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-6",
+      "Artículo 6. Designación, nombramiento y cese del presid"
     ]
   ],
   "casinos": [
@@ -112837,6 +112861,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-32",
       "Artículo 32. Oficinas sectoriales del Gobierno en el ex"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "catalunya": [
@@ -127011,6 +127041,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-23",
       "Artículo 23. Baja obligatoria del socio."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "campana": [
@@ -128973,6 +129009,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-23",
       "Artículo 23. Fundaciones bancarias no domiciliadas en A"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-69",
+      "Artículo 69. Comisión de Obra Social"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 71 del texto refu"
     ]
   ],
   "canalizado": [
@@ -131753,6 +131807,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-56",
+      "Artículo 56. Mecanismos de control interno y participac"
     ]
   ],
   "calificaran": [
@@ -138117,6 +138177,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-15",
+      "Artículo 15. Calificación de activos."
     ]
   ],
   "caracterizacion": [
@@ -139231,6 +139297,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-69",
       "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
     ]
   ],
   "causales": [
@@ -142689,6 +142761,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas en materia de vivienda."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "cancelen": [
@@ -144245,6 +144323,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "cargaderos": [
@@ -149391,6 +149481,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "campamentos": [
@@ -153697,6 +153793,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación de las administraciones públicas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "catalogos": [
@@ -158411,6 +158513,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-31",
       "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-12",
+      "Artículo 12. Bingos."
     ]
   ],
   "calcularse": [
@@ -163919,6 +164033,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-22",
       "Artículo 22. Toponimia."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación del capítulo I del título XIX"
     ]
   ],
   "calificador": [
@@ -168649,6 +168769,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-50",
       "Artículo 50. Familias en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "castigado": [
@@ -173973,6 +174099,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-51",
       "Artículo 51. Centros museísticos cabecera de la Red Mus"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
     ]
   ],
   "cautelas": [
@@ -174763,6 +174895,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Pago anticipado de viviendas de la Adminis"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "caserios": [
@@ -177707,6 +177845,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "canalicen": [
@@ -177817,6 +177961,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
     ]
   ],
   "canarios": [
@@ -181637,6 +181787,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-96",
       "Artículo 96. Instrumentos financieros vinculados a la d"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "cartografica": [
@@ -182889,6 +183045,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-104",
       "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
     ]
   ],
   "catedras": [
@@ -186789,6 +186951,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "campeones": [
@@ -187247,6 +187415,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "cantado": [
@@ -201401,6 +201581,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "calamidades": [
@@ -215829,6 +216027,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-49",
       "Artículo 49. Formas de participación juvenil."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones institucionales."
     ]
   ],
   "cafeteria": [
@@ -216451,6 +216655,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-53",
       "Artículo 53. Dominio Público."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "casual": [
@@ -216807,6 +217017,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "calificadoras": [
@@ -217999,6 +218221,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-6",
+      "Artículo 6. Suspensión de la aplicación de determinados"
     ]
   ],
   "calorificos": [
@@ -218453,6 +218681,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-43",
       "Artículo 43. Atribuciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones institucionales."
     ]
   ],
   "cartucheria": [
@@ -228451,6 +228685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-28",
+      "Artículo 28. Modificación del título XII del texto refu"
     ]
   ],
   "calzadas": [
@@ -230325,6 +230565,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del título VIII del texto ref"
     ]
   ],
   "calzado": [
@@ -239141,6 +239387,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-91",
       "Artículo 91. De la inhabilitación para cazar."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación del título XII del texto refu"
     ]
   ],
   "cacle": [
@@ -241083,6 +241335,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "castuera": [
@@ -242395,6 +242653,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-66",
       "Artículo 66. Competiciones deportivas y eventos sociale"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
     ]
   ],
   "causo": [
@@ -242529,6 +242793,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-58",
+      "Artículo 58. Fondos y garantías financieras."
     ]
   ],
   "captada": [
@@ -242615,6 +242885,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-25",
       "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Divulgación de sanciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
     ]
   ],
   "catus": [
@@ -245861,6 +246143,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación del título XII del texto refu"
     ]
   ],
   "campeo": [
@@ -246613,6 +246901,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-97",
       "Artículo 97. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title6",
+      "art-38",
+      "Artículo 38. Funciones."
     ]
   ],
   "caligrafica": [
@@ -248077,6 +248371,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "campings": [
@@ -248893,6 +249193,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-69",
+      "Artículo 69. Comisión de Obra Social"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-10",
+      "Artículo 10. Adición del artículo 76 bis al texto refun"
     ]
   ],
   "carmen": [
@@ -248971,6 +249289,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del artículo 66 del texto refu"
     ]
   ],
   "calasparra": [
@@ -254235,6 +254559,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-49",
       "Artículo 49. Superficie mínima de las fincas, incorpora"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cancelarlas": [
@@ -256137,6 +256467,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-70",
       "Artículo 70. Depósito de bienes de interés arqueológico"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "calumniador": [
@@ -259983,6 +260319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-6",
+      "Artículo 6. Área de encinares cantábricos."
     ]
   ],
   "caducos": [
@@ -260265,6 +260607,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "cabrito": [
@@ -261329,6 +261677,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "carballedo": [
@@ -264113,6 +264467,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "cardiaco": [
@@ -265017,6 +265377,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "captatorio": [
@@ -266225,6 +266591,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "cantemos": [
@@ -267495,6 +267867,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ]
+  ],
+  "catalografica": [
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas titulares de l"
+    ]
+  ],
+  "canelles": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
+    ]
+  ],
+  "cantabricos": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-6",
+      "Artículo 6. Área de encinares cantábricos."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-10",
+      "Artículo 10. Usos permitidos en el área de encinares ca"
     ]
   ]
 };

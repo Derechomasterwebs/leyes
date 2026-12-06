@@ -2495,6 +2495,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title6",
       "art-103",
       "Artículo 103. Movilidad fuera del Espacio europeo de ed"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "iba": [
@@ -2553,6 +2559,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ibr": [
@@ -2839,6 +2851,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ibarreno": [
@@ -3133,6 +3151,22 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ]
+  ],
+  "ibarrangelu": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "ibarranguelua": [
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ]
 };

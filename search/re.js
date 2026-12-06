@@ -29195,6 +29195,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Adjudicación de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "reales": [
@@ -34103,6 +34109,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-26",
       "Artículo 26. Secciones."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "requisitos": [
@@ -84007,6 +84019,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title12",
       "art-92",
       "Artículo 92. Competencias del Instituto Aragonés del Ag"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-14",
+      "Artículo 14. Potestades."
     ]
   ],
   "recabar": [
@@ -85373,6 +85391,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-37",
       "Artículo 37. Adecuación de la estructura a las obligaci"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-12",
+      "Artículo 12"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "remision": [
@@ -131685,6 +131715,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "respectivo": [
@@ -182905,6 +182941,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
     ]
   ],
   "revocacion": [
@@ -196115,6 +196157,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-20",
+      "Artículo 20. Registro de quejas."
     ]
   ],
   "respetando": [
@@ -198359,6 +198413,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de las máquinas de juego o disp"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "recibiran": [
@@ -205963,6 +206023,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-51",
       "Artículo 51. Acta de reordenación de la propiedad."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
     ]
   ],
   "referido": [
@@ -212611,6 +212677,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Objetivos de la autorización."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-43",
+      "Artículo 43. Modificación del título XXI del texto refu"
     ]
   ],
   "recintos": [
@@ -215081,6 +215153,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad emprendedora."
     ]
   ],
   "reponerlos": [
@@ -233713,6 +233791,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-33",
       "Artículo 33. Representantes."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "remita": [
@@ -235079,6 +235163,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Delegación de competencias en los municipio"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "remitidas": [
@@ -236625,6 +236715,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-28",
       "Artículo 28. Coordinación de ayudas públicas."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
     ]
   ],
   "resuelva": [
@@ -245855,6 +245951,54 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "reproducibles": [
@@ -265649,6 +265793,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "recoger": [
@@ -267057,6 +267207,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Reserva para el parque público de alquiler"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "reforzar": [
@@ -276205,6 +276361,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-22",
       "Artículo 22. Mandato."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
     ]
   ],
   "renovada": [
@@ -277981,6 +278143,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Parques móviles oficiales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración del mandato."
     ]
   ],
   "recaidas": [
@@ -278445,6 +278613,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro de Cajas de Ahorros."
     ]
   ],
   "resuelvan": [
@@ -280455,6 +280629,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-37",
       "Artículo 37. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "reune": [
@@ -291961,6 +292141,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "retribuido": [
@@ -303085,6 +303271,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Flexibilidad y conexiones del sistema."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "recuperar": [
@@ -312015,6 +312219,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-46",
       "Artículo 46. Estándares de calidad en los pliegos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del artículo 66 del texto refu"
     ]
   ],
   "regresar": [
@@ -312389,6 +312599,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Regreso a Cataluña."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "regreso": [
@@ -313267,6 +313483,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-57",
       "Artículo 57. Actuaciones en el ámbito del retorno."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de las y los deportistas."
     ]
   ],
   "resueltas": [
@@ -326873,6 +327095,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-40",
       "Artículo 40. Funciones de los/las vocales."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-35",
+      "Artículo 35. Composición y organización interna."
     ]
   ],
   "repuesto": [
@@ -330747,6 +330975,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-38",
       "Artículo 38. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "responderan": [
@@ -331959,6 +332193,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-93",
       "Artículo 93. Retribuciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de las cajas."
     ]
   ],
   "representativo": [
@@ -341413,6 +341653,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-34",
       "Artículo 34. Aplicación del derecho privado a los contr"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24-bis",
+      "Artículo 24 bis. Sanciones por infracciones múltiples."
     ]
   ],
   "redunden": [
@@ -354373,6 +354619,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-152",
       "Artículo 152. Sanciones."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "relevados": [
@@ -355557,6 +355809,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-38",
       "Artículo 38. Denuncias."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrocinio de deportistas y entidades."
     ]
   ],
   "redactara": [
@@ -358119,6 +358377,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. El Inspector General de Servicios."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-57",
+      "Artículo 57. Solución de conflictos."
     ]
   ],
   "recibira": [
@@ -368899,6 +369163,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-56",
       "Artículo 56. Patrimonio documental integrante del Patri"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "relacionarse": [
@@ -372381,6 +372651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-14",
       "Artículo 14. Modalidades."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ],
   "recusado": [
@@ -372761,6 +373037,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "retroactivo": [
@@ -377141,6 +377423,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Eventos con animales de compañía."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-54",
+      "Artículo 54. Funciones de la junta de gobierno."
     ]
   ],
   "reconversion": [
@@ -388243,6 +388531,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del artículo 66 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
     ]
   ],
   "recomendacion": [
@@ -392043,6 +392343,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-45",
       "Artículo 45. Suspensión."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-41",
+      "Artículo 41. Prescripciones de infracciones y sanciones"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "realizare": [
@@ -392743,6 +393055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos del profesorado."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-6",
+      "Artículo 6. Obstrucción."
     ]
   ],
   "reiteradas": [
@@ -393633,6 +393951,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-35",
+      "Artículo 35. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de acceso a la casación ante el "
     ]
   ],
   "resistencia": [
@@ -400581,6 +400911,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas que se han de adoptar por las Admi"
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "recabados": [
@@ -404111,6 +404447,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos del profesorado."
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "representa": [
@@ -405333,6 +405675,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2012-5922",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "reunira": [
@@ -406573,6 +406921,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-53",
       "Artículo 53. Tramitación por el procedimiento abreviado"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-96",
+      "Artículo 96. Modificación del texto refundido de la leg"
     ]
   ],
   "refundir": [
@@ -406839,6 +407193,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title13",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "revisora": [
@@ -406967,6 +407327,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-56",
       "Artículo 56. Funciones del Instituto Valenciano de Admi"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "rechazado": [
@@ -411739,6 +412105,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-28",
       "Artículo 28. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "refirieran": [
@@ -424187,6 +424559,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Atención a jóvenes inmigrantes."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "requieren": [
@@ -425421,6 +425811,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-48",
       "Artículo 48. Atribuciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "regularse": [
@@ -428797,6 +429199,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-64",
       "Artículo 64. Emisión de informes."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-22",
+      "Artículo 22. Adición del título VII bis al texto refund"
     ]
   ],
   "regresadas": [
@@ -434075,6 +434483,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-66",
       "Artículo 66. Itinerario de inserción sociolaboral."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "reclusa": [
@@ -434431,6 +434851,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13",
       "Artículo 13. Cuota líquida. Bonificaciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "recogiera": [
@@ -438683,6 +439115,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones."
     ]
   ],
   "reclamantes": [
@@ -442165,6 +442603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-84",
       "Artículo 84. Procedimiento para la declaración de finca"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de la Administración Pública "
     ]
   ],
   "remisiones": [
@@ -449107,6 +449551,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-20",
       "Artículo 20. Defensa de funcionarios/as, autoridades y "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "reciprocamente": [
@@ -454983,6 +455433,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Planes económico-financieros."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title4",
+      "art-17",
+      "Artículo 17. Actuaciones en la liquidación de los presu"
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan económico-financiero de saneamiento."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-38",
+      "Artículo 38. Disolución de las entidades de previsión s"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-61",
+      "Artículo 61. Contabilidad, auditoría de cuentas e infor"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-66",
+      "Artículo 66. Revocación de la autorización administrati"
     ]
   ],
   "reiterar": [
@@ -457699,6 +458179,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "repercutiran": [
@@ -462493,6 +462979,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones sobre intervención en el uso"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-17",
+      "Artículo 17. Limitaciones."
     ]
   ],
   "reiniciar": [
@@ -464329,6 +464821,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-27",
       "Artículo 27. Comprobación e información."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "reiterada": [
@@ -468629,6 +469127,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-77",
       "Artículo 77. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "reproduccion": [
@@ -472521,6 +473031,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-16",
       "Artículo 16. Desarrollo reglamentario de los fondos."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "reasignar": [
@@ -478387,6 +478903,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title15",
+      "art-75",
+      "Artículo 75. Federaciones."
     ]
   ],
   "reflejaran": [
@@ -480765,6 +481287,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-84",
       "Artículo 84. Rehabilitación."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-19",
+      "Artículo 19. Autorizaciones de empresas de juego."
     ]
   ],
   "regulatorio": [
@@ -492349,6 +492877,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-120",
       "Artículo 120. Remoción de los funcionarios que hayan ob"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
     ]
   ],
   "revocabilidad": [
@@ -494367,6 +494901,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-36",
       "Artículo 36. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "reclamara": [
@@ -495133,6 +495673,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-31",
       "Artículo 31. Régimen presupuestario y económico."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 32/2010."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 7/2005."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
     ]
   ],
   "retroaccion": [
@@ -495375,6 +495939,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejecución de la actuación territorial estra"
     ]
   ],
   "resarciendole": [
@@ -502625,6 +503195,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-26",
       "Artículo 26. Instrumentos de ordenación territorial y u"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "reduciran": [
@@ -504233,6 +504809,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-19",
       "Artículo 19. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
     ]
   ],
   "repetida": [
@@ -505655,6 +506243,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-28",
       "Artículo 28. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Resoluciones recurribles e infracciones ale"
     ]
   ],
   "restringidos": [
@@ -506925,6 +507519,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-22",
       "Artículo 22. Modificación de la Ley 5/2006, de 22 de ju"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del artículo 66 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 77 del texto ref"
     ]
   ],
   "recogerse": [
@@ -514705,6 +515311,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-12",
+      "Artículo 12"
     ]
   ],
   "reclamada": [
@@ -521161,6 +521773,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones."
     ]
   ],
   "restan": [
@@ -521271,6 +521889,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-44",
       "Artículo 44. Espacio Participativo Propio."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 18/2007."
     ]
   ],
   "resta": [
@@ -521411,6 +522041,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-65",
+      "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
     ]
   ],
   "revertir": [
@@ -523057,6 +523699,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-93",
       "Artículo 93. Concepto y forma."
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "reparable": [
@@ -526567,6 +527215,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
     ]
   ],
   "recopilar": [
@@ -527789,6 +528443,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2012-9667",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con las administraciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "reclame": [
@@ -528439,6 +529105,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "representara": [
@@ -536425,6 +537097,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "recorrido": [
@@ -541761,6 +542439,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "residir": [
@@ -547261,6 +547945,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "reexportados": [
@@ -549707,6 +550397,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Retención."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "repercutidas": [
@@ -550207,6 +550903,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-30",
       "Artículo 30. Liquidación."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-21",
+      "Artículo 21. Ingreso por el sustituto del contribuyente"
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
     ]
   ],
   "rectificativa": [
@@ -550697,6 +551405,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Objetivos del Plan gallego de investigació"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title4",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "recortes": [
@@ -559091,6 +559805,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "rectifican": [
@@ -559173,6 +559899,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "reembolsando": [
@@ -559981,6 +560713,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Bienes Catalogados Inmateriales."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title4",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "reunia": [
@@ -562291,6 +563029,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-77",
       "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-29",
+      "Artículo 29. Imposición de sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "recaudara": [
@@ -563305,6 +564055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Requisitos de integración en la Red de Bib"
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "relaciona": [
@@ -564147,6 +564903,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 32/2010."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 7/2005."
     ]
   ],
   "remunerara": [
@@ -567509,6 +568277,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-25",
       "Artículo 25. Elección y nombramiento de los miembros de"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "reciben": [
@@ -568599,6 +569373,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Efectos de la autorización sobre el título"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "recuperara": [
@@ -570307,6 +571093,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación del juego."
     ]
   ],
   "revisandose": [
@@ -572891,6 +573689,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "reagrupante": [
@@ -576251,6 +577055,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-21",
+      "Artículo 21. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-32",
+      "Artículo 32. Del informe anual."
     ]
   ],
   "residen": [
@@ -579167,6 +579983,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-75",
       "Artículo 75. El Foro de la Comunitat Valenciana contra "
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title15",
+      "art-77",
+      "Artículo 77. Consejo Vasco de Previsión Social."
     ]
   ],
   "regrese": [
@@ -580659,6 +581481,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-40",
       "Artículo 40. De los requisitos para el ejercicio de la "
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "retrotrayendose": [
@@ -585387,6 +586215,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-59",
       "Artículo 59. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-69",
+      "Artículo 69. Comisión de Obra Social"
     ]
   ],
   "restaurar": [
@@ -589245,6 +590079,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-51",
       "Artículo 51. Tramitación."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "refiriendolos": [
@@ -593581,6 +594421,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-73",
       "Artículo 73. Obligación de colaboración."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "repetirlo": [
@@ -597303,6 +598149,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuentas abiertas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
     ]
   ],
   "remuneraran": [
@@ -598621,6 +599473,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "reproducido": [
@@ -599551,6 +600409,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. El director o la directora."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-75",
+      "Artículo 75. Dirección General."
     ]
   ],
   "restaurativa": [
@@ -601337,6 +602201,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-80",
       "Artículo 80. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
     ]
   ],
   "relacione": [
@@ -601765,6 +602635,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title6",
+      "art-19",
+      "Artículo 19. Instrumentación del principio de transpare"
     ]
   ],
   "recopilacion": [
@@ -602813,6 +603689,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-11",
       "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 7/2011."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración de funciones."
     ]
   ],
   "recogiendose": [
@@ -604627,6 +605515,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-153",
       "Artículo 153. Normas comunes."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "reservistas": [
@@ -610151,6 +611045,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-18",
+      "Artículo 18. Reglamento de funcionamiento"
     ]
   ],
   "representando": [
@@ -610585,6 +611485,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-45",
       "Artículo 45. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
     ]
   ],
   "reintegros": [
@@ -614197,6 +615103,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "reclamen": [
@@ -614761,6 +615673,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-66",
       "Artículo 66. Costes derivados de la realización de los "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "retribuyendo": [
@@ -616463,6 +617381,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Educación universitaria."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
     ]
   ],
   "revierta": [
@@ -620099,6 +621023,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-25",
       "Artículo 25. Difusión."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de las y los deportistas."
     ]
   ],
   "reaccion": [
@@ -622597,6 +623527,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-97",
       "Artículo 97. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios y destinatarias."
     ]
   ],
   "retracto": [
@@ -624301,6 +625237,48 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Composición del Consejo Asesor en Investig"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-55",
+      "Artículo 55. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-76",
+      "Artículo 76. Registro de Altos Cargos."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-7",
+      "Artículo 7. Duración."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración."
     ]
   ],
   "respiracion": [
@@ -627349,6 +628327,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-37",
       "Artículo 37. Difusión del conocimiento."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "reembolsables": [
@@ -628853,6 +629837,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-77",
+      "Artículo 77. Federación vasca."
     ]
   ],
   "resumidas": [
@@ -630549,6 +631539,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title8",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
     ]
   ],
   "recomiende": [
@@ -631715,6 +632723,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección contra represalias."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "restituidos": [
@@ -635475,6 +636489,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-65",
+      "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
     ]
   ],
   "representantivos": [
@@ -638493,6 +639513,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Juventud y empleo."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-5",
+      "Artículo 5. Formación y readaptación profesional perman"
     ]
   ],
   "recarga": [
@@ -642797,6 +643823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-32",
       "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
     ]
   ],
   "regeneradas": [
@@ -644437,6 +645469,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "reapertura": [
@@ -652095,6 +653133,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-42",
       "Artículo 42. Disolución."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-38",
+      "Artículo 38. Disolución de las entidades de previsión s"
     ]
   ],
   "reconsiderara": [
@@ -652243,6 +653287,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Delegación de competencias en los municipio"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
     ]
   ],
   "reafirmara": [
@@ -655575,6 +656625,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Destinatarios."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "reingresa": [
@@ -655789,6 +656851,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de ayudas de Estado aplicable a las"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-septies",
+      "Artículo 3 septies. Caducidad."
     ]
   ],
   "rederas": [
@@ -657387,6 +658455,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuota tributaria y base de reparto."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-9",
+      "Artículo 9. Fusión con disolución."
     ]
   ],
   "reavales": [
@@ -659155,6 +660229,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-15",
+      "Artículo 15. Salones recreativos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-16",
+      "Artículo 16. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "redimida": [
@@ -665537,6 +666641,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones tributarias."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "regularice": [
@@ -666891,6 +668007,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-40",
       "Artículo 40. Obligación de información y colaboración d"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-19",
+      "Artículo 19. Autorizaciones de empresas de juego."
     ]
   ],
   "rehusar": [
@@ -668369,6 +669497,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-53",
       "Artículo 53. Ordenación urbanística estructural."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayuntamientos en red."
     ]
   ],
   "requerirles": [
@@ -669697,6 +670831,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-37",
       "Artículo 37. Reclamaciones."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-21",
+      "Artículo 21. Ingreso por el sustituto del contribuyente"
     ]
   ],
   "reproduzcan": [
@@ -673681,6 +674821,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Procedimiento para la declaración de utili"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "reconvenciones": [
@@ -674063,6 +675209,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-63",
       "Artículo 63. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "repelera": [
@@ -676831,6 +677983,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-114",
       "Artículo 114. Régimen general."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
     ]
   ],
   "redimibles": [
@@ -679215,6 +680373,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-46",
       "Artículo 46. Ejercicio del derecho de recuperación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de la Administración Pública "
     ]
   ],
   "reteniendo": [
@@ -684813,6 +685977,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-32",
       "Artículo 32. Publicación, difusión y acceso a publicaci"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "regulatoria": [
@@ -686945,6 +688115,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. De la gestión de espacios escénicos."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacitación y responsabilidad social empre"
     ]
   ],
   "resuma": [
@@ -689585,6 +690761,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-34",
       "Artículo 34. Limitaciones al ejercicio de actividades t"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "repercutan": [
@@ -690825,6 +692007,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-60",
       "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
     ]
   ],
   "recubierta": [
@@ -692999,6 +694187,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-129",
       "Artículo 129. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "reciclabilidad": [
@@ -693637,6 +694831,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
     ]
   ],
   "rechazos": [
@@ -695659,6 +696859,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones de la asamblea general."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "reprobabilidad": [
@@ -699361,6 +700567,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-76",
       "Artículo 76. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-37",
+      "Artículo 37. Competencia en materia de procedimientos d"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-55",
+      "Artículo 55. Formación de los miembros de la junta de g"
     ]
   ],
   "rele": [
@@ -700733,6 +701951,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas de prevención y a favor de la visi"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito material de la Estadística de la Com"
     ]
   ],
   "regladas": [
@@ -701703,6 +702927,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los usuarios de viviendas pro"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 4/1980."
     ]
   ],
   "remociones": [
@@ -701981,6 +703211,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Régimen general de protección y conservaci"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "realizaren": [
@@ -702261,6 +703497,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-14",
       "Artículo 14. Compensación por los gastos realizados."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen retributivo e indemnizaciones."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-16",
+      "Artículo 16. Régimen retributivo."
     ]
   ],
   "repudiacion": [
@@ -706927,6 +708181,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Base imponible."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "resalten": [
@@ -712337,6 +713597,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-37",
+      "Artículo 37. Competencia en materia de procedimientos d"
     ]
   ],
   "reunian": [
@@ -714053,6 +715325,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "reaval": [
@@ -716871,6 +718149,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-59",
       "Artículo 59. Funciones de las Escalas y Subescalas del "
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de las bibliotecas públicas."
     ]
   ],
   "refundiciones": [
@@ -717311,6 +718595,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
     ]
   ],
   "reproducirla": [
@@ -720683,6 +721973,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-36",
       "Artículo 36. Potenciación del desarrollo tecnológico y "
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios y destinatarias."
     ]
   ],
   "reinvertida": [
@@ -723137,6 +724433,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-124",
       "Artículo 124. Régimen de la reclamación especial en mat"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
     ]
   ],
   "recurren": [
@@ -724419,6 +725721,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-23",
       "Artículo 23. Reducción de la jornada de trabajo con efe"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "respondian": [
@@ -724889,6 +726197,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 77 del texto ref"
     ]
   ],
   "reinviertan": [
@@ -725809,6 +727123,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-29",
       "Artículo 29. Reasignación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "reviro": [
@@ -730371,6 +731691,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-43",
+      "Artículo 43. Modificación del título XXI del texto refu"
     ]
   ],
   "reasegurador": [
@@ -730745,6 +732071,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-75",
+      "Artículo 75. Dirección General."
     ]
   ],
   "readmitidas": [
@@ -731695,6 +733027,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-62",
       "Artículo 62. Formato de los pliegos de recogida de firm"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
     ]
   ],
   "rejos": [
@@ -735377,6 +736715,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-49",
       "Artículo 49. Disminución de la fianza."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejercicio indirecto de la actividad financ"
     ]
   ],
   "reedificacion": [
@@ -735585,6 +736929,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 16/2010, de 17 de d"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificaciones en la Ley 12/1998, de 21 de"
     ]
   ],
   "restablecida": [
@@ -735617,6 +736967,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-37",
       "Artículo 37. La comisión gestora."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "rebasasen": [
@@ -742685,6 +744041,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "react": [
@@ -743959,6 +745321,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Derechos, deberes e incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "reev": [
@@ -744175,6 +745543,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-62",
       "Artículo 62. Documentos refundidos de planeamiento."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "reportajes": [
@@ -744395,6 +745769,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-135",
       "Artículo 135. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title3",
+      "art-10",
+      "Artículo 10. Déficit estructural."
     ]
   ],
   "removiendo": [
@@ -747515,6 +748895,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Reserva para el parque público de alquiler"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ],
   "recaudaran": [
@@ -747591,6 +748977,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-52-bis",
       "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-13",
+      "Artículo 13. Agilización de trámites."
     ]
   ],
   "repercutio": [
@@ -751133,6 +752525,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-80",
       "Artículo 80. Seguimiento."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "realojos": [
@@ -752079,6 +753477,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-21",
       "Artículo 21. De la asistencia a la población drogodepen"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-18",
+      "Artículo 18. Del inicio de la investigación a instancia"
     ]
   ],
   "recluso": [
@@ -753539,6 +754943,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-90",
+      "Artículo 90. Modificación de la Ley 12/1981."
     ]
   ],
   "realizadores": [
@@ -756505,6 +757915,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-90",
       "Artículo 90. Trabajo por cuenta ajena y sucesión de emp"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades de los poderes públicos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
     ]
   ],
   "retrocedera": [
@@ -761007,6 +762429,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-19",
       "Artículo 19. Funcionamiento del Consejo de Comunidades "
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-7",
+      "Artículo 7. Duración."
     ]
   ],
   "reelegida": [
@@ -761175,6 +762603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la garantía."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "reabrirse": [
@@ -761367,6 +762801,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-85",
       "Artículo 85. Relación de Puestos de Trabajo y Plantilla"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-21",
+      "Artículo 21. Vigencia."
     ]
   ],
   "respaldara": [
@@ -763269,6 +764709,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-16",
       "Artículo 16. Base imponible."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-90",
+      "Artículo 90. Modificación de la Ley 12/1981."
     ]
   ],
   "resultandos": [
@@ -767581,6 +769027,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 71 del texto refu"
     ]
   ],
   "replicarse": [
@@ -772067,6 +773525,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-12",
       "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-20",
+      "Artículo 20. Microcréditos."
     ]
   ],
   "reparara": [
@@ -772325,6 +773789,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos electorales, consultas y referéndu"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "repoblar": [
@@ -772419,6 +773889,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Programas de reorganización del territorio"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "rediseno": [
@@ -773505,6 +774981,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "remuneran": [
@@ -774653,6 +776141,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización de cierre de parques eólicos."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "repago": [
@@ -774749,6 +776249,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Bases reguladoras de la concesión de las su"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
     ]
   ],
   "reexportarlo": [
@@ -775827,6 +777333,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "retrospectivamente": [
@@ -776969,6 +778481,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-70",
       "Artículo 70. Planes rectores de uso y gestión."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "regi": [
@@ -777321,6 +778857,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-40",
       "Artículo 40. Instalaciones subterráneas y aéreas en los"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificaciones en la Ley 10/1990, de 23 de"
     ]
   ],
   "repiten": [
@@ -782565,6 +784107,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-37",
       "Artículo 37. El consejo rector y los administradores. C"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
     ]
   ],
   "relacionandolos": [
@@ -788683,6 +790231,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
     ]
   ],
   "revitalizando": [
@@ -789131,6 +790685,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-15-bis",
       "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title5",
+      "art-48",
+      "Artículo 48. Obligación de declaración de datos relativ"
     ]
   ],
   "rehusarlos": [
@@ -790517,6 +792077,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
     ]
   ],
   "repartimiento": [
@@ -791073,6 +792639,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "reocin": [
@@ -792347,6 +793919,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Estructura de los cuerpos de policía local"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title8",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "regidora": [
@@ -792713,6 +794291,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-566-12",
       "Artículo 566-12. Modificaciones de las fincas y extinci"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "removerse": [
@@ -795291,6 +796875,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-32",
       "Artículo 32. Retirada de distinciones, nombramientos, t"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "reponiendose": [
@@ -797199,6 +798789,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title14",
       "art-189",
       "Artículo 189. Funciones del Instituto Vasco de Administ"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "redact": [
@@ -797415,6 +799011,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "regil": [
@@ -797423,6 +799025,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "redifusiones": [
@@ -800585,6 +802193,60 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
+    ]
+  ],
+  "recompense": [
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
+    ]
+  ],
+  "retomarse": [
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-34",
+      "Artículo 34. Prescripción de las infracciones y las san"
+    ]
+  ],
+  "reprobables": [
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "repercutirla": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
+    ]
+  ],
+  "remunerarse": [
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 4/1980."
+    ]
+  ],
+  "requiriendolas": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-9",
+      "Artículo 9. Usos permitidos en el área del litoral."
     ]
   ]
 };

@@ -8543,6 +8543,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. La responsabilidad social y la cooperación"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayuntamientos en red."
     ]
   ],
   "eco": [
@@ -12419,6 +12425,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-17",
       "Artículo 17. Planes de Movilidad Urbana Sostenible."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
     ]
   ],
   "ecodiseno": [
@@ -15571,6 +15583,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "ecoturismo": [
@@ -18987,6 +19005,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "echevarria": [

@@ -20411,6 +20411,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
     ]
   ],
   "ofrecera": [
@@ -28161,6 +28167,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ofrecerla": [
@@ -29427,6 +29445,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-107",
       "Artículo 107. Adjudicación con concurrencia: subasta o "
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ofrecieran": [

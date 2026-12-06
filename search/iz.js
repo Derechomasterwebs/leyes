@@ -997,6 +997,26 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "izaro": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
     ]
   ]
 };

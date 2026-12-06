@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-58",
       "Artículo 58. Procedimiento para la adopción de medidas "
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-27",
+      "Artículo 27. Tipo de infracciones."
     ]
   ],
   "iran": [
@@ -4377,6 +4383,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-20",
       "Artículo 20. Asentamientos irregulares."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 10/1997."
     ]
   ],
   "irregularidades": [
@@ -7899,6 +7917,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "irroguen": [
@@ -10849,6 +10873,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-27",
+      "Artículo 27. Tipo de infracciones."
     ]
   ],
   "irrecuperable": [
@@ -10887,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-34",
       "Artículo 34. Ruina."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "irr": [
@@ -11085,6 +11121,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "irnportacion": [
@@ -12551,6 +12593,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "irixo": [
@@ -12893,6 +12941,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "iruerrieta": [
@@ -12901,6 +12955,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "iruraiz": [
@@ -12909,6 +12969,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "irvi": [

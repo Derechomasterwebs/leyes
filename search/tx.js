@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["tx"] = {
       "art-32",
       "Artículo 32. Sistemas de identificación."
     ]
+  ],
+  "txatxarramendi": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
+    ]
   ]
 };

@@ -16187,6 +16187,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-18",
+      "Artículo 18. Publicidad y Difusión."
     ]
   ],
   "edictal": [
@@ -19295,6 +19301,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-4",
       "Artículo 4. Objetivos de la actividad urbanística públi"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title3",
+      "art-17",
+      "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de "
     ]
   ],
   "edificatorio": [
@@ -19927,6 +19939,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones de accesibilidad en el transpor"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-21",
+      "Artículo 21. Vigencia."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "educador": [
@@ -20621,6 +20645,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
     ]
   ],
   "ede": [
@@ -24351,6 +24381,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-18",
+      "Artículo 18. Publicidad y Difusión."
     ]
   ],
   "edifact": [
@@ -24651,6 +24687,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title5",
+      "art-26",
+      "Artículo 26. Divulgación de la prevención."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-32",
+      "Artículo 32. Hacienda."
     ]
   ],
   "editada": [
@@ -25067,6 +25115,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-23",
       "Artículo 23. De la formación de las personas educadoras"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
     ]
   ],
   "edic": [

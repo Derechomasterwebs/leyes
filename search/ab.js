@@ -7829,6 +7829,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-21",
       "Artículo 21. Integrantes."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
     ]
   ],
   "abandono": [
@@ -29425,6 +29431,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-87",
       "Artículo 87. Fusión especial."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-7",
+      "Artículo 7. Absorciones y fusiones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-8",
+      "Artículo 8. Fusión por absorción."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "abiertas": [
@@ -35811,6 +35835,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-80",
       "Artículo 80. Modalidades y efectos."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "abonos": [
@@ -36901,6 +36931,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
     ]
   ],
   "abarcara": [
@@ -43701,6 +43737,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-21",
       "Artículo 21. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-21",
+      "Artículo 21. Rechazo de las quejas."
     ]
   ],
   "absolucion": [
@@ -44395,6 +44437,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "abusos": [
@@ -44979,6 +45027,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-64",
       "Artículo 64. Centros Mujer."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "abstendra": [
@@ -46569,6 +46623,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "abstenido": [
@@ -46721,6 +46781,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "absueltos": [
@@ -47861,6 +47927,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-24",
+      "Artículo 24. Infracciones administrativas."
     ]
   ],
   "abstracta": [
@@ -50047,6 +50119,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-88",
       "Artículo 88. Clases y procedimiento."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-7",
+      "Artículo 7. Absorciones y fusiones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-8",
+      "Artículo 8. Fusión por absorción."
     ]
   ],
   "abreviaturas": [
@@ -53823,6 +53907,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-55",
       "Artículo 55. Registro Vasco de Iniciativas de Transició"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-7",
+      "Artículo 7. Absorciones y fusiones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro de Cajas de Ahorros."
     ]
   ],
   "abastecidas": [
@@ -54273,6 +54369,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-29",
       "Artículo 29. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "abastecerse": [
@@ -59105,6 +59207,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "abriendo": [
@@ -65261,6 +65369,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "abadesses": [
@@ -65339,6 +65453,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "abanilla": [
@@ -65979,6 +66099,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "abas": [
@@ -66253,6 +66379,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-17",
       "Artículo 17. Contrato sobre parte de los frutos."
+    ]
+  ],
+  "abuse": [
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad de la lista de sustancias y mét"
     ]
   ]
 };

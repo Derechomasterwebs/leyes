@@ -28287,6 +28287,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-17",
       "Artículo 17. Régimen de endeudamiento."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "accidente": [
@@ -75337,6 +75349,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-100",
       "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-25",
+      "Artículo 25. Sanciones a los clubes y equipos deportivo"
     ]
   ],
   "accesibles": [
@@ -80361,6 +80379,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 1/2013, de 7 de mar"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 10/1997."
     ]
   ],
   "academicos": [
@@ -92457,6 +92487,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-50",
+      "Artículo 50. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "acogedoras": [
@@ -105869,6 +105911,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-8",
+      "Artículo 8. Accesibilidad."
     ]
   ],
   "acusar": [
@@ -108711,6 +108759,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-24",
       "Artículo 24. De los cotos municipales de caza."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-52",
+      "Artículo 52. Asamblea universal."
     ]
   ],
   "accederse": [
@@ -113059,6 +113119,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title13",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "aceptaciones": [
@@ -119743,6 +119815,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title4",
+      "art-8",
+      "Artículo 8. Concepto y ámbito."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-58",
+      "Artículo 58. Fondos y garantías financieras."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-62",
+      "Artículo 62. Objeto."
     ]
   ],
   "acogerse": [
@@ -121761,6 +121851,48 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-40",
       "Artículo 40. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-26",
+      "Artículo 26. Prestaciones."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-34",
+      "Artículo 34. Estudio económico-financiero y actuarial."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-35",
+      "Artículo 35. Inscripción registral."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title9",
+      "art-42",
+      "Artículo 42. Creación de un plan de previsión social."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title9",
+      "art-44",
+      "Artículo 44. Integración de planes en entidades de prev"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-61",
+      "Artículo 61. Contabilidad, auditoría de cuentas e infor"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title14",
+      "art-74",
+      "Artículo 74. Funciones del Registro de Entidades de Pre"
     ]
   ],
   "acaecer": [
@@ -122431,6 +122563,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-38",
       "Artículo 38. Voto por representación."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-14",
+      "Artículo 14. Provisionalidad del régimen de usos."
     ]
   ],
   "acompanando": [
@@ -127237,6 +127381,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-16",
+      "Artículo 16. Socios y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-25",
+      "Artículo 25. Otras contingencias."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-29",
+      "Artículo 29. Nacimiento del derecho."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-58",
+      "Artículo 58. Fondos y garantías financieras."
     ]
   ],
   "acreditables": [
@@ -138711,6 +138879,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
     ]
   ],
   "acabadas": [
@@ -141753,6 +141927,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-72",
       "Artículo 72. Autorización comercial autonómica."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-19",
+      "Artículo 19. Presidencia."
     ]
   ],
   "aconsejan": [
@@ -142627,6 +142813,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-144",
       "Artículo 144. Adjudicación de los bienes comunicados."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-35",
+      "Artículo 35. De la colaboración con el Parlamento."
     ]
   ],
   "accidentales": [
@@ -143981,6 +144173,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-42",
       "Artículo 42. Inspección."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencia para la realización de los con"
     ]
   ],
   "acreedora": [
@@ -153501,6 +153699,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-17",
+      "Artículo 17. Limitaciones."
     ]
   ],
   "acreditarlo": [
@@ -161527,6 +161731,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-45",
       "Artículo 45. Transformación de otras entidades en funda"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-7",
+      "Artículo 7. Absorciones y fusiones."
     ]
   ],
   "acusacion": [
@@ -162099,6 +162309,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-24",
       "Artículo 24. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ],
   "acusador": [
@@ -170361,6 +170577,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-96",
       "Artículo 96. El acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-27",
+      "Artículo 27. Naturaleza de las prestaciones."
     ]
   ],
   "actuante": [
@@ -176783,6 +177005,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-83",
       "Artículo 83. Indemnizaciones y obligación de reponer."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación del título XII del texto refu"
     ]
   ],
   "acondicionar": [
@@ -178209,6 +178437,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-24",
       "Artículo 24. Procedimiento y competencia."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "acarree": [
@@ -178517,6 +178751,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio, por las Entidades Locales, de co"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
     ]
   ],
   "acertada": [
@@ -182123,6 +182363,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-106",
       "Artículo 106. Usos y obras provisionales."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de las sesiones y trabajos del "
     ]
   ],
   "acude": [
@@ -183233,6 +183479,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title4",
+      "art-9",
+      "Artículo 9. Modalidades de planes de previsión social."
     ]
   ],
   "acreditare": [
@@ -186359,6 +186611,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-42",
       "Artículo 42. Proceso de racionalización administrativa "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan metropolitano."
     ]
   ],
   "acometidas": [
@@ -191843,6 +192107,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "acepto": [
@@ -192051,6 +192327,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-49",
       "Artículo 49. El Libro del Edificio."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "acumulativo": [
@@ -195975,6 +196257,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-19",
       "Artículo 19. Instrucciones operativas para participante"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-20",
+      "Artículo 20. Registro de quejas."
     ]
   ],
   "acordaria": [
@@ -198303,6 +198591,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones farmacéuticas y ortoprotésicas"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
     ]
   ],
   "accedieron": [
@@ -200517,6 +200811,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-77",
       "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "aclara": [
@@ -202497,6 +202797,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-58",
       "Artículo 58. Acción social de responsabilidad."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "acomodarlos": [
@@ -203325,6 +203631,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-22",
       "Artículo 22. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title4",
+      "art-19",
+      "Artículo 19. Indicadores de viabilidad de los proyectos"
     ]
   ],
   "acatado": [
@@ -203333,6 +203645,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "articulo-doscientos-veinticuatro",
       "Artículo doscientos veinticuatro."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "actoras": [
@@ -214243,6 +214561,14 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title11",
       "art-98",
       "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ]
+  ],
+  "acaezca": [
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-23",
+      "Artículo 23. Otros derechos de los socios, complementar"
     ]
   ]
 };

@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de Lurralde."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

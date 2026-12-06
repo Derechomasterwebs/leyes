@@ -8791,6 +8791,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-27",
       "Artículo 27. Loterías."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "billetes": [
@@ -13823,6 +13829,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-26",
       "Artículo 26. Las bibliotecas públicas comarcales."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas titulares de l"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de los fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 4/1993."
     ]
   ],
   "bibliografico": [
@@ -15327,6 +15369,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. Acceso para la investigación y estudio."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas titulares de l"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano de dirección y coordinación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición de biblioteca pública."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de las bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de los fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title4",
+      "art-30",
+      "Artículo 30. Bibliotecas universitarias."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "biometricos": [
@@ -16913,6 +17015,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-12",
+      "Artículo 12. Bingos."
     ]
   ],
   "bisuteria": [
@@ -18767,6 +18899,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "bibliotecaria": [
@@ -19081,6 +19219,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-26",
       "Artículo 26. Las bibliotecas públicas comarcales."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas titulares de l"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano de dirección y coordinación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Cooperación Bibliotecaria de Gal"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-12",
+      "Artículo 12. Integración en la Red de Bibliotecas Públi"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-14",
+      "Artículo 14. Bibliotecas centrales territoriales."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-24",
+      "Artículo 24. Normalización técnica."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-27",
+      "Artículo 27. Mapa de bibliotecas públicas de Galicia."
     ]
   ],
   "bibliotecarias": [
@@ -19173,6 +19371,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos de los usuarios de las biblioteca"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano de dirección y coordinación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo de Cooperación Biblio"
     ]
   ],
   "bibliograficas": [
@@ -19409,6 +19631,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "bibliotecarios": [
@@ -20107,6 +20353,90 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-36",
       "Artículo 36. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición del Sistema Gallego de Bibliotec"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas titulares de l"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano de dirección y coordinación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-13",
+      "Artículo 13. Estructura."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-14",
+      "Artículo 14. Bibliotecas centrales territoriales."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-15",
+      "Artículo 15. Bibliotecas centrales municipales."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-18",
+      "Artículo 18. Servicios bibliotecarios móviles."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de las bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-27",
+      "Artículo 27. Mapa de bibliotecas públicas de Galicia."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones muy graves."
     ]
   ],
   "bicentenario": [
@@ -20329,6 +20659,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "biodiesel": [
@@ -20457,6 +20793,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "biocombustibles": [
@@ -20839,6 +21181,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "biogas": [
@@ -24521,6 +24869,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-19",
       "Artículo 19. Centro Superior de Investigación en Salud "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
     ]
   ],
   "bilingue": [
@@ -24763,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-27",
       "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "bilingues": [
@@ -26187,6 +26547,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13. Plan Estratégico de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
     ]
   ],
   "bioetica": [
@@ -27301,6 +27667,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-33",
       "Artículo 33. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-12",
+      "Artículo 12. Bingos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-20",
+      "Artículo 20. Empresas titulares de casinos y bingos."
     ]
   ],
   "bioenergia": [
@@ -28423,6 +28801,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-35",
       "Artículo 35. Modificación de la Ley 7/2006, de 22 de ju"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-17",
+      "Artículo 17. Compatibilidad de la protección."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-20",
+      "Artículo 20. Director-Conservador."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-22",
+      "Artículo 22. Participación de corporaciones locales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-29",
+      "Artículo 29. Prescripción."
     ]
   ],
   "bilbao": [
@@ -28797,6 +29229,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y sede."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-2",
+      "Artículo 2. Denominación y sede."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "bibliometricos": [
@@ -29129,6 +29579,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-23",
       "Artículo 23. Servicios básicos."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de las bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 4/1993."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "bibliometria": [
@@ -29457,6 +29943,72 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-127",
       "Artículo 127. Régimen económico matrimonial en ausencia"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-15",
+      "Artículo 15. Plan rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-19",
+      "Artículo 19. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-23",
+      "Artículo 23. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-24",
+      "Artículo 24. Utilidad pública e interés social."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "biologos": [
@@ -30571,6 +31123,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "bia": [
@@ -34323,6 +34881,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bibloteca": [
@@ -34901,6 +35465,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "bilbo": [
@@ -35499,6 +36069,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-39",
       "Artículo 39. Régimen de caudales ecológicos."
+    ]
+  ],
+  "bizkargi": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

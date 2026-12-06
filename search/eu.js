@@ -7147,6 +7147,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
     ]
   ],
   "eurorregionales": [
@@ -9151,6 +9157,156 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-2",
       "Artículo 2. Regulación."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-5",
+      "Artículo 5. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-2",
+      "Artículo 2. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-6",
+      "Artículo 6. El Plan Vasco de Estadística."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-10",
+      "Artículo 10. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter del personal estadístico."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-26",
+      "Artículo 26. Configuración."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-27",
+      "Artículo 27. Regulación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-28",
+      "Artículo 28. Creación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-30",
+      "Artículo 30. Organización."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-31",
+      "Artículo 31. La Dirección General."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-32",
+      "Artículo 32. Hacienda."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación y Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-35",
+      "Artículo 35. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-36",
+      "Artículo 36. Medios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-37",
+      "Artículo 37. Creación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-38",
+      "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-40",
+      "Artículo 40. Funcionamiento y Medios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-41",
+      "Artículo 41. Estadística de los Territorios Históricos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-42",
+      "Artículo 42. Estadística de otros Entes Públicos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-44",
+      "Artículo 44. Información."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "euskera": [
@@ -10067,6 +10223,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias de las entidades locales y de "
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "euid": [
@@ -10903,6 +11065,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimo",
+      "Artículo vigésimo."
     ]
   ],
   "euskaldun": [
@@ -11021,6 +11207,108 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-30",
       "Artículo 30. Presupuesto."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y sede."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title4",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "eucalyptus": [
@@ -11093,6 +11381,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de Lurralde."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-4",
+      "Artículo 4. Normalización."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-6",
+      "Artículo 6. El Plan Vasco de Estadística."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-8",
+      "Artículo 8. Estadísticas no incluidas en los Planes y P"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "euros1": [
@@ -11179,6 +11491,140 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la acción exterior y"
+    ]
+  ],
+  "euskalherria": [
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ]
+  ],
+  "euskaltegis": [
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimotercero",
+      "Artículo decimotercero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoseptimo",
+      "Artículo decimoséptimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoctavo",
+      "Artículo decimoctavo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimonoveno",
+      "Artículo decimonoveno."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimo",
+      "Artículo vigésimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimoprimero",
+      "Artículo vigesimoprimero."
+    ]
+  ],
+  "euskaltegiak": [
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ]
+  ],
+  "euskaltegi": [
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoseptimo",
+      "Artículo decimoséptimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoctavo",
+      "Artículo decimoctavo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimonoveno",
+      "Artículo decimonoveno."
     ]
   ]
 };

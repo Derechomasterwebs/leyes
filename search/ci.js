@@ -4877,6 +4877,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-22",
       "Artículo 22. Medidas de apoyo a la financiación pública"
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title2",
+      "art-8",
+      "Artículo 8. Pago a proveedores."
     ]
   ],
   "ciudadano": [
@@ -25123,6 +25129,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrumentación del principio de estabilida"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title6",
+      "art-20",
+      "Artículo 20. Informe sobre el grado de cumplimiento del"
     ]
   ],
   "citaciones": [
@@ -31183,6 +31201,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-50",
+      "Artículo 50. Representantes de las corporaciones munici"
     ]
   ],
   "circunscripcion": [
@@ -43195,6 +43219,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "cientificas": [
@@ -47809,6 +47839,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Los derechos sociales."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "circuito": [
@@ -53897,6 +53933,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "cisterna": [
@@ -59551,6 +59593,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "cierres": [
@@ -60111,6 +60159,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-17",
+      "Artículo 17. Expansión."
     ]
   ],
   "ciemat": [
@@ -63433,6 +63487,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de cooperación."
     ]
   ],
   "cierra": [
@@ -64667,6 +64727,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-38",
       "Artículo 38. Eventos deportivos."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "cinturones": [
@@ -66451,6 +66523,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
     ]
   ],
   "cifren": [
@@ -66541,6 +66619,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "cierva": [
@@ -67719,6 +67803,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "ciruelas": [
@@ -69245,6 +69335,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-17",
       "Artículo 17. Contrato sobre parte de los frutos."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "cicera": [
@@ -71345,6 +71441,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "cirauqui": [
@@ -71603,6 +71705,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-35",
       "Artículo 35. Contenido y vigencia del PORA."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "ciri": [
@@ -72233,6 +72341,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "cialmente": [

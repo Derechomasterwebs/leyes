@@ -264,5 +264,13 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "art-6",
       "Artículo 6. Infracciones."
     ]
+  ],
+  "sharka": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
+    ]
   ]
 };

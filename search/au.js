@@ -22501,6 +22501,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-14",
+      "Artículo 14. Potestades."
     ]
   ],
   "autoempleo": [
@@ -37201,6 +37207,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-3",
+      "Artículo 3. Educación Secundaria y Formación Profesiona"
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "audiovisuales": [
@@ -39241,6 +39259,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "auxiliar": [
@@ -40757,6 +40787,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-36",
       "Artículo 36. Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "ausentarse": [
@@ -45037,6 +45073,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-12",
+      "Artículo 12. Adecuación de procedimientos."
     ]
   ],
   "auditadas": [
@@ -48713,6 +48755,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-39",
+      "Artículo 39. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "autentico": [
@@ -52259,6 +52313,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-60",
       "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2012-8374",
+      "title2",
+      "art-5",
+      "Artículo 5. Información contractual."
     ]
   ],
   "auditados": [
@@ -55033,6 +55093,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-77",
       "Artículo 77. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de información y control."
     ]
   ],
   "automoviles": [
@@ -57987,6 +58053,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "autores": [
@@ -58909,6 +58981,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-23",
       "Artículo 23. Transmisión de órdenes."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
     ]
   ],
   "autografa": [
@@ -60891,6 +60969,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-21",
       "Artículo 21 modificación del artículo 75.3 del texto re"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
     ]
   ],
   "automovil": [
@@ -66473,6 +66557,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-35",
       "Artículo 35. Personal de auditoría."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-55",
+      "Artículo 55. Competencias de la Asamblea General."
     ]
   ],
   "autocar": [
@@ -66783,6 +66873,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-8",
+      "Artículo 8. Del Adjunto."
     ]
   ],
   "auditiva": [
@@ -68663,6 +68759,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de prevención."
     ]
   ],
   "autoadministre": [
@@ -68985,6 +69087,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-34",
+      "Artículo 34. Personal del Área Metropolitana de Vigo."
     ]
   ],
   "autoctona": [
@@ -69635,6 +69749,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-15",
+      "Artículo 15. Plan rector de Uso y Gestión."
     ]
   ],
   "autorizan": [
@@ -71181,6 +71301,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones de comunicación de los audito"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title4",
+      "art-20",
+      "Artículo 20. Financiación y régimen económico."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-14",
+      "Artículo 14. Financiación y régimen económico y de cont"
     ]
   ],
   "aumentando": [
@@ -75135,6 +75267,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición."
     ]
   ],
   "aumenta": [
@@ -75625,6 +75769,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-29",
       "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-10",
+      "Artículo 10. Adición del artículo 76 bis al texto refun"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "aumentarse": [
@@ -76419,6 +76581,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. La Secretaría."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-17",
+      "Artículo 17. El secretario o la secretaria general."
     ]
   ],
   "auditado": [
@@ -78759,6 +78927,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-56",
+      "Artículo 56. Asambleas ordinarias y extraordinarias."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-60",
+      "Artículo 60. Causas de no elegibilidad."
     ]
   ],
   "autoproductores": [
@@ -79639,6 +79819,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "autenticos": [
@@ -84435,6 +84627,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias y funciones."
     ]
   ],
   "audicion": [
@@ -87049,6 +87247,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-44",
       "Artículo 44. Inspección ambiental."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "autenticado": [
@@ -89307,6 +89511,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Vías y tramos sujetos a canon."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "autopista": [
@@ -89435,6 +89645,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "audiciones": [
@@ -93547,6 +93763,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-24",
       "Artículo 24. Canon por utilización de los andenes y ter"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "autopromotor": [
@@ -94299,6 +94521,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-21",
       "Artículo 21. Responsables."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-35",
+      "Artículo 35. Colaboración en la detección."
     ]
   ],
   "autosostenida": [
@@ -94543,6 +94771,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación del título IV del texto refun"
     ]
   ],
   "auxiliarle": [
@@ -94863,6 +95097,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "autodesplegables": [
@@ -98273,6 +98513,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "aurreikusten": [
@@ -99481,6 +99727,26 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-24",
       "Artículo 24. Medios de comunicación."
+    ]
+  ],
+  "autopatronos": [
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ]
 };

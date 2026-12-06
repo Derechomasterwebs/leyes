@@ -24619,6 +24619,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "jugada": [
@@ -24705,6 +24735,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "jugadas": [
@@ -32615,6 +32651,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
     ]
   ],
   "juntas": [
@@ -39173,6 +39221,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-48",
       "Artículo 48. Asesoramiento y asistencia jurídica gratui"
+    ],
+    [
+      "BOE-A-2012-8374",
+      "title2",
+      "art-6",
+      "Artículo 6. Información al avalista."
     ]
   ],
   "jueces": [
@@ -44429,6 +44483,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-3",
+      "Artículo 3. Nombramiento y loma de posesión."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter del personal estadístico."
     ]
   ],
   "juventud": [
@@ -52985,6 +53051,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "justifica": [
@@ -57275,6 +57353,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en materia de violencia sobre la"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-26",
+      "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
     ]
   ],
   "juzgando": [
@@ -57801,6 +57885,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Las cargas administrativas."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de acceso a la casación ante el "
     ]
   ],
   "juicios": [
@@ -59581,6 +59671,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter del personal estadístico."
     ]
   ],
   "justificarla": [
@@ -59705,6 +59801,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Ayuda para favorecer el relevo generacional"
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "juntos": [
@@ -59947,6 +60049,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Mesas electorales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-60",
+      "Artículo 60. Causas de no elegibilidad."
     ]
   ],
   "juzgar": [
@@ -60835,6 +60943,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-81",
       "Artículo 81. Autorización o ratificación judicial."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "juzguen": [
@@ -61895,6 +62033,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-53",
       "Artículo 53. Instrumentos de consulta popular."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "juan": [
@@ -62247,6 +62421,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-11",
       "Artículo 11. Amortización de plazas en sectores no prio"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-96",
+      "Artículo 96. Modificación del texto refundido de la leg"
     ]
   ],
   "juzgada": [
@@ -62875,6 +63055,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-52",
       "Artículo 52. Resolución, forma de pago y justificación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "justipreciados": [
@@ -64281,6 +64467,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "justificare": [
@@ -64639,6 +64831,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Personas dependientes económicamente y sus "
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-17",
+      "Artículo 17. Limitaciones."
     ]
   ],
   "justificandola": [
@@ -64907,6 +65105,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-48",
       "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
     ]
   ],
   "jugar": [
@@ -66101,6 +66305,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "jubile": [
@@ -67555,6 +67765,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-47",
+      "Artículo 47. Representantes de los territorios históric"
     ]
   ],
   "juntero": [

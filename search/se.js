@@ -6891,6 +6891,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-151",
       "Artículo 151. Financiación de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2012-5922",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "sector": [
@@ -33369,6 +33375,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-39",
+      "Artículo 39. Modificación del capítulo I del título XXI"
     ]
   ],
   "sexies": [
@@ -34957,6 +34969,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-septies",
+      "Artículo 3 septies. Caducidad."
     ]
   ],
   "sexual": [
@@ -39247,6 +39265,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-24",
       "Artículo 24. Informe de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento para el desarrollo de una act"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "separar": [
@@ -40107,6 +40143,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Atribuciones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "semana": [
@@ -60047,6 +60095,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25. Jornada laboral."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ],
   "semestral": [
@@ -61689,6 +61743,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido económico del tramo personal y f"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
     ]
   ],
   "sesgos": [
@@ -96311,6 +96371,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24-bis",
+      "Artículo 24 bis. Sanciones por infracciones múltiples."
     ]
   ],
   "senalarse": [
@@ -97539,6 +97605,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Fijación de tiempos máximos de acceso."
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "sensorial": [
@@ -99981,6 +100053,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-110",
       "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "serian": [
@@ -104635,6 +104713,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-33",
       "Artículo 33. Contratos mixtos."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "seleccionados": [
@@ -106309,6 +106393,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-39",
       "Artículo 39. Adopción de acuerdos en la asamblea genera"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-50",
+      "Artículo 50. Convocatoria y constitución de la asamblea"
     ]
   ],
   "senalamiento": [
@@ -108943,6 +109033,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-8",
       "Artículo 8. Definición, objeto y función de los Program"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "seleccionara": [
@@ -111795,6 +111891,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-112",
       "Artículo 112. Carrera investigadora."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativa y declaración de una actuación t"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "seleccionadas": [
@@ -119303,6 +119411,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title3",
+      "art-5",
+      "Artículo 5. Reducción de cargas administrativas."
     ]
   ],
   "separador": [
@@ -122047,6 +122161,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-25",
+      "Artículo 25. Otras contingencias."
     ]
   ],
   "sedicion": [
@@ -126681,6 +126801,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Conflictos de intereses e incompatibilidad"
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
     ]
   ],
   "severidad": [
@@ -128501,6 +128639,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "sectorialmente": [
@@ -131985,6 +132129,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-17",
+      "Artículo 17. Planificación y gestión de los controles."
     ]
   ],
   "serofobia": [
@@ -133339,6 +133495,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-24",
       "Artículo 24. Plan de Apoyo a la Creación de Empresas."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-13",
+      "Artículo 13. Plan de Apoyo a la Actividad Emprendedora."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
     ]
   ],
   "sepa": [
@@ -135223,6 +135391,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title12",
       "art-232",
       "Artículo 232. Tasa T-7. Aparcamiento."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "semestres": [
@@ -136687,6 +136861,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-23",
       "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "secundariamente": [
@@ -137213,6 +137393,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "seiscientos": [
@@ -137503,6 +137695,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "separen": [
@@ -141943,6 +142141,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "separarlos": [
@@ -142837,6 +143041,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación del Fondo de Capital Semilla Mixt"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
     ]
   ],
   "seleccionador": [
@@ -144327,6 +144543,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "semejanza": [
@@ -151919,6 +152141,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "serch": [
@@ -157263,6 +157491,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-27",
       "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano de dirección y coordinación."
     ]
   ],
   "semantico": [
@@ -158757,6 +158991,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
     ]
   ],
   "segmentaran": [
@@ -161637,6 +161877,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-42",
       "Artículo 42. Reparcelación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-27",
+      "Artículo 27. Mapa de bibliotecas públicas de Galicia."
     ]
   ],
   "sexualidades": [
@@ -164749,6 +164995,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "semaforicas": [
@@ -168185,6 +168437,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ]
+  ],
+  "sefardis": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ]
 };

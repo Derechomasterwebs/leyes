@@ -1239,6 +1239,18 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-12",
+      "Artículo 12. Financiación pública para la creación y la"
     ]
   ],
   "sgipyme": [

@@ -4187,6 +4187,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-23",
       "Artículo 23. Baja obligatoria del socio."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones."
     ]
   ],
   "piden": [
@@ -10225,6 +10231,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-69",
       "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-35",
+      "Artículo 35. Modificación del capítulo III del título X"
     ]
   ],
   "piedra": [
@@ -10867,6 +10885,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-16",
       "Artículo 16. Financiación del Plan gallego de investiga"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title6",
+      "art-19",
+      "Artículo 19. Instrumentación del principio de transpare"
     ]
   ],
   "piscinas": [
@@ -17493,6 +17517,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-21",
       "Artículo 21. Hipódromos, pistas hípicas y canódromos."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
     ]
   ],
   "pignorado": [
@@ -17557,6 +17593,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-26",
       "Artículo 26. Titularidad."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "piscifactorias": [
@@ -23197,6 +23239,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-569-20",
       "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "pignorada": [

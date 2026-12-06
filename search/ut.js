@@ -19589,6 +19589,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de especial protección."
     ]
   ],
   "uti": [
@@ -20035,6 +20041,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-139",
       "Artículo 139. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "uterinos": [

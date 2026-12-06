@@ -52261,6 +52261,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "estibadora": [
@@ -88867,6 +88873,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-25",
       "Artículo 25. Observatorio Vasco del Tercer Sector Socia"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "estudiantil": [
@@ -89223,6 +89235,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-104",
       "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
     ]
   ],
   "especificar": [
@@ -90253,6 +90271,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-34",
       "Artículo 34. Estructura orgánica de las Direcciones Gen"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "estructuradas": [
@@ -113571,6 +113595,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-24",
       "Artículo 24. Estatus jurídico del catalán en la Unión E"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "estricto": [
@@ -130645,6 +130681,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-58",
       "Artículo 58. Áreas y criterios de actuación aplicables "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
     ]
   ],
   "estella": [
@@ -132205,6 +132247,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-14",
       "Artículo 14. Elección y nombramiento del Consejo de Adm"
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "estructuracion": [
@@ -132861,6 +132909,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Registro de Agentes del Sistema Gallego de "
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "escolares": [
@@ -141993,6 +142047,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidad de la cooperativa."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-11",
+      "Artículo 11. Informe de impacto en la competencia y en "
     ]
   ],
   "estipulados": [
@@ -142565,6 +142625,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-13",
       "Artículo 13. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejecución de la actuación territorial estra"
     ]
   ],
   "estipulado": [
@@ -143751,6 +143817,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Objetivos de la seguridad artesana."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title4",
+      "art-31",
+      "Artículo 31. Bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-9",
+      "Artículo 9. Servicios integrales de apoyo a la creación"
     ]
   ],
   "escritura": [
@@ -147601,6 +147685,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "estipulada": [
@@ -157821,6 +157911,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Catálogo de juegos y apuestas."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "esencialmente": [
@@ -160671,6 +160767,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-156",
       "Artículo 156. Finalidades."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "escape": [
@@ -165509,6 +165611,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-60",
+      "Artículo 60. Principios de inversión."
     ]
   ],
   "estampas": [
@@ -166297,6 +166405,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-4",
       "Artículo 4. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-38",
+      "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-12",
+      "Artículo 12"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "esquejes": [
@@ -171497,6 +171623,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-42",
       "Artículo 42. Proceso de racionalización administrativa "
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias y funciones."
     ]
   ],
   "estampen": [
@@ -172341,6 +172473,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-60",
       "Artículo 60. Impugnación."
+    ],
+    [
+      "BOE-A-2012-8374",
+      "title2",
+      "art-4",
+      "Artículo 4. Oferta vinculante."
     ]
   ],
   "estampilla": [
@@ -174379,6 +174517,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "estimare": [
@@ -174891,6 +175035,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-71",
       "Artículo 71. Devolución del bien y otros efectos de la "
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "estimaren": [
@@ -176179,6 +176329,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-59",
       "Artículo 59. Acceso a la energía eléctrica mediante aut"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "escalon": [
@@ -176857,6 +177013,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido mínimo del Plan gallego de inves"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-quater",
+      "Artículo 3 quater. Determinaciones y documentación."
     ]
   ],
   "estructuralmente": [
@@ -178481,6 +178643,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "estampillado": [
@@ -182499,6 +182667,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "estudien": [
@@ -185959,6 +186133,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-33",
       "Artículo 33. Clases de asamblea general."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "estribo": [
@@ -186319,6 +186499,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-21",
       "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-90",
+      "Artículo 90. Modificación de la Ley 12/1981."
     ]
   ],
   "espontaneamente": [
@@ -190395,6 +190581,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-20",
       "Artículo 20. Condiciones de implantación de aplicación "
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-27",
+      "Artículo 27. Naturaleza de las prestaciones."
     ]
   ],
   "escalonada": [
@@ -190847,6 +191039,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-36",
       "Artículo 36. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-19",
+      "Artículo 19. De la forma."
     ]
   ],
   "estorba": [
@@ -191175,6 +191373,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-83",
       "Artículo 83. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "estimo": [
@@ -193321,6 +193525,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-42",
+      "Artículo 42. Sistema de información sobre el dopaje en "
     ]
   ],
   "esfuercen": [
@@ -196065,6 +196275,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "estipular": [
@@ -198013,6 +198229,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Consumo y utilización de determinados prod"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "escolarizarse": [
@@ -200617,6 +200839,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-64",
       "Artículo 64. Medidas económicas de fomento."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "estaticos": [
@@ -203763,6 +203991,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-24",
       "Artículo 24. Eventos deportivos."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title8",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "escayola": [
@@ -213951,6 +214185,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "estereotipados": [
@@ -216611,6 +216851,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-59",
       "Artículo 59. Valoraciones de riesgos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "esponsorizacion": [
@@ -218459,6 +218705,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-75",
       "Artículo 75. Personal especializado."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativa y declaración de una actuación t"
     ]
   ],
   "estuarios": [
@@ -219497,6 +219749,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "estacionario": [
@@ -221513,6 +221771,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-41",
       "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-37",
+      "Artículo 37. Escisión de las entidades de previsión soc"
     ]
   ],
   "escindidas": [
@@ -228033,6 +228297,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "espinareda": [
@@ -229661,6 +229931,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "escenificacion": [
@@ -230731,6 +231007,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-71",
       "Artículo 71. Memoria de las actividades arqueológicas y"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "espeleologicas": [
@@ -232051,6 +232333,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Estadística y estudios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-10",
+      "Artículo 10. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-28",
+      "Artículo 28. Creación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias."
     ]
   ],
   "estandolos": [
@@ -233181,6 +233481,144 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ]
+  ],
+  "estadistika": [
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-2",
+      "Artículo 2. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-6",
+      "Artículo 6. El Plan Vasco de Estadística."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter del personal estadístico."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-26",
+      "Artículo 26. Configuración."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-27",
+      "Artículo 27. Regulación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-31",
+      "Artículo 31. La Dirección General."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-32",
+      "Artículo 32. Hacienda."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación y Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-35",
+      "Artículo 35. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-36",
+      "Artículo 36. Medios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-37",
+      "Artículo 37. Creación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-38",
+      "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-40",
+      "Artículo 40. Funcionamiento y Medios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-41",
+      "Artículo 41. Estadística de los Territorios Históricos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-42",
+      "Artículo 42. Estadística de otros Entes Públicos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-44",
+      "Artículo 44. Información."
+    ]
+  ],
+  "estatiska": [
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-30",
+      "Artículo 30. Organización."
+    ]
+  ],
+  "estuarino": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ]
 };

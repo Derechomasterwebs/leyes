@@ -21793,6 +21793,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "publicitarias": [
@@ -26487,6 +26493,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-55",
       "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "publicado": [
@@ -37235,6 +37247,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-18",
       "Artículo 18. Reconocimientos públicos."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "pueblo": [
@@ -42105,6 +42123,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-18",
       "Artículo 18. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "puentes": [
@@ -50951,6 +50975,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-148",
       "Artículo 148. Descalificación de sociedades cooperativa"
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "purificado": [
@@ -51679,6 +51709,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
     ]
   ],
   "publiciten": [
@@ -54665,6 +54707,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "publicaren": [

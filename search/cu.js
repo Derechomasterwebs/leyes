@@ -46579,6 +46579,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-29",
+      "Artículo 29. Nacimiento del derecho."
     ]
   ],
   "cuentan": [
@@ -52871,6 +52883,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-61",
       "Artículo 61. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "culminara": [
@@ -53843,6 +53861,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cumplimentacion": [
@@ -56743,6 +56767,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title5",
+      "art-48",
+      "Artículo 48. Obligación de declaración de datos relativ"
     ]
   ],
   "cuantificables": [
@@ -58729,6 +58759,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-78",
       "Artículo 78. Efectos accesorios de las sanciones."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-38",
+      "Artículo 38. Disolución de las entidades de previsión s"
     ]
   ],
   "cumpliran": [
@@ -64581,6 +64617,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-30",
       "Artículo 30. Seguros."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos de los planes de previsión soci"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-25",
+      "Artículo 25. Otras contingencias."
     ]
   ],
   "cualificados": [
@@ -67179,6 +67239,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-109",
       "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-33",
+      "Artículo 33. Estatutos."
     ]
   ],
   "culpa": [
@@ -75673,6 +75739,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-77",
       "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title6",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "cubiertos": [
@@ -77875,6 +77953,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-16",
+      "Artículo 16. Conservación de la información."
     ]
   ],
   "cualitativos": [
@@ -82495,6 +82579,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-19",
       "Artículo 19. Informes y dictámenes preceptivos de carác"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "custodien": [
@@ -89717,6 +89807,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Análisis de la demanda y grado de satisfacc"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "cualitativas": [
@@ -90869,6 +90965,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-19",
       "Artículo 19. Definición y composición de las mesas de c"
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title4",
+      "art-15",
+      "Artículo 15. Idoneidad de la contratación."
     ]
   ],
   "cumpliria": [
@@ -94783,6 +94885,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Evaluación normativa y adaptación de la no"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "cubren": [
@@ -94959,6 +95067,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-16",
       "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación."
     ]
   ],
   "curve": [
@@ -96409,6 +96523,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-21",
       "Artículo 21. Responsables."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "cuantificar": [
@@ -101087,6 +101207,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "cumplidamente": [
@@ -102539,6 +102671,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-59",
       "Artículo 59. Estatuto jurídico de los miembros del Cons"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-5",
+      "Artículo 5. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "cubre": [
@@ -108591,6 +108741,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del artículo 69 del texto refu"
     ]
   ],
   "cup": [
@@ -109575,6 +109737,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-112-bis",
       "Artículo 112 bis. Suspensión condicional y remisión de "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title5",
+      "art-48",
+      "Artículo 48. Obligación de declaración de datos relativ"
     ]
   ],
   "curatelar": [
@@ -110763,6 +110931,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-13",
+      "Artículo 13. Plan de Apoyo a la Actividad Emprendedora."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de gobierno metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de cooperación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan metropolitano."
     ]
   ],
   "cuadriciclos": [
@@ -112233,6 +112431,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
     ]
   ],
   "cups": [
@@ -113059,6 +113269,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejercicio indirecto de la actividad financ"
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "curativos": [
@@ -114355,6 +114577,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-41",
       "Artículo 41. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-69",
+      "Artículo 69. Sanciones."
     ]
   ],
   "cualitativamente": [
@@ -114853,6 +115081,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la consejería competente en"
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cultivada": [
@@ -115253,6 +115487,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title4",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "cunicultura": [
@@ -117747,6 +117993,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cumplimientos": [
@@ -118083,6 +118335,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Abstención."
     ]
   ],
   "cualifica": [
@@ -118577,6 +118835,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-14",
       "Artículo 14. Movimientos en los fondos de reserva."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-56",
+      "Artículo 56. Asambleas ordinarias y extraordinarias."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-69",
+      "Artículo 69. Comisión de Obra Social"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-70",
+      "Artículo 70. Participación en la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-71",
+      "Artículo 71. Participación en el Consejo de Administrac"
     ]
   ],
   "cuidadores": [
@@ -119347,6 +119641,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-27",
       "Art. 27."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones leves."
     ]
   ],
   "cumbre": [
@@ -119517,6 +119817,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-23",
       "Artículo 23. Comunidad de Trabajo Galicia-Norte de Port"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cuatrienio": [
@@ -122087,6 +122393,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "culo": [
@@ -122691,6 +123003,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito material de la Estadística de la Com"
     ]
   ],
   "cuatrocientos": [
@@ -126323,6 +126641,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Planificación."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-8",
+      "Artículo 8. Coordinación de políticas de apoyo a empren"
     ]
   ],
   "cumeno": [
@@ -128279,6 +128603,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-7",
+      "Artículo 7. Área de interés arqueológico."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
     ]
   ],
   "cupula": [
@@ -128699,6 +129035,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Elaboración, aprobación y efectos de los pl"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cuidada": [
@@ -129353,6 +129695,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Taxímetro."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo I del título XIV"
     ]
   ],
   "cuesta": [
@@ -129855,6 +130203,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Sindicato de cuotapartícipes."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-70",
+      "Artículo 70. Participación en la Asamblea General."
     ]
   ],
   "cumulonimbo": [
@@ -130429,6 +130783,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23",
       "Artículo 23. Deber de conservación y uso."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "culares": [
@@ -130653,6 +131013,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "cunos": [

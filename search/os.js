@@ -7397,6 +7397,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-56",
       "Artículo 56. Asamblea general."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-29",
+      "Artículo 29. Sanciones por dolo o negligencia."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de patrimonio y contratación."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "ostentaria": [
@@ -8513,6 +8531,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-29",
       "Artículo 29. Cálculo y atribución del impuesto compleme"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-21",
+      "Artículo 21. Pleno."
     ]
   ],
   "oscilar": [

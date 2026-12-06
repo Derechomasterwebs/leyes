@@ -1599,6 +1599,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. Atribuciones como titular de la jefatura d"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "guias": [
@@ -4639,6 +4645,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-53",
       "Artículo 53. Régimen del personal al servicio de las ma"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "guardadoras": [
@@ -7241,6 +7259,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-110",
       "Artículo 110. Sistemas selectivos para la promoción int"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter del personal estadístico."
     ]
   ],
   "guardar": [
@@ -12821,6 +12863,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y deberes del presidente."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "guarderia": [
@@ -13225,6 +13273,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title13",
       "art-106",
       "Artículo 106. Denuncias."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-15",
+      "Artículo 15. Plan rector de Uso y Gestión."
     ]
   ],
   "gubernamental": [
@@ -13401,6 +13461,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-35",
       "Artículo 35. Conceptos."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-15",
+      "Artículo 15. Secreto."
     ]
   ],
   "guipuzcoa": [
@@ -13511,6 +13577,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "gubernativo": [
@@ -18499,6 +18583,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "gula": [
@@ -20563,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title8",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "guatemala": [
@@ -21105,6 +21201,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "guizaburuaga": [
@@ -21113,6 +21215,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "guardarlo": [

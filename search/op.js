@@ -18913,6 +18913,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "optara": [
@@ -28381,6 +28387,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-31",
       "Artículo 31. Expulsión."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "opere": [
@@ -33337,6 +33349,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-12",
       "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-20",
+      "Artículo 20. Microcréditos."
     ]
   ],
   "opcionalmente": [
@@ -35061,6 +35079,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la garantía."
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "opticos": [
@@ -41207,6 +41231,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-30",
       "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-21",
+      "Artículo 21. Empresas operadoras de máquinas de juego."
     ]
   ],
   "operadora": [
@@ -42037,6 +42073,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones en materia de contratación ag"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-21",
+      "Artículo 21. Empresas operadoras de máquinas de juego."
     ]
   ],
   "optima": [
@@ -46965,6 +47007,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-58",
       "Artículo 58. Aprendizaje en la enseñanza reglada."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Suspensión provisional."
     ]
   ],
   "operados": [
@@ -47917,6 +47965,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
     ]
   ],
   "opuestos": [

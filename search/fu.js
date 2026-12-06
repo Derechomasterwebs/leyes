@@ -23603,6 +23603,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del plan o proyect"
     ]
   ],
   "fundamentada": [
@@ -24367,6 +24373,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y fines del Sistema universitario"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-37",
+      "Artículo 37. Intervención."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación Estadística."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "fundamento": [
@@ -31335,6 +31359,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-19",
       "Artículo 19. Fines."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-7",
+      "Artículo 7. Absorciones y fusiones."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "futuros": [
@@ -33615,6 +33651,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Patronos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-9",
+      "Artículo 9. Fusión con disolución."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-46",
+      "Artículo 46. Representantes de entidades fundadoras y c"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-50",
+      "Artículo 50. Representantes de las corporaciones munici"
     ]
   ],
   "funcionalidades": [
@@ -35291,6 +35369,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "fumar": [
@@ -44261,6 +44345,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen Jurídico aplicable a la universidad"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de acceso a la casación ante el "
     ]
   ],
   "fundacionales": [
@@ -45393,6 +45489,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación, supresión o fusión de mancom"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-9",
+      "Artículo 9. Fusión con disolución."
     ]
   ],
   "fundados": [
@@ -50175,6 +50277,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "fundamentadas": [
@@ -53903,6 +54011,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-52",
       "Artículo 52. Planificación y gestión del personal."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-36",
+      "Artículo 36. Fusión de las entidades de previsión socia"
     ]
   ],
   "funcionen": [
@@ -56035,6 +56149,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Directrices generales sobre operaciones de "
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-7",
+      "Artículo 7. Absorciones y fusiones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro de Cajas de Ahorros."
     ]
   ],
   "funcionariado": [
@@ -58137,6 +58263,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-28",
       "Artículo 28. Planificación y programación."
+    ],
+    [
+      "BOE-A-2012-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Resoluciones recurribles e infracciones ale"
     ]
   ],
   "funerarios": [
@@ -60577,6 +60709,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-52",
       "Artículo 52. Modificación de la Ley 1/2007, de 12 de fe"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-5",
+      "Artículo 5. Inicio de la actividad."
     ]
   ],
   "fusione": [
@@ -61507,6 +61645,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-16",
       "Artículo 16. Penal del Fuerte Alfonso XII."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "fundadora": [
@@ -61611,6 +61755,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de suplencia y de nombramiento d"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-44",
+      "Artículo 44. Principios generales de los órganos de gob"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-46",
+      "Artículo 46. Representantes de entidades fundadoras y c"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
     ]
   ],
   "futbolisticas": [
@@ -62271,6 +62433,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "fueleu": [

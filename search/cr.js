@@ -10339,6 +10339,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-17",
+      "Artículo 17. Locales de apuestas."
     ]
   ],
   "cruces": [
@@ -13779,6 +13797,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-51",
       "Artículo 51. Medidas de cooperación y coordinación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "creadas": [
@@ -25815,6 +25839,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-118",
       "Artículo 118. Objeto y normativa aplicable."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "criticas": [
@@ -29441,6 +29471,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-62",
       "Artículo 62. Emergencias derivadas de actuaciones crimi"
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "crucen": [
@@ -30065,6 +30101,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Extinción de la unión de hecho y cancelació"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-21",
+      "Artículo 21. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "credenciales": [
@@ -30601,6 +30649,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-62",
       "Artículo 62. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "creaciones": [
@@ -30975,6 +31035,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-10",
       "Artículo 10. Difusión del patrimonio lingüístico aragon"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "creibles": [
@@ -33935,6 +34007,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-50",
       "Artículo 50. De los avales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-32",
+      "Artículo 32. Competencia sancionadora."
     ]
   ],
   "criptografica": [
@@ -36897,6 +36975,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-34",
       "Artículo 34. Criterios con relación a las actuaciones d"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "cronicas": [
@@ -38281,6 +38365,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-35",
       "Artículo 35. De los derechos de las personas menores de"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del título IV del texto refun"
     ]
   ],
   "criminalizacion": [
@@ -41701,6 +41797,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-37",
       "Artículo 37. Financiación privada, mecenazgo y crowdfun"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
     ]
   ],
   "crowdlending": [
@@ -47635,6 +47737,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "cripcion": [

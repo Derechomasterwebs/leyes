@@ -283,6 +283,24 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-34",
+      "Artículo 34. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-35",
+      "Artículo 35. Modificación del capítulo III del título X"
     ]
   ],
   "xvi": [

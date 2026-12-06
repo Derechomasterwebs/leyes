@@ -3333,6 +3333,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-40",
       "Artículo 40. Funciones de los/las vocales."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "rubrica": [
@@ -4133,6 +4139,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title4",
+      "art-15",
+      "Artículo 15. Fondo de contingencia."
     ]
   ],
   "rurales": [
@@ -6797,6 +6809,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Deber de edificar y plazo."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "ruptura": [
@@ -7561,6 +7579,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-23",
+      "Artículo 23. Otros derechos de los socios, complementar"
     ]
   ],
   "ruinosas": [
@@ -12425,6 +12449,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-156-4",
       "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "rubricas": [
@@ -13449,6 +13479,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-76",
       "Artículo 76. Solicitud."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "rumania": [
@@ -13641,6 +13677,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ruralidad": [
@@ -14049,6 +14091,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-57",
       "Artículo 57. Obras ruinosas."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "rubricados": [
@@ -14163,6 +14211,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-257",
       "Artículo 257."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición."
     ]
   ],
   "rutinarias": [
@@ -14743,6 +14797,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "rutina": [
@@ -15755,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-64",
       "Artículo 64. Actividades arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ruderal": [

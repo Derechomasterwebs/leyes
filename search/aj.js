@@ -16269,6 +16269,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-52",
       "Artículo 52. Resolución, forma de pago y justificación."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-25",
+      "Artículo 25. Otras contingencias."
     ]
   ],
   "ajustaren": [
@@ -16627,6 +16633,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ajustarla": [
@@ -17317,6 +17329,20 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-52",
       "Artículo 52. Las campañas de promoción deportiva."
+    ]
+  ],
+  "ajangiz": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ]
 };

@@ -17613,6 +17613,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-56",
       "Artículo 56. Medidas para el acceso a la vivienda y res"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "humanizacion": [
@@ -19203,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-11",
       "Artículo 11. Tutela del derecho de acceso a la cultura "
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "huertos": [
@@ -19853,6 +19865,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "hungria": [

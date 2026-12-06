@@ -30237,6 +30237,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-69",
       "Artículo 69. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "terrorismo": [
@@ -44645,6 +44651,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-51",
       "Artículo 51. Centros museísticos cabecera de la Red Mus"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "tercio": [
@@ -47431,6 +47449,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-41",
       "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "tenido": [
@@ -54377,6 +54407,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-110",
       "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-29",
+      "Artículo 29. Prescripción."
     ]
   ],
   "temas": [
@@ -70041,6 +70077,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-13",
       "Artículo 13. Medidas previas, provisionales o coetáneas"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-39",
+      "Artículo 39. Proceso de liquidación."
     ]
   ],
   "telematicas": [
@@ -70817,6 +70859,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title3",
+      "art-7",
+      "Artículo 7. Accesibilidad normativa."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "telematicamente": [
@@ -79943,6 +79997,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
     ]
   ],
   "telecomunicacion": [
@@ -84155,6 +84215,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-18",
       "Artículo 18. Participación en el Pleno."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "termica": [
@@ -87471,6 +87537,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-15",
       "Artículo 15. Teléfono de emergencias 1-1-2."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ],
   "teleasistencia": [
@@ -92229,6 +92301,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-28",
       "Artículo 28. Modificación de la Ley de Cantabria 9/2010"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "templo": [
@@ -112063,6 +112141,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "testifical": [
@@ -114183,6 +114267,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Usos que favorecen el desarrollo de la act"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "teledisparo": [
@@ -116425,6 +116515,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenidos curriculares."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-4",
+      "Artículo 4. Universidad."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-9",
+      "Artículo 9. Incorporación de iniciativas en los proceso"
     ]
   ],
   "teleformacion": [
@@ -118027,6 +118141,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "termicos": [
@@ -122607,6 +122727,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "telegraficas": [
@@ -126137,6 +126263,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "televisivos": [
@@ -128271,6 +128403,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Territorialización y especialización de lo"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-50",
+      "Artículo 50. Representantes de las corporaciones munici"
     ]
   ],
   "terraza": [
@@ -130581,6 +130725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Territorialización y especialización de lo"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "telepeaje": [
@@ -130943,6 +131093,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-59",
       "Artículo 59. Colaboración contra redes organizadas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-35",
+      "Artículo 35. Colaboración en la detección."
     ]
   ],
   "teresado": [
@@ -131225,6 +131381,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-22",
       "Artículo 22. Coeducación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
     ]
   ],
   "techa": [
@@ -135725,6 +135887,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "televisada": [
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ]
 };

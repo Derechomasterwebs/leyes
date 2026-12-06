@@ -6675,6 +6675,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-35",
       "Artículo 35. Programas de apoyo."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacitación y responsabilidad social empre"
     ]
   ],
   "tutorizado": [
@@ -7513,6 +7519,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-34",
       "Artículo 34. Medidas de apoyo."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "tutora": [
@@ -26017,6 +26035,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-9",
+      "Artículo 9. Incorporación de iniciativas en los proceso"
     ]
   ],
   "tutoras": [

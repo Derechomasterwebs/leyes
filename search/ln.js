@@ -141,6 +141,30 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title8",
       "art-34",
       "Artículo 34. Protección de los jóvenes."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-decimo",
+      "Artículo décimo."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-26",
+      "Artículo 26. Configuración."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación y Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-35",
+      "Artículo 35. Composición y organización interna."
     ]
   ],
   "lnr": [
@@ -331,6 +355,14 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento y apoyo institucional."
+    ]
+  ],
+  "lnicio": [
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación telemática de creación de empr"
     ]
   ]
 };

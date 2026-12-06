@@ -31027,6 +31027,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-54",
+      "Artículo 54. Funciones de la junta de gobierno."
     ]
   ],
   "valorado": [
@@ -36765,6 +36771,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-14",
       "Artículo 14. Patrimonio."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "valorarse": [
@@ -46741,6 +46753,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "variabilidad": [
@@ -47909,6 +47927,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "vacios": [
@@ -48801,6 +48825,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-34",
       "Artículo 34. Efectos de la declaración de impacto ambie"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "variedades": [
@@ -50703,6 +50733,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-5",
+      "Artículo 5. Colaboración, comprobación e inspección."
     ]
   ],
   "valorarlos": [
@@ -51353,6 +51389,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "vallado": [
@@ -61765,6 +61807,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-30",
       "Artículo 30. Creación del Registro."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title9",
+      "art-42",
+      "Artículo 42. Creación de un plan de previsión social."
     ]
   ],
   "vabt": [
@@ -62979,6 +63027,48 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-63",
       "Artículo 63. Comisión de Seguridad Vial de Euskadi."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-17",
+      "Artículo 17. Características."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title6",
+      "art-16",
+      "Artículo 16. El órgano de Coordinación Tributaria."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title6",
+      "art-36",
+      "Artículo 36. Composición."
     ]
   ],
   "valija": [
@@ -69543,6 +69633,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "vaguen": [
@@ -69833,6 +69929,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-53",
       "Artículo 53."
+    ]
+  ],
+  "validan": [
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
     ]
   ]
 };

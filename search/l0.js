@@ -29,6 +29,12 @@ window.BOE_SEARCH_SHARDS["l0"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title6",
+      "art-108",
+      "Artículo 108."
     ]
   ]
 };

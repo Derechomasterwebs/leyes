@@ -28073,6 +28073,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "factores": [
@@ -43289,6 +43295,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title3",
+      "art-17",
+      "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de "
     ]
   ],
   "facil": [
@@ -46063,6 +46075,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-29",
       "Artículo 29. Inspección y control de las actividades de"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ],
   "favoreceran": [
@@ -52937,6 +52955,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "facilitadas": [
@@ -53539,6 +53563,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-18",
+      "Artículo 18. Publicidad y Difusión."
     ]
   ],
   "favorecera": [
@@ -59249,6 +59279,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-31",
       "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
     ]
   ],
   "falte": [
@@ -63745,6 +63781,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-40",
       "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "factico": [
@@ -71555,6 +71597,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-23",
       "Artículo 23. Aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrocinio de deportistas y entidades."
     ]
   ],
   "facilitan": [
@@ -73367,6 +73415,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-27",
+      "Artículo 27. Sanciones a médicos, médicas y demás perso"
     ]
   ],
   "farmacologicos": [
@@ -77401,6 +77455,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones por incumplimiento de los req"
+    ],
+    [
+      "BOE-A-2012-7446",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sancionadoras en materia de industri"
     ]
   ],
   "fabricarse": [
@@ -81669,6 +81729,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-21",
+      "Artículo 21. Ingreso por el sustituto del contribuyente"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 75 del texto refu"
     ]
   ],
   "faltan": [
@@ -83313,6 +83385,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad comercial mayorista."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-43",
+      "Artículo 43. Modificación del título XXI del texto refu"
     ]
   ],
   "farmaceutico": [
@@ -88237,6 +88315,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-48",
       "Artículo 48. Asesoramiento y asistencia jurídica gratui"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las personas titulares de l"
     ]
   ],
   "facilitarlos": [
@@ -89695,6 +89779,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Juventud, creatividad y espíritu emprendedo"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-63",
+      "Artículo 63. Inspección."
     ]
   ],
   "facto": [
@@ -92633,6 +92723,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title15",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "falleciese": [
@@ -94993,6 +95089,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-31",
       "Artículo 31. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-74",
+      "Artículo 74. Solicitud de información."
     ]
   ],
   "favoreciese": [
@@ -95305,6 +95407,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title20",
       "art-208",
       "Artículo 208."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "facilitare": [
@@ -96099,6 +96207,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ],
   "farmacognosia": [
@@ -96875,6 +96989,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del artículo 66 del texto refu"
     ]
   ],
   "facsimilar": [
@@ -96921,6 +97041,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "facultandola": [

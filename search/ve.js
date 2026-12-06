@@ -13801,6 +13801,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-41",
       "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-15",
+      "Artículo 15. Secreto."
     ]
   ],
   "verificacion": [
@@ -22753,6 +22759,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "velaran": [
@@ -27363,6 +27375,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos de creación de cámaras."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "versar": [
@@ -31513,6 +31531,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "veintidos": [
@@ -50153,6 +50183,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "veran": [
@@ -52385,6 +52421,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "vendedores": [
@@ -60011,6 +60053,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Estudios de paisaje."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "verificarse": [
@@ -63903,6 +63951,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-59",
       "Artículo 59. Procedimiento de pago y compensación de de"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ],
   "venzan": [
@@ -64067,6 +64121,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-121",
       "Artículo 121. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
     ]
   ],
   "venderlos": [
@@ -70393,6 +70453,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-83",
       "Artículo 83. Competencias de la Xunta de Galicia."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32-bis",
+      "Artículo 32 bis."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vertederos": [
@@ -79037,6 +79109,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. De la coordinación con la Administración l"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "velando": [
@@ -80815,6 +80893,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-19",
       "Artículo 19. Del derecho a la sanidad y a la protección"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de la Administración Pública "
     ]
   ],
   "vendida": [
@@ -85243,6 +85327,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-75",
       "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-14",
+      "Artículo 14. Inexactitud."
     ]
   ],
   "ventilaran": [
@@ -86615,6 +86705,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-25",
       "Artículo 25. Simplificación administrativa para la crea"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación telemática de creación de empr"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-11",
+      "Artículo 11. Distribución geográfica de puntos de activ"
     ]
   ],
   "verticalmente": [
@@ -90567,6 +90669,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-28",
       "Artículo 28. Enseñanzas."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "verla": [
@@ -93265,6 +93373,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-5536",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "vertidas": [
@@ -100099,6 +100213,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-5-4",
       "Artículo 5. Inhabilitación para el servicio."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo I del título XIV"
     ]
   ],
   "ventana": [
@@ -104385,6 +104505,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
     ]
   ],
   "veiasa": [
@@ -104867,6 +104993,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-26",
       "Artículo 26. Profesionalidad, competencia y plena dedic"
+    ]
+  ],
+  "velandose": [
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-28",
+      "Artículo 28. Declaración de utilidad pública de los bie"
     ]
   ]
 };

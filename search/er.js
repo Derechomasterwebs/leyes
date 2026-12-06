@@ -6365,6 +6365,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-65",
       "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-28",
+      "Artículo 28. Modificación del título XII del texto refu"
     ]
   ],
   "erasmus": [
@@ -7703,6 +7709,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ergonomia": [
@@ -8601,6 +8613,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-62",
       "Artículo 62. Emergencias derivadas de actuaciones crimi"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title5",
+      "art-34",
+      "Artículo 34. Inspección y control."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title5",
+      "art-35",
+      "Artículo 35. Unidad de Juego y Espectáculos."
     ]
   ],
   "eresma": [
@@ -9443,6 +9467,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "errenteria": [
@@ -9957,6 +9987,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ereno": [
@@ -9965,6 +10007,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "erakundea": [
@@ -9973,6 +10027,132 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-19",
       "Artículo 19. Estadística y estudios."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-2",
+      "Artículo 2. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-10",
+      "Artículo 10. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-15",
+      "Artículo 15. Carácter del personal estadístico."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-26",
+      "Artículo 26. Configuración."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-27",
+      "Artículo 27. Regulación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-28",
+      "Artículo 28. Creación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-30",
+      "Artículo 30. Organización."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-31",
+      "Artículo 31. La Dirección General."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-32",
+      "Artículo 32. Hacienda."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-35",
+      "Artículo 35. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-36",
+      "Artículo 36. Medios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-38",
+      "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-40",
+      "Artículo 40. Funcionamiento y Medios."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-41",
+      "Artículo 41. Estadística de los Territorios Históricos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-42",
+      "Artículo 42. Estadística de otros Entes Públicos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title3",
+      "art-44",
+      "Artículo 44. Información."
     ]
   ],
   "errada": [
@@ -10093,6 +10273,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ]
+  ],
+  "errekaetxe": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ]
 };

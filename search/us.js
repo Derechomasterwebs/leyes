@@ -10791,6 +10791,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
     ]
   ],
   "usufructuario": [
@@ -12443,6 +12449,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-10",
       "Artículo 10. Material para la práctica de juego y apues"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
     ]
   ],
   "usual": [
@@ -14115,6 +14127,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Las lenguas y modalidades lingüísticas prop"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "usateguia": [
@@ -15791,6 +15809,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "usurpen": [

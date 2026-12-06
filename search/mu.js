@@ -23725,6 +23725,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "museos": [
@@ -25385,6 +25391,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ],
   "multilaterales": [
@@ -27983,6 +27995,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Criterios generales."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title5",
+      "art-15",
+      "Artículo 15. Colaboración."
     ]
   ],
   "mutua": [
@@ -31265,6 +31283,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuota íntegra corregida en el Impuesto sobr"
     ]
   ],
   "mutual": [
@@ -31645,6 +31669,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-431-20",
       "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-31",
+      "Artículo 31. Requisitos mínimos para la constitución de"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-33",
+      "Artículo 33. Estatutos."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-58",
+      "Artículo 58. Fondos y garantías financieras."
     ]
   ],
   "mutualidad": [
@@ -33785,6 +33827,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title4",
+      "art-31",
+      "Artículo 31. Bibliotecas escolares."
     ]
   ],
   "murales": [
@@ -40299,6 +40353,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Entrega de la cosa y calificación jurídica "
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "mutualista": [
@@ -43983,6 +44049,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-82",
       "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-18",
+      "Artículo 18. Distribución de resultados."
     ]
   ],
   "multiplos": [
@@ -47101,6 +47173,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo de Museos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "museistica": [
@@ -47715,6 +47793,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-56",
       "Artículo 56. Deberes de los inspectores."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "museisticos": [
@@ -48985,6 +49069,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 17/1990."
     ]
   ],
   "museograficos": [
@@ -49209,6 +49299,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-5",
+      "Artículo 5. Las Estadísticas."
     ]
   ],
   "multidimensionales": [
@@ -60667,6 +60763,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen general de declaraciones responsab"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
     ]
   ],
   "multiuso": [
@@ -61227,6 +61329,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mugardos": [
@@ -61303,6 +61411,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mudela": [
@@ -61989,6 +62103,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "muxika": [
@@ -61997,6 +62123,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mundaka": [
@@ -62011,6 +62149,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mutriku": [
@@ -62031,6 +62181,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mutiloa": [
@@ -62039,6 +62195,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "multidimensionalidad": [
@@ -62627,6 +62789,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de las supresiones de las entidade"
+    ]
+  ],
+  "multifuente": [
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
+    ]
+  ],
+  "murueta": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "munas": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ]
 };

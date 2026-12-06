@@ -151,6 +151,156 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "title5",
       "art-52",
       "Artículo 52. De la coordinación de las actuaciones."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title4",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-6",
+      "Artículo 6. El Plan Vasco de Estadística."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-26",
+      "Artículo 26. Configuración."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-27",
+      "Artículo 27. Regulación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación y Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-37",
+      "Artículo 37. Creación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-38",
+      "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-40",
+      "Artículo 40. Funcionamiento y Medios."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-10",
+      "Artículo 10. El Pleno."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-12",
+      "Artículo 12. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-13",
+      "Artículo 13. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen del personal del Consejo."
     ]
   ],
   "kontsumobide": [
@@ -517,6 +667,26 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "title2",
       "art-2",
       "Artículo 2. Regulación."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ]
+  ],
+  "kortezubi": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ]
 };

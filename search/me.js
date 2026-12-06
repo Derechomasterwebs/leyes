@@ -3061,6 +3061,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "media": [
@@ -56985,6 +56991,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-45",
       "Artículo 45. Liquidación del presupuesto, balance anual"
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-27",
+      "Artículo 27. Naturaleza de las prestaciones."
     ]
   ],
   "meras": [
@@ -77299,6 +77317,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-74",
       "Artículo 74. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "mencionar": [
@@ -81065,6 +81101,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Encargos a medios propios personificados de"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
     ]
   ],
   "medicamentos": [
@@ -82581,6 +82623,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "mentalmente": [
@@ -82589,6 +82637,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-45",
       "Artículo 45. Bienes importados en beneficio de personas"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "medallas": [
@@ -83173,6 +83227,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-135",
       "Artículo 135. Condecoraciones honoríficas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
     ]
   ],
   "mecenazgo": [
@@ -87183,6 +87243,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-48",
       "Artículo 48. Colaboración con centros tecnológicos."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ],
   "menguadas": [
@@ -92459,6 +92525,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-32",
       "Artículo 32. Publicación, difusión y acceso a publicaci"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades y deberes."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-17",
+      "Artículo 17. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-7",
+      "Artículo 7. Incompatibilidades y deberes."
     ]
   ],
   "merman": [
@@ -93223,6 +93307,234 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Agencia Valenciana de Movilidad (AVM)."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-3",
+      "Artículo 3. Gobierno y administración."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatuto de los miembros del Área Metropoli"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección de las concejalas y de los conceja"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento de la asamblea metropolitana"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-10",
+      "Artículo 10. De la presidencia y vicepresidencias del Á"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de gobierno metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de cooperación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión especial de cuentas."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-14",
+      "Artículo 14. Potestades."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan metropolitano."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-17",
+      "Artículo 17. Servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicios sociales."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-20",
+      "Artículo 20. Turismo y promoción cultural."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión de residuos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-25",
+      "Artículo 25. Prevención y extinción de incendios."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección civil y salvamento."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-27",
+      "Artículo 27. Ordenación territorial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-28",
+      "Artículo 28. Plan territorial integrado metropolitano."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes y proyectos sectoriales metropolita"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-30",
+      "Artículo 30. Cooperación en materia urbanística."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-31",
+      "Artículo 31. Comisión de Ordenación del Territorio y Ur"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayuntamientos en red."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32-bis",
+      "Artículo 32 bis."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-34",
+      "Artículo 34. Personal del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-35",
+      "Artículo 35. Personal directivo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-36",
+      "Artículo 36. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-37",
+      "Artículo 37. Funcionarias y funcionarios con habilitaci"
     ]
   ],
   "menosprecien": [
@@ -97019,6 +97331,108 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-25",
       "Artículo 25. Transporte de viajeros urbano y metropolit"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección de las concejalas y de los conceja"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento de la asamblea metropolitana"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de gobierno metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de cooperación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan metropolitano."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-17",
+      "Artículo 17. Servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión de residuos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-27",
+      "Artículo 27. Ordenación territorial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-28",
+      "Artículo 28. Plan territorial integrado metropolitano."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes y proyectos sectoriales metropolita"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-31",
+      "Artículo 31. Comisión de Ordenación del Territorio y Ur"
     ]
   ],
   "metas": [
@@ -98053,6 +98467,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "mezclado": [
@@ -98861,6 +99287,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Coordinación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-20",
+      "Artículo 20. Turismo y promoción cultural."
     ]
   ],
   "medien": [
@@ -99805,6 +100237,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de las organizaciones del ter"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
     ]
   ],
   "medicas": [
@@ -106315,6 +106753,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-33",
       "Artículo 33. Casinos de juegos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 71 del texto refu"
     ]
   ],
   "metodologico": [
@@ -108741,6 +109185,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-24",
       "Artículo 24. La reutilización de la información pública"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-10",
+      "Artículo 10. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "mecu": [
@@ -111855,6 +112311,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección expresa por los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "mede": [
@@ -112393,6 +112855,72 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-3",
+      "Artículo 3. Gobierno y administración."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección de las concejalas y de los conceja"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento de la asamblea metropolitana"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-10",
+      "Artículo 10. De la presidencia y vicepresidencias del Á"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-17",
+      "Artículo 17. Servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-27",
+      "Artículo 27. Ordenación territorial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes y proyectos sectoriales metropolita"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-35",
+      "Artículo 35. Personal directivo."
     ]
   ],
   "mejilloneras": [
@@ -112873,6 +113401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Destinatarios."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title5",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "merluza": [
@@ -118383,6 +118917,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-77",
+      "Artículo 77. Modificación de la Ley 13/2007."
     ]
   ],
   "mente": [
@@ -119309,6 +119849,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "mesenterio": [
@@ -119325,6 +119871,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-3",
       "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "meissi": [
@@ -121277,6 +121829,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-124",
       "Artículo 124. Cooperativas de edificios empresariales."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ],
   "member": [
@@ -124035,6 +124593,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación del capítulo I del título XIX"
     ]
   ],
   "menguan": [
@@ -124981,6 +125545,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mendata": [
@@ -124989,6 +125559,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mendaro": [
@@ -124997,6 +125579,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "mendexa": [
@@ -125005,6 +125593,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "meditada": [
@@ -125627,6 +126221,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-172",
       "Artículo 172. Del Defensor de la cadena alimentaria."
+    ]
+  ],
+  "mercat": [
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
+    ]
+  ],
+  "metropoli": [
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

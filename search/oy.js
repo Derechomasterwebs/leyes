@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title10",
       "art-343",
       "Artículo 343."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-12",
+      "Artículo 12. Poderes inquisitivos."
     ]
   ],
   "oyente": [
@@ -335,6 +341,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "oyon": [

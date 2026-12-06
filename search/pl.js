@@ -17475,6 +17475,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Educación universitaria."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema universitario vasco."
     ]
   ],
   "planteadas": [
@@ -20681,6 +20687,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Comisión de Comunicación y Publicidad Inst"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-38",
+      "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-14",
+      "Artículo 14. Provisionalidad del régimen de usos."
     ]
   ],
   "planteara": [
@@ -24249,6 +24267,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-25",
       "Artículo 25. Documentación."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento."
     ]
   ],
   "pluralidad": [
@@ -27253,6 +27277,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-70",
       "Artículo 70. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-80",
+      "Artículo 80. Defensoría de la clientela."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "plenaria": [
@@ -28077,6 +28119,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-15",
       "Artículo 15. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de la asamblea metropolitana."
     ]
   ],
   "plenas": [
@@ -28679,6 +28727,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-42",
       "Artículo 42. Repoblaciones."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimotercero",
+      "Artículo decimotercero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
     ]
   ],
   "pluralismo": [
@@ -29509,6 +29569,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-48",
       "Artículo 48. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "plen": [
@@ -33009,6 +33081,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-100",
       "Artículo 100. Desarrollo de la audiencia pública ciudad"
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control."
     ]
   ],
   "planos": [
@@ -34955,6 +35033,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "plasticos": [
@@ -43059,6 +43143,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "pluripatologias": [
@@ -46101,6 +46191,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Centros de apoyo a la docencia y la investi"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-27",
+      "Artículo 27. Mapa de bibliotecas públicas de Galicia."
     ]
   ],
   "plenario": [
@@ -46769,6 +46865,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-55",
       "Artículo 55. Órganos y procedimiento."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2008."
     ]
   ],
   "plural": [
@@ -48311,6 +48413,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de la asamblea metropolitana."
     ]
   ],
   "plurianualidad": [
@@ -48397,6 +48505,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la política presupue"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title2",
+      "art-4",
+      "Artículo 4. Plurianualidad."
     ]
   ],
   "plagas": [
@@ -50113,6 +50227,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. La vigilancia en salud pública."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "pluviales": [
@@ -50817,6 +50937,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-30",
       "Artículo 30. Liquidación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
     ]
   ],
   "planificaciones": [
@@ -54325,6 +54457,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-36",
       "Artículo 36. Sostenibilidad financiera de la garantía d"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title2",
+      "art-7",
+      "Artículo 7. Eficiencia en la asignación y utilización d"
     ]
   ],
   "plantada": [
@@ -54659,6 +54797,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-49",
       "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
     ]
   ],
   "platanos": [
@@ -61005,6 +61149,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "platja": [
@@ -61857,6 +62007,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-61",
       "Artículo 61. Aplicación territorial de la troncalidad."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "pluralistas": [
@@ -62223,6 +62379,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ]
+  ],
+  "pleamares": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ]
 };

@@ -14305,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "llegasen": [
@@ -14379,6 +14385,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-31",
       "Artículo 31. Constitución y funcionamiento de una comis"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "llevanza": [
@@ -18609,6 +18621,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-43",
       "Artículo 43. Evaluación y acreditación de competencias "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-37",
+      "Artículo 37. Competencia en materia de procedimientos d"
     ]
   ],
   "llamada": [
@@ -24285,6 +24303,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "llegare": [
@@ -24493,6 +24517,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-13",
       "Artículo 13. Liquidación de una Cámara provincial o loc"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-62",
+      "Artículo 62. Objeto."
     ]
   ],
   "llenadores": [
@@ -24799,6 +24829,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-24",
       "Artículo 24. Socio de trabajo."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "llano": [
@@ -25081,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-45",
+      "Artículo 45. Tarjeta de salud de deportista."
     ]
   ],
   "llaves": [
@@ -29145,6 +29187,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-127",
       "Artículo 127. Régimen económico matrimonial en ausencia"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "llenables": [

@@ -14653,6 +14653,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
     ]
   ],
   "anulacion": [
@@ -18085,6 +18091,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Delegación de competencias en los municipio"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "animo": [
@@ -28529,6 +28547,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "aneca": [
@@ -36785,6 +36815,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ],
   "analogica": [
@@ -49019,6 +49055,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-16",
+      "Artículo 16. Ayuda complementaria a la capitalización í"
     ]
   ],
   "analogo": [
@@ -56537,6 +56579,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Iniciativas normativas."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "antieconomica": [
@@ -61913,6 +61967,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
     ]
   ],
   "antecedente": [
@@ -62443,6 +62503,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-26",
       "Artículo 26. Base imponible."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
     ]
   ],
   "anonimato": [
@@ -62901,6 +62967,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. De la Red Gallega de Información Juvenil."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-10",
+      "Artículo 10. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ],
   "anualizado": [
@@ -66277,6 +66361,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "anadidos": [
@@ -69703,6 +69793,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Comisiones técnicas de los aeropuertos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del título XXVI del texto ref"
     ]
   ],
   "anularan": [
@@ -73865,6 +73961,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-63",
       "Artículo 63. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro de Cajas de Ahorros."
     ]
   ],
   "anteiglesias": [
@@ -73919,6 +74021,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "analogamente": [
@@ -75437,6 +75545,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Personal docente."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-16",
+      "Artículo 16. Bibliotecas de proximidad."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos y obligaciones de las personas us"
     ]
   ],
   "anule": [
@@ -76647,6 +76767,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Resolución."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-14",
+      "Artículo 14. Alcance de las facultades."
     ]
   ],
   "ancianidad": [
@@ -79313,6 +79439,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-114",
       "Artículo 114. Obligaciones de las personas con licencia"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades de los poderes públicos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidad de las personas y entidades"
     ]
   ],
   "anillos": [
@@ -80831,6 +80993,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-24",
+      "Artículo 24. Contingencias personales."
     ]
   ],
   "anulen": [
@@ -81025,6 +81193,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen económico de las autorizaciones y "
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "ancianos": [
@@ -81721,6 +81901,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-27",
       "Artículo 27. Planes especiales."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-6",
+      "Artículo 6. El Plan Vasco de Estadística."
     ]
   ],
   "anticipaciones": [
@@ -82229,6 +82415,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Inicio y ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Elaboración y aprobación."
     ]
   ],
   "anclados": [
@@ -83055,6 +83247,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance de la extensión de la cobertura fin"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-23",
+      "Artículo 23. Otros derechos de los socios, complementar"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title11",
+      "art-58",
+      "Artículo 58. Fondos y garantías financieras."
     ]
   ],
   "andamios": [
@@ -83613,6 +83817,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del capítulo I del título II d"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificaciones en la Ley 10/1990, de 23 de"
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-19",
+      "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-39",
+      "Artículo 39. Proceso de liquidación."
     ]
   ],
   "antieconomicos": [
@@ -86687,6 +86909,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-25",
       "Artículo 25. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "anunciadores": [
@@ -88553,6 +88781,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 10/1997."
     ]
   ],
   "analiticas": [
@@ -90047,6 +90281,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-15",
+      "Artículo 15. Bajas deportivas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "antropologico": [
@@ -98667,6 +98943,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento de la asamblea metropolitana"
     ]
   ],
   "analogias": [
@@ -100861,6 +101143,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
     ]
   ],
   "antonio": [
@@ -100887,6 +101175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
     ]
   ],
   "anticlinal": [
@@ -102517,6 +102811,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Red Vasca de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "antefirma": [
@@ -103535,6 +103841,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-16",
+      "Artículo 16. Ayuda complementaria a la capitalización í"
     ]
   ],
   "anticolerica": [
@@ -103765,6 +104077,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-32",
       "Artículo 32. Inversores privados."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos de los programas y actuaciones d"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-22",
+      "Artículo 22. Ayudas a las redes de inversoras e inverso"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-23",
+      "Artículo 23. Directorio vasco de redes de inversoras e "
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones del Directorio vasco de redes de"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title7",
+      "art-36",
+      "Artículo 36. «Business angels» e inversores privados."
     ]
   ],
   "antierupcion": [
@@ -105707,6 +106055,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-121",
       "Artículo 121. Deducción en concepto de inversión por un"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
     ]
   ],
   "anisette": [
@@ -106245,6 +106599,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "antoni": [
@@ -106367,6 +106727,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "antropologica": [
@@ -106961,6 +107327,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2012-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "androcentrismo": [
@@ -107079,6 +107451,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "anticiclica": [
@@ -108303,6 +108681,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "anana": [
@@ -108311,6 +108695,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "anhela": [
@@ -108963,6 +109353,14 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Antroponimia."
+    ]
+  ],
+  "anna": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ]
 };

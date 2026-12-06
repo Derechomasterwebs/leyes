@@ -12117,6 +12117,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-41",
       "Artículo 41. Asamblea general de delegados."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de cooperación."
     ]
   ],
   "motivo": [
@@ -33545,6 +33551,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-14",
       "Artículo 14. Pago en metálico de los costes de la actua"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "motivaran": [
@@ -37211,6 +37223,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-55",
       "Artículo 55. Presidencia."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones del presidente o de la president"
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-12",
+      "Artículo 12. El presidente o la presidenta."
     ]
   ],
   "motivar": [
@@ -39803,6 +39833,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-19",
+      "Artículo 19. De la forma."
     ]
   ],
   "montante": [
@@ -45307,6 +45343,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-154",
       "Artículo 154. Ámbito electoral."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "monumental": [
@@ -45639,6 +45687,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-15",
       "Artículo 15. Uso educativo."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "montana": [
@@ -48123,6 +48195,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-37",
       "Artículo 37. Límites al derecho de acceso."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-15",
+      "Artículo 15. Calificación de activos."
     ]
   ],
   "moral": [
@@ -51251,6 +51329,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title6",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "modifiquen": [
@@ -56705,6 +56789,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-32",
+      "Artículo 32. Competencia sancionadora."
     ]
   ],
   "mostrando": [
@@ -64411,6 +64501,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "moldes": [
@@ -65617,6 +65713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación del juego."
     ]
   ],
   "monasterio": [
@@ -70165,6 +70267,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "motivaba": [
@@ -70191,6 +70299,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-48",
       "Artículo 48. Renuncia y desistimiento por las personas "
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "moratoria": [
@@ -71715,6 +71829,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-553-48",
       "Artículo 553-47. Reclamación en caso de impago de los g"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "momentos": [
@@ -76123,6 +76243,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "modularse": [
@@ -77809,6 +77935,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-79",
       "Artículo 79. Otorgamiento de la escritura de la comprav"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "modificaran": [
@@ -78135,6 +78267,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-50",
       "Artículo 50. Organización y funcionamiento del Registro"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-71",
+      "Artículo 71. Participación en el Consejo de Administrac"
     ]
   ],
   "mostrasen": [
@@ -81145,6 +81283,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
     ]
   ],
   "montar": [
@@ -84011,6 +84155,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-16",
+      "Artículo 16. Autorización previa."
     ]
   ],
   "monitorizables": [
@@ -87057,6 +87207,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-71",
       "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "montadores": [
@@ -87523,6 +87679,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "modificarlas": [
@@ -92687,6 +92849,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-16",
       "Artículo 16. Conservación del germoplasma."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "molestar": [
@@ -94515,6 +94713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-82",
       "Artículo 82. Transparencia de la iniciativa social."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "moldeados": [
@@ -97205,6 +97409,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-116",
       "Artículo 116. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo I del título XIV"
     ]
   ],
   "morucha": [
@@ -99439,6 +99649,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-137",
       "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "moana": [
@@ -99459,6 +99675,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "montu": [
@@ -100993,6 +101215,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "morga": [
@@ -101001,6 +101229,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "monopolizado": [
@@ -101515,6 +101755,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ]
+  ],
+  "montanyana": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ]
 };

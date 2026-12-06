@@ -2231,6 +2231,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de las máquinas de juego o disp"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title6",
+      "art-38",
+      "Artículo 38. Funciones."
     ]
   ],
   "homologacion": [
@@ -21985,6 +21991,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-9",
       "Artículo 9. Contenido de los Programas de Actuación Edi"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-4",
+      "Artículo 4. Normalización."
     ]
   ],
   "hoteles": [
@@ -22599,6 +22611,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ],
   "hostales": [
@@ -39631,6 +39649,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-9",
+      "Artículo 9. Homologación."
     ]
   ],
   "homologarse": [
@@ -40885,6 +40909,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-36",
       "Artículo 36. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "horquillas": [
@@ -41537,6 +41567,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-24",
+      "Artículo 24. Entorpecimiento a su gestión."
     ]
   ],
   "hostiles": [
@@ -47319,6 +47355,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "hospedador": [
@@ -48491,6 +48533,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-38",
       "Artículo 38. Elección de los consejeros generales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-50",
+      "Artículo 50. Representantes de las corporaciones munici"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-64",
+      "Artículo 64. Comisión de Inversiones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-65",
+      "Artículo 65. Comisión de Retribuciones y Nombramientos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-69",
+      "Artículo 69. Comisión de Obra Social"
     ]
   ],
   "honorem": [

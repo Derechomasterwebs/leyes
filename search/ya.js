@@ -1287,6 +1287,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title5",
       "art-72",
       "Artículo 72. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "yacente": [
@@ -1915,6 +1921,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-34",
       "Artículo 34. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "yacijas": [

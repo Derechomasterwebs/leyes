@@ -399,6 +399,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title8",
       "art-51",
       "Artículo 51. Actualización del Plan Medioambiental del "
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ebu": [

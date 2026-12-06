@@ -9471,6 +9471,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-7446",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas sancionadoras en materia de industri"
     ]
   ],
   "importe": [
@@ -38623,6 +38629,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios sobre la implantación de titulaci"
+    ],
+    [
+      "BOE-A-2012-3554",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "implementara": [
@@ -39123,6 +39135,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "implicadas": [
@@ -44461,6 +44479,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-57",
       "Artículo 57. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "impulsado": [
@@ -47145,6 +47169,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-28",
       "Artículo 28. Exigencia de titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "implementen": [
@@ -49325,6 +49355,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-septies",
+      "Artículo 3 septies. Caducidad."
     ]
   ],
   "impedira": [
@@ -51059,6 +51095,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-27",
       "Artículo 27. Morosidad de las personas consumidoras."
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
     ]
   ],
   "implicando": [
@@ -55069,6 +55111,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-50",
       "Artículo 50. Restablecimiento de la legalidad urbanísti"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "impugnarse": [
@@ -61917,6 +61965,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-25",
       "Artículo 25. Régimen de impugnaciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "imponerse": [
@@ -71151,6 +71205,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-103",
       "Artículo 103. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
     ]
   ],
   "impulsa": [
@@ -84501,6 +84561,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "impersonal": [
@@ -87735,6 +87801,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-15",
+      "Artículo 15. Bajas deportivas."
     ]
   ],
   "impugnaran": [
@@ -88841,6 +88913,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "impuso": [
@@ -92735,6 +92819,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-35",
       "Artículo 35. Transparencia en la acción de gobierno y r"
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad."
     ]
   ],
   "imponen": [
@@ -94071,6 +94161,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 4/1993."
     ]
   ],
   "importaciones": [
@@ -100697,6 +100793,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-40",
       "Artículo 40. Régimen de incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-18",
+      "Artículo 18. Haciendas Forales."
     ]
   ],
   "impositivos": [
@@ -105827,6 +105929,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-51",
+      "Artículo 51. Representantes de intereses colectivos."
     ]
   ],
   "implicitas": [
@@ -105991,6 +106105,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Alcance de la delegación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan metropolitano."
     ]
   ],
   "imprevistas": [
@@ -107835,6 +107955,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-94",
       "Artículo 94. Período de liquidación."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-39",
+      "Artículo 39. Proceso de liquidación."
     ]
   ],
   "imputa": [
@@ -110891,6 +111017,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-27",
       "Artículo 27. Firma electrónica y tramitación digital."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-16",
+      "Artículo 16. Adición del título III bis al texto refund"
     ]
   ],
   "impugnarlo": [
@@ -111569,6 +111701,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-33",
       "Artículo 33. Cambios de titularidad: supuestos especial"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 9/1993."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "imputan": [
@@ -111829,6 +111973,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title18",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación del texto refundido de la Ley"
     ]
   ],
   "imputen": [
@@ -113147,6 +113297,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Carácter preferente y de urgencia de los pr"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "impidiendo": [
@@ -114671,6 +114827,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Sector privado."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
     ]
   ],
   "implicitos": [
@@ -118789,6 +118951,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-52",
+      "Artículo 52. Requisitos para ser compromisario o compro"
     ]
   ],
   "impugna": [
@@ -123201,6 +123369,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
     ]
   ],
   "implementaran": [
@@ -124571,6 +124745,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31",
+      "Artículo 31. Eficacia de las sanciones y pérdida de la "
     ]
   ],
   "impartia": [
@@ -124799,6 +124979,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-43",
+      "Artículo 43. Modificación del título XXI del texto refu"
     ]
   ],
   "impartirlos": [
@@ -125911,6 +126097,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-119",
       "Artículo 119. Sanciones por infracciones cometidas por "
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
     ]
   ],
   "impagado": [
@@ -126417,6 +126609,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-41",
       "Artículo 41. Gastos electorales."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-44",
+      "Artículo 44. Principios generales de los órganos de gob"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-52",
+      "Artículo 52. Requisitos para ser compromisario o compro"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "impositor": [
@@ -130677,6 +130899,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Las bibliotecas de titularidad municipal."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "impermeabilizacion": [
@@ -135271,6 +135499,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-28",
       "Artículo 28. Régimen."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-17",
+      "Artículo 17. Características."
     ]
   ],
   "impues": [
@@ -135593,6 +135827,66 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title17",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-7",
+      "Artículo 7. Absorciones y fusiones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-44",
+      "Artículo 44. Principios generales de los órganos de gob"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-49",
+      "Artículo 49. Representantes del personal."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-52",
+      "Artículo 52. Requisitos para ser compromisario o compro"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "imida": [

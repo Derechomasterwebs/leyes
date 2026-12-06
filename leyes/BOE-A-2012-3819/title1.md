@@ -1,0 +1,155 @@
+<!-- ART:art-1 -->
+# Artículo 1.
+
+1. La presente ley tiene por objeto la regulación de las retribuciones durante el ejercicio del cargo, así como las indemnizaciones por cese, de los miembros del Gobierno, altos cargos de la Administración, personal de confianza al servicio de esta y demás cargos directivos de la Administración general e institucional de la Comunidad Autónoma.
+
+2. Ninguna otra contraprestación al margen de las señaladas en esta Ley podrá otorgarse con ocasión del cese o dimisión de las personas incluidas en el apartado anterior.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-01-01 — en vigor desde 1988-11-24 | redacción BOE-A-2012-3819)
+
+# Artículo 1.
+
+1. La presente Ley tiene por objeto la regulación de las retribuciones durante el ejercicio del cargo, así como las indemnizaciones y prestaciones económicas temporales por cese de los miembros del Gobierno, Altos Cargos de la Administración, personal de confianza al servicio de la misma y demás cargos directivos de la Administración General e Institucional de la Comunidad Autónoma Vasca.
+
+2. Ninguna otra contraprestación al margen de las señaladas en esta Ley podrá otorgarse con ocasión del cese o dimisión de las personas incluidas en el apartado anterior.
+
+<!-- ART:art-2 -->
+# Artículo 2.
+
+1. Los miembros del Gobierno y los Altos Cargos de la Administración, serán remunerados en el ejercicio de sus funciones mediante una única retribución, cuya cuantía anual para cada ejercicio se establecerá en la correspondiente Ley de Presupuestos, y por un solo concepto.
+
+A los efectos del apartado anterior, en relación con los Altos Cargos que son titulares de un órgano con sede en el extranjero, se considerará única retribución y un solo concepto la que corresponda a la aplicación a la cuantía anual establecida en aplicación de la correspondiente Ley de Presupuestos de un módulo que habrá de ser determinado para cada ejercicio por el Consejo de Gobierno y que permitirá la equiparación del poder adquisitivo y de las condiciones de vida en el país de residencia.
+
+2. El personal de confianza o eventual, que se regirá por lo dispuesto en el artículo 28 de la Ley 7/1981, de 30 de junio, y demás disposiciones que le fueran de aplicación, percibirá asimismo una única retribución.
+
+Los puestos de trabajo reservados al citado personal se determinarán por el Gobierno, y deberán figurar en la Ley de Presupuestos de cada ejercicio con especificación de la cuantía de su retribución, que en ningún caso podrá exceder de la señalada al cargo de Viceconsejero.
+
+3. La retribución a que se refiere el presente artículo comprenderá la totalidad de los conceptos inherentes al desempeño del cargo o puesto con excepción de los expresamente regulados en esta Ley, y se devengará y hará efectiva por mensualidades completas en proporción al tiempo de servicios prestados y previa retención de los importes que proceden en aplicación de las normas tributarias y sociales vigentes.
+
+4. Asimismo, los miembros del Gobierno, altos cargos de la Administración y el personal de confianza o eventual, además de la retribución prevista en los párrafos anteriores, tendrán derecho al percibo de retribuciones en concepto de antigüedad, con excepción de aquellas personas que tuvieran reconocida la percepción de trienios por su condición de personal funcionario, estatutario o laboral de cualquier administración pública.
+
+Esta retribución por antigüedad consistirá en una cantidad o trienio por cada tres años de servicio. A estos efectos, se computarán los servicios prestados en servicio activo como personal funcionario interino, estatutario de carácter temporal o personal laboral fijo o temporal en cualquier administración pública, o en una entidad dependiente de la misma. Asimismo, se reconocerá dicha retribución cuando se hubiere extinguido la condición previa por jubilación como funcionario de carrera, estatutario o personal laboral fijo, por el número de trienios consolidados a la fecha de la jubilación.
+
+Los trienios se devengarán y harán efectivos por la cuantía correspondiente al subgrupo de clasificación profesional en el que se hayan prestado los servicios como empleada o empleado público en las distintas administraciones públicas en el momento de su perfeccionamiento, de acuerdo con las retribuciones básicas que se fijen para cada ejercicio.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2020-01-01 — en vigor desde 1995-04-27 | redacción BOE-A-2012-1243 | Se modifica el apartado 1 por la disposición final 1.1 de la Ley 1/1995, de 12 de abril. Ref. BOE-A-2012-1243)
+
+# Artículo 2.
+
+1. Los miembros del Gobierno y los Altos Cargos de la Administración, serán remunerados en el ejercicio de sus funciones mediante una única retribución, cuya cuantía anual para cada ejercicio se establecerá en la correspondiente Ley de Presupuestos, y por un solo concepto.
+
+A los efectos del apartado anterior, en relación con los Altos Cargos que son titulares de un órgano con sede en el extranjero, se considerará única retribución y un solo concepto la que corresponda a la aplicación a la cuantía anual establecida en aplicación de la correspondiente Ley de Presupuestos de un módulo que habrá de ser determinado para cada ejercicio por el Consejo de Gobierno y que permitirá la equiparación del poder adquisitivo y de las condiciones de vida en el país de residencia.
+
+2. El personal de confianza o eventual, que se regirá por lo dispuesto en el artículo 28 de la Ley 7/1981, de 30 de junio, y demás disposiciones que le fueran de aplicación, percibirá asimismo una única retribución.
+
+Los puestos de trabajo reservados al citado personal se determinarán por el Gobierno, y deberán figurar en la Ley de Presupuestos de cada ejercicio con especificación de la cuantía de su retribución, que en ningún caso podrá exceder de la señalada al cargo de Viceconsejero.
+
+3. La retribución a que se refiere el presente artículo comprenderá la totalidad de los conceptos inherentes al desempeño del cargo o puesto con excepción de los expresamente regulados en esta Ley, y se devengará y hará efectiva por mensualidades completas en proporción al tiempo de servicios prestados y previa retención de los importes que proceden en aplicación de las normas tributarias y sociales vigentes.
+
+---
+
+### Anterior (vigente hasta el 1995-04-27 — en vigor desde 1988-11-24 | redacción BOE-A-2012-3819)
+
+# Artículo 2.
+
+1. Los miembros del Gobierno y los Altos Cargos de la Administración, serán remunerados en el ejercicio de sus funciones mediante una única retribución, cuya cuantía anual para cada ejercicio se establecerá en la correspondiente Ley de Presupuestos, y por un solo concepto.
+
+2. El personal de confianza o eventual, que se regirá por lo dispuesto en el artículo 28 de la Ley 7/1981, de 30 de junio, y demás disposiciones que le fueran de aplicación, percibirá asimismo una única retribución.
+
+Los puestos de trabajo reservados al citado personal se determinarán por el Gobierno, y deberán figurar en la Ley de Presupuestos de cada ejercicio con especificación de la cuantía de su retribución, que en ningún caso podrá exceder de la señalada al cargo de Viceconsejero.
+
+3. La retribución a que se refiere el presente artículo comprenderá la totalidad de los conceptos inherentes al desempeño del cargo o puesto con excepción de los expresamente regulados en esta Ley, y se devengará y hará efectiva por mensualidades completas en proporción al tiempo de servicios prestados y previa retención de los importes que proceden en aplicación de las normas tributarias y sociales vigentes.
+
+<!-- ART:art-3 -->
+# Artículo 3.
+
+1. Los miembros del Gobierno, Altos Cargos de la Administración y, en su caso, el personal de confianza o eventual tendrán derecho a ser resarcidos de cuantos gastos se vean obligados a realizar por razón del servicio, previa justificación de los mismos.
+
+2. Así mismo, cuando tuvieran que trasladar su residencia a la sede habitual en que deban prestar sus funciones, percibirán una indemnización por traslado forzoso de domicilio, con sujeción a los mismos requisitos y condiciones que las fijadas para los funcionarios y empleados públicos. Igual derecho les asistirá al trasladar su residencia al término de sus funciones.
+
+<!-- ART:art-4 -->
+# Artículo 4.
+
+1. Las retribuciones fijas y periódicas de los puestos directivos de las Sociedades Públicas y Entes Públicos de derecho privado de la Comunidad Autónoma se señalarán por los respectivos Consejos de Administración, y figurarán desglosadamente en la partida correspondiente dentro de la Ley de Presupuestos de cada ejercicio, sin que, en ningún caso, puedan exceder de las establecidas para el cargo de Viceconsejero.
+
+2. Así mismo, podrán establecerse incentivos de cuantía no garantizada, a percibir en atención a la consecución de objetivos o resultados en la gestión. Los criterios para su concesión deberán reflejarse en la Ley de Presupuestos de cada ejercicio, y de las cantidades devengadas por tal concepto se dará cuenta por el Gobierno al Parlamento.
+
+<!-- ART:art-5 -->
+# Artículo 5.
+
+1. Los miembros del Gobierno, los Altos Cargos de la Administración y, en su caso, el personal de confianza o eventual, percibirán al cesar en sus cargos o puestos, cualquiera que fuera la causa y el tiempo de servicios prestados, una indemnización, por una sola vez, equivalente a una mensualidad de retribución.
+
+La indemnización prevista en el párrafo anterior no será de aplicación a los supuestos de cese o dimisión para ocupar otro cargo en cualquier Administración Pública que lleve aparejado dicho derecho, cuando entre la fecha de cese y la de nombramiento medie un plazo inferior al de un mes.
+
+2. (Suprimido).
+
+3. En relación con los efectos tributarios de las prestaciones previstas en los apartados anteriores, se estará a lo dispuesto en la legislación fiscal y social vigente en cada momento.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-01-01 — en vigor desde 1988-11-24 | redacción BOE-A-2012-3819)
+
+# Artículo 5.
+
+1. Los miembros del Gobierno, los Altos Cargos de la Administración y, en su caso, el personal de confianza o eventual, percibirán al cesar en sus cargos o puestos, cualquiera que fuera la causa y el tiempo de servicios prestados, una indemnización, por una sola vez, equivalente a una mensualidad de retribución.
+
+La indemnización prevista en el párrafo anterior no será de aplicación a los supuestos de cese o dimisión para ocupar otro cargo en cualquier Administración Pública que lleve aparejado dicho derecho, cuando entre la fecha de cese y la de nombramiento medie un plazo inferior al de un mes.
+
+2. Sin perjuicio de la indemnización a que se refiere el apartado anterior, quienes se encuentren en situación de desempleo percibirán además una prestación económica temporal equivalente al 40% de una mensualidad de retribución.
+
+Dicha prestación, que se abonará por mensualidades vencidas, tendrá una duración de 3 meses por cada año de servicio o fracción superior a 6 meses, con un mínimo de 3 meses y un máximo de 12.
+
+En este supuesto, el Gobierno, por sí o mediante concierto con entidades asistenciales públicas o privadas, vendrá obligado a dispensar al beneficiario de la prestación y en tanto ésta se mantenga, asistencia médico-farmacéutica con el mismo contenido y alcance que el establecido en el Régimen General de la Seguridad Social, siempre que aquél careciera del derecho a ella.
+
+3. En relación con los efectos tributarios de las prestaciones previstas en los apartados anteriores, se estará a lo dispuesto en la legislación fiscal y social vigente en cada momento.
+
+<!-- ART:art-6 -->
+# Artículo 6.
+
+Las indemnizaciones que se establezcan en favor del personal directivo de Sociedades Públicas y Entes Públicos de derecho privado, se ajustarán en todo caso al régimen previsto en esta Ley o, si resultaran más beneficiosos, a los mínimos de derecho necesario contenidos en la legislación social que les fuera de aplicación.
+
+<!-- ART:art-7 -->
+# Artículo 7.
+
+1. Para determinar el importe de las indemnizaciones y prestaciones económicas temporales a que se refiere el artículo quinto, se tomará como mensualidad la doceava parte de la retribución íntegra anual que corresponda al cargo o puesto desempeñado en el momento en que el derecho resulte efectivo, excluidos los incentivos regulados en el artículo 4.2 de esta Ley. Si se hubieran ocupado cargos o puestos con diferente retribución, se tomará la de aquel que resulte mayor.
+
+2. Para el cómputo del período de servicios determinante de la duración de la prestación económica temporal, se tomarán como fecha inicial y final, respectivamente, aquellas en que hayan surtido efectos los correspondientes nombramiento y cese en los cargos o puestos que den origen a tal derecho.
+
+El beneficiario vendrá obligado, cada vez que sea requerido para ello, a la acreditación fehaciente de los requisitos y condiciones establecidos para el devengo del derecho. El incumplimiento de tal obligación, salvo que mediara causa de fuerza mayor, dará lugar a la automática extinción del derecho, sin perjuicio en su caso, de la devolución de las cantidades indebidamente percibidas.
+
+3. Las indemnizaciones y prestaciones temporales se satisfarán sin necesidad de que medie requerimiento para ello, sin perjuicio de la previa acreditación, en el último caso, del supuesto personal en que se encuentre el afectado.
+
+En el caso de fallecimiento del titular, el pago se realizará a los herederos que resulten conforme a las normas de derecho sucesorio, previa instrucción del correspondiente procedimiento administrativo para su determinación.
+
+<!-- ART:art-8 -->
+# Artículo 8.
+
+(Suprimido)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-01-01 — en vigor desde 1988-11-24 | redacción BOE-A-2012-3819)
+
+# Artículo 8.
+
+1. La prestación económica temporal a que se refiere el apartado 2 del artículo 5º resultará incompatible:
+
+a) Con la percepción de prestaciones por desempleo o de pensiones satisfechas con cargo a fondos públicos.
+
+b) Con la percepción anterior de cualquier indemnización por cese, o prestación análoga, devengada en otro cargo público, si existiera una sucesión ininterrumpida de prestación de servicios en cargos o puestos públicos retribuidos, electos o de designación. Se entenderá que existe sucesión ininterrumpida, cuando entre el cese en un cargo y el nombramiento para el siguiente no hubieran transcurrido, al menos, 6 meses.
+
+c) Con el ejercicio de cualquier cargo público retribuido, electo o de designación.
+
+2. La concurrencia de cualquiera de las causas anteriores dará lugar a la automática extinción del derecho adquirido o que pudiera obtenerse.

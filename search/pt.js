@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title3",
       "art-130",
       "Artículo 130. Tarifas."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "ptd": [

@@ -12647,6 +12647,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "url": [
@@ -16463,6 +16469,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a espacios tecnológi"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 4/1980."
     ]
   ],
   "urbanizables": [
@@ -17107,6 +17119,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-14",
       "Artículo 14. Eficiencia energética y energías renovable"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title3",
+      "art-17",
+      "Artículo 17. Modificaciones en la Ley 4/2010, de 16 de "
     ]
   ],
   "urbanisticamente": [
@@ -20635,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ursula": [
@@ -20665,6 +20689,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "urgellet": [
@@ -21031,6 +21061,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "uribe": [
@@ -21047,6 +21083,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "urbanidad": [
@@ -21147,6 +21189,66 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-104",
       "Artículo 104. Competencia."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-15",
+      "Artículo 15. Plan rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-17",
+      "Artículo 17. Compatibilidad de la protección."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-20",
+      "Artículo 20. Director-Conservador."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-22",
+      "Artículo 22. Participación de corporaciones locales."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-29",
+      "Artículo 29. Prescripción."
     ]
   ],
   "urm": [

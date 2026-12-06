@@ -29523,6 +29523,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-21",
       "Artículo 21. Régimen patrimonial y de contratación."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
     ]
   ],
   "adscritos": [
@@ -44799,6 +44805,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "admisible": [
@@ -49499,6 +49535,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-104",
       "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Recusación."
     ]
   ],
   "admitido": [
@@ -61743,6 +61791,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-85",
       "Artículo 85. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de los fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "adoptado": [
@@ -64565,6 +64625,60 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección contra represalias."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-15",
+      "Artículo 15. Bajas deportivas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-30",
+      "Artículo 30. Consecuencias accesorias de la infracción "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-44",
+      "Artículo 44. Productos nutricionales."
     ]
   ],
   "adoptantes": [
@@ -81037,6 +81151,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-129",
       "Artículo 129. Cláusulas sociales deportivas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 6/2007."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 4/1980."
     ]
   ],
   "adjudicados": [
@@ -99479,6 +99605,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-43",
       "Artículo 43. Comisiones de coordinación policial de ámb"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-23",
+      "Artículo 23. Directorio vasco de redes de inversoras e "
     ]
   ],
   "adecue": [
@@ -100667,6 +100799,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-29",
       "Artículo 29. Tasaciones, valoraciones e informes técnic"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "admitir": [
@@ -109349,6 +109487,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-87",
       "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-28",
+      "Artículo 28. Prescripción y caducidad."
     ]
   ],
   "adaptan": [
@@ -113131,6 +113275,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title18",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "adquirente": [
@@ -115239,6 +115389,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-24",
       "Artículo 24. Régimen de personal."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y extensión del control."
     ]
   ],
   "admitira": [
@@ -118427,6 +118583,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-35",
+      "Artículo 35. Colaboración en la detección."
     ]
   ],
   "adjuntara": [
@@ -122163,6 +122325,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-35",
       "Artículo 35. Transparencia en la acción de gobierno y r"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones y medidas cautelares y complemen"
     ]
   ],
   "advertido": [
@@ -126621,6 +126789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-89",
       "Artículo 89. Reconocimiento de la condición de Junta Ag"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "adorno": [
@@ -127475,6 +127649,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-73",
       "Artículo 73. Adopción de medidas especiales y cautelare"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-32",
+      "Artículo 32. Aplicación del principio non bis in ídem."
     ]
   ],
   "administracionespublicas": [
@@ -134197,6 +134377,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-75",
+      "Artículo 75. Modificación de la Ley 13/2009."
     ]
   ],
   "adolescentes": [
@@ -137301,6 +137487,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación."
     ]
   ],
   "advertidas": [
@@ -139483,6 +139681,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-48",
       "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title7",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "aducidos": [
@@ -143791,6 +143995,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-63",
+      "Artículo 63. Inspección."
     ]
   ],
   "adulterar": [
@@ -144689,6 +144899,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Divulgación de sanciones."
     ]
   ],
   "admisiones": [
@@ -145781,6 +145997,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-33",
       "Artículo 33. Forma."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "administradas": [
@@ -146929,6 +147151,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-59",
       "Artículo 59. Objetivo y modalidades."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "adjunto": [
@@ -149903,6 +150131,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-65",
       "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 9/1993."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-23",
+      "Artículo 23. Derechos de tanteo y retracto."
     ]
   ],
   "adeude": [
@@ -152405,6 +152645,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Organización de las elecciones"
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-22",
+      "Artículo 22. Saldos de dudoso cobro o impagados."
     ]
   ],
   "aditivo": [
@@ -154771,6 +155017,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-9",
       "Artículo 9. Designación de los administradores o admini"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-6",
+      "Artículo 6. Patronato inicial."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-60",
+      "Artículo 60. Causas de no elegibilidad."
     ]
   ],
   "adjudicada": [
@@ -155451,6 +155709,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-158",
       "Artículo 158. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-18",
+      "Artículo 18. Boletos."
     ]
   ],
   "adjudicadora": [
@@ -156047,6 +156311,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "adheriran": [
@@ -157979,6 +158249,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Agentes del sistema vasco de aprendizaje a"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "adverbios": [
@@ -163473,6 +163749,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Cooperación en la función de referente y l"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-90",
+      "Artículo 90. Modificación de la Ley 12/1981."
     ]
   ],
   "adjunten": [
@@ -164035,6 +164317,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "adeudables": [
@@ -165337,6 +165625,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación del título XII del texto refu"
     ]
   ],
   "adaptandolos": [
@@ -168801,6 +169095,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title13",
       "art-96",
       "Artículo 96. Infracciones en materia de abastecimiento,"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
     ]
   ],
   "adiposos": [
@@ -173885,6 +174185,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "adminision": [

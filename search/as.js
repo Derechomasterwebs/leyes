@@ -15665,6 +15665,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. Productividad, complementos variables y co"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 9/2011."
     ]
   ],
   "asegurar": [
@@ -30099,6 +30105,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-12",
       "Artículo 12. Financiación."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "aspecto": [
@@ -41851,6 +41863,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title2",
+      "art-3",
+      "Artículo 3. Educación Secundaria y Formación Profesiona"
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title5",
+      "art-21",
+      "Artículo 21. Promoción de la prevención."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title5",
+      "art-25",
+      "Artículo 25. Asesoramiento técnico."
     ]
   ],
   "asumiendo": [
@@ -65435,6 +65477,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Necesidades y expectativas de los ciudadan"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "asesoria": [
@@ -72941,6 +73001,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-49",
       "Artículo 49. Asociación para prestar servicios policial"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
     ]
   ],
   "asume": [
@@ -81365,6 +81431,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-60",
       "Artículo 60. Competencias de la inspección."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-48",
+      "Artículo 48. Representantes de las personas impositoras"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-50",
+      "Artículo 50. Representantes de las corporaciones munici"
     ]
   ],
   "aseguradores": [
@@ -84491,6 +84569,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-66",
       "Artículo 66. Itinerario de inserción sociolaboral."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
     ]
   ],
   "asegurables": [
@@ -86933,6 +87017,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-17",
+      "Artículo 17. Compensación de las tasas municipales vinc"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones y medidas cautelares y complemen"
     ]
   ],
   "astillado": [
@@ -88319,6 +88415,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-49",
       "Artículo 49. Composición."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-14",
+      "Artículo 14. Bibliotecas centrales territoriales."
     ]
   ],
   "asta": [
@@ -93655,6 +93757,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-17",
       "Artículo 17. Aplicación forzosa de medidas correctoras."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "ascienda": [
@@ -94303,6 +94411,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y supuestos de creación de Cáma"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ascendidos": [
@@ -95801,6 +95915,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title13",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "asignarles": [
@@ -100377,6 +100497,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-56",
       "Artículo 56. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "asegurandose": [
@@ -102551,6 +102677,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-42",
       "Artículo 42. Grupo Auxiliar de Trabajo."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
     ]
   ],
   "asignandoseles": [
@@ -102981,6 +103113,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "aseos": [
@@ -103837,6 +103975,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-17",
       "Artículo 17. Las comisiones de trabajo o asesoras."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-53",
+      "Artículo 53. Incompatibilidades."
     ]
   ],
   "asumirse": [
@@ -103959,6 +104103,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title3",
+      "art-5",
+      "Artículo 5. Reducción de cargas administrativas."
     ]
   ],
   "asumieran": [
@@ -104407,6 +104557,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-53",
       "Artículo 53. Condición de gallego/a retornado/a."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 7/2011."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "asistent": [
@@ -105127,6 +105289,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "asincrono": [
@@ -106959,6 +107127,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-decimo-garantias-complementarias",
       "Artículo décimo. Garantías complementarias."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "asistiendoles": [
@@ -109171,6 +109345,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-83",
       "Artículo 83. Principios que deben regir el escrutinio."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "asas": [
@@ -111765,6 +111945,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-153",
       "Artículo 153. Normas comunes."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title15",
+      "art-75",
+      "Artículo 75. Federaciones."
     ]
   ],
   "asesoraran": [
@@ -111863,6 +112049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-39",
       "Artículo 39. Archivos generales territoriales."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "asignandose": [
@@ -118293,6 +118485,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-58",
       "Artículo 58. Daños y perjuicios causados al dominio púb"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "asentar": [
@@ -119255,6 +119453,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "asig": [
@@ -120157,6 +120361,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "asparrena": [
@@ -120165,6 +120375,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "asteriscos": [

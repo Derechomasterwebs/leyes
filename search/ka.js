@@ -266,5 +266,13 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "art-30",
       "Artículo 30. El karst y las cavidades."
     ]
+  ],
+  "kanala": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
+    ]
   ]
 };

@@ -20701,6 +20701,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios y destinatarias."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "nutren": [
@@ -26769,6 +26781,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-44",
+      "Artículo 44. Productos nutricionales."
     ]
   ],
   "nutritivas": [

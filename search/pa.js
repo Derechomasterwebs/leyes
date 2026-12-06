@@ -25771,6 +25771,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Misión y finalidades del Servicio Público "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-50",
+      "Artículo 50. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-55",
+      "Artículo 55. Modificación del título XXVI bis del texto"
     ]
   ],
   "paises": [
@@ -29995,6 +30007,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos de los planes de previsión soci"
     ]
   ],
   "partidas": [
@@ -31187,6 +31211,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-129",
       "Artículo 129. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "paleta": [
@@ -33611,6 +33647,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones del sector residencial en edi"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "pastizal": [
@@ -91515,6 +91557,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-26",
       "Artículo 26. Secciones."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-17",
+      "Artículo 17. De la iniciación."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title3",
+      "art-35",
+      "Artículo 35. De la colaboración con el Parlamento."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-7",
+      "Artículo 7. Incompatibilidades y deberes."
     ]
   ],
   "paliativo": [
@@ -97435,6 +97501,84 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-52",
       "Artículo 52. Medios de apoyo."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de las cajas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-41",
+      "Artículo 41. Posibilidad de emisión."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-42",
+      "Artículo 42. Cuotas participativas."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-43",
+      "Artículo 43. Fondo de estabilización."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-55",
+      "Artículo 55. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-57",
+      "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-61",
+      "Artículo 61. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-70",
+      "Artículo 70. Participación en la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-71",
+      "Artículo 71. Participación en el Consejo de Administrac"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-72",
+      "Artículo 72. Participación en la Comisión de Control."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-73",
+      "Artículo 73. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-74",
+      "Artículo 74. Solicitud de información."
     ]
   ],
   "pasan": [
@@ -102655,6 +102799,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-83",
       "Artículo 83. Caducidad, anulación y revocación."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-29",
+      "Artículo 29. Prescripción."
     ]
   ],
   "paraiso": [
@@ -109345,6 +109495,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title5",
+      "art-27",
+      "Artículo 27. Formación en prevención de riesgos laboral"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title16",
+      "art-78",
+      "Artículo 78. Medidas de fomento y promoción."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "paralimpico": [
@@ -109533,6 +109713,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-41",
       "Artículo 41. Actividades deportivas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
     ]
   ],
   "paralizadas": [
@@ -112207,6 +112399,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Compra de viviendas en arrendamiento de la"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-17",
+      "Artículo 17. Compensación de las tasas municipales vinc"
+    ],
+    [
+      "BOE-A-2012-7445",
+      "title2",
+      "art-21",
+      "Artículo 21. Ingreso por el sustituto del contribuyente"
     ]
   ],
   "participaba": [
@@ -113347,6 +113551,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "pague": [
@@ -114079,6 +114307,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-22",
       "Artículo 22. Autorización de instalaciones de interés g"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-9",
+      "Artículo 9. Fusión con disolución."
     ]
   ],
   "pasaron": [
@@ -119919,6 +120153,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-8",
       "Artículo 8. Régimen de incapacidad temporal del persona"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-13",
+      "Artículo 13. Plan de Apoyo a la Actividad Emprendedora."
     ]
   ],
   "paternofiliales": [
@@ -120935,6 +121175,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-159",
       "Artículo 159. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-20",
+      "Artículo 20. Información semestral."
     ]
   ],
   "paternidad": [
@@ -136033,6 +136279,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-123",
       "Artículo 123. Medidas para promover el deporte femenino"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito de aplicación del régimen administr"
     ]
   ],
   "participativo": [
@@ -137795,6 +138047,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas de apoyo a las personas emprendedo"
     ]
   ],
   "parasocial": [
@@ -139707,6 +139965,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-18",
       "Artículo 18. Actuaciones en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "patologia": [
@@ -145425,6 +145695,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-101",
       "Artículo 101. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-32",
+      "Artículo 32. Aplicación del principio non bis in ídem."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-21",
+      "Artículo 21. Rechazo de las quejas."
     ]
   ],
   "pactaren": [
@@ -152865,6 +153147,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "parpadeo": [
@@ -155151,6 +155439,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "patronatos": [
@@ -155933,6 +156227,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Alcance y contenido de la potestad inspect"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-4",
+      "Artículo 4. Creación."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-3818",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "patologica": [
@@ -162405,6 +162717,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
     ]
   ],
   "pano": [
@@ -164123,6 +164441,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-24",
       "Artículo 24. Concepto de tutela a emprendedores."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación telemática de creación de empr"
     ]
   ],
   "pasandose": [
@@ -166049,6 +166373,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-24",
       "Artículo 24. Competencias en materia tributaria."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title7",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "palanquillas": [
@@ -166453,6 +166783,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "paulatinos": [
@@ -167245,6 +167581,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrocinio de deportistas y entidades."
     ]
   ],
   "patrocinador": [
@@ -167901,6 +168243,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "patrocinadas": [
@@ -169057,6 +169405,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "paramilitar": [
@@ -169847,6 +170201,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "padecerla": [
@@ -173265,6 +173625,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-60",
       "Artículo 60. Tasa por determinaciones analíticas y por "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "pantomima": [
@@ -175947,6 +176313,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-9",
+      "Artículo 9. Usos permitidos en el área del litoral."
     ]
   ],
   "pasteurizados": [
@@ -177199,6 +177577,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
     ]
   ],
   "panificable": [
@@ -177801,6 +178185,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación telemática de creación de empr"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title3",
+      "art-11",
+      "Artículo 11. Distribución geográfica de puntos de activ"
     ]
   ],
   "parapente": [
@@ -179385,6 +179781,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-50",
       "Artículo 50. Autorizaciones."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "parcbit": [
@@ -181065,6 +181479,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "patrimonializable": [
@@ -181081,6 +181501,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "pallozas": [

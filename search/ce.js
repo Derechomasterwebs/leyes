@@ -21841,6 +21841,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-37",
+      "Artículo 37. Competencia en materia de procedimientos d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title6",
+      "art-49",
+      "Artículo 49. Controles de dopaje a realizar en competic"
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "cedidas": [
@@ -33787,6 +33805,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Provisión de puestos."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cerradas": [
@@ -34479,6 +34503,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-45",
       "Artículo 45. Elección de los consejeros."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
     ]
   ],
   "cerrado": [
@@ -37071,6 +37101,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Requisitos."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis."
     ]
   ],
   "cesado": [
@@ -42527,6 +42563,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Duración del mandato y sustitución."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cesa": [
@@ -48055,6 +48103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-47",
       "Artículo 47. Modificación de la Ley 5/2010, de 14 de ma"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
     ]
   ],
   "cederan": [
@@ -50325,6 +50379,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayuntamientos en red."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "centralizacion": [
@@ -50873,6 +50939,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-18",
       "Artículo 18. Racionalización de la contratación adminis"
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "celebro": [
@@ -56119,6 +56197,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Domicilio social."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cenizas": [
@@ -57793,6 +57877,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Contratos públicos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del título III del texto refu"
     ]
   ],
   "cedan": [
@@ -62485,6 +62575,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-31",
       "Artículo 31. Evaluación de las políticas públicas: conc"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-14",
+      "Artículo 14. Transformación en fundaciones de carácter "
     ]
   ],
   "cesaran": [
@@ -66683,6 +66779,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-40",
       "Artículo 40. Mandato y estatuto de los consejeros gener"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-8",
+      "Artículo 8. Cese de las personas integrantes del Consej"
     ]
   ],
   "centralizara": [
@@ -67661,6 +67769,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-33",
       "Artículo 33. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "cef": [
@@ -67899,6 +68013,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-60",
       "Artículo 60. La Dirección General."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-6",
+      "Artículo 6. Designación, nombramiento y cese del presid"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-17",
+      "Artículo 17. El secretario o la secretaria general."
     ]
   ],
   "centraran": [
@@ -69301,6 +69427,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-44",
+      "Artículo 44. Principios generales de los órganos de gob"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-75",
+      "Artículo 75. Dirección General."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "cercanas": [
@@ -71233,6 +71377,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-63",
       "Artículo 63. Canales de derivación."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-11",
+      "Artículo 11. Usos permitidos en el área de interés arqu"
     ]
   ],
   "cervezas": [
@@ -72855,6 +73005,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "celestes": [
@@ -84233,6 +84389,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-26",
+      "Artículo 26. Configuración."
     ]
   ],
   "centesimo": [
@@ -88451,6 +88613,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-112",
       "Artículo 112. Modificación y adaptación de las solicitu"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-14",
+      "Artículo 14. Provisionalidad del régimen de usos."
     ]
   ],
   "centraliza": [
@@ -92519,6 +92687,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "celadoras": [

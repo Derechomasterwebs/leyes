@@ -3109,6 +3109,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-37",
       "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "unicamente": [
@@ -16489,6 +16495,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Estatutos."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-77",
+      "Artículo 77. Federación vasca."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de las sesiones y trabajos del "
     ]
   ],
   "uniendose": [
@@ -17635,6 +17653,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-149",
       "Artículo 149. Contenido de los convenios."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title10",
+      "art-52",
+      "Artículo 52. Asamblea universal."
     ]
   ],
   "uniprovinciales": [
@@ -19759,6 +19783,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-47",
       "Artículo 47. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title5",
+      "art-12",
+      "Artículo 12. Constitución de una entidad de previsión s"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-30",
+      "Artículo 30. Constitución de una entidad de previsión s"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title9",
+      "art-42",
+      "Artículo 42. Creación de un plan de previsión social."
     ]
   ],
   "unidas": [
@@ -24685,6 +24739,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-38-bis",
       "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
     ]
   ],
   "univocamente": [
@@ -27189,6 +27249,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-50",
+      "Artículo 50. Representantes de las corporaciones munici"
     ]
   ],
   "unido": [
@@ -31163,6 +31229,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "unifamiliares": [
@@ -32993,6 +33065,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-48",
       "Artículo 48. Sistema de Información sobre servicios soc"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-9",
+      "Artículo 9. Servicios integrales de apoyo a la creación"
     ]
   ],
   "unit": [
@@ -35657,6 +35735,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-35",
       "Artículo 35. Persona denunciante."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "unicas": [
@@ -37095,6 +37179,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Instituto Valenciano de Arte Moderno (IVAM"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayuntamientos en red."
     ]
   ],
   "unira": [
@@ -37715,6 +37811,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-31",
       "Artículo 31. Información."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title2",
+      "art-13",
+      "Artículo 13. Informes."
     ]
   ],
   "unidos": [
@@ -38455,6 +38557,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-64",
       "Artículo 64. Los bienes raíces."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-25",
+      "Artículo 25. Otras contingencias."
     ]
   ],
   "unificadas": [
@@ -40005,6 +40113,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19",
       "Artículo 19. Fines."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de los acuerdos."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento."
     ]
   ],
   "unificadora": [
@@ -41849,6 +41969,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Gobernanza del enfoque público-privado loc"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-77",
+      "Artículo 77. Federación vasca."
     ]
   ],
   "unid": [
@@ -43017,6 +43143,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-87",
       "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-5",
+      "Artículo 5. Designación y nombramiento."
     ]
   ],
   "unieran": [

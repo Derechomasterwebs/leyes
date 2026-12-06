@@ -14559,6 +14559,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-10",
       "Artículo 10. De la tasación de costas."
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title5",
+      "art-14",
+      "Artículo 14. Consultas vinculantes."
     ]
   ],
   "daninos": [
@@ -16119,6 +16125,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title12",
+      "art-63",
+      "Artículo 63. Inspección."
     ]
   ],
   "dacion": [
@@ -20959,6 +20971,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "daten": [

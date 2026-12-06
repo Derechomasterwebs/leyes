@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["ok"] = {
       "title3",
       "art-88",
       "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ]
 };

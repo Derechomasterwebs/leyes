@@ -11943,6 +11943,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-65",
       "Artículo 65. Medidas de seguridad en espectáculos y act"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "sindical": [
@@ -23753,6 +23759,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-84",
       "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
     ]
   ],
   "silvestre": [
@@ -36599,6 +36611,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "sindicato": [
@@ -37423,6 +37441,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title1",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
     ]
   ],
   "sindicacion": [
@@ -38779,6 +38809,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-46",
+      "Artículo 46. Representantes de entidades fundadoras y c"
     ]
   ],
   "singularmente": [
@@ -45601,6 +45637,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Organización como municipio de gran poblaci"
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-19",
+      "Artículo 19. Presidencia."
     ]
   ],
   "similares": [
@@ -48211,6 +48253,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-12",
       "Artículo 12. Paisajes relevantes."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title1",
+      "art-1",
+      "Artículo 1. Actuaciones territoriales estratégicas. Def"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
     ]
   ],
   "situa": [
@@ -48567,6 +48621,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Electores."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "singularidad": [
@@ -52675,6 +52741,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "signatario": [
@@ -52833,6 +52905,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "simbolo": [
@@ -57385,6 +57463,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-95",
       "Artículo 95. Personal eventual."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
     ]
   ],
   "sindicatura": [
@@ -58667,6 +58751,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-114",
       "Artículo 114. Responsables."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 18/2010."
     ]
   ],
   "silvicultura": [
@@ -59685,6 +59775,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-21",
       "Artículo 21. Precio."
+    ],
+    [
+      "BOE-A-2012-6932",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ],
   "simplificados": [
@@ -70127,6 +70229,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2012-9063",
+      "title2",
+      "art-7",
+      "Artículo 7. Eficiencia en la asignación y utilización d"
     ]
   ],
   "signifiquen": [
@@ -71717,6 +71825,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-212",
       "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title4",
+      "art-11",
+      "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación del título IV del texto refun"
     ]
   ],
   "sillas": [
@@ -73243,6 +73363,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "simbologia": [
@@ -74985,6 +75111,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-75",
       "Artículo 75. Funciones del consejo social."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title5",
+      "art-39",
+      "Artículo 39. Situaciones especiales."
     ]
   ],
   "sirvieren": [
@@ -77133,6 +77265,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-quater",
+      "Artículo 3 quater. Determinaciones y documentación."
     ]
   ],
   "simplificada": [
@@ -78193,6 +78331,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance de la extensión de la cobertura fin"
+    ],
+    [
+      "BOE-A-2012-8678",
+      "title1",
+      "art-8",
+      "Artículo 8. Información en los centros sociales y sanit"
     ]
   ],
   "sientan": [
@@ -82583,6 +82727,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "simulada": [
@@ -84939,6 +85089,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-154",
       "Artículo 154. Resoluciones."
+    ],
+    [
+      "BOE-A-2012-3955",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "sintetico": [
@@ -89073,6 +89229,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "siguieran": [
@@ -89631,6 +89793,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-69",
       "Artículo 69. Comunicaciones preceptivas de las personas"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title3",
+      "art-6",
+      "Artículo 6. Denominación."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-5",
+      "Artículo 5. Área del litoral."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-6",
+      "Artículo 6. Área de encinares cantábricos."
     ]
   ],
   "sicc": [
@@ -90181,6 +90367,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
     ]
   ],
   "sic": [
@@ -90777,6 +90969,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-104",
       "Artículo 104. Publicidad y obligaciones de los convenio"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Estatus durante una suspensión de lice"
     ]
   ],
   "situaran": [
@@ -91519,6 +91717,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Plataforma del Emprendedor y de la Pyme."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "simultanee": [
@@ -91551,6 +91755,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-69",
       "Artículo 69. Simultaneidad de procedimientos de resoluc"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-24",
+      "Artículo 24. Contingencias personales."
     ]
   ],
   "significasen": [
@@ -96531,6 +96741,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-101",
       "Artículo 101. Adjudicación de puestos de trabajo al per"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones de las bibliotecas públicas."
     ]
   ],
   "simbolicas": [
@@ -97811,6 +98027,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-37",
       "Artículo 37. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2012-5538",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "simule": [

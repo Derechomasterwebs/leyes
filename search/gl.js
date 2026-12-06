@@ -4402,5 +4402,27 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "art-19",
       "Artículo 19. Funciones del Instituto Aragonés del Agua."
     ]
+  ],
+  "glucocorticosteroides": [
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones accesorias y autorizaciones d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de deportistas y de su ent"
+    ]
+  ],
+  "glotodidactica": [
+    [
+      "BOE-A-2012-5195",
+      "title2",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ]
   ]
 };

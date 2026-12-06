@@ -631,6 +631,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-24",
       "Artículo 24. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2012-4774",
+      "title4",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "totalidad": [
@@ -9641,6 +9647,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-94",
       "Artículo 94. Ley de presupuestos."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencia para la realización de los con"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title8",
+      "art-35",
+      "Artículo 35. Inscripción registral."
     ]
   ],
   "toxicomania": [
@@ -16551,6 +16569,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-32",
       "Artículo 32. Inversores privados."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-21",
+      "Artículo 21. Inversoras e inversores privados de caráct"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title7",
+      "art-36",
+      "Artículo 36. «Business angels» e inversores privados."
     ]
   ],
   "tomadora": [
@@ -23251,6 +23293,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-66",
+      "Artículo 66. Tipo de gravamen."
     ]
   ],
   "toponimia": [
@@ -32429,6 +32477,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-65",
+      "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "torremolinos": [
@@ -34123,6 +34189,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de usos existentes."
     ]
   ],
   "toleradas": [
@@ -36121,6 +36193,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "tossa": [

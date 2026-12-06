@@ -19185,6 +19185,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-23",
+      "Artículo 23. Directorio vasco de redes de inversoras e "
     ]
   ],
   "evaluarse": [
@@ -20305,6 +20311,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-46",
       "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2012-4768",
+      "title2",
+      "art-26",
+      "Artículo 26. Plazos."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-18",
+      "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title1",
+      "art-3-sexies",
+      "Artículo 3 sexies. Concesión, revisión, modificación y "
     ]
   ],
   "evaluadas": [
@@ -21467,6 +21491,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Estructura."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "evacuados": [
@@ -21901,6 +21937,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "evacuara": [
@@ -24001,6 +24043,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-151",
       "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title5",
+      "art-14",
+      "Artículo 14. Consultas vinculantes."
     ]
   ],
   "evasion": [
@@ -32287,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Elaboración del Plan estratégico de juventu"
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "evaluativa": [
@@ -33383,6 +33437,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 67 del texto refu"
     ]
   ],
   "evisceracion": [
@@ -34641,6 +34701,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2012-3402",
+      "title5",
+      "art-14",
+      "Artículo 14. Consultas vinculantes."
     ]
   ],
   "evaluarlas": [

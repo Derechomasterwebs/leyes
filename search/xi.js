@@ -1473,6 +1473,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-31",
+      "Artículo 31. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación del capítulo V del título XIV"
     ]
   ],
   "xiii": [
@@ -2409,6 +2421,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-37",
+      "Artículo 37. Modificación del capítulo I del título XIX"
     ]
   ],
   "xinzo": [

@@ -691,6 +691,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "rias": [
@@ -1433,6 +1439,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-6",
+      "Artículo 6. Área de encinares cantábricos."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ],
   "rios": [
@@ -5779,6 +5815,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-37",
       "Artículo 37. Principios e instrumentos."
+    ],
+    [
+      "BOE-A-2012-4187",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación Estadística."
     ]
   ],
   "ritmo": [
@@ -10737,6 +10785,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejercicio del cargo."
+    ],
+    [
+      "BOE-A-2012-3545",
+      "title3",
+      "art-23",
+      "Artículo 23. Disposiciones comunes."
     ]
   ],
   "rite": [
@@ -11473,6 +11533,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-111",
       "Artículo 111. Habilitaciones federativas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
     ]
   ],
   "rigiendo": [
@@ -13177,6 +13243,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibiciones de juego."
     ]
   ],
   "riberas": [
@@ -13491,6 +13563,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-51",
       "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "rio": [
@@ -14521,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "rigurosos": [
@@ -15595,6 +15679,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2012-5923",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "ritmos": [
@@ -16995,6 +17085,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-65",
+      "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos."
     ]
   ],
   "rinda": [
@@ -19207,6 +19315,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. El Arxiu de la Generalitat."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "rigida": [
@@ -22643,6 +22757,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-565-16",
       "Artículo 565-16. Las excepciones al devengo del laudemi"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "riudoms": [
@@ -23313,6 +23433,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de las supresiones de las entidade"
+    ]
+  ],
+  "rigoitia": [
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

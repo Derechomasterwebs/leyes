@@ -14061,6 +14061,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-44",
       "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-20",
+      "Artículo 20. Datos amparados."
     ]
   ],
   "normalidad": [
@@ -25801,6 +25813,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-99",
       "Artículo 99. Denuncia de deficiencias en funcionamiento"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-32",
+      "Artículo 32. Aplicación del principio non bis in ídem."
     ]
   ],
   "notaria": [
@@ -30133,6 +30151,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title17",
       "art-137",
       "Artículo 137. Periodo nocturno, personal nocturno y sus"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
     ]
   ],
   "noche": [
@@ -30669,6 +30693,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
+    ],
+    [
+      "BOE-A-2012-3826",
+      "title1",
+      "art-6",
+      "Artículo 6. Suspensión de la aplicación de determinados"
     ]
   ],
   "normalmente": [
@@ -38573,6 +38603,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title13",
       "art-141",
       "Artículo 141. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-6",
+      "Artículo 6. Patronato inicial."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-5",
+      "Artículo 5. Designación y nombramiento."
     ]
   ],
   "nominativas": [
@@ -39999,6 +40041,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "normativos": [
@@ -45797,6 +45851,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-146",
       "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title3",
+      "art-21",
+      "Artículo 21. Empresas operadoras de máquinas de juego."
     ]
   ],
   "notablemente": [
@@ -46069,6 +46129,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-68",
+      "Artículo 68. Infracciones."
     ]
   ],
   "notificarlo": [
@@ -49259,6 +49325,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-33",
       "Artículo 33. Premios y distinciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
     ]
   ],
   "notifican": [
@@ -51797,6 +51869,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "noches": [
@@ -56309,6 +56393,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-41",
       "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-58",
+      "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "nombradas": [
@@ -58073,6 +58175,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-28",
       "Artículo 28. Deberes de abstención y lealtad."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis."
     ]
   ],
   "nombrada": [
@@ -60183,6 +60291,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimoctavo",
+      "Artículo decimoctavo."
     ]
   ],
   "notificandolo": [
@@ -60581,6 +60695,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Procedimiento de concurso."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "nomenclator": [
@@ -61599,6 +61719,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-32",
       "Artículo 32. Instrucción y análisis técnico del expedie"
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "notificarla": [
@@ -63267,6 +63399,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-28",
       "Artículo 28. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 9/1993."
     ]
   ],
   "notificante": [
@@ -65905,6 +66043,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-68",
       "Artículo 68. Cese definitivo de la actividad y cierre d"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Suspensión provisional."
     ]
   ],
   "notarialmente": [
@@ -67935,6 +68079,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "novedad": [
@@ -69551,6 +69701,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-21",
       "Artículo 21. Adición del artículo 10 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación Estadística."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-4",
+      "Artículo 4. Normalización."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-38",
+      "Artículo 38. Competencias."
     ]
   ],
   "nodo": [
@@ -69911,6 +70079,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "notificarselos": [
@@ -72233,6 +72407,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas de Gestión Técnica del Sistema."
+    ],
+    [
+      "BOE-A-2012-5924",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "nonagesima": [
@@ -72519,6 +72699,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-48",
       "Artículo 48. Caducidad del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-32",
+      "Artículo 32. Aplicación del principio non bis in ídem."
     ]
   ],
   "notificandolas": [
@@ -72577,6 +72763,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. Personal eventual."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de la asamblea metropolitana."
     ]
   ],
   "noa": [

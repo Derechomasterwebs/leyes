@@ -15843,6 +15843,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "violencia": [
@@ -29931,6 +29937,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-28",
       "Artículo 28. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "vinculos": [
@@ -50773,6 +50785,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-19",
       "Artículo 19. Cuentas de las entidades vinculadas y de l"
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
     ]
   ],
   "viviendas": [
@@ -54737,6 +54755,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Autorización o licencia provisional condic"
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title3",
+      "art-80",
+      "Artículo 80. Defensoría de la clientela."
     ]
   ],
   "viniendo": [
@@ -55511,6 +55535,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-85",
       "Artículo 85. Ejercicio de los derechos de adquisición p"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos de los planes de previsión soci"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title7",
+      "art-26",
+      "Artículo 26. Prestaciones."
     ]
   ],
   "vincula": [
@@ -61363,6 +61405,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-88",
       "Artículo 88. Racionalización de los contratos de transp"
+    ],
+    [
+      "BOE-A-2012-3401",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "visitas": [
@@ -64005,6 +64053,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-90",
       "Artículo 90. Funciones de las Juntas Agrarias Locales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades del personal del entorno "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de las entidades deportiv"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidad de las personas y entidades"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-23",
+      "Artículo 23. Tipificación de infracciones."
     ]
   ],
   "vivas": [
@@ -72359,6 +72437,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-43",
       "Artículo 43. Competencia y procedimiento para la desafe"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "vicies": [
@@ -79247,6 +79331,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Complemento por incapacidad temporal, emba"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimo",
+      "Artículo vigésimo."
     ]
   ],
   "vinculaciones": [
@@ -79543,6 +79645,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-42",
+      "Artículo 42. Concurrencia de sanciones y vinculaciones "
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-25",
+      "Artículo 25. Indemnizaciones."
     ]
   ],
   "vinculandose": [
@@ -81155,6 +81269,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-70",
       "Artículo 70. Servicios de transporte especial."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 13/2006."
     ]
   ],
   "violentos": [
@@ -82413,6 +82533,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del título IV del texto refun"
     ]
   ],
   "visibilidad": [
@@ -89785,6 +89911,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-25",
       "Artículo 25. Consejo Rector."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-45",
+      "Artículo 45. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-62",
+      "Artículo 62. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-66",
+      "Artículo 66. Composición."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades y deberes."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-31",
+      "Artículo 31. Comisión de Ordenación del Territorio y Ur"
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title1",
+      "art-7",
+      "Artículo 7. Incompatibilidades y deberes."
     ]
   ],
   "vicerrectoras": [
@@ -90181,6 +90343,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Deducción autonómica para los contribuyente"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "viudas": [
@@ -90315,6 +90483,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "vitalicio": [
@@ -91757,6 +91931,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del capítulo VII del título X"
     ]
   ],
   "viere": [
@@ -94435,6 +94615,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-76",
       "Artículo 76. Solicitud."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "vientos": [
@@ -97729,6 +97915,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-5844",
+      "title3",
+      "art-10",
+      "Artículo 10. Infraestructuras públicas para la incubaci"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "visitan": [
@@ -103731,6 +103929,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-22",
       "Artículo 22. Sede."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "vigo": [
@@ -104093,6 +104303,186 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Universidades integrantes del Sistema unive"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-3",
+      "Artículo 3. Gobierno y administración."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatuto de los miembros del Área Metropoli"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-10",
+      "Artículo 10. De la presidencia y vicepresidencias del Á"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de cooperación."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-14",
+      "Artículo 14. Potestades."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-17",
+      "Artículo 17. Servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción económica y empleo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicios sociales."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-20",
+      "Artículo 20. Turismo y promoción cultural."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-23",
+      "Artículo 23. Aguas."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-24",
+      "Artículo 24. Gestión de residuos."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-25",
+      "Artículo 25. Prevención y extinción de incendios."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección civil y salvamento."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-27",
+      "Artículo 27. Ordenación territorial."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-28",
+      "Artículo 28. Plan territorial integrado metropolitano."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-30",
+      "Artículo 30. Cooperación en materia urbanística."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-31",
+      "Artículo 31. Comisión de Ordenación del Territorio y Ur"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayuntamientos en red."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title4",
+      "art-33",
+      "Artículo 33. Hacienda del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-34",
+      "Artículo 34. Personal del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-35",
+      "Artículo 35. Personal directivo."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-36",
+      "Artículo 36. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title5",
+      "art-37",
+      "Artículo 37. Funcionarias y funcionarios con habilitaci"
     ]
   ],
   "visitante": [
@@ -104691,6 +105081,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-70",
+      "Artículo 70. Órganos sancionadores."
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-71",
+      "Artículo 71. Recursos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title5",
+      "art-34",
+      "Artículo 34. Inspección y control."
     ]
   ],
   "visceras": [
@@ -110319,6 +110727,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-78",
+      "Artículo 78. Modificación de la Ley 14/2007."
     ]
   ],
   "violando": [
@@ -110357,6 +110771,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-32",
       "Artículo 32. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "vinculase": [
@@ -111175,6 +111595,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 64 del texto refu"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 71 del texto refu"
     ]
   ],
   "visitable": [
@@ -113021,6 +113453,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "vicedirector": [
@@ -113413,6 +113851,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Violín-Concertino."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-3",
+      "Artículo 3. Responsabilidades de las y los deportistas."
     ]
   ],
   "viceconsejero": [
@@ -113553,6 +113997,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-26",
       "Artículo 26. Dirección General de la Academia."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen retributivo e indemnizaciones."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-16",
+      "Artículo 16. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2012-3816",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-32",
+      "Artículo 32. Órgano sancionador."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title6",
+      "art-36",
+      "Artículo 36. Composición."
     ]
   ],
   "viroides": [
@@ -114279,6 +114771,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-14",
       "Artículo 14. Órganos colegiados y unipersonales"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-3",
+      "Artículo 3. Gobierno y administración."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-10",
+      "Artículo 10. De la presidencia y vicepresidencias del Á"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de gobierno metropolitana."
     ]
   ],
   "virtualidad": [
@@ -114299,6 +114809,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-33",
+      "Artículo 33. Suspensión provisional."
     ]
   ],
   "vigna": [
@@ -117929,6 +118445,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Departamento de Desarrollo Rural, Medio Amb"
+    ],
+    [
+      "BOE-A-2012-5193",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "visbreaking": [
@@ -118233,6 +118755,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "villatorres": [
@@ -118425,6 +118953,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "villatuerta": [
@@ -119435,6 +119969,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Normas generales."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-21",
+      "Artículo 21. Transporte público de viajeros."
     ]
   ],
   "vincularlos": [
@@ -119717,6 +120257,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-11",
       "Artículo 11. Asesoramiento en derecho a las Consejerías"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "vividas": [
@@ -119811,6 +120357,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-26",
       "Artículo 26. Dirección General de la Academia."
+    ],
+    [
+      "BOE-A-2012-7443",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen retributivo e indemnizaciones."
+    ],
+    [
+      "BOE-A-2012-3753",
+      "title3",
+      "art-16",
+      "Artículo 16. Régimen retributivo."
     ]
   ],
   "vigorosa": [
@@ -120353,6 +120911,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "vicevaledora": [
@@ -120699,6 +121263,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-23",
       "Artículo 23. Publicación de candidaturas, subsanación d"
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title4",
+      "articulo-vigesimosegundo",
+      "Artículo vigesimosegundo."
     ]
   ],
   "vigesimotercero": [
@@ -120713,6 +121283,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Anticipos de las subvenciones para gastos "
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title4",
+      "articulo-vigesimotercero",
+      "Artículo vigesimotercero."
     ]
   ],
   "vigesimoprimero": [
@@ -120727,6 +121303,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Anticipos de las subvenciones para gastos "
+    ],
+    [
+      "BOE-A-2012-5195",
+      "title3",
+      "articulo-vigesimoprimero",
+      "Artículo vigesimoprimero."
     ]
   ],
   "vigesimonoveno": [
@@ -120947,6 +121529,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ]
+  ],
+  "vice": [
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title4",
+      "art-39",
+      "Artículo 39."
+    ]
+  ],
+  "visionar": [
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del título VIII del texto ref"
+    ]
+  ],
+  "vinculaste": [
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ]
 };

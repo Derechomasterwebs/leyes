@@ -395,6 +395,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title8",
       "art-84",
       "Artículo 84. Ámbito objetivo de la política de prevenci"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-12",
+      "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title6",
+      "art-49",
+      "Artículo 49. Controles de dopaje a realizar en competic"
     ]
   ],
   "oleaginosos": [
@@ -977,6 +995,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito de aplicación del régimen administr"
     ]
   ],
   "olimpicos": [
@@ -3441,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de ordenación."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación del juego."
     ]
   ],
   "olaberria": [
@@ -3449,6 +3479,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "oleocultura": [
@@ -3501,6 +3537,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ]
+  ],
+  "olimpismo": [
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ]
 };

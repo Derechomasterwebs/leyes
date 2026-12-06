@@ -32607,6 +32607,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-51",
       "Artículo 51. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-24",
+      "Artículo 24. Sujetos sancionables."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 77 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3754",
+      "title13",
+      "art-67",
+      "Artículo 67. Sujetos."
     ]
   ],
   "satisfaga": [
@@ -39717,6 +39735,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-21",
       "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones a deportistas."
     ]
   ],
   "sancionaran": [
@@ -43173,6 +43197,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-72",
       "Artículo 72. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2012-3819",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "satisfactorio": [
@@ -47165,6 +47195,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-17",
       "Artículo 17. Atención infantil temprana."
+    ],
+    [
+      "BOE-A-2012-7257",
+      "title4",
+      "art-15",
+      "Artículo 15. Idoneidad de la contratación."
     ]
   ],
   "satisfactoriamente": [
@@ -50019,6 +50055,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-13",
+      "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-16",
+      "Artículo 16. Controles de dopaje y controles de salud."
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencia para la realización de los con"
     ]
   ],
   "sanatorios": [
@@ -51611,6 +51671,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-29",
       "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-11",
+      "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-14",
+      "Artículo 14. Salones de juego."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-15",
+      "Artículo 15. Salones recreativos."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones graves."
     ]
   ],
   "sabia": [
@@ -51649,6 +51739,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-77",
       "Artículo 77. Rectificación de cuotas impositivas reperc"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios para la imposición de sanciones "
     ]
   ],
   "sabido": [
@@ -53789,6 +53885,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "salvoconductos": [
@@ -56681,6 +56783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-15",
       "Artículo 15. Duración del mandato."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del mandato."
     ]
   ],
   "salientes": [
@@ -59319,6 +59427,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-24",
+      "Artículo 24. Sujetos sancionables."
     ]
   ],
   "salvado": [
@@ -59711,6 +59825,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-22",
       "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2012-9009",
+      "title1",
+      "art-29",
+      "Artículo 29. Sanciones por dolo o negligencia."
     ]
   ],
   "saneen": [
@@ -61441,6 +61561,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas y sistemas de juego y permisos de"
     ]
   ],
   "saludables": [
@@ -63169,6 +63295,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-21",
       "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "saturacion": [
@@ -65163,6 +65295,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Sanciones aplicables a las cooperativas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 77 del texto ref"
     ]
   ],
   "sabe": [
@@ -68387,6 +68525,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Calificación de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-64",
+      "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
     ]
   ],
   "salvadas": [
@@ -70895,6 +71039,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Universidades integrantes del Sistema unive"
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. La Biblioteca de Galicia."
     ]
   ],
   "salamanca": [
@@ -72395,6 +72545,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Día Internacional de la Cataluña Exterior."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-84",
+      "Artículo 84. Modificación del Decreto ley 1/2009."
     ]
   ],
   "sahagun": [
@@ -74463,6 +74619,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-50",
       "Artículo 50. Pesca sin muerte."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-33",
+      "Artículo 33. Modificación del capítulo II del título XV"
     ]
   ],
   "salinizacion": [
@@ -76409,6 +76571,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-10",
       "Artículo 10. Difusión del patrimonio lingüístico aragon"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "sacado": [
@@ -76441,6 +76609,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "sacarificacion": [
@@ -76487,6 +76661,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-26",
       "Artículo 26. Acceso al Registro de la CAPV del Patrimon"
+    ],
+    [
+      "BOE-A-2012-2861",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "sancipes": [
@@ -79933,6 +80113,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "sauzal": [
@@ -79977,6 +80163,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "sagunt": [
@@ -80177,6 +80369,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial y capitalidad."
     ]
   ],
   "salit": [
@@ -80425,6 +80623,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporaciones."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "sancho": [
@@ -81015,6 +81219,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "salvatierra": [
@@ -81023,6 +81233,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "sables": [

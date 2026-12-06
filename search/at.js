@@ -2803,6 +2803,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-8",
+      "Artículo 8. Usos permitidos en el área de la ría."
     ]
   ],
   "atribuido": [
@@ -25345,6 +25351,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20. Afectación."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-88",
+      "Artículo 88. Modificación de la Ley 20/2009."
     ]
   ],
   "atestigua": [
@@ -27949,6 +27961,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-32",
       "Artículo 32. Directrices y principios informadores rela"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title4",
+      "art-45",
+      "Artículo 45. Tarjeta de salud de deportista."
     ]
   ],
   "atribuibles": [
@@ -29447,6 +29465,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-38",
       "Artículo 38. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "atribuible": [
@@ -37519,6 +37543,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligación de apertura al público."
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "atenuando": [
@@ -38711,6 +38741,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las instituciones museísticas."
+    ],
+    [
+      "BOE-A-2012-4377",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "atmosferas": [
@@ -40643,6 +40679,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Extinción de la unión de hecho y cancelació"
+    ],
+    [
+      "BOE-A-2012-9010",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "atane": [
@@ -44731,6 +44773,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la denominación y de los f"
+    ],
+    [
+      "BOE-A-2012-9666",
+      "title5",
+      "art-23",
+      "Artículo 23. Directorio vasco de redes de inversoras e "
+    ],
+    [
+      "BOE-A-2012-2858",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "atenuacion": [
@@ -46155,6 +46209,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "ataque": [
@@ -51737,6 +51797,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-102",
       "Artículo 102. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2012-9374",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
     ]
   ],
   "atado": [
@@ -52505,6 +52571,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-44",
       "Artículo 44. Coordinación con el ministerio competente "
+    ],
+    [
+      "BOE-A-2012-9061",
+      "title3",
+      "art-14",
+      "Artículo 14. Bibliotecas centrales territoriales."
     ]
   ],
   "atiene": [
@@ -54547,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "atravesarlos": [
@@ -54923,6 +55001,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "ateca": [
@@ -55587,6 +55671,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-2855",
+      "title1",
+      "art-3",
+      "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
   ],
   "atribuyeron": [

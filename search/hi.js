@@ -8461,6 +8461,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-100",
       "Artículo 100. Conciliación de la vida familiar y labora"
+    ],
+    [
+      "BOE-A-2012-5927",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 8/2006."
     ]
   ],
   "historica": [
@@ -29899,6 +29911,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2012-4375",
+      "title1",
+      "art-14",
+      "Artículo 14. Inexactitud."
     ]
   ],
   "hitos": [
@@ -39849,6 +39867,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2012-6190",
+      "title3",
+      "art-22",
+      "Artículo 22. Planificación y gestión medioambiental."
     ]
   ],
   "hibridaciones": [
@@ -42441,6 +42465,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-50",
       "Artículo 50. Planes de regadíos y usos agrarios del agu"
+    ],
+    [
+      "BOE-A-2012-3404",
+      "title1",
+      "art-4",
+      "Artículo 4. Área de la ría."
     ]
   ],
   "hidromorfologicas": [
@@ -44591,6 +44621,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-4730",
+      "title1",
+      "art-65",
+      "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
     ]
   ],
   "hidromasaje": [
@@ -45181,6 +45217,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-100",
       "Artículo 100. Actividades complementarias relacionadas "
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
     ]
   ],
   "hihi205": [
@@ -46175,6 +46217,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-26",
       "Artículo 26. Titularidad."
+    ],
+    [
+      "BOE-A-2012-5534",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "hipotequen": [
@@ -47723,6 +47771,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2012-2681",
+      "title2",
+      "art-10",
+      "Artículo 10. Establecimientos autorizados."
     ]
   ],
   "histidina": [
